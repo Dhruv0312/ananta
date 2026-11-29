@@ -86,6 +86,21 @@ export const TextReaderPage: React.FC = () => {
     };
   }, [isSharded, scriptureSlug, chapterIdx, loadMeta, loadChapter, targetVerse]);
 
+  const chapterTrackId = shardedChapter?.audioUrl && scripture
+    ? `discourse-${scripture.slug}-ch-${shardedChapter.number}`
+    : scripture
+      ? `discourse-${scripture.slug}`
+      : '';
+  const activeVerseInChapter =
+    chapterTrackId && activeTrack.id === chapterTrackId ? activeVerseNum : null;
+
+  useEffect(() => {
+    if (!followChant || !activeVerseInChapter || !isPlaying) return;
+    document
+      .getElementById(`verse-${activeVerseInChapter}`)
+      ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }, [followChant, activeVerseInChapter, isPlaying]);
+
   if (!scripture) {
     return (
       <div className="py-16 text-[14px] italic" style={{ color: 'var(--ink-muted)' }}>
@@ -102,22 +117,11 @@ export const TextReaderPage: React.FC = () => {
         (v) => typeof v.audioStartSec === 'number' && typeof v.audioEndSec === 'number'
       )
   );
-  const chapterTrackId = shardedChapter?.audioUrl
-    ? `discourse-${scripture.slug}-ch-${shardedChapter.number}`
-    : `discourse-${scripture.slug}`;
   const hindiTrackId = shardedChapter?.hindiAudioUrl
     ? `hindi-${scripture.slug}-${shardedChapter.hindiLabel || shardedChapter.number}`
     : '';
   const audioActive = activeTrack.id === chapterTrackId && isPlaying;
   const hindiActive = Boolean(hindiTrackId) && activeTrack.id === hindiTrackId && isPlaying;
-  const activeVerseInChapter = activeTrack.id === chapterTrackId ? activeVerseNum : null;
-
-  useEffect(() => {
-    if (!followChant || !activeVerseInChapter || !isPlaying) return;
-    document
-      .getElementById(`verse-${activeVerseInChapter}`)
-      ?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }, [followChant, activeVerseInChapter, isPlaying]);
 
   const buildChapterTrack = () => {
     const verseTimings = shardedChapter?.verses
