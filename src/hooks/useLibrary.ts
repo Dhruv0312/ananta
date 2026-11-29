@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useMemo } from 'react';
 import { Scripture } from '../data/anantaData';
 
 export interface ShardedVerse {
@@ -111,48 +111,53 @@ export function useLibrary() {
     };
   }, []);
 
-  const shardedSlugs = new Set(catalogEntries.map((c) => c.slug));
-
-  const catalogAsScriptures: Scripture[] = catalogEntries.map((c) => ({
-    slug: c.slug,
-    title: c.title,
-    subtitle: c.subtitle,
-    symbol: c.symbol,
-    symbolStyle: 'primary',
-    tradition: c.tradition,
-    traditionLabel: c.traditionLabel,
-    chaptersLabel: c.chaptersLabel,
-    chaptersCount: c.chaptersCount,
-    versesLabel: c.versesLabel,
-    versesCount: c.versesCount,
-    readingTime: c.readingTime,
-    source: c.source,
-    recension: c.recension,
-    rating: '5.0',
-    reviews: '1.0k',
-    bannerTag: `${c.traditionLabel} · Sharded`,
-    discourseTitle: `${c.title} · Contemplative Drone`,
-    discourseSpeaker: '432Hz Tanpura Drone',
-    discourseSeries: c.traditionLabel,
-    discourseDurationSec: 900,
-    baseFreqHz: c.baseFreqHz || 136.1,
-    chapters: Array.from({ length: c.chaptersCount }, (_, idx) => ({
-      number: idx + 1,
-      sanskritLabel: `अध्याय ${idx + 1}`,
-      subtitle: `Chapter ${idx + 1}`,
-      title: `Chapter ${idx + 1}`,
-      slokaRange: '',
-      devanagari: [],
-      transliteration: [],
-      translation: '',
-      exegesisTitle: 'Summary',
-      exegesisIntro: '',
-      tenets: [],
-    })),
-  }));
+  const shardedSlugs = useMemo(
+    () => new Set(catalogEntries.map((c) => c.slug)),
+    [catalogEntries]
+  );
 
   // Serve only complete, sharded texts from public/library/catalog.json
-  const scriptures: Scripture[] = catalogAsScriptures;
+  const scriptures: Scripture[] = useMemo(
+    () =>
+      catalogEntries.map((c) => ({
+        slug: c.slug,
+        title: c.title,
+        subtitle: c.subtitle,
+        symbol: c.symbol,
+        symbolStyle: 'primary',
+        tradition: c.tradition,
+        traditionLabel: c.traditionLabel,
+        chaptersLabel: c.chaptersLabel,
+        chaptersCount: c.chaptersCount,
+        versesLabel: c.versesLabel,
+        versesCount: c.versesCount,
+        readingTime: c.readingTime,
+        source: c.source,
+        recension: c.recension,
+        rating: '5.0',
+        reviews: '1.0k',
+        bannerTag: `${c.traditionLabel} · Sharded`,
+        discourseTitle: `${c.title} · Contemplative Drone`,
+        discourseSpeaker: '432Hz Tanpura Drone',
+        discourseSeries: c.traditionLabel,
+        discourseDurationSec: 900,
+        baseFreqHz: c.baseFreqHz || 136.1,
+        chapters: Array.from({ length: c.chaptersCount }, (_, idx) => ({
+          number: idx + 1,
+          sanskritLabel: `अध्याय ${idx + 1}`,
+          subtitle: `Chapter ${idx + 1}`,
+          title: `Chapter ${idx + 1}`,
+          slokaRange: '',
+          devanagari: [],
+          transliteration: [],
+          translation: '',
+          exegesisTitle: 'Summary',
+          exegesisIntro: '',
+          tenets: [],
+        })),
+      })),
+    [catalogEntries]
+  );
 
   const loadChapter = useCallback(async (slug: string, chapterNumber: number): Promise<ShardedChapter | null> => {
     const key = `${slug}:${chapterNumber}`;

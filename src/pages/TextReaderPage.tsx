@@ -47,26 +47,29 @@ export const TextReaderPage: React.FC = () => {
     seekTo,
   } = useAnanta();
 
+  const scriptureSlug = scripture?.slug;
+  const scriptureChaptersCount = scripture?.chapters.length ?? 0;
+
   useEffect(() => {
-    if (!scripture) return;
+    if (!scriptureSlug || !scriptureChaptersCount) return;
     const chParam = Number(searchParams.get('ch') || '1') - 1;
-    setChapterIdx(Math.max(0, Math.min(scripture.chapters.length - 1, chParam)));
-  }, [scripture, searchParams]);
+    setChapterIdx(Math.max(0, Math.min(scriptureChaptersCount - 1, chParam)));
+  }, [scriptureSlug, scriptureChaptersCount, searchParams]);
 
-  const isSharded = Boolean(scripture && shardedSlugs.has(scripture.slug));
+  const isSharded = Boolean(scriptureSlug && shardedSlugs.has(scriptureSlug));
 
   useEffect(() => {
-    if (!scripture || !isSharded) {
+    if (!scriptureSlug || !isSharded) {
       setShardedMeta(null);
       setShardedChapter(null);
       return;
     }
     let active = true;
-    loadMeta(scripture.slug).then((m) => {
+    loadMeta(scriptureSlug).then((m) => {
       if (active) setShardedMeta(m);
     });
     setLoadingChapter(true);
-    loadChapter(scripture.slug, chapterIdx + 1).then((data) => {
+    loadChapter(scriptureSlug, chapterIdx + 1).then((data) => {
       if (!active) return;
       setShardedChapter(data);
       setLoadingChapter(false);
@@ -81,7 +84,7 @@ export const TextReaderPage: React.FC = () => {
     return () => {
       active = false;
     };
-  }, [isSharded, scripture, chapterIdx, loadMeta, loadChapter, targetVerse]);
+  }, [isSharded, scriptureSlug, chapterIdx, loadMeta, loadChapter, targetVerse]);
 
   if (!scripture) {
     return (
