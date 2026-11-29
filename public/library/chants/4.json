@@ -1,0 +1,129 @@
+{
+  "id": "4",
+  "slug": "purusha-sukta",
+  "title": "Purusha Sukta",
+  "deity": "Maha Vishnu",
+  "tradition": "Vedic",
+  "sourceBadge": "Yajurveda / Rigveda 10.90",
+  "stanzas": [
+    {
+      "text": "ॐ तच्छं योरावृणीमहे । गातुं यज्ञाय ।\nगातुं यज्ञपतये ।\nदैवी स्वस्तिरस्तु नः । स्वस्तिर्मानुषेभ्यः ।\nऊर्ध्वं जिगातु भेषजम् ।\nशं नो अस्तु द्विपदे । शं चतुष्पदे ॥",
+      "translit": "Oṁ tacchaṁ yorāvṛṇīmahe | gātuṁ yajñāya |\nGātuṁ yajñapataye |\nDaivī svastirastu naḥ | svastirmānuṣebhyaḥ |\nŪrdhvaṁ jigātu bheṣajam |\nŚaṁ no astu dvipade | śaṁ catuṣpade ||",
+      "label": "Śānti Pāṭha",
+      "section": "Śānti Pāṭha",
+      "meaning": "We invoke that auspicious supreme Peace which empowers spiritual offering and blesses both the sacrifice and the seeker. May divine well-being descend upon all beings, may healing rise upward, and may peace abide across all realms."
+    },
+    {
+      "text": "ॐ सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।\nस भूमिं विश्वतो वृत्वाऽत्यतिष्ठद्दशाङ्गुलम् ॥ १ ॥",
+      "translit": "Oṁ sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt |\nSa bhūmiṁ viśvato vṛtvā’tyatiṣṭhaddaśāṅgulam || 1 ||",
+      "label": "Mantra 1",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "The Cosmic Person has a thousand heads, a thousand eyes, and a thousand feet. Pervading the entire earth on every side, That Reality stands ten fingers’ breadth beyond all manifest space."
+    },
+    {
+      "text": "पुरुष एवेदं सर्वं यद्भूतं यच्च भव्यम् ।\nउतामृतत्वस्येशानो यद्न्नेनातिरोहति ॥ २ ॥",
+      "translit": "Puruṣa evedaṁ sarvaṁ yadbhūtaṁ yacca bhavyam |\nUtāmṛtatvasyeśāno yadnnenātirohati || 2 ||",
+      "label": "Mantra 2",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "All this universe—whatever has been and whatever is yet to be—is indeed Purusha alone. He is the Lord of immortality, transcending even that which expands through nourishment and action."
+    },
+    {
+      "text": "एतावानस्य महिमाऽतो ज्यायांश्च पूरुषः ।\nपादोऽस्य विश्वा भूतानि त्रिपादस्यामृतं दिवि ॥ ३ ॥",
+      "translit": "Etāvānasya mahimā’to jyāyāṁśca pūruṣaḥ |\nPādo’sya viśvā bhūtāni tripādasyāmṛtaṁ divi || 3 ||",
+      "label": "Mantra 3",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "Such is Hisvisible majesty, yet Purusha is vaster still: all beings constitute a single quarter of His being, while three quarters abide immortal in self-luminous heaven."
+    },
+    {
+      "text": "त्रिपादूर्ध्व उदैत्पुरुषः पादोऽस्येहाभवत्पुनः ।\nततो विष्वड्व्यक्रामत्साशनानशने अभि ॥ ४ ॥",
+      "translit": "Tripādūrdhva udaitpuruṣaḥ pādo’syehābhavatpunaḥ |\nTato viṣvaḍvyakrāmatsāśanānaśane abhi || 4 ||",
+      "label": "Mantra 4",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "With three quarters Purusha rose beyond; one quarter came into being again here below, spreading forth into both the conscious beings who partake of nourishment and the inanimate world."
+    },
+    {
+      "text": "तस्माद्विराळजायत विराजो अधिपूरुषः ।\nस जातो अत्यरिच्यत पश्चाभ्दूमिमथो पुरः ॥ ५ ॥",
+      "translit": "Tasmādvirāḷajāyata virājo adhipūruṣaḥ |\nSa jāto atyaricyata paścābhdūmimatho puraḥ || 5 ||",
+      "label": "Mantra 5",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "From That Supreme Being emerged Virāj, the cosmic shining form, and over Virāj presided Purusha Himself; born forth, He extended beyond the earth behind and before."
+    },
+    {
+      "text": "यत्पुरुषेण हविषा देवा यज्ञमतन्वत ।\nवसन्तो अस्यासीदाज्यं ग्रीष्म इध्मः शरद्धविः॥ ६ ॥",
+      "translit": "Yatpuruṣeṇa haviṣā devā yajñamatanvata |\nVasanto asyāsīdājyaṁ grīṣma idhmaḥ śaraddhaviḥ || 6 ||",
+      "label": "Mantra 6",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "When the luminous powers performed the cosmic inner offering with Purusha as oblation, spring became its clarified butter, summer its fuel, and autumn its sacred offering."
+    },
+    {
+      "text": "तं यज्ञं बहिर्षि प्रौक्षन्पुरुषं जातमग्रतः ।\nतेन देवा अयजन्त साध्या ऋषयश्च ये ॥ ७ ॥",
+      "translit": "Taṁ yajñaṁ bahirṣi praukṣanpuruṣaṁ jātamagrataḥ |\nTena devā ayajanta sādhyā ṛṣayaśca ye || 7 ||",
+      "label": "Mantra 7",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "Upon the sacred grass they consecrated that primeval Purusha born at the dawn of creation; with Him the Devas, Sadhyas, and Rishis performed the cosmic sacrifice."
+    },
+    {
+      "text": "तस्माद्यज्ञात्सर्वहुतः संभृतं पृषदाज्यम् ।\nपशून्तांश्चक्रे वायव्यानारण्यान् ग्राम्याश्च ये ॥ ८ ॥",
+      "translit": "Tasmādyajñātsarvahutaḥ saṁbhṛtaṁ pṛṣadājyam |\nPaśūntāṁścakre vāyavyānāraṇyān grāmyāśca ye || 8 ||",
+      "label": "Mantra 8",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "From that universal offering completely poured forth was gathered the sacred mingling; out of it arose creatures of the air, creatures of the forest, and those of the village."
+    },
+    {
+      "text": "तस्माद्यज्ञात्सर्वहुत ऋचः सामानि जज्ञिरे ।\nछन्दांसि जज्ञिरे तस्माद्यजुस्तस्मादजायत ॥ ९ ॥",
+      "translit": "Tasmādyajñātsarvahuta ṛcaḥ sāmāni jajñire |\nChandāṁsi jajñire tasmādyajustasmādajāyata || 9 ||",
+      "label": "Mantra 9",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "From that universal offering sprang the Rigvedic hymns and the Samavedic chants; from it were born the sacred poetic meters, and from it the Yajurvedic formulas arose."
+    },
+    {
+      "text": "तस्मादश्वा अजायन्त ये के चोभयादतः ।\nगावो ह जज्ञिरे तस्मात्तस्माज्जाता अजावयः ॥ १० ॥",
+      "translit": "Tasmādaśvā ajāyanta ye ke cobhayādataḥ |\nGāvo ha jajñire tasmāttasmājjātā ajāvayaḥ || 10 ||",
+      "label": "Mantra 10",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "From it came forth horses and all creatures with two rows of teeth; from it came cattle, and from it goats and sheep were born."
+    },
+    {
+      "text": "यत्पुरुषं व्यदधु: कतिधा व्यकल्पयन् ।\nमुखं किमस्य कौ बाहू का ऊरु पादा उच्येते ॥ ११ ॥",
+      "translit": "Yatpuruṣaṁ vyadadhu: katidhā vyakalpayan |\nMukhaṁ kimasya kau bāhū kā ūru pādā ucyete || 11 ||",
+      "label": "Mantra 11",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "When they envisioned Purusha in manifold cosmic function, how did they conceive Him? What was called His mouth, what His arms, what His thighs, and what His feet?"
+    },
+    {
+      "text": "ब्राह्मणोऽस्य मुखमासीद् बाहू राजन्यः कृतः ।\nऊरुतदस्य यद्वैश्यः पद्भ्यां शूद्रो अजायत ॥ १२ ॥",
+      "translit": "Brāhmaṇo’sya mukhamāsīd bāhū rājanyaḥ kṛtaḥ |\nŪrutadasya yadvaiśyaḥ padbhyāṁ śūdro ajāyata || 12 ||",
+      "label": "Mantra 12",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "Wisdom and sacred speech became His mouth; protective strength His arms; sustenance and commerce His thighs; and tireless service emerged from His feet."
+    },
+    {
+      "text": "चन्द्रमा मनसो जातश्चक्षो: सूर्यो अजायत ।\nमुखादिन्द्रश्चाग्निश्च प्राणाद्वायुरजायत ॥ १३ ॥",
+      "translit": "Candramā manaso jātaścakṣo: sūryo ajāyata |\nMukhādindraścāgniśca prāṇādvāyurajāyata || 13 ||",
+      "label": "Mantra 13",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "The Moon was born from His cosmic mind, and from His eye the radiant Sun; from His mouth came Indra and Agni, and from His vital breath arose Vāyu, the cosmic wind."
+    },
+    {
+      "text": "नाभ्या आसीदन्तरिक्षं शीर्षणो द्यौ: समवर्तत ।\nपद्भ्यां भूमिर्दिशः श्रोत्रात्तथा लोकाँअकल्पयन् ॥ १४ ॥",
+      "translit": "Nābhyā āsīdantarikṣaṁ śīrṣaṇo dyau: samavartata |\nPadbhyāṁ bhūmirdiśaḥ śrotrāttathā lokām̐akalpayan || 14 ||",
+      "label": "Mantra 14",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "From His navel unfolded mid-space; from His head evolved the heavens; from His feet the earth, and from His ear the cardinal directions—thus were all worlds fashioned."
+    },
+    {
+      "text": "सप्तास्यासन्परिधयस्त्रि: सप्त समिधः कृताः।\nदेवा यद्यज्ञं तन्वाना अबध्नन्पुरुषं पशुम् ॥ १५ ॥",
+      "translit": "Saptāsyāsanparidhayastri: sapta samidhaḥ kṛtāḥ |\nDevā yadyajñaṁ tanvānā abadhnanpuruṣaṁ paśum || 15 ||",
+      "label": "Mantra 15",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "Seven were the enclosing boundaries and thrice seven the kindling sticks prepared when the Devas bound Purusha as the offering in the meditative cosmic rite."
+    },
+    {
+      "text": "यज्ञेन यज्ञमयजन्त देवास्तानि धर्माणि प्रथमान्यासन् ।\nते ह नाकं महिमानः सचन्त यत्र पूर्वे साध्या: सन्ति देवाः॥ १६ ॥",
+      "translit": "Yajñena yajñamayajanta devāstāni dharmāṇi prathamānyāsan |\nTe ha nākaṁ mahimānaḥ sacanta yatra pūrve sādhyā: santi devāḥ || 16 ||",
+      "label": "Mantra 16",
+      "section": "Mūla Sūktam · Rigveda 10.90",
+      "meaning": "Through sacrifice the Devas worshipped Sacrifice itself—those were the first dharmas, the primordial laws of harmony. By that realization the great ones attain the lofty heaven where the ancient Sadhyas and Devas abide."
+    }
+  ]
+}

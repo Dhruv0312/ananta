@@ -1,0 +1,31 @@
+{
+  "id": "rama-laali-meghashyama-laali",
+  "slug": "rama-laali-meghashyama-laali",
+  "title": "Rama Laali Meghashyama Laali",
+  "sanskritTitle": "राम लाली मेघश्याम लाली",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "राम लाली मेघश्याम लाली\nतामरसा नयन दशरथ तनय लाली ॥",
+      "translit": "Rāma lālī meghaśyāma lālī\nTāmarasā nayana daśaratha tanaya lālī ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अच्चावदन आटलाडि अलसिनावुरा\nबॊज्जलोपलरिगॆदाक निदुरपोवरा ॥",
+      "translit": "Accāvadana āṭalāḍi alasināvurā\nBaॊjjalopalarigaॆdāka nidurapovarā ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "जोल पाडि जोकॊट्टितॆ आलकिञ्चॆवु\nचालिञ्चमरि ऊरुकुण्टे सञ्ज्ञ चेसेवु ॥",
+      "translit": "Jola pāḍi jokaॊṭṭitaॆ ālakiñcaॆvu\nCāliñcamari ūrukuṇṭe sañjña cesevu ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ऎन्तो ऎत्तु मरिगिनावु एमि सेतुरा\nइन्तुल चेतुल काकलकु ऎन्तो कन्देवु ॥",
+      "translit": "ऎnto ऎttu marigināvu emi seturā\nIntula cetula kākalaku ऎnto kandevu ||"
+    }
+  ]
+}

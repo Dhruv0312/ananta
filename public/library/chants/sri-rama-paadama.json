@@ -1,0 +1,31 @@
+{
+  "id": "sri-rama-paadama",
+  "slug": "sri-rama-paadama",
+  "title": "Sri Rama Paadama",
+  "sanskritTitle": "श्री राम पादमा",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: अमृतवाहिनी\nतालं: आदि",
+      "translit": "Rāgaṁ: amṛtavāhinī\nTālaṁ: ādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पल्लवि\nश्री राम पादमा नी कृप चालुने चित्तानिकि रावे",
+      "translit": "Pallavi\nŚrī rāma pādamā nī kṛpa cālune cittāniki rāve"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनुपल्लवि\nवारिज भव सनक सनन्दन\nवासवादि नारदुलॆल्ल पूजिञ्चे (श्री)",
+      "translit": "Anupallavi\nVārija bhava sanaka sanandana\nVāsavādi nāradulaॆlla pūjiñce (śrī)"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चरनम्\nदारिनि शिलयै तापमु तालक\nवारमु कन्नीरुनु राल्चग\nशूर अहल्यनु जूचि ब्रोचितिवि\nआ रीति धन्यु सेयवे त्यागराज गेयमा (श्री)",
+      "translit": "Caranam\nDārini śilayai tāpamu tālaka\nVāramu kannīrunu rālcaga\nŚūra ahalyanu jūci brocitivi\nĀ rīti dhanyu seyave tyāgarāja geyamā (śrī)"
+    }
+  ]
+}

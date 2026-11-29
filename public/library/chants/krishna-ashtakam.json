@@ -1,0 +1,56 @@
+{
+  "id": "krishna-ashtakam",
+  "slug": "krishna-ashtakam",
+  "title": "Krishna Ashtakam",
+  "sanskritTitle": "कृष्णाष्टकम्",
+  "deity": "Lord Krishna",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "वसुदेव सुतं देवं कंस चाणूर मर्दनम् ।\nदेवकी परमानन्दं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Vasudeva sutaṁ devaṁ kaṁsa cāṇūra mardanam |\nDevakī paramānandaṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अतसी पुष्प सङ्काशं हार नूपुर शोभितम् ।\nरत्न कङ्कण केयूरं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Atasī puṣpa saṅkāśaṁ hāra nūpura śobhitam |\nRatna kaṅkaṇa keyūraṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कुटिलालक संयुक्तं पूर्णचन्द्र निभाननम् ।\nविलसत् कुण्डलधरं कृष्णं वन्दे जगद्गुरम् ॥",
+      "translit": "Kuṭilālaka saṁyuktaṁ pūrṇacandra nibhānanam |\nVilasat kuṇḍaladharaṁ kṛṣṇaṁ vande jagadguram ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "मन्दार गन्ध संयुक्तं चारुहासं चतुर्भुजम् ।\nबर्हि पिञ्छाव चूडाङ्गं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Mandāra gandha saṁyuktaṁ cāruhāsaṁ caturbhujam |\nBarhi piñchāva cūḍāṅgaṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "उत्फुल्ल पद्मपत्राक्षं नील जीमूत सन्निभम् ।\nयादवानां शिरोरत्नं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Utphulla padmapatrākṣaṁ nīla jīmūta sannibham |\nYādavānāṁ śiroratnaṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "रुक्मिणी केलि संयुक्तं पीताम्बर सुशोभितम् ।\nअवाप्त तुलसी गन्धं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Rukmiṇī keli saṁyuktaṁ pītāmbara suśobhitam |\nAvāpta tulasī gandhaṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "गोपिकानां कुचद्वन्द कुङ्कुमाङ्कित वक्षसम् ।\nश्रीनिकेतं महेष्वासं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Gopikānāṁ kucadvanda kuṅkumāṅkita vakṣasam |\nŚrīniketaṁ maheṣvāsaṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "श्रीवत्साङ्कं महोरस्कं वनमाला विराजितम् ।\nशङ्खचक्र धरं देवं कृष्णं वन्दे जगद्गुरुम् ॥",
+      "translit": "Śrīvatsāṅkaṁ mahoraskaṁ vanamālā virājitam |\nŚaṅkhacakra dharaṁ devaṁ kṛṣṇaṁ vande jagadgurum ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "कृष्णाष्टक मिदं पुण्यं प्रातरुत्थाय यः पठेत् ।\nकोटिजन्म कृतं पापं स्मरणेन विनश्यति ॥",
+      "translit": "Kṛṣṇāṣṭaka midaṁ puṇyaṁ prātarutthāya yaḥ paṭhet |\nKoṭijanma kṛtaṁ pāpaṁ smaraṇena vinaśyati ||"
+    }
+  ]
+}

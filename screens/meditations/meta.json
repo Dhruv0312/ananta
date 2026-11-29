@@ -1,0 +1,18 @@
+﻿{
+    "deviceType":  "DESKTOP",
+    "height":  "3474",
+    "htmlCode":  {
+                     "downloadUrl":  "https://stitch.googleapis.com/v1/projects/4897269085292579315/files/14473306175072557476:download",
+                     "mimeType":  "text/html",
+                     "name":  "projects/4897269085292579315/files/14473306175072557476"
+                 },
+    "name":  "projects/4897269085292579315/screens/dbedcc5e675a4b52b364b25d1131f89a",
+    "screenType":  "DESIGN",
+    "screenshot":  {
+                       "downloadUrl":  "https://stitch.googleapis.com/v1/projects/4897269085292579315/files/16405302632783115087:download",
+                       "mimeType":  "image/jpeg",
+                       "name":  "projects/4897269085292579315/files/16405302632783115087"
+                   },
+    "title":  "Meditations",
+    "width":  "2560"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "jana-gana-mana",
+  "slug": "jana-gana-mana",
+  "title": "Jana Gana Mana",
+  "sanskritTitle": "जन गण मन",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "जन गण मन अधिनायक जयहे,\nभारत भाग्य विधाता!\nपञ्जाब, सिन्धु, गुजरात, मराठा,\nद्राविड, उत्कल, वङ्ग!\nविन्ध्य, हिमाचल, यमुना, गङ्ग,\nउच्चल जलधितरङ्ग!",
+      "translit": "Jana gaṇa mana adhināyaka jayahe,\nBhārata bhāgya vidhātā!\nPañjāba, sindhu, gujarāta, marāṭhā,\nDrāviḍa, utkala, vaṅga!\nVindhya, himācala, yamunā, gaṅga,\nUccala jaladhitaraṅga!"
+    },
+    {
+      "label": "Passage 2",
+      "text": "तव शुभनामे जागे!\nतव शुभ आशिष मागे!\nगाहे तव जय गाथा!\nजनगण मङ्गलदायक जयहे भारत भाग्यविधाता!\nजयहे! जयहे! जयहे! जय जय जय जयहे!",
+      "translit": "Tava śubhanāme jāge!\nTava śubha āśiṣa māge!\nGāhe tava jaya gāthā!\nJanagaṇa maṅgaladāyaka jayahe bhārata bhāgyavidhātā!\nJayahe! jayahe! jayahe! jaya jaya jaya jayahe!"
+    }
+  ]
+}

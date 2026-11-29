@@ -1,0 +1,51 @@
+{
+  "slug": "patanjali-yoga-sutras",
+  "title": "Patanjali Yoga Sutras",
+  "subtitle": "195 foundational aphorisms mapping the stilling of mind-waves into pure awareness.",
+  "symbol": "यो",
+  "tradition": "yoga",
+  "traditionLabel": "Yoga",
+  "chaptersCount": 4,
+  "versesCount": "193",
+  "readingTime": "1h 10m",
+  "source": "Wikisource (Charles Johnston & Sanskrit)",
+  "recension": "193 Sutras · 4 Padas",
+  "discourseTitle": "Yoga Sutras Contemplation",
+  "discourseSpeaker": "432Hz Tanpura Drone",
+  "discourseDurationSec": 900,
+  "baseFreqHz": 136.1,
+  "chapters": [
+    {
+      "number": 1,
+      "sanskritLabel": "समाधिपादः",
+      "title": "Samadhi Pada",
+      "subtitle": "Samadhi Pada",
+      "versesCount": 51,
+      "file": "ch-01.json"
+    },
+    {
+      "number": 2,
+      "sanskritLabel": "साधनपादः",
+      "title": "Sadhana Pada",
+      "subtitle": "Sadhana Pada",
+      "versesCount": 54,
+      "file": "ch-02.json"
+    },
+    {
+      "number": 3,
+      "sanskritLabel": "विभूतिपादः",
+      "title": "Vibhuti Pada",
+      "subtitle": "Vibhuti Pada",
+      "versesCount": 54,
+      "file": "ch-03.json"
+    },
+    {
+      "number": 4,
+      "sanskritLabel": "कैवल्यपादः",
+      "title": "Kaivalya Pada",
+      "subtitle": "Kaivalya Pada",
+      "versesCount": 34,
+      "file": "ch-04.json"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sri-surya-namaskara-mantram",
+  "slug": "sri-surya-namaskara-mantram",
+  "title": "Sri Surya Namaskara Mantram",
+  "sanskritTitle": "श्री सूर्य नमस्कार मन्त्रं",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ध्यानं\nॐ ध्यायेस्सदा सवितृमण्डलमध्यवर्ती\nनारायणस्सरसिजासन सन्निविष्टः ।\nकेयूरवान् मकरकुण्डलवान् किरीटी\nहारी हिरण्मयवपुः धृतशङ्खचक्रः ॥",
+      "translit": "Dhyānaṁ\nOṁ dhyāyessadā savitṛmaṇḍalamadhyavartī\nNārāyaṇassarasijāsana sanniviṣṭaḥ |\nKeyūravān makarakuṇḍalavān kirīṭī\nHārī hiraṇmayavapuḥ dhṛtaśaṅkhacakraḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सूर्यं सुन्दरलोकनाथममृतं वेदान्तसारम्\nशिवं ज्ञानब्रह्ममयं सुरेशममलं लोकैकचित्रस्वयम् ।\nइन्द्रादित्यनराधिपसुरगुरुं त्रैलोकचूडामणिम्\nब्रह्मविष्णुशिवस्वरूपहृदयं वन्दे सदा भास्करम् ॥",
+      "translit": "Sūryaṁ sundaralokanāthamamṛtaṁ vedāntasāram\nŚivaṁ jñānabrahmamayaṁ sureśamamalaṁ lokaikacitrasvayam |\nIndrādityanarādhipasuraguruṁ trailokacūḍāmaṇim\nBrahmaviṣṇuśivasvarūpahṛdayaṁ vande sadā bhāskaram ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "द्वादशादित्य नामानि\nॐ मित्राय नमः ।\nॐ रवये नमः ।\nॐ सूर्याय नमः ।\nॐ भानवे नमः ।\nॐ खगाय नमः ।\nॐ पूष्णे नमः ।\nॐ हिरण्यगर्भाय नमः ।\nॐ मरीचये नमः ।\nॐ आदित्याय नमः ।\nॐ सवित्रे नमः ।\nॐ अर्काय नमः ।\nॐ भास्कराय नमः ।\nॐ श्रीसवितृसूर्यनारायणाय नमः ॥",
+      "translit": "Dvādaśāditya nāmāni\nOṁ mitrāya namaḥ |\nOṁ ravaye namaḥ |\nOṁ sūryāya namaḥ |\nOṁ bhānave namaḥ |\nOṁ khagāya namaḥ |\nOṁ pūṣṇe namaḥ |\nOṁ hiraṇyagarbhāya namaḥ |\nOṁ marīcaye namaḥ |\nOṁ ādityāya namaḥ |\nOṁ savitre namaḥ |\nOṁ arkāya namaḥ |\nOṁ bhāskarāya namaḥ |\nOṁ śrīsavitṛsūryanārāyaṇāya namaḥ ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "फलशृतिः\nआदित्यस्य नमस्कारान् ये कुर्वन्ति दिने दिने ।\nआयुः प्रज्ञां बलं वीर्यं तेजस्तेषां च जायते ॥",
+      "translit": "Phalaśṛtiḥ\nĀdityasya namaskārān ye kurvanti dine dine |\nĀyuḥ prajñāṁ balaṁ vīryaṁ tejasteṣāṁ ca jāyate ||"
+    }
+  ]
+}

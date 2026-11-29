@@ -1,0 +1,41 @@
+{
+  "id": "kena-upanishad-part-2",
+  "slug": "kena-upanishad-part-2",
+  "title": "Kena Upanishad - Part 2",
+  "sanskritTitle": "केन उपनिषद् - द्वितीयः खण्डः",
+  "deity": "Vedic / Universal",
+  "tradition": "Upanishad",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "यदि मन्यसे सुवेदेति दहरमेवापि\nनून-न्त्वं-वेँत्थ ब्रह्मणो रूपम् ।\nयदस्य त्वं-यँदस्य देवेष्वथ नु\nमीमाम्स्यमेव ते मन्ये विदितम् ॥ 1॥",
+      "translit": "Yadi manyase suvedeti daharamevāpi\nNūna-ntvaṁ-vem̐ttha brahmaṇo rūpam |\nYadasya tvaṁ-yam̐dasya deveṣvatha nu\nMīmāmsyameva te manye viditam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "नाह-म्मन्ये सुवेदेति नो न वेदेति वेद च ।\nयो नस्तद्वेद तद्वेद नो न वेदेति वेद च ॥ 2॥",
+      "translit": "Nāha-mmanye suvedeti no na vedeti veda ca |\nYo nastadveda tadveda no na vedeti veda ca || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "यस्यामत-न्तस्य मत-म्मतं-यँस्य न वेद सः ।\nअविज्ञातं-विँजानतां-विँज्ञातमविजानताम् ॥ 3॥",
+      "translit": "Yasyāmata-ntasya mata-mmataṁ-yam̐sya na veda saḥ |\nAvijñātaṁ-vim̐jānatāṁ-vim̐jñātamavijānatām || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "प्रतिबोधविदित-म्मतममृतत्वं हि विन्दते ।\nआत्मना विन्दते वीर्यं-विँद्यया विन्दते-ऽमृतम् ॥ 4॥",
+      "translit": "Pratibodhavidita-mmatamamṛtatvaṁ hi vindate |\nĀtmanā vindate vīryaṁ-vim̐dyayā vindate-’mṛtam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "इह चेदवेदीदथ सत्यमस्ति\nन चेदिहावेदीन्महती विनष्टिः ।\nभूतेषु भूतेषु विचित्य धीराः\nप्रेत्यास्माल्लोकादमृता भवन्ति ॥ 5॥",
+      "translit": "Iha cedavedīdatha satyamasti\nNa cedihāvedīnmahatī vinaṣṭiḥ |\nBhūteṣu bhūteṣu vicitya dhīrāḥ\nPretyāsmāllokādamṛtā bhavanti || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "॥ इति केनोपनिषदि द्वितीयः खण्डः ॥",
+      "translit": "|| iti kenopaniṣadi dvitīyaḥ khaṇḍaḥ ||"
+    }
+  ]
+}

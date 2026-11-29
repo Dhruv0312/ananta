@@ -1,0 +1,41 @@
+{
+  "id": "sani-graha-pancharatna-stotram",
+  "slug": "sani-graha-pancharatna-stotram",
+  "title": "Sani Graha Pancharatna Stotram",
+  "sanskritTitle": "शनि ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नीलाञ्जन समाभासं रविपुत्रं यमाग्रजम् ।\nछाया मार्ताण्ड सम्भूतं तं नमामि शनैश्चरम् ॥ 1 ॥",
+      "translit": "Nīlāñjana samābhāsaṁ raviputraṁ yamāgrajam |\nChāyā mārtāṇḍa sambhūtaṁ taṁ namāmi śanaiścaram || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "शनैश्चराय शान्ताय सर्वाभीष्ट प्रदायिने ।\nशरण्याय वरेण्याय सर्वेशाय नमोनमः ॥ 2 ॥",
+      "translit": "Śanaiścarāya śāntāya sarvābhīṣṭa pradāyine |\nŚaraṇyāya vareṇyāya sarveśāya namonamaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "स्तुत्याय स्तोत्र गम्याय भक्ति वश्याय भानवे ।\nभानुपुत्राय भव्याय पावनाय नमोनमः ॥ 3 ॥",
+      "translit": "Stutyāya stotra gamyāya bhakti vaśyāya bhānave |\nBhānuputrāya bhavyāya pāvanāya namonamaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "धनुर्मण्डल संस्थाय धनदाय धनुष्मते ।\nतनु प्रकाशदेहाय तामसाय नमोनमः ॥ 4 ॥",
+      "translit": "Dhanurmaṇḍala saṁsthāya dhanadāya dhanuṣmate |\nTanu prakāśadehāya tāmasāya namonamaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "ज्वालोर्धमकुटाभासं नीलगृध्र रथावहम् ।\nचतुर्भुजं देवं तं शनिं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Jvālordhamakuṭābhāsaṁ nīlagṛdhra rathāvaham |\nCaturbhujaṁ devaṁ taṁ śaniṁ praṇamāmyaham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ॐ कालरूपाय विद्महे वाराधिपाय ।\nधीमहि तन्न श्शनिः प्रचोदयात् ॥",
+      "translit": "Oṁ kālarūpāya vidmahe vārādhipāya |\nDhīmahi tanna śśaniḥ pracodayāt ||"
+    }
+  ]
+}

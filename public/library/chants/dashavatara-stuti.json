@@ -1,0 +1,76 @@
+{
+  "id": "dashavatara-stuti",
+  "slug": "dashavatara-stuti",
+  "title": "Dashavatara Stuti",
+  "sanskritTitle": "दशावतार स्तुति",
+  "deity": "Maha Vishnu",
+  "tradition": "Bhajan",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नामस्मरणादन्योपायं न हि पश्यामो भवतरणे ।\nराम हरे कृष्ण हरे तव नाम वदामि सदा नृहरे ॥",
+      "translit": "Nāmasmaraṇādanyopāyaṁ na hi paśyāmo bhavataraṇe |\nRāma hare kṛṣṇa hare tava nāma vadāmi sadā nṛhare ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वेदोद्धारविचारमते सोमकदानवसंहरणे ।\nमीनाकारशरीर नमो भक्तं ते परिपालय माम् ॥ 1 ॥",
+      "translit": "Vedoddhāravicāramate somakadānavasaṁharaṇe |\nMīnākāraśarīra namo bhaktaṁ te paripālaya mām || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "मन्थानाचलधारणहेतो देवासुर परिपाल विभो ।\nकूर्माकारशरीर नमो भक्तं ते परिपालय माम् ॥ 2 ॥",
+      "translit": "Manthānācaladhāraṇaheto devāsura paripāla vibho |\nKūrmākāraśarīra namo bhaktaṁ te paripālaya mām || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "भूचोरकहर पुण्यमते क्रीडोद्धृतभूदेवहरे ।\nक्रोडाकारशरीर नमो भक्तं ते परिपालय माम् ॥ 3 ॥",
+      "translit": "Bhūcorakahara puṇyamate krīḍoddhṛtabhūdevahare |\nKroḍākāraśarīra namo bhaktaṁ te paripālaya mām || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "हिरण्यकशिपुच्छेदनहेतो प्रह्लादाऽभयधारणहेतो ।\nनरसिंहाच्युतरूप नमो भक्तं ते परिपालय माम् ॥ 4 ॥",
+      "translit": "Hiraṇyakaśipucchedanaheto prahlādā’bhayadhāraṇaheto |\nNarasiṁhācyutarūpa namo bhaktaṁ te paripālaya mām || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "भवबन्धनहर विततमते पादोदकविहताघतते ।\nवटुपटुवेषमनोज्ञ नमो भक्तं ते परिपालय माम् ॥ 5 ॥",
+      "translit": "Bhavabandhanahara vitatamate pādodakavihatāghatate |\nVaṭupaṭuveṣamanojña namo bhaktaṁ te paripālaya mām || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "क्षितिपतिवंशक्षयकरमूर्ते क्षितिपतिकर्ताहरमूर्ते ।\nभृगुकुलराम परेश नमो भक्तं ते परिपालय माम् ॥ 6 ॥",
+      "translit": "Kṣitipativaṁśakṣayakaramūrte kṣitipatikartāharamūrte |\nBhṛgukularāma pareśa namo bhaktaṁ te paripālaya mām || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "सीतावल्लभ दाशरथे दशरथनन्दन लोकगुरो ।\nरावणमर्दन राम नमो भक्तं ते परिपालय माम् ॥ 7 ॥",
+      "translit": "Sītāvallabha dāśarathe daśarathanandana lokaguro |\nRāvaṇamardana rāma namo bhaktaṁ te paripālaya mām || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "कृष्णानन्त कृपाजलधे कंसारे कमलेश हरे ।\nकालियमर्दन लोकगुरो भक्तं ते परिपालय माम् ॥ 8 ॥",
+      "translit": "Kṛṣṇānanta kṛpājaladhe kaṁsāre kamaleśa hare |\nKāliyamardana lokaguro bhaktaṁ te paripālaya mām || 8 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "दानवसतिमानापहर त्रिपुरविजयमर्दनरूप ।\nबुद्धज्ञाय च बौद्ध नमो भक्तं ते परिपालय माम् ॥ 9 ॥",
+      "translit": "Dānavasatimānāpahara tripuravijayamardanarūpa |\nBuddhajñāya ca bauddha namo bhaktaṁ te paripālaya mām || 9 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "शिष्टजनावन दुष्टहर खगतुरगोत्तमवाहन ते ।\nकल्किरूपपरिपाल नमो भक्तं ते परिपालय माम् ॥ 10 ॥",
+      "translit": "Śiṣṭajanāvana duṣṭahara khagaturagottamavāhana te |\nKalkirūpaparipāla namo bhaktaṁ te paripālaya mām || 10 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "नामस्मरणादन्योपायं न हि पश्यामो भवतरणे ।\nराम हरे कृष्ण हरे तव नाम वदामि सदा नृहरे ॥",
+      "translit": "Nāmasmaraṇādanyopāyaṁ na hi paśyāmo bhavataraṇe |\nRāma hare kṛṣṇa hare tava nāma vadāmi sadā nṛhare ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "इति दशावतार स्तुतिः ।",
+      "translit": "Iti daśāvatāra stutiḥ |"
+    }
+  ]
+}

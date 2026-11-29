@@ -1,0 +1,588 @@
+{
+  "slug": "patanjali-yoga-sutras",
+  "number": 1,
+  "sanskritLabel": "समाधिपादः",
+  "subtitle": "Samadhi Pada",
+  "title": "Samadhi Pada",
+  "slokaRange": "Sutras 1–51",
+  "audioUrl": "https://archive.org/download/maharishi_patanjali/02PrathamAdhyayaSamadhipadSutra1To18.mp3",
+  "audioDurationSec": 1986,
+  "audioParts": [
+    {
+      "label": "Sutras 1–18",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/02PrathamAdhyayaSamadhipadSutra1To18.mp3",
+      "durationSec": 1986
+    },
+    {
+      "label": "Sutras 19–31",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/03PrathamAdhyayaSamadhipadSutra19To31.mp3",
+      "durationSec": 2007
+    },
+    {
+      "label": "Sutras 32–51",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/04PrathamAdhyayaSamadhipadSutra32To51.mp3",
+      "durationSec": 2008
+    }
+  ],
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "अथ योगानुशासनम् ॥ १.१ ॥"
+      ],
+      "iast": [
+        "atha yoganushasanam"
+      ],
+      "translation": "OM: Here follows Instruction in Union.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "योगश्चित्तवृत्तिनिरोधः ॥ १.२ ॥"
+      ],
+      "iast": [
+        "yogash chitta-vritti-nirodhah"
+      ],
+      "translation": "Union, spiritual consciousness, is gained through control of the versatile psychic nature.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "तदा द्रष्टुः स्वरूपेऽवस्थानम् ॥ १.३ ॥"
+      ],
+      "iast": [
+        "tada drashtuh svarupe'vasthanam"
+      ],
+      "translation": "Then the Seer comes to consciousness in his proper nature.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "वृत्तिसारूप्यं इतरत्र ॥ १.४ ॥"
+      ],
+      "iast": [
+        "vritti-sarupyam itaratra"
+      ],
+      "translation": "Heretofore the Seer has been enmeshed in the activities of the psychic nature.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 5,
+      "devanagari": [
+        "वृत्तयः पञ्चतय्यः क्लिष्टा अक्लिष्टाः ॥ १.५ ॥"
+      ],
+      "iast": [
+        "vrittayah panchatayyah klishtaklishtah"
+      ],
+      "translation": "The psychic activities are five; they are either subject or not subject to the five hindrances (Book II, 3).",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 6,
+      "devanagari": [
+        "प्रमाणविपर्ययविकल्पनिद्रास्मृतयः ॥ १.६ ॥"
+      ],
+      "iast": [
+        "pramana-viparyaya-vikalpa-nidra-smritayah"
+      ],
+      "translation": "These activities are: Sound intellection, unsound intellection, predication, sleep, memory.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 7,
+      "devanagari": [
+        "प्रत्यक्षानुमानागमाः प्रमाणानि ॥ १.७ ॥"
+      ],
+      "iast": [
+        "pratyakshanumanagamah pramanani"
+      ],
+      "translation": "The elements of sound intellection are: direct observation, inductive reason, and trustworthy testimony.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 8,
+      "devanagari": [
+        "विपर्ययो मिथ्याज्ञानम् अतद्रूपप्रतिष्ठं ॥ १.८ ॥"
+      ],
+      "iast": [
+        "viparyayo mithya-jnanam atad-rupa-pratishtham"
+      ],
+      "translation": "Unsound intellection is false understanding, not resting on a perception of the true nature of things.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 9,
+      "devanagari": [
+        "शब्दज्ञानानुपाती वस्तुशून्यो विकल्पाः ॥ १.९ ॥"
+      ],
+      "iast": [
+        "shabda-jnananupati-vastu-shunyo vikalpah"
+      ],
+      "translation": "Predication is carried on through words or thoughts not resting on an object perceived.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 10,
+      "devanagari": [
+        "अभावप्रत्ययालम्बना वृत्तिर्निद्रा ॥ १.१० ॥"
+      ],
+      "iast": [
+        "abhava-pratyayalambana vrittir nidra"
+      ],
+      "translation": "Sleep is the psychic condition which rests on mind states, all material things being absent.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 11,
+      "devanagari": [
+        "अनुभूतविषयासंप्रमोषः स्मृतिः ॥ १.११ ॥"
+      ],
+      "iast": [
+        "anubhuta-vishayasanpramosha smritih"
+      ],
+      "translation": "Memory is holding to mind-images of things perceived, without modifying them.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 12,
+      "devanagari": [
+        "अभ्यासवैराग्याभ्यां तन्निरोधः ॥ १.१२ ॥"
+      ],
+      "iast": [
+        "abhyasa-vairagyabhyam tan-nirodhah"
+      ],
+      "translation": "The control of these psychic activities comes through the right use of the will, and through ceasing from self- indulgence.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 13,
+      "devanagari": [
+        "तत्र स्थितौ यत्नोऽभ्यासः ॥ १.१३ ॥"
+      ],
+      "iast": [
+        "tatra sthitau yatno'bhyasah"
+      ],
+      "translation": "The right use of the will is the steady, effort to stand in spiritual being.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 14,
+      "devanagari": [
+        "स तु दीर्घकालनैरन्तर्यसत्कारासेवितो दृढभूमिः ॥ १.१४ ॥"
+      ],
+      "iast": [
+        "sa tu dirgha-kala-nairantarya-satkarasevito dridha-bhumih"
+      ],
+      "translation": "This becomes a firm resting-place, when followed long, persistently, with earnestness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 15,
+      "devanagari": [],
+      "iast": [
+        "drishtanushravika-vishaya-vitrishnasya vashikara-sanjna vairagyam"
+      ],
+      "translation": "Ceasing from self-indulgence is conscious mastery over the thirst for sensuous pleasure here or hereafter.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 16,
+      "devanagari": [
+        "तत्परं पुरुषख्यातेर्गुणवैतृष्ण्यं ॥ १.१६ ॥"
+      ],
+      "iast": [
+        "tat param purusha-khyater guna-vaitrishnayam"
+      ],
+      "translation": "The consummation of this is freedom from thirst for any mode of psychical activity, through the establishment of the spiritual man.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 17,
+      "devanagari": [
+        "वितर्कविचारानन्दास्मितारूपानुगमात्संप्रज्ञातः ॥ १.१७ ॥"
+      ],
+      "iast": [
+        "vitarka-vicharanandasmitanugamat sanprajnatah"
+      ],
+      "translation": "Meditation with an object follows these stages: first, exterior examining, then interior judicial action, then joy, then realization of individual being.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 18,
+      "devanagari": [
+        "विरामप्रत्ययाभ्यासपूर्वः संस्कारशेषोऽन्यः ॥ १.१८ ॥"
+      ],
+      "iast": [
+        "virama-pratyayabhyasa-purvah sanskara-shesho'nyah"
+      ],
+      "translation": "After the exercise of the will has stilled the psychic activities, meditation rests only on the fruit of former meditations.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 19,
+      "devanagari": [
+        "भवप्रत्ययो विदेहप्रकृतिलयानां ॥ १.१९ ॥"
+      ],
+      "iast": [
+        "bhava-pratyayo videha-prakritilayanam"
+      ],
+      "translation": "Subjective consciousness arising from a natural cause is possessed by those who have laid aside their bodies and been absorbed into subjective nature.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 20,
+      "devanagari": [
+        "श्रद्धावीर्यस्मृतिसमाधिप्रज्ञापूर्वक इतरेषां ॥ १.२० ॥"
+      ],
+      "iast": [
+        "shraddha-virya-smriti-samadhi-prajnapurvaka itaresham"
+      ],
+      "translation": "For the others, there is spiritual consciousness, led up to by faith, valour right mindfulness, one-pointedness, perception.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 21,
+      "devanagari": [
+        "तीव्रसंवेगानां आसन्नः ॥ १.२१ ॥"
+      ],
+      "iast": [
+        "tivra-sanveganam asannah"
+      ],
+      "translation": "Spiritual consciousness is nearest to those of keen, intense will.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 22,
+      "devanagari": [
+        "मृदुमध्याधिमात्रत्वात्ततोऽपि विशेषः ॥ १.२२ ॥"
+      ],
+      "iast": [
+        "mridu-madhyadhimatratvat tato'pi visheshah"
+      ],
+      "translation": "The will may be weak, or of middle strength, or intense.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 23,
+      "devanagari": [
+        "ईश्वरप्रणिधानाद्वा ॥ १.२३ ॥"
+      ],
+      "iast": [
+        "ishvara-pranidhanad va"
+      ],
+      "translation": "Or spiritual consciousness may be gained by ardent service of the Master.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 24,
+      "devanagari": [
+        "क्लेशकर्मविपाकाशयैरपरामृष्टः पुरुषविशेष ईश्वरः ॥ १.२४ ॥"
+      ],
+      "iast": [
+        "klesha-karma-vipakashayair aparamrishtah purushavishesha ishvarah"
+      ],
+      "translation": "The Master is the spiritual man, who is free from hindrances, bondage to works, and the fruition and seed of works.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 25,
+      "devanagari": [
+        "तत्र निरतिशयं सर्वज्ञबीजं ॥ १.२५ ॥"
+      ],
+      "iast": [
+        "tatra niratishayam sarvajna-bijam"
+      ],
+      "translation": "In the Master is the perfect seed of Omniscience.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 26,
+      "devanagari": [
+        "पूर्वेषां अपि गुरुः कालेनानवच्छेदात् ॥ १.२६ ॥"
+      ],
+      "iast": [
+        "sa purvesham api guruh kalenanavachchedat"
+      ],
+      "translation": "He is the Teacher of all who have gone before, since he is not limited by Time.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 27,
+      "devanagari": [
+        "तस्य वाचकः प्रणवः ॥ १.२७ ॥"
+      ],
+      "iast": [
+        "tasya vachakah pranavah"
+      ],
+      "translation": "His word is OM.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 28,
+      "devanagari": [
+        "तज्जपस्तदर्थभावनम् ॥ १.२८ ॥"
+      ],
+      "iast": [
+        "tajjapas tad-artha-bhavanam"
+      ],
+      "translation": "Let there be soundless repetition of OM and meditation thereon.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 29,
+      "devanagari": [
+        "ततः प्रत्यक्चेतनाधिगमोऽप्यन्तरायाभावश्च ॥ १.२९ ॥"
+      ],
+      "iast": [
+        "tatah pratyak-chetanadhigamo'py antaraya-bhavash cha"
+      ],
+      "translation": "Thence come the awakening of interior consciousness, and the removal of barriers.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 30,
+      "devanagari": [
+        "व्याधिस्त्यानसंशयप्रमादालस्याविरतिभ्रान्तिदर्शनालब्धभुउमिकत्वानवस्थितत्वानि चित्तविक्षेपास्. तेऽन्तरायाः ॥ १.३० ॥"
+      ],
+      "iast": [
+        "vyadhi-styana-sanshaya-pramadalasyavirati-bhranti- darshanalabdhabhumikatvanavasthitatvani chitta-vikshepas te'ntarayah"
+      ],
+      "translation": "The barriers to interior consciousness, which drive the psychic nature this way and that, are these: sickness, inertia, doubt, lightmindedness, laziness, intemperance, false notions, inability to reach a stage of meditation, or to hold it when reached.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 31,
+      "devanagari": [
+        "दुःखदौर्मनस्याङ्गमेजयत्वश्वासप्रश्वासा विक्षेपसहभुवः ॥ १.३१ ॥"
+      ],
+      "iast": [
+        "duhkha-daurmanasyangamejayatva-shvasa-prashrasa vikshepa-sahabhuvah"
+      ],
+      "translation": "Grieving, despondency, bodily restless ness, the drawing in and sending forth of the life-breath also contribute to drive the psychic nature to and fro.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 32,
+      "devanagari": [
+        "तत्प्रतिषेधार्थं एकतत्त्वाभ्यासः ॥ १.३२ ॥"
+      ],
+      "iast": [
+        "tat-pratishedhartham eka-tattvabhyasah"
+      ],
+      "translation": "Steady application to a principle is the way to put a stop to these.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 33,
+      "devanagari": [
+        "मैत्रीकरुणामुदितोपेक्षणांसुखदुःखपुण्यापुण्यविषयाणां भावनातश्चित्तप्रसादनम् ॥ १.३३ ॥"
+      ],
+      "iast": [
+        "maitri-karuna-muditopekshanam sukha-duhkha-punyapunya-vishayanam bhavanatash chitta-prasadanam"
+      ],
+      "translation": "By sympathy with the happy, compassion for the sorrowful, delight in the holy, disregard of the unholy, the psychic nature moves to gracious peace.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 34,
+      "devanagari": [
+        "प्रच्छर्दनविधारणाभ्यां वा प्राणस्य ॥ १.३४ ॥"
+      ],
+      "iast": [
+        "prachchardana-vidharanabhyam va pranasya"
+      ],
+      "translation": "Or peace may be reached by the even sending forth and control of the life-breath.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 35,
+      "devanagari": [
+        "विषयवती वा प्रवृत्तिरुत्पन्ना मनसः स्थितिनिबन्धनी ॥ १.३५ ॥"
+      ],
+      "iast": [
+        "vishayavati va pravrittir utpanna manasah sthiti-nibandhani"
+      ],
+      "translation": "Faithful, persistent application to any object, if completely attained, will bind the mind to steadiness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 36,
+      "devanagari": [
+        "विशोका वा ज्योतिष्मती ॥ १.३६ ॥"
+      ],
+      "iast": [
+        "vishoka va jyotishmati"
+      ],
+      "translation": "As also will a joyful, radiant spirit.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 37,
+      "devanagari": [
+        "वीतरागविषयं वा चित्तं ॥ १.३७ ॥"
+      ],
+      "iast": [
+        "vita-raga-vishayam va chittam"
+      ],
+      "translation": "Or the purging of self-indulgence from the psychic nature.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 38,
+      "devanagari": [
+        "स्वप्ननिद्राज्ञानालम्बनम् वा ॥ १.३८ ॥"
+      ],
+      "iast": [
+        "svapna-nidra-jnanalambanam va"
+      ],
+      "translation": "Or a pondering on the perceptions gained in dreams and dreamless sleep.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 39,
+      "devanagari": [
+        "यथाभिमतध्यानाद्वा ॥ १.३९ ॥"
+      ],
+      "iast": [
+        "yathabhimata-dhyanad va"
+      ],
+      "translation": "Or meditative brooding on what is dearest to the heart.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 40,
+      "devanagari": [
+        "परमाणुपरममहत्त्वान्तोऽस्य वशीकारः ॥ १.४० ॥"
+      ],
+      "iast": [
+        "paramanu-parama-mahattvanto'sya vashikarah"
+      ],
+      "translation": "Thus he masters all, from the atom to the Infinite.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 41,
+      "devanagari": [
+        "क्षीणवृत्तेर्, अभिजातस्येव मणेर्, ग्रहीतृग्रहणग्राह्येषुतत्स्थतदञ्जनतासमापत्तिः ॥ १.४१ ॥"
+      ],
+      "iast": [
+        "kshina-vritter abhijatasyeva maner grahitri-grahana-grahyeshu tatstha-tadanjanata samapattih"
+      ],
+      "translation": "When the perturbations of the psychic nature have all been stilled, then the consciousness, like a pure crystal, takes the colour of what it rests on, whether that be the perceiver, perceiving, or the thing perceived.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 42,
+      "devanagari": [
+        "तत्र शब्दार्थज्ञानविकल्पैः संकीर्णा सवितर्का समापत्तिः ॥ १.४२ ॥"
+      ],
+      "iast": [
+        "tatra shabdartha-jnana-vikalpaih sankirna savitarka"
+      ],
+      "translation": "When the consciousness, poised in perceiving, blends together the name, the object dwelt on and the idea, this is perception with exterior consideration.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 43,
+      "devanagari": [
+        "स्मृतिपरिशुद्धौ स्वरूपशून्येवार्थमात्रनिर्भासा निर्वितर्का ॥ १.४३ ॥"
+      ],
+      "iast": [
+        "smriti-parishuddhau svarupa-shunyevartha-matra-nirbhasa nirvitarka"
+      ],
+      "translation": "When the object dwells in the mind, clear of memory-pictures, uncoloured by the mind, as a pure luminous idea, this is perception without exterior or consideration.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 44,
+      "devanagari": [
+        "एतयैव सविचारा निर्विचारा च सूक्ष्मविषया व्याख्याता ॥ १.४४ ॥"
+      ],
+      "iast": [
+        "etayaiva savichara nirvichara cha sukshma-vishaya vyakhyata"
+      ],
+      "translation": "The same two steps, when referring to things of finer substance, are said to be with, or without, judicial action of the mind.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 45,
+      "devanagari": [
+        "सूक्ष्मविषयत्वं चालिङ्गपर्यवसानम् ॥ १.४५ ॥"
+      ],
+      "iast": [
+        "sukshma-vishayatvam chalinga-paryavasanam"
+      ],
+      "translation": "Subtle substance rises in ascending degrees, to that pure nature which has no distinguishing mark.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 46,
+      "devanagari": [
+        "ता एव सबीजः समाधिः ॥ १.४६ ॥"
+      ],
+      "iast": [
+        "ta eva sabijah samadhih"
+      ],
+      "translation": "The above are the degrees of limited and conditioned spiritual consciousness, still containing the seed of separateness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 47,
+      "devanagari": [
+        "निर्विचारवैशारद्येऽध्यात्मप्रसादः ॥ १.४७ ॥"
+      ],
+      "iast": [
+        "vichara-vaisharadye'dhyatma-prasadah"
+      ],
+      "translation": "When pure perception without judicial action of the mind is reached, there follows the gracious peace of the inner self.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 48,
+      "devanagari": [
+        "र्तंभरा तत्र प्रज्ञा ॥ १.४८ ॥"
+      ],
+      "iast": [
+        "ritambhara tatra prajna"
+      ],
+      "translation": "In that peace, perception is unfailingly true.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 49,
+      "devanagari": [
+        "श्रुतानुमानप्रज्ञाभ्यां अन्यविषया विशेषार्थत्वात् ॥ १.४९ ॥"
+      ],
+      "iast": [
+        "shrutanumana-prajnabhyam anya-vishaya vishesharthatvat"
+      ],
+      "translation": "The object of this perception is other than what is learned from the sacred books, or by sound inference, since this perception is particular.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 50,
+      "devanagari": [
+        "तज्जः संस्कारोऽन्यसंस्कारप्रतिबन्धी ॥ १.५० ॥"
+      ],
+      "iast": [
+        "taj-jah sanskaro'nya sanskara-pratibandhi"
+      ],
+      "translation": "The impress on the consciousness springing from this perception supersedes all previous impressions.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 51,
+      "devanagari": [
+        "तस्यापि निरोधे सर्वनिरोधान्निर्बीजः समाधिः ॥ १.५१ ॥"
+      ],
+      "iast": [
+        "tasyapi nirodhe sarva-nirodhan nirbijah samadhih"
+      ],
+      "translation": "When this impression ceases, then, since all impressions have ceased, there arises pure spiritual consciousness, with no seed of separateness left.",
+      "translator": "Charles Johnston (Wikisource)"
+    }
+  ]
+}

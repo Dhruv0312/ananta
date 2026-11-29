@@ -1,0 +1,68 @@
+{
+  "id": "dattatreya-siddha-mangala-stotram",
+  "slug": "dattatreya-siddha-mangala-stotram",
+  "title": "Dattatreya Siddha Mangala Stotram",
+  "sanskritTitle": "दत्तात्रेय सिद्ध मङ्गल स्तोत्रम्",
+  "sourceBadge": "Stotra Ratnavali",
+  "tradition": "Stotra",
+  "deity": "Surya & Navagraha",
+  "stanzaCount": 9,
+  "duration": "4 min",
+  "durationSec": 240,
+  "freqHz": 136.1,
+  "hasMeaning": false,
+  "previewSanskrit": "श्रीमदनन्त श्रीविभूषित अप्पललक्ष्मी नरसिंहराजा\nजय विजयीभव दिग्विजयीभव श्रीमदखण्ड श्रीविजयीभव ॥ 1 ॥",
+  "previewTranslit": "Śrīmadananta śrīvibhūṣita appalalakṣmī narasiṁharājā\nJaya vijayībhava digvijayībhava śrīmadakhaṇḍa śrīvijayībhava || 1 ||",
+  "previewMeaning": "Complete Devanagari and Roman IAST edition from Vaidika Vignanam (9 passages).",
+  "shardUrl": "/library/chants/dattatreya-siddha-mangala-stotram.json",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "न तातो न माता न बन्धुर्न दाता न पुत्रो न पुत्री न भृत्यो न भर्ता ।\nन जाया न विद्या न वृत्तिर्ममैव गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥१॥",
+      "translit": "Na tāto na mātā na bandhurna dātā na putro na putrī na bhṛtyo na bhartā |\nNa jāyā na vidyā na vṛttirmamaiva gatistvaṁ gatistvaṁ tvamekā bhavāni || 1 ||",
+      "meaning": "(O Bhavani!) Neither the Father Nor the Mother,\nNeither the Friend Nor the Donor\nNeither the Son Nor the Daughter\nNeither the Servant, Nor the Master\nNeither the Wife (Nor Husband)\nNeither the Knowledge Nor the Profession are mine\nYou are my refuge, You alone are my shelter,\nO Mother Bhavani. ||1||"
+    },
+    {
+      "label": "Verse 2",
+      "text": "भवाब्धावपारे महादुःखभीरु पपात प्रकामी प्रलोभी प्रमत्तः ।\nकुसंसारपाशप्रबद्धः सदाहं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥२॥",
+      "translit": "Bhavābdhāvapāre mahāduḥkhabhīru papāta prakāmī pralobhī pramattaḥ |\nKusaṁsārapāśaprabaddhaḥ sadāhaṁ gatistvaṁ gatistvaṁ tvamekā bhavāni || 2 ||",
+      "meaning": "(O Bhavani!) I am deeply afflicted by this wordly existence\nI am fearful of this worldly suffering\nI am always tied by desires and greed of this worldly existence\nYou are my refuge, You alone are my shelter,\nO Mother Bhavani. ||2||"
+    },
+    {
+      "label": "Verse 3",
+      "text": "न जानामि दानं न च ध्यानयोगं न जानामि तन्त्रं न च स्तोत्रमन्त्रम् ।\nन जानामि पूजां न च न्यासयोगं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥३॥",
+      "translit": "Na jānāmi dānaṁ na ca dhyānayogaṁ na jānāmi tantraṁ na ca stotramantram |\nNa jānāmi pūjāṁ na ca nyāsayogaṁ gatistvaṁ gatistvaṁ tvamekā bhavāni || 3 ||",
+      "meaning": "(O Bhavani!) Neither I know charity nor do I know path of meditation\nNeither I know Tantra(Ritualistic Worship) nor hymns and mantras\nNeither I know activities of worship and nyasa\nYou are my refuge, You alone are my shelter,\nO Mother Bhavani. ||3||"
+    },
+    {
+      "label": "Verse 4",
+      "text": "न जानामि पुण्यं न जानामि तीर्थ न जानामि मुक्तिं लयं वा कदाचित् ।\nन जानामि भक्तिं व्रतं वापि मातर्गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥४॥",
+      "translit": "Na jānāmi puṇyaṁ na jānāmi tīrtha na jānāmi muktiṁ layaṁ vā kadācit |\nNa jānāmi bhaktiṁ vrataṁ vāpi mātargatistvaṁ gatistvaṁ tvamekā bhavāni || 4 ||",
+      "meaning": "(O Bhavani!) Neither I know good deeds nor I know places of pilgrimage\nNeither I know method to attain Salvation\nNeither do I know devotion, nor do I have religious vows\nYou are my refuge, You alone are my shelter,\nO Mother Bhavani. ||4||"
+    },
+    {
+      "label": "Verse 5",
+      "text": "कुकर्मी कुसङ्गी कुबुद्धिः कुदासः कुलाचारहीनः कदाचारलीनः ।\nकुदृष्टिः कुवाक्यप्रबन्धः सदाहं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥५॥",
+      "translit": "Kukarmī kusaṅgī kubuddhiḥ kudāsaḥ kulācārahīnaḥ kadācāralīnaḥ |\nKudṛṣṭiḥ kuvākyaprabandhaḥ sadāhaṁ gatistvaṁ gatistvaṁ tvamekā bhavāni || 5 ||",
+      "meaning": "(O Mother Bhavani!) I have performed bad actions, I have been associated with bad company\nI have been bad servant, I have spoken bad words\nI did not performed my family duities and always engaged in bad conducts\n(Save me O mother) You are alone my shelter, You are alone my shelter,\nO Mother Bhavani. ||5||"
+    },
+    {
+      "label": "Verse 6",
+      "text": "प्रजेशं रमेशं महेशं सुरेशं दिनेशं निशीथेश्वरं वा कदाचित् ।\nन जानामि चान्यत् सदाहं शरण्ये गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥६॥",
+      "translit": "Prajeśaṁ rameśaṁ maheśaṁ sureśaṁ dineśaṁ niśītheśvaraṁ vā kadācit |\nNa jānāmi cānyat sadāhaṁ śaraṇye gatistvaṁ gatistvaṁ tvamekā bhavāni || 6 ||",
+      "meaning": "(O Mother Bhavani!) I do not know about Brahma, Shiva, Rama, Indra, Surya and Chandra\nI do not know about other gods always asking for your shelter\nYou are my refuge, You alone are my shelter,\nO Mother Bhavani. ||6||"
+    },
+    {
+      "label": "Verse 7",
+      "text": "विवादे विषादे प्रमादे प्रवासे जले चानले पर्वते शत्रुमध्ये ।\nअरण्ये शरण्ये सदा मां प्रपाहि गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥७॥",
+      "translit": "Vivāde viṣāde pramāde pravāse jale cānale parvate śatrumadhye |\nAraṇye śaraṇye sadā māṁ prapāhi gatistvaṁ gatistvaṁ tvamekā bhavāni || 7 ||",
+      "meaning": "During debates, sadness, intoxicated by worldly desires, in foreign land\nIn water, fire, mountain and surrounded by enemies, In Forest\nPlease protect me,\n(Because O Mother) You are my refuge,\nYou alone are my shelter, O Mother Bhavani. ||7||"
+    },
+    {
+      "label": "Verse 8",
+      "text": "अनाथो दरिद्रो जरारोगयुक्तो महाक्षीणदीनः सदा जाड्यवक्त्रः ।\nविपत्तौ प्रविष्टः प्रनष्टः सदाहं गतिस्त्वं गतिस्त्वं त्वमेका भवानि ॥८॥",
+      "translit": "Anātho daridro jarārogayukto mahākṣīṇadīnaḥ sadā jāḍyavaktraḥ |\nVipattau praviṣṭaḥ pranaṣṭaḥ sadāhaṁ gatistvaṁ gatistvaṁ tvamekā bhavāni || 8 ||",
+      "meaning": "I have always been helpless, poor afflicted by diseases,\nvery weak and always ill, fallen,\ntrapped always by miseries and troubles,\n(Save me O mother) You are alone my shelter, You are alone my shelter,\nO Mother Bhavani. ||8|| Bhavani Ashtakam Sanskrit Lyrics Only Read Mahishasura Mardini Stotra (Aigiri-Nandini) with English Translation and descriptive meaning"
+    }
+  ]
+}

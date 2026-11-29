@@ -1,0 +1,76 @@
+{
+  "id": "sarpa-stotram",
+  "slug": "sarpa-stotram",
+  "title": "Sarpa Stotram",
+  "sanskritTitle": "सर्प स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ब्रह्मलोके च ये सर्पाः शेषनाग पुरोगमाः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 1 ॥",
+      "translit": "Brahmaloke ca ye sarpāḥ śeṣanāga purogamāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "विष्णुलोके च ये सर्पाः वासुकि प्रमुखाश्च ये ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 2 ॥",
+      "translit": "Viṣṇuloke ca ye sarpāḥ vāsuki pramukhāśca ye |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "रुद्रलोके च ये सर्पास्तक्षक प्रमुखास्तथा ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 3 ॥",
+      "translit": "Rudraloke ca ye sarpāstakṣaka pramukhāstathā |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "खाण्डवस्य तथा दाहे स्वर्गं ये च समाश्रिताः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 4 ॥",
+      "translit": "Khāṇḍavasya tathā dāhe svargaṁ ye ca samāśritāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "सर्पसत्रे च ये सर्पाः आस्तीकेन च रक्षिताः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 5 ॥",
+      "translit": "Sarpasatre ca ye sarpāḥ āstīkena ca rakṣitāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "मलये चैव ये सर्पाः कार्कोटप्रमुखाश्च ये । [प्रलये]\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 6 ॥",
+      "translit": "Malaye caiva ye sarpāḥ kārkoṭapramukhāśca ye | [pralaye]\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "धर्मलोके च ये सर्पाः वैतरण्यां समाश्रिताः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 7 ॥",
+      "translit": "Dharmaloke ca ye sarpāḥ vaitaraṇyāṁ samāśritāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "समुद्रे चैव ये सर्पाः पाताले चैव संस्थिताः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 8 ॥",
+      "translit": "Samudre caiva ye sarpāḥ pātāle caiva saṁsthitāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "ये सर्पाः पर्वताग्रेषु दरीसन्धिषु संस्थिताः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 9 ॥",
+      "translit": "Ye sarpāḥ parvatāgreṣu darīsandhiṣu saṁsthitāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "ग्रामे वा यदि वारण्ये ये सर्पाः प्रचरन्ति हि ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 10 ॥",
+      "translit": "Grāme vā yadi vāraṇye ye sarpāḥ pracaranti hi |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "पृथिव्यां चैव ये सर्पाः ये सर्पाः बिलसंस्थिताः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 11 ॥",
+      "translit": "Pṛthivyāṁ caiva ye sarpāḥ ye sarpāḥ bilasaṁsthitāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "रसातले च ये सर्पाः अनन्ताद्याः महाविषाः ।\nनमोऽस्तु तेभ्यः सुप्रीताः प्रसन्नाः सन्तु मे सदा ॥ 12 ॥",
+      "translit": "Rasātale ca ye sarpāḥ anantādyāḥ mahāviṣāḥ |\nNamo’stu tebhyaḥ suprītāḥ prasannāḥ santu me sadā || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "इति सर्प स्तोत्रम् ।",
+      "translit": "Iti sarpa stotram |"
+    }
+  ]
+}

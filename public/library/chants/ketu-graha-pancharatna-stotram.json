@@ -1,0 +1,36 @@
+{
+  "id": "ketu-graha-pancharatna-stotram",
+  "slug": "ketu-graha-pancharatna-stotram",
+  "title": "Ketu Graha Pancharatna Stotram",
+  "sanskritTitle": "केतु ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "फलाश पुष्पसङ्काशं तारकाग्रह मस्तकम् ।\nरौद्रं रौद्रात्मकं घोरं तं केतुं प्रणमाम्यहम् ॥ 1 ॥",
+      "translit": "Phalāśa puṣpasaṅkāśaṁ tārakāgraha mastakam |\nRaudraṁ raudrātmakaṁ ghoraṁ taṁ ketuṁ praṇamāmyaham || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "धूम्र वर्णां ध्वजाकारं द्विभुजं वरदाङ्गदम् ।\nवैढूर्याभरणं चैव वैढूर्यमकुटं फणिम् ॥ 2 ॥",
+      "translit": "Dhūmra varṇāṁ dhvajākāraṁ dvibhujaṁ varadāṅgadam |\nVaiḍhūryābharaṇaṁ caiva vaiḍhūryamakuṭaṁ phaṇim || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अन्त्यग्रहो महाशीर्षि सूर्यारिः पुष्पवर्ग्रही ।\nगृध्रानन गतं नित्यं ध्यायेत् सर्वफलास्तये ॥ 3 ॥",
+      "translit": "Antyagraho mahāśīrṣi sūryāriḥ puṣpavargrahī |\nGṛdhrānana gataṁ nityaṁ dhyāyet sarvaphalāstaye || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पातुनेत्र पिङ्गलाक्षः श्रुतिमे रक्तलोचनः ।\nपातुकण्ठं चमे केतुः स्कन्दौ पातुग्रहाधिपः ॥ 4 ॥",
+      "translit": "Pātunetra piṅgalākṣaḥ śrutime raktalocanaḥ |\nPātukaṇṭhaṁ came ketuḥ skandau pātugrahādhipaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "प्रणमामि सदादेवं ध्वजाकारं ग्रहेश्वरम् ।\nचित्राम्बरधरं देवं तं केतुं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Praṇamāmi sadādevaṁ dhvajākāraṁ graheśvaram |\nCitrāmbaradharaṁ devaṁ taṁ ketuṁ praṇamāmyaham || 5 ||"
+    }
+  ]
+}

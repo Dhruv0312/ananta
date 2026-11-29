@@ -1,0 +1,90 @@
+{
+  "slug": "ashtavakra-gita",
+  "number": 8,
+  "sanskritLabel": "प्रकरण 8",
+  "subtitle": "Bondage and Freedom",
+  "title": "Moksa — Bondage and Freedom",
+  "slokaRange": "Verses 1–4",
+  "summary": "Ashtavakra then proceeds to dwell on the nature of bondage and release and reiterates the need to be 'ego-less' (without the 'I') and to remain without either accepting or rejecting.",
+  "audioUrl": "https://archive.org/download/ashtaavakra-gita/ASHTAAVAKRA%20GITA%201%20to%2017.mp3",
+  "audioDurationSec": 2362,
+  "chapterStartSec": 1066,
+  "chapterEndSec": 1110,
+  "hindiAudioUrl": "https://archive.org/download/AshtavakraGitaHindiAudiobook/Adhyaay%2004%20to%2009.mp3",
+  "hindiAudioDurationSec": 648,
+  "hindiStartSec": 395,
+  "hindiEndSec": 486.9,
+  "hindiLabel": "Adhyaay 8",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "अष्टावक्र उवाच ",
+        "तदा बन्धो यदा चित्तं",
+        "किन्चिद् वांछति शोचति।",
+        "किंचिन् मुंचति गृण्हाति",
+        "किंचिद् हृष्यति कुप्यति॥"
+      ],
+      "iast": [
+        "asht'aavakra uvaacha ",
+        "tadaa bandho yadaa chittam",
+        "kinchid vaanchhati shochati.",
+        "kinchin munchati grinhaati",
+        "kinchid hrishyati kupyati.."
+      ],
+      "translation": "Ashtavakra said: Bondage is when the mind longs for something, grieves about something, rejects something, holds on to something, is pleased about something or displeased about something.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "तदा मुक्तिर्यदा चित्तं",
+        "न वांछति न शोचति।",
+        "न मुंचति न गृण्हाति",
+        "न हृष्यति न कुप्यति॥"
+      ],
+      "iast": [
+        "tadaa muktiryadaa chittam",
+        "na vaanchhati na shochati.",
+        "na munchati na grinhaati",
+        "na hrishyati na kupyati.."
+      ],
+      "translation": "Liberation is when the mind does not long for anything, grieve about anything, reject anything, or hold on to anything, and is not pleased about anything or displeased about anything.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "तदा बन्धो यदा चित्तं",
+        "सक्तं काश्वपि दृष्टिषु।",
+        "तदा मोक्षो यदा चित्तम-",
+        "सक्तं सर्वदृष्टिषु॥"
+      ],
+      "iast": [
+        "tadaa bandho yadaa chittam",
+        "saktam kaashvapi drisht'ishu.",
+        "tadaa moksho yadaa chittama-",
+        "saktam sarvadrisht'ishu.."
+      ],
+      "translation": "Bondage is when the mind is tangled in one of the senses, and liberation is when the mind is not tangled in any of the senses.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "यदा नाहं तदा मोक्षो",
+        "यदाहं बन्धनं तदा।",
+        "मत्वेति हेलया किंचिन्-",
+        "मा गृहाण विमुंच मा॥"
+      ],
+      "iast": [
+        "yadaa naaham tadaa moksho",
+        "yadaaham bandhanam tadaa.",
+        "matveti helayaa kinchin-",
+        "maa grihaana vimuncha maa.."
+      ],
+      "translation": "When there is no “me,” that is liberation, and when there is “me” there is bondage. Consider this carefully, and neither hold on to anything nor reject anything.",
+      "translator": "John Richards"
+    }
+  ]
+}

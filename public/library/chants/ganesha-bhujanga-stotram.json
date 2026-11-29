@@ -1,0 +1,56 @@
+{
+  "id": "ganesha-bhujanga-stotram",
+  "slug": "ganesha-bhujanga-stotram",
+  "title": "Ganesha Bhujanga Stotram",
+  "sanskritTitle": "गणेश भुजङ्गम्",
+  "deity": "Lord Ganesha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रणत्क्षुद्रघण्टानिनादाभिरामं\nचलत्ताण्डवोद्दण्डवत्पद्मतालम् ।\nलसत्तुन्दिलाङ्गोपरिव्यालहारं\nगणाधीशमीशानसूनुं तमीडे ॥ 1 ॥",
+      "translit": "Raṇatkṣudraghaṇṭāninādābhirāmaṁ\nCalattāṇḍavoddaṇḍavatpadmatālam |\nLasattundilāṅgoparivyālahāraṁ\nGaṇādhīśamīśānasūnuṁ tamīḍe || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ध्वनिध्वंसवीणालयोल्लासिवक्त्रं\nस्फुरच्छुण्डदण्डोल्लसद्बीजपूरम् ।\nगलद्दर्पसौगन्ध्यलोलालिमालं\nगणाधीशमीशानसूनुं तमीडे ॥ 2 ॥",
+      "translit": "Dhvanidhvaṁsavīṇālayollāsivaktraṁ\nSphuracchuṇḍadaṇḍollasadbījapūram |\nGaladdarpasaugandhyalolālimālaṁ\nGaṇādhīśamīśānasūnuṁ tamīḍe || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "प्रकाशज्जपारक्तरत्नप्रसून-\nप्रवालप्रभातारुणज्योतिरेकम् ।\nप्रलम्बोदरं वक्रतुण्डैकदन्तं\nगणाधीशमीशानसूनुं तमीडे ॥ 3 ॥",
+      "translit": "Prakāśajjapāraktaratnaprasūna-\nPravālaprabhātāruṇajyotirekam |\nPralambodaraṁ vakratuṇḍaikadantaṁ\nGaṇādhīśamīśānasūnuṁ tamīḍe || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "विचित्रस्फुरद्रत्नमालाकिरीटं\nकिरीटोल्लसच्चन्द्ररेखाविभूषम् ।\nविभूषैकभूषं भवध्वंसहेतुं\nगणाधीशमीशानसूनुं तमीडे ॥ 4 ॥",
+      "translit": "Vicitrasphuradratnamālākirīṭaṁ\nKirīṭollasaccandrarekhāvibhūṣam |\nVibhūṣaikabhūṣaṁ bhavadhvaṁsahetuṁ\nGaṇādhīśamīśānasūnuṁ tamīḍe || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "उदञ्चद्भुजावल्लरीदृश्यमूलो-\nच्चलद्भ्रूलताविभ्रमभ्राजदक्षम् ।\nमरुत्सुन्दरीचामरैः सेव्यमानं\nगणाधीशमीशानसूनुं तमीडे ॥ 5 ॥",
+      "translit": "Udañcadbhujāvallarīdṛśyamūlo-\nCcaladbhrūlatāvibhramabhrājadakṣam |\nMarutsundarīcāmaraiḥ sevyamānaṁ\nGaṇādhīśamīśānasūnuṁ tamīḍe || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "स्फुरन्निष्ठुरालोलपिङ्गाक्षितारं\nकृपाकोमलोदारलीलावतारम् ।\nकलाबिन्दुगं गीयते योगिवर्यै-\nर्गणाधीशमीशानसूनुं तमीडे ॥ 6 ॥",
+      "translit": "Sphuranniṣṭhurālolapiṅgākṣitāraṁ\nKṛpākomalodāralīlāvatāram |\nKalābindugaṁ gīyate yogivaryai-\nRgaṇādhīśamīśānasūnuṁ tamīḍe || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "यमेकाक्षरं निर्मलं निर्विकल्पं\nगुणातीतमानन्दमाकारशून्यम् ।\nपरं पारमोङ्कारमाम्नायगर्भं\nवदन्ति प्रगल्भं पुराणं तमीडे ॥ 7 ॥",
+      "translit": "Yamekākṣaraṁ nirmalaṁ nirvikalpaṁ\nGuṇātītamānandamākāraśūnyam |\nParaṁ pāramoṅkāramāmnāyagarbhaṁ\nVadanti pragalbhaṁ purāṇaṁ tamīḍe || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "चिदानन्दसान्द्राय शान्ताय तुभ्यं\nनमो विश्वकर्त्रे च हर्त्रे च तुभ्यम् ।\nनमोऽनन्तलीलाय कैवल्यभासे\nनमो विश्वबीज प्रसीदेशसूनो ॥ 8 ॥",
+      "translit": "Cidānandasāndrāya śāntāya tubhyaṁ\nNamo viśvakartre ca hartre ca tubhyam |\nNamo’nantalīlāya kaivalyabhāse\nNamo viśvabīja prasīdeśasūno || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इमं सुस्तवं प्रातरुत्थाय भक्त्या\nपठेद्यस्तु मर्त्यो लभेत्सर्वकामान् ।\nगणेशप्रसादेन सिद्ध्यन्ति वाचो\nगणेशे विभौ दुर्लभं किं प्रसन्ने ॥ 9 ॥",
+      "translit": "Imaṁ sustavaṁ prātarutthāya bhaktyā\nPaṭhedyastu martyo labhetsarvakāmān |\nGaṇeśaprasādena siddhyanti vāco\nGaṇeśe vibhau durlabhaṁ kiṁ prasanne || 9 ||"
+    }
+  ]
+}

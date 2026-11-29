@@ -1,0 +1,176 @@
+{
+  "id": "ekatmata-stotram",
+  "slug": "ekatmata-stotram",
+  "title": "Ekatmata Stotram",
+  "sanskritTitle": "एकात्मता स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ॐ सच्चिदानन्द रूपाय नमोस्तु परमात्मने ।\nज्योतिर्मय स्वरूपाय विश्वमाङ्गल्यमूर्तये ॥",
+      "translit": "Oṁ saccidānanda rūpāya namostu paramātmane |\nJyotirmaya svarūpāya viśvamāṅgalyamūrtaye ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "प्रकृतिः पञ्च भूतानि ग्रहालोकाः स्वरा स्तधा ।\nदिशः कालश्च सर्वेषां सदा कुर्वन्तु मङ्गलम्‌ ॥",
+      "translit": "Prakṛtiḥ pañca bhūtāni grahālokāḥ svarā stadhā |\nDiśaḥ kālaśca sarveṣāṁ sadā kurvantu maṅgalam ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "रत्नाकरा धौतपदां हिमालय किरीटिनीम्‌ ।\nब्रह्मराजर्षि रत्नाढ्यां वन्दे भारत मातरम्‌ ॥",
+      "translit": "Ratnākarā dhautapadāṁ himālaya kirīṭinīm |\nBrahmarājarṣi ratnāḍhyāṁ vande bhārata mātaram ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "महेन्द्रो मलयः सह्यो देवतात्मा हिमालयः ।\nध्येयो रैवतको विन्ध्यो गिरिश्चारावलिस्तधा ॥",
+      "translit": "Mahendro malayaḥ sahyo devatātmā himālayaḥ |\nDhyeyo raivatako vindhyo giriścārāvalistadhā ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "गङ्गा सरस्वती सिन्धुर्‌ ब्रह्मपुत्रश्च गण्डकी ।\nकावेरी यमुना रेवा कृष्णागोदा महानदी ॥",
+      "translit": "Gaṅgā sarasvatī sindhur brahmaputraśca gaṇḍakī |\nKāverī yamunā revā kṛṣṇāgodā mahānadī ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "अयोध्या मधुरा माया काशीकाञ्ची अवन्तिका ।\nवैशाली द्वारिका ध्येया पुरी तक्षशिला गया ॥",
+      "translit": "Ayodhyā madhurā māyā kāśīkāñcī avantikā |\nVaiśālī dvārikā dhyeyā purī takṣaśilā gayā ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "प्रयागः पाटली पुत्रं विजयानगरं महत्‌ ।\nइन्द्रप्रस्धं सोमनाधः तधामृतसरः प्रियम्‌ ॥",
+      "translit": "Prayāgaḥ pāṭalī putraṁ vijayānagaraṁ mahat |\nIndraprasdhaṁ somanādhaḥ tadhāmṛtasaraḥ priyam ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "चतुर्वेदाः पुराणानि सर्वोपनिषदस्तधा ।\nरामायणं भारतं च गीता षड्दर्शनानि च ॥",
+      "translit": "Caturvedāḥ purāṇāni sarvopaniṣadastadhā |\nRāmāyaṇaṁ bhārataṁ ca gītā ṣaḍdarśanāni ca ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "जैनागमा स्त्रिपिटका गुरुग्रन्धः सतां गिरः ।\nएषः ज्ञाननिधिः श्रेष्ठः हृदि सर्वदा ॥",
+      "translit": "Jaināgamā stripiṭakā gurugrandhaḥ satāṁ giraḥ |\nEṣaḥ jñānanidhiḥ śreṣṭhaḥ hṛdi sarvadā ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "अरुन्धत्यनसूय च सावित्री जानकी सती ।\nद्रौपदी कण्णगी गार्गी मीरा दुर्गावती तधा ॥",
+      "translit": "Arundhatyanasūya ca sāvitrī jānakī satī |\nDraupadī kaṇṇagī gārgī mīrā durgāvatī tadhā ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "लक्ष्मी रहल्या चॆन्नम्मा रुद्रमाम्बा सुविक्रमा ।\nनिवेदिता शारदा च प्रणम्याः मातृदेवताः ॥",
+      "translit": "Lakṣmī rahalyā caॆnnammā rudramāmbā suvikramā |\nNiveditā śāradā ca praṇamyāḥ mātṛdevatāḥ ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "श्रीरामो भरतः कृष्णो भीष्मो धर्म स्तधार्जुनः ।\nमार्कण्डेया हरिश्चन्द्रः प्रह्लादो नारदो ध्रुवः ॥",
+      "translit": "Śrīrāmo bharataḥ kṛṣṇo bhīṣmo dharma stadhārjunaḥ |\nMārkaṇḍeyā hariścandraḥ prahlādo nārado dhruvaḥ ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "हनुमान्‌ जनको व्यासो वशिष्ठश्च शुको बलिः ।\nदधीचि विश्वकर्माणौ पृधु वाल्मीकि भार्गवाः ॥",
+      "translit": "Hanumān janako vyāso vaśiṣṭhaśca śuko baliḥ |\nDadhīci viśvakarmāṇau pṛdhu vālmīki bhārgavāḥ ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "भगीरधश्चैकलव्यो मनुर्धन्वन्तरिस्तधा ।\nशिबिश्च रन्तिदेवश्च पुराणोद्गीत कीर्तयः ॥",
+      "translit": "Bhagīradhaścaikalavyo manurdhanvantaristadhā |\nŚibiśca rantidevaśca purāṇodgīta kīrtayaḥ ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "बुद्धोजिनेन्द्रा गोरक्षः तिरुवल्लुवरस्तधा ।\nनायन्मारालवाराश्च कम्बश्च बसवेश्वरः ॥",
+      "translit": "Buddhojinendrā gorakṣaḥ tiruvalluvarastadhā |\nNāyanmārālavārāśca kambaśca basaveśvaraḥ ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "देवलो रविदासश्च कबीरो गुरुनानकः ।\nनरसिस्तुलसीदासो दशमेशो दृढव्रतः ॥",
+      "translit": "Devalo ravidāsaśca kabīro gurunānakaḥ |\nNarasistulasīdāso daśameśo dṛḍhavrataḥ ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "श्रीमत्‌ शङ्करदेवश्च बन्धू सायणमाधवौ ।\nज्ञानेश्वर स्तुकारामो रामदासः पुरन्दरः ॥",
+      "translit": "Śrīmat śaṅkaradevaśca bandhū sāyaṇamādhavau |\nJñāneśvara stukārāmo rāmadāsaḥ purandaraḥ ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "विरजा सहजानन्दो रामासन्द्स्तधा महान्‌ ।\nवितरस्तु सदैवैते दैवीं सद्गुण सम्पदम्‌ ॥",
+      "translit": "Virajā sahajānando rāmāsandstadhā mahān |\nVitarastu sadaivaite daivīṁ sadguṇa sampadam ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "भरतर्षिः कालिदासः श्रीभोजो जकणस्तधा ।\nसूरदासस्त्यागराजो रसखानश्च सत्कविः ॥",
+      "translit": "Bharatarṣiḥ kālidāsaḥ śrībhojo jakaṇastadhā |\nSūradāsastyāgarājo rasakhānaśca satkaviḥ ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "रविवर्मा भारतखण्डे भाग्यचन्द्रः स भूपतिः ।\nकलावन्तश्च विख्याताः स्मरणीय निरन्तरम्‌ ॥",
+      "translit": "Ravivarmā bhāratakhaṇḍe bhāgyacandraḥ sa bhūpatiḥ |\nKalāvantaśca vikhyātāḥ smaraṇīya nirantaram ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "अगस्त्यः कम्बुकौण्डिन्यौ राजेन्द्रश्चोलवंशजः ।\nअशोकः पुष्यमित्रश्च खारवेलाः सुनीतिमान्‌ ॥",
+      "translit": "Agastyaḥ kambukauṇḍinyau rājendraścolavaṁśajaḥ |\nAśokaḥ puṣyamitraśca khāravelāḥ sunītimān ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "चाणक्य चन्द्रगुप्तौ च विक्रमः शालिवाहनः ।\nसमुद्र गुप्तः श्री हर्षःशैलेन्द्रो बप्परावलः ॥",
+      "translit": "Cāṇakya candraguptau ca vikramaḥ śālivāhanaḥ |\nSamudra guptaḥ śrī harṣaḥśailendro bapparāvalaḥ ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "लाचित्‌ भास्करवर्माच यशोधर्मा च हूणजित्‌ ।\nश्रीकृष्णदेवरायश्च ललितादित्य उद्बलः ॥",
+      "translit": "Lācit bhāskaravarmāca yaśodharmā ca hūṇajit |\nŚrīkṛṣṇadevarāyaśca lalitāditya udbalaḥ ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "मुसुनूरि नायका तौ प्रतापः शिवभूपतिः ।\nरणजित्‌ सिंह इत्येते वीरा विख्यात विक्रमाः ॥",
+      "translit": "Musunūri nāyakā tau pratāpaḥ śivabhūpatiḥ |\nRaṇajit siṁha ityete vīrā vikhyāta vikramāḥ ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "वैज्ञानिकाश्च कपिलः कणादः शुश्रत स्तधा ।\nचरको भास्कराचार्यो वराहमिहरः सुधीः ॥",
+      "translit": "Vaijñānikāśca kapilaḥ kaṇādaḥ śuśrata stadhā |\nCarako bhāskarācāryo varāhamiharaḥ sudhīḥ ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "नागार्जुनो भरद्वाजः आर्यभट्टो वसुर्भुधः ।\nध्येयो वेङ्कटरामश्च विज्ञा रामानुजादयः ॥",
+      "translit": "Nāgārjuno bharadvājaḥ āryabhaṭṭo vasurbhudhaḥ |\nDhyeyo veṅkaṭarāmaśca vijñā rāmānujādayaḥ ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "रामकृष्णो दयानन्दो रवीन्द्रो राममोहनः ।\nरामतीर्धो रविन्दश्च विवेकानन्द उड्यशाः ॥",
+      "translit": "Rāmakṛṣṇo dayānando ravīndro rāmamohanaḥ |\nRāmatīrdho ravindaśca vivekānanda uḍyaśāḥ ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "दादाभायी गोपबन्धुः तिलको गान्धिरादृताः ।\nरमणो मालवीयश्च श्री सुब्रह्मण्य भारती ॥",
+      "translit": "Dādābhāyī gopabandhuḥ tilako gāndhirādṛtāḥ |\nRamaṇo mālavīyaśca śrī subrahmaṇya bhāratī ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "सुभाषः प्रणवानन्दः क्रान्तिवीरो विनायकः ।\nठक्करो भीमरावश्च पुलेनारायणो गुरुः ॥",
+      "translit": "Subhāṣaḥ praṇavānandaḥ krāntivīro vināyakaḥ |\nṬhakkaro bhīmarāvaśca pulenārāyaṇo guruḥ ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "सङ्घशक्तिः प्रणेतारौ केशवो माधवश्तधा ।\nस्मरणीया सदैवैते नवचैतन्यदायकाः ॥",
+      "translit": "Saṅghaśaktiḥ praṇetārau keśavo mādhavaśtadhā |\nSmaraṇīyā sadaivaite navacaitanyadāyakāḥ ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "अनुक्ता ये भक्ताः प्रभुचरण संसक्त हृदयाः ।\nअविज्ञाता वीराः अधिसमरमुद्ध्वस्तरिपवः ॥",
+      "translit": "Anuktā ye bhaktāḥ prabhucaraṇa saṁsakta hṛdayāḥ |\nAvijñātā vīrāḥ adhisamaramuddhvastaripavaḥ ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "समाजोद्धर्तारः सुहितकरविज्ञान निपुणाः ।\nनम स्तेभ्यो भूयात्‌ सकल सुजनेभ्यः प्रतिदिनम्‌ ॥",
+      "translit": "Samājoddhartāraḥ suhitakaravijñāna nipuṇāḥ |\nNama stebhyo bhūyāt sakala sujanebhyaḥ pratidinam ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "इदमेकात्मतास्तोत्रं श्रद्धया यः सदा पठेत्‌ ।\nस राष्ट्र धर्म निष्टावान्‌ अखण्डं भारतं स्मरेत्‌ ॥",
+      "translit": "Idamekātmatāstotraṁ śraddhayā yaḥ sadā paṭhet |\nSa rāṣṭra dharma niṣṭāvān akhaṇḍaṁ bhārataṁ smaret ||"
+    }
+  ]
+}

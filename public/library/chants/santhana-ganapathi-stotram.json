@@ -1,0 +1,46 @@
+{
+  "id": "santhana-ganapathi-stotram",
+  "slug": "santhana-ganapathi-stotram",
+  "title": "Santhana Ganapathi Stotram",
+  "sanskritTitle": "सन्तान गणपति स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नमोऽस्तु गणनाथाय सिद्धिबुद्धियुताय च ।\nसर्वप्रदाय देवाय पुत्रवृद्धिप्रदाय च ॥ 1 ॥",
+      "translit": "Namo’stu gaṇanāthāya siddhibuddhiyutāya ca |\nSarvapradāya devāya putravṛddhipradāya ca || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "गुरूदराय गुरवे गोप्त्रे गुह्यासिताय ते ।\nगोप्याय गोपिताशेषभुवनाय चिदात्मने ॥ 2 ॥",
+      "translit": "Gurūdarāya gurave goptre guhyāsitāya te |\nGopyāya gopitāśeṣabhuvanāya cidātmane || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "विश्वमूलाय भव्याय विश्वसृष्टिकराय ते ।\nनमो नमस्ते सत्याय सत्यपूर्णाय शुण्डिने ॥ 3 ॥",
+      "translit": "Viśvamūlāya bhavyāya viśvasṛṣṭikarāya te |\nNamo namaste satyāya satyapūrṇāya śuṇḍine || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "एकदन्ताय शुद्धाय सुमुखाय नमो नमः ।\nप्रपन्नजनपालाय प्रणतार्तिविनाशिने ॥ 4 ॥",
+      "translit": "Ekadantāya śuddhāya sumukhāya namo namaḥ |\nPrapannajanapālāya praṇatārtivināśine || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "शरणं भव देवेश सन्ततिं सुदृढा कुरु ।\nभविष्यन्ति च ये पुत्रा मत्कुले गणनायक ॥ 5 ॥",
+      "translit": "Śaraṇaṁ bhava deveśa santatiṁ sudṛḍhā kuru |\nBhaviṣyanti ca ye putrā matkule gaṇanāyaka || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ते सर्वे तव पूजार्थं निरताः स्युर्वरोमतः ।\nपुत्रप्रदमिदं स्तोत्रं सर्वसिद्धिप्रदायकम् ॥ 6 ॥",
+      "translit": "Te sarve tava pūjārthaṁ niratāḥ syurvaromataḥ |\nPutrapradamidaṁ stotraṁ sarvasiddhipradāyakam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "इति सन्तानगणपतिस्तोत्रं सम्पूर्णम् ॥",
+      "translit": "Iti santānagaṇapatistotraṁ sampūrṇam ||"
+    }
+  ]
+}

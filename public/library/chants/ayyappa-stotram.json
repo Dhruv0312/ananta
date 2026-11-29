@@ -1,0 +1,41 @@
+{
+  "id": "ayyappa-stotram",
+  "slug": "ayyappa-stotram",
+  "title": "Ayyappa Stotram",
+  "sanskritTitle": "अय्यप्प स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अरुणोदयसङ्काशं नीलकुण्डलधारणम् ।\nनीलाम्बरधरं देवं वन्देऽहं ब्रह्मनन्दनम् ॥ 1 ॥",
+      "translit": "Aruṇodayasaṅkāśaṁ nīlakuṇḍaladhāraṇam |\nNīlāmbaradharaṁ devaṁ vande’haṁ brahmanandanam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "चापबाणं वामहस्ते रौप्यवीत्रं च दक्षिणे । [चिन्मुद्रां दक्षिणकरे]\nविलसत्कुण्डलधरं वन्देऽहं विष्णुनन्दनम् ॥ 2 ॥",
+      "translit": "Cāpabāṇaṁ vāmahaste raupyavītraṁ ca dakṣiṇe | [cinmudrāṁ dakṣiṇakare]\nVilasatkuṇḍaladharaṁ vande’haṁ viṣṇunandanam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "व्याघ्रारूढं रक्तनेत्रं स्वर्णमालाविभूषणम् ।\nवीरापट्टधरं देवं वन्देऽहं शम्भुनन्दनम् ॥ 3 ॥",
+      "translit": "Vyāghrārūḍhaṁ raktanetraṁ svarṇamālāvibhūṣaṇam |\nVīrāpaṭṭadharaṁ devaṁ vande’haṁ śambhunandanam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "किङ्किण्योड्यान भूतेशं पूर्णचन्द्रनिभाननम् ।\nकिरातरूप शास्तारं वन्देऽहं पाण्ड्यनन्दनम् ॥ 4 ॥",
+      "translit": "Kiṅkiṇyoḍyāna bhūteśaṁ pūrṇacandranibhānanam |\nKirātarūpa śāstāraṁ vande’haṁ pāṇḍyanandanam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "भूतभेतालसंसेव्यं काञ्चनाद्रिनिवासितम् ।\nमणिकण्ठमिति ख्यातं वन्देऽहं शक्तिनन्दनम् ॥ 5 ॥",
+      "translit": "Bhūtabhetālasaṁsevyaṁ kāñcanādrinivāsitam |\nMaṇikaṇṭhamiti khyātaṁ vande’haṁ śaktinandanam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "इति श्री अय्यप्प स्तोत्रम् ।",
+      "translit": "Iti śrī ayyappa stotram |"
+    }
+  ]
+}

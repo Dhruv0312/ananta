@@ -1,0 +1,61 @@
+{
+  "id": "nava-durga-stotram",
+  "slug": "nava-durga-stotram",
+  "title": "Nava Durga Stotram",
+  "sanskritTitle": "नव दुर्गा स्तोत्रम्",
+  "deity": "Goddess Devi",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "गणेशः\nहरिद्राभञ्चतुर्वादु हारिद्रवसनंविभुम् ।\nपाशाङ्कुशधरं दैवम्मोदकन्दन्तमेव च ॥",
+      "translit": "Gaṇeśaḥ\nHaridrābhañcaturvādu hāridravasanaṁvibhum |\nPāśāṅkuśadharaṁ daivammodakandantameva ca ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "देवी शैलपुत्री\nवन्दे वाञ्छितलाभाय चन्द्रार्धकृतशेखरां।\nवृषारूढां शूलधरां शैलपुत्री यशस्विनीम् ॥",
+      "translit": "Devī śailaputrī\nVande vāñchitalābhāya candrārdhakṛtaśekharāṁ |\nVṛṣārūḍhāṁ śūladharāṁ śailaputrī yaśasvinīm ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "देवी ब्रह्मचारिणी\nदधाना करपद्माभ्यामक्षमाला कमण्डलू ।\nदेवी प्रसीदतु मयि ब्रह्मचारिण्यनुत्तमा ॥",
+      "translit": "Devī brahmacāriṇī\nDadhānā karapadmābhyāmakṣamālā kamaṇḍalū |\nDevī prasīdatu mayi brahmacāriṇyanuttamā ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "देवी चन्द्रघण्टेति\nपिण्डजप्रवरारूढा चन्दकोपास्त्रकैर्युता ।\nप्रसादं तनुते मह्यं चन्द्रघण्टेति विश्रुता ॥",
+      "translit": "Devī candraghaṇṭeti\nPiṇḍajapravarārūḍhā candakopāstrakairyutā |\nPrasādaṁ tanute mahyaṁ candraghaṇṭeti viśrutā ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "देवी कूष्माण्डा\nसुरासम्पूर्णकलशं रुधिराप्लुतमेव च ।\nदधाना हस्तपद्माभ्यां कूष्माण्डा शुभदास्तु मे ॥",
+      "translit": "Devī kūṣmāṇḍā\nSurāsampūrṇakalaśaṁ rudhirāplutameva ca |\nDadhānā hastapadmābhyāṁ kūṣmāṇḍā śubhadāstu me ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "देवीस्कन्दमाता\nसिंहासनगता नित्यं पद्माश्रितकरद्वया ।\nशुभदास्तु सदा देवी स्कन्दमाता यशस्विनी ॥",
+      "translit": "Devīskandamātā\nSiṁhāsanagatā nityaṁ padmāśritakaradvayā |\nŚubhadāstu sadā devī skandamātā yaśasvinī ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "देवीकात्यायणी\nचन्द्रहासोज्ज्वलकरा शार्दूलवरवाहना ।\nकात्यायनी शुभं दद्यादेवी दानवघातिनी ॥",
+      "translit": "Devīkātyāyaṇī\nCandrahāsojjvalakarā śārdūlavaravāhanā |\nKātyāyanī śubhaṁ dadyādevī dānavaghātinī ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "देवीकालरात्रि\nएकवेणी जपाकर्णपूर नग्ना खरास्थिता ।\nलम्बोष्ठी कर्णिकाकर्णी तैलाभ्यक्तशरीरिणी ॥ वामपादोल्लसल्लोहलताकण्टकभूषणा ।\nवर्धनमूर्ध्वजा कृष्णा कालरात्रिर्भयङ्करी ॥",
+      "translit": "Devīkālarātri\nEkaveṇī japākarṇapūra nagnā kharāsthitā |\nLamboṣṭhī karṇikākarṇī tailābhyaktaśarīriṇī || vāmapādollasallohalatākaṇṭakabhūṣaṇā |\nVardhanamūrdhvajā kṛṣṇā kālarātrirbhayaṅkarī ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "देवीमहागौरी\nश्वेते वृषे समारूढा श्वेताम्बरधरा शुचिः ।\nमहागौरी शुभं दद्यान्महादेवप्रमोददा ॥",
+      "translit": "Devīmahāgaurī\nŚvete vṛṣe samārūḍhā śvetāmbaradharā śuciḥ |\nMahāgaurī śubhaṁ dadyānmahādevapramodadā ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "देवीसिद्धिदात्रि\nसिद्धगन्धर्वयक्षाद्यैरसुरैरमरैरपि ।\nसेव्यमाना सदा भूयात् सिद्धिदा सिद्धिदायिनी ॥",
+      "translit": "Devīsiddhidātri\nSiddhagandharvayakṣādyairasurairamarairapi |\nSevyamānā sadā bhūyāt siddhidā siddhidāyinī ||"
+    }
+  ]
+}

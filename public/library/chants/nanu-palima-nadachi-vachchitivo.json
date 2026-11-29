@@ -1,0 +1,31 @@
+{
+  "id": "nanu-palima-nadachi-vachchitivo",
+  "slug": "nanu-palima-nadachi-vachchitivo",
+  "title": "Nanu Palima Nadachi Vachchitivo",
+  "sanskritTitle": "ननु पालिम्प नडचि वच्चितिवो",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: मोहनम् (28 हरिकाम्भोजि जन्य)\nतालं: आदि",
+      "translit": "Rāgaṁ: mohanam (28 harikāmbhoji janya)\nTālaṁ: ādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पल्लवि\nननु पालिम्प नडचि वच्चितिवो\nना प्राण नाथ",
+      "translit": "Pallavi\nNanu pālimpa naḍaci vaccitivo\nNā prāṇa nātha"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनुपल्लवि\nवनज नयन मोमुनु जूचुट\nजीवनमनि नॆनरुन मनसु मर्ममु तॆलिसि (ननु)",
+      "translit": "Anupallavi\nVanaja nayana momunu jūcuṭa\nJīvanamani naॆnaruna manasu marmamu taॆlisi (nanu)"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चरणम्\nसुरपति नील मणि निभ तनुवुतो\nउरमुन मुत्यपु सरुल चयमुतो\nकरमुन शर कोदण्ड कान्तितो\nधरणि तनयतो त्यागराजार्चित (ननु)",
+      "translit": "Caraṇam\nSurapati nīla maṇi nibha tanuvuto\nUramuna mutyapu sarula cayamuto\nKaramuna śara kodaṇḍa kāntito\nDharaṇi tanayato tyāgarājārcita (nanu)"
+    }
+  ]
+}

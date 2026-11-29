@@ -1,0 +1,189 @@
+{
+  "slug": "dhammapada",
+  "number": 9,
+  "sanskritLabel": "वग्ग 9",
+  "subtitle": "DHP116-128",
+  "title": "Vagga 9",
+  "slokaRange": "13 Verses",
+  "audioUrl": "https://archive.org/download/dhammapada_2105_librivox/dhammapada_09_unknown.mp3",
+  "audioDurationSec": 238,
+  "audioLabel": "English Audiobook",
+  "verses": [
+    {
+      "n": 116,
+      "devanagari": [],
+      "iast": [
+        "Khuddakanikāya",
+        "Dhammapada",
+        "Pāpavagga",
+        "Cūḷekasāṭakabrāhmaṇavatthu",
+        "Abhittharetha kalyāṇe,",
+        "pāpā cittaṁ nivāraye;",
+        "Dandhañhi karoto puññaṁ,",
+        "pāpasmiṁ ramatī mano."
+      ],
+      "translation": "Minor Collection Sayings of the Dhamma 116–128 9. Wickedness Rush to do good, shield your mind from evil; for when you’re slow to do good, your thoughts delight in wickedness.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 117,
+      "devanagari": [],
+      "iast": [
+        "Seyyasakattheravatthu",
+        "Pāpañce puriso kayirā,",
+        "Na naṁ kayirā punappunaṁ;",
+        "Na tamhi chandaṁ kayirātha,",
+        "Dukkho pāpassa uccayo."
+      ],
+      "translation": "If you do something bad, don’t do it again and again, don’t set your heart on it, for piling up evil is suffering.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 118,
+      "devanagari": [],
+      "iast": [
+        "Lājadevadhītāvatthu",
+        "Puññañce puriso kayirā,",
+        "kayirā naṁ punappunaṁ;",
+        "Tamhi chandaṁ kayirātha,",
+        "sukho puññassa uccayo."
+      ],
+      "translation": "If you do something good, do it again and again, set your heart on it, for piling up goodness is joyful.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 119,
+      "devanagari": [],
+      "iast": [
+        "Anāthapiṇḍikaseṭṭhivatthu",
+        "Pāpopi passati bhadraṁ,",
+        "Yāva pāpaṁ na paccati;",
+        "Yadā ca paccati pāpaṁ,",
+        "Atha pāpo pāpāni passati."
+      ],
+      "translation": "Even the wicked see good things, so long as their wickedness has not ripened. But as soon as that wickedness ripens, then the wicked see wicked things.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 120,
+      "devanagari": [],
+      "iast": [
+        "Bhadropi passati pāpaṁ,",
+        "Yāva bhadraṁ na paccati;",
+        "Yadā ca paccati bhadraṁ,",
+        "Atha bhadro bhadrāni passati."
+      ],
+      "translation": "Even the good see wicked things, so long as their goodness has not ripened. But as soon as that goodness ripens, then the good see good things.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 121,
+      "devanagari": [],
+      "iast": [
+        "Asaññataparikkhāravatthu",
+        "Māvamaññetha pāpassa,",
+        "na mantaṁ āgamissati;",
+        "Udabindunipātena,",
+        "udakumbhopi pūrati;",
+        "Bālo pūrati pāpassa,",
+        "thokaṁ thokampi ācinaṁ."
+      ],
+      "translation": "Think not lightly of evil, that it won’t come back to you. The pot is filled with water falling drop by drop; the fool is filled with wickedness piled up bit by bit.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 122,
+      "devanagari": [],
+      "iast": [
+        "Biḷālapādakaseṭṭhivatthu",
+        "Māvamaññetha puññassa,",
+        "na mandaṁ āgamissati;",
+        "Udabindunipātena,",
+        "udakumbhopi pūrati;",
+        "Dhīro pūrati puññassa,",
+        "thokaṁ thokampi ācinaṁ."
+      ],
+      "translation": "Think not lightly of goodness, that it won’t come back to you. The pot is filled with water falling drop by drop; the attentive one is filled with goodness piled up bit by bit.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 123,
+      "devanagari": [],
+      "iast": [
+        "Mahādhanavāṇijavatthu",
+        "Vāṇijova bhayaṁ maggaṁ,",
+        "appasattho mahaddhano;",
+        "Visaṁ jīvitukāmova,",
+        "pāpāni parivajjaye."
+      ],
+      "translation": "Avoid wickedness, as a merchant with rich cargo and small escort would avoid a dangerous road, or one who loves life would avoid drinking poison.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 124,
+      "devanagari": [],
+      "iast": [
+        "Kukkuṭamittanesādavatthu",
+        "Pāṇimhi ce vaṇo nāssa,",
+        "hareyya pāṇinā visaṁ;",
+        "Nābbaṇaṁ visamanveti,",
+        "natthi pāpaṁ akubbato."
+      ],
+      "translation": "You can carry poison in your hand if it has no wound, for poison does not infect without a wound; nothing bad happens unless you do bad.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 125,
+      "devanagari": [],
+      "iast": [
+        "Kokasunakhaluddakavatthu",
+        "Yo appaduṭṭhassa narassa dussati,",
+        "Suddhassa posassa anaṅgaṇassa;",
+        "Tameva bālaṁ pacceti pāpaṁ,",
+        "Sukhumo rajo paṭivātaṁva khitto."
+      ],
+      "translation": "Whoever wrongs a man who has done no wrong, a pure man who has not a blemish, the evil backfires on the fool, like fine dust thrown upwind.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 126,
+      "devanagari": [],
+      "iast": [
+        "Maṇikārakulūpakatissattheravatthu",
+        "Gabbhameke uppajjanti,",
+        "nirayaṁ pāpakammino;",
+        "Saggaṁ sugatino yanti,",
+        "parinibbanti anāsavā."
+      ],
+      "translation": "Some are born in a womb; evildoers go to hell; the virtuous go to heaven; the undefiled are fully extinguished.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 127,
+      "devanagari": [],
+      "iast": [
+        "Tayojanavatthu",
+        "Na antalikkhe na samuddamajjhe,",
+        "Na pabbatānaṁ vivaraṁ pavissa;",
+        "Na vijjatī so jagatippadeso,",
+        "Yatthaṭṭhito mucceyya pāpakammā."
+      ],
+      "translation": "Not in midair, nor mid-ocean, nor hiding in a mountain cleft; you’ll find no place on the planet to escape your wicked deeds.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 128,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhasakyavatthu",
+        "Na antalikkhe na samuddamajjhe,",
+        "Na pabbatānaṁ vivaraṁ pavissa;",
+        "Na vijjatī so jagatippadeso,",
+        "Yatthaṭṭhitaṁ nappasaheyya maccu.",
+        "Pāpavaggo navamo."
+      ],
+      "translation": "Not in midair, nor mid-ocean, nor hiding in a mountain cleft; you’ll find no place on the planet where you won’t be vanquished by death.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    }
+  ]
+}

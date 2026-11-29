@@ -1,0 +1,56 @@
+{
+  "id": "shivashtakam",
+  "slug": "shivashtakam",
+  "title": "Shivashtakam",
+  "sanskritTitle": "शिवाष्टकम्",
+  "deity": "Lord Shiva",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "प्रभुं प्राणनाथं विभुं विश्वनाथं जगन्नाथ नाथं सदानन्द भाजाम् ।\nभवद्भव्य भूतेश्वरं भूतनाथं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 1 ॥",
+      "translit": "Prabhuṁ prāṇanāthaṁ vibhuṁ viśvanāthaṁ jagannātha nāthaṁ sadānanda bhājām |\nBhavadbhavya bhūteśvaraṁ bhūtanāthaṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "गले रुण्डमालं तनौ सर्पजालं महाकाल कालं गणेशादि पालम् ।\nजटाजूट गङ्गोत्तरङ्गैर्विशालं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 2॥",
+      "translit": "Gale ruṇḍamālaṁ tanau sarpajālaṁ mahākāla kālaṁ gaṇeśādi pālam |\nJaṭājūṭa gaṅgottaraṅgairviśālaṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "मुदामाकरं मण्डनं मण्डयन्तं महा मण्डलं भस्म भूषाधरं तम् ।\nअनादिं ह्यपारं महा मोहमारं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 3 ॥",
+      "translit": "Mudāmākaraṁ maṇḍanaṁ maṇḍayantaṁ mahā maṇḍalaṁ bhasma bhūṣādharaṁ tam |\nAnādiṁ hyapāraṁ mahā mohamāraṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "वटाधो निवासं महाट्टाट्टहासं महापाप नाशं सदा सुप्रकाशम् ।\nगिरीशं गणेशं सुरेशं महेशं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 4 ॥",
+      "translit": "Vaṭādho nivāsaṁ mahāṭṭāṭṭahāsaṁ mahāpāpa nāśaṁ sadā suprakāśam |\nGirīśaṁ gaṇeśaṁ sureśaṁ maheśaṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "गिरीन्द्रात्मजा सङ्गृहीतार्धदेहं गिरौ संस्थितं सर्वदापन्न गेहम् ।\nपरब्रह्म ब्रह्मादिभिर्-वन्द्यमानं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 5 ॥",
+      "translit": "Girīndrātmajā saṅgṛhītārdhadehaṁ girau saṁsthitaṁ sarvadāpanna geham |\nParabrahma brahmādibhir-vandyamānaṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "कपालं त्रिशूलं कराभ्यां दधानं पदाम्भोज नम्राय कामं ददानम् ।\nबलीवर्धयानं सुराणां प्रधानं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 6 ॥",
+      "translit": "Kapālaṁ triśūlaṁ karābhyāṁ dadhānaṁ padāmbhoja namrāya kāmaṁ dadānam |\nBalīvardhayānaṁ surāṇāṁ pradhānaṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "शरच्चन्द्र गात्रं गणानन्दपात्रं त्रिनेत्रं पवित्रं धनेशस्य मित्रम् ।\nअपर्णा कलत्रं सदा सच्चरित्रं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 7 ॥",
+      "translit": "Śaraccandra gātraṁ gaṇānandapātraṁ trinetraṁ pavitraṁ dhaneśasya mitram |\nAparṇā kalatraṁ sadā saccaritraṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "हरं सर्पहारं चिता भूविहारं भवं वेदसारं सदा निर्विकारं।\nश्मशाने वसन्तं मनोजं दहन्तं, शिवं शङ्करं शम्भु मीशानमीडे ॥ 8 ॥",
+      "translit": "Haraṁ sarpahāraṁ citā bhūvihāraṁ bhavaṁ vedasāraṁ sadā nirvikāraṁ |\nŚmaśāne vasantaṁ manojaṁ dahantaṁ, śivaṁ śaṅkaraṁ śambhu mīśānamīḍe || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "स्वयं यः प्रभाते नरश्शूल पाणे पठेत् स्तोत्ररत्नं त्विहप्राप्यरत्नम् ।\nसुपुत्रं सुधान्यं सुमित्रं कलत्रं विचित्रैस्समाराध्य मोक्षं प्रयाति ॥",
+      "translit": "Svayaṁ yaḥ prabhāte naraśśūla pāṇe paṭhet stotraratnaṁ tvihaprāpyaratnam |\nSuputraṁ sudhānyaṁ sumitraṁ kalatraṁ vicitraissamārādhya mokṣaṁ prayāti ||"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "shani-chalisa",
+  "slug": "shani-chalisa",
+  "title": "Shani Chalisa",
+  "sanskritTitle": "शनि चालीसा",
+  "deity": "Surya & Navagraha",
+  "tradition": "Bhajan",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "दोहा\nजय गणेश गिरिजा सुवन, मङ्गल करण कृपाल ।\nदीनन के दुख दूर करि, कीजै नाथ निहाल ॥",
+      "translit": "Dohā\nJaya gaṇeśa girijā suvana, maṅgala karaṇa kṛpāla |\nDīnana ke dukha dūra kari, kījai nātha nihāla ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "जय जय श्री शनिदेव प्रभु, सुनहु विनय महाराज ।\nकरहु कृपा हे रवि तनय, राखहु जन की लाज ॥",
+      "translit": "Jaya jaya śrī śanideva prabhu, sunahu vinaya mahārāja |\nKarahu kṛpā he ravi tanaya, rākhahu jana kī lāja ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "चौपाई\nजयति जयति शनिदेव दयाला ।\nकरत सदा भक्तन प्रतिपाला ॥",
+      "translit": "Caupāī\nJayati jayati śanideva dayālā |\nKarata sadā bhaktana pratipālā ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चारि भुजा, तनु श्याम विराजै ।\nमाथे रतन मुकुट छवि छाजै ॥",
+      "translit": "Cāri bhujā, tanu śyāma virājai |\nMāthe ratana mukuṭa chavi chājai ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "परम विशाल मनोहर भाला ।\nटेढई दृष्टि भृकुटि विकराला ॥",
+      "translit": "Parama viśāla manohara bhālā |\nṬeḍhaī dṛṣṭi bhṛkuṭi vikarālā ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "कुण्डल श्रवण चमाचम चमके ।\nहिये माल मुक्तन मणि दमके ॥",
+      "translit": "Kuṇḍala śravaṇa camācama camake |\nHiye māla muktana maṇi damake ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "कर में गदा त्रिशूल कुठारा ।\nपल बिच करैं आरिहिं संहारा ॥",
+      "translit": "Kara meṁ gadā triśūla kuṭhārā |\nPala bica karaiṁ ārihiṁ saṁhārā ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "पिङ्गल, कृष्णों, छाया, नन्दन ।\nयम, कोणस्थ, रौद्र, दुख भञ्जन॥",
+      "translit": "Piṅgala, kṛṣṇoṁ, chāyā, nandana |\nYama, koṇastha, raudra, dukha bhañjana ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "सौरी, मन्द, शनि, दश नामा ।\nभानु पुत्र पूजहिं सब कामा ॥",
+      "translit": "Saurī, manda, śani, daśa nāmā |\nBhānu putra pūjahiṁ saba kāmā ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "जा पर प्रभु प्रसन्न है जाहीम् ।\nरङ्कहुं राव करैङ्क्षण माहीम् ॥",
+      "translit": "Jā para prabhu prasanna hai jāhīm |\nRaṅkahuṁ rāva karaiṅkṣaṇa māhīm ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "पर्वतहू तृण होई निहारत ।\nतृण हू को पर्वत करि डारत॥",
+      "translit": "Parvatahū tṛṇa hoī nihārata |\nTṛṇa hū ko parvata kari ḍārata ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "राज मिलत बन रामहिं दीन्हो ।\nकैकेइहुं की मति हरि लीन्हों॥",
+      "translit": "Rāja milata bana rāmahiṁ dīnho |\nKaikeihuṁ kī mati hari līnhoṁ ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "बनहूं में मृग कपट दिखाई ।\nमातु जानकी गी चतुराई॥",
+      "translit": "Banahūṁ meṁ mṛga kapaṭa dikhāī |\nMātu jānakī gī caturāī ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "लखनहिं शक्ति विकल करि डारा ।\nमचिगा दल में हाहाकारा॥",
+      "translit": "Lakhanahiṁ śakti vikala kari ḍārā |\nMacigā dala meṁ hāhākārā ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "रावण की गति-मति बौराई ।\nरामचन्द्र सों बैर बढई॥",
+      "translit": "Rāvaṇa kī gati-mati baurāī |\nRāmacandra soṁ baira baḍhaī ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "दियो कीट करि कञ्चन लङ्का ।\nबजि बजरङ्ग बीर की डङ्का॥",
+      "translit": "Diyo kīṭa kari kañcana laṅkā |\nBaji bajaraṅga bīra kī ḍaṅkā ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "नृप विक्रम पर तुहि पगु धारा ।\nचित्र मयूर निगलि गै हारा॥",
+      "translit": "Nṛpa vikrama para tuhi pagu dhārā |\nCitra mayūra nigali gai hārā ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "हार नौलाखा लाग्यो चोरी ।\nहाथ पैर डरवायो तोरी॥",
+      "translit": "Hāra naulākhā lāgyo corī |\nHātha paira ḍaravāyo torī ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "भारी दशा निकृष्ट दिखायो ।\nतेलिहिं घर कोल्हू चलवायो॥",
+      "translit": "Bhārī daśā nikṛṣṭa dikhāyo |\nTelihiṁ ghara kolhū calavāyo ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "विनय राग दीपक महं कीन्होम् ।\nतब प्रसन्न प्रभु है सुख दीन्हों॥",
+      "translit": "Vinaya rāga dīpaka mahaṁ kīnhom |\nTaba prasanna prabhu hai sukha dīnhoṁ ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "हरिश्चन्द्र नृप नारि बिकानी ।\nआपहुं भरे डोम घर पानी॥",
+      "translit": "Hariścandra nṛpa nāri bikānī |\nĀpahuṁ bhare ḍoma ghara pānī ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "तैसे नल परदशा सिरानी ।\nभूञ्जी-मीन कूद गी पानी॥",
+      "translit": "Taise nala paradaśā sirānī |\nBhūñjī-mīna kūda gī pānī ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "श्री शङ्करहि गहयो जब जाई ।\nपार्वती को सती कराई॥",
+      "translit": "Śrī śaṅkarahi gahayo jaba jāī |\nPārvatī ko satī karāī ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "तनिक विलोकत ही करि रीसा ।\nनभ उडि़ गयो गौरिसुत सीसा॥",
+      "translit": "Tanika vilokata hī kari rīsā |\nNabha uḍi gayo gaurisuta sīsā ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "पाण्डव पर भै दशा तुम्हारी ।\nबची द्रौपदी होति उघारी॥",
+      "translit": "Pāṇḍava para bhai daśā tumhārī |\nBacī draupadī hoti ughārī ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "कौरव के भी गति मति मारयो ।\nयुद्घ महाभारत करि डारयो॥",
+      "translit": "Kaurava ke bhī gati mati mārayo |\nYudgha mahābhārata kari ḍārayo ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "रवि कहं मुख महं धरि तत्काला ।\nलेकर कूदि परयो पाताला ॥",
+      "translit": "Ravi kahaṁ mukha mahaṁ dhari tatkālā |\nLekara kūdi parayo pātālā ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "शेष देव-लखि विनती लाई ।\nरवि को मुख ते दियो छुडई ॥",
+      "translit": "Śeṣa deva-lakhi vinatī lāī |\nRavi ko mukha te diyo chuḍaī ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "वाहन प्रभु के सात सुजाना ।\nजग दिग्ज गर्दभ मृग स्वाना ॥",
+      "translit": "Vāhana prabhu ke sāta sujānā |\nJaga digja gardabha mṛga svānā ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "जम्बुक सिंह आदि नखधारी ।\nसो फल जज्योतिष कहत पुकारी ॥",
+      "translit": "Jambuka siṁha ādi nakhadhārī |\nSo phala jajyotiṣa kahata pukārī ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "गज वाहन लक्ष्मी गृह आवैम् ।\nहय ते सुख सम्पत्ति उपजावैम् ॥",
+      "translit": "Gaja vāhana lakṣmī gṛha āvaim |\nHaya te sukha sampatti upajāvaim ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "गर्दभ हानि करै बहु काजा ।\nगर्दभ सिद्घ कर राज समाजा ॥",
+      "translit": "Gardabha hāni karai bahu kājā |\nGardabha sidgha kara rāja samājā ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "जम्बुक बुद्घि नष्ट कर डारै ।\nमृग दे कष्ट प्रण संहारै ॥",
+      "translit": "Jambuka budghi naṣṭa kara ḍārai |\nMṛga de kaṣṭa praṇa saṁhārai ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "जब आवहिं प्रभु स्वान सवारी ।\nचोरी आदि होय डर भारी ॥",
+      "translit": "Jaba āvahiṁ prabhu svāna savārī |\nCorī ādi hoya ḍara bhārī ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "तैसहि चारि चरण यह नामा ।\nस्वर्ण लौह चाञ्जी अरु तामा ॥",
+      "translit": "Taisahi cāri caraṇa yaha nāmā |\nSvarṇa lauha cāñjī aru tāmā ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "लौह चरण पर जब प्रभु आवैम् ।\nधन जन सम्पत्ति नष्ट करावै ॥",
+      "translit": "Lauha caraṇa para jaba prabhu āvaim |\nDhana jana sampatti naṣṭa karāvai ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "समता ताम्र रजत शुभकारी ।\nस्वर्ण सर्व सुख मङ्गल कारी ॥",
+      "translit": "Samatā tāmra rajata śubhakārī |\nSvarṇa sarva sukha maṅgala kārī ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "जो यह शनि चरित्र नित गावै ।\nकबहुं न दशा निकृष्ट सतावै ॥",
+      "translit": "Jo yaha śani caritra nita gāvai |\nKabahuṁ na daśā nikṛṣṭa satāvai ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "अदभुत नाथ दिखावैं लीला ।\nकरैं शत्रु के नशि बलि ढीला ॥",
+      "translit": "Adabhuta nātha dikhāvaiṁ līlā |\nKaraiṁ śatru ke naśi bali ḍhīlā ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "जो पण्डित सुयोग्य बुलवाई ।\nविधिवत शनि ग्रह शान्ति कराई ॥",
+      "translit": "Jo paṇḍita suyogya bulavāī |\nVidhivata śani graha śānti karāī ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "पीपल जल शनि दिवस चढावत ।\nदीप दान दै बहु सुख पावत ॥",
+      "translit": "Pīpala jala śani divasa caḍhāvata |\nDīpa dāna dai bahu sukha pāvata ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "कहत रामसुन्दर प्रभु दासा ।\nशनि सुमिरत सुख होत प्रकाशा ॥",
+      "translit": "Kahata rāmasundara prabhu dāsā |\nŚani sumirata sukha hota prakāśā ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "दोहा\nपाठ शनिश्चर देव को, की हों विमल तैयार ।\nकरत पाठ चालीस दिन, हो भवसागर पार ॥",
+      "translit": "Dohā\nPāṭha śaniścara deva ko, kī hoṁ vimala taiyāra |\nKarata pāṭha cālīsa dina, ho bhavasāgara pāra ||"
+    }
+  ]
+}

@@ -1,0 +1,481 @@
+{
+  "id": "vedanta-dindima",
+  "slug": "vedanta-dindima",
+  "title": "Vedanta Dindima",
+  "sanskritTitle": "वेदान्त डिण्डिमः",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "वेदान्तडिण्डिमास्तत्वमेकमुद्धोषयन्ति यत् ।\nआस्तां पुरस्तान्तत्तेजो दक्षिणामूर्तिसञ्ज्ञितम् ॥ 1",
+      "translit": "Vedāntaḍiṇḍimāstatvamekamuddhoṣayanti yat |\nĀstāṁ purastāntattejo dakṣiṇāmūrtisañjñitam || 1"
+    },
+    {
+      "label": "Passage 2",
+      "text": "आत्माऽनात्मा पदार्थौ द्वौ भोक्तृभोग्यत्वलक्षणौ ।\nब्रह्मेवाऽऽत्मान देहादिरिति वेदान्तडिण्डिमः ॥ 2",
+      "translit": "Ātmā’nātmā padārthau dvau bhoktṛbhogyatvalakṣaṇau |\nBrahmevā’’tmāna dehādiriti vedāntaḍiṇḍimaḥ || 2"
+    },
+    {
+      "label": "Passage 3",
+      "text": "ज्ञानाऽज्ञाने पदार्थों द्वावात्मनो बन्धमुक्तिदौ ।\nज्ञानान्मुक्ति निर्बन्धोऽन्यदिति वेदान्तडिण्डिमः ॥ 3",
+      "translit": "Jñānā’jñāne padārthoṁ dvāvātmano bandhamuktidau |\nJñānānmukti nirbandho’nyaditi vedāntaḍiṇḍimaḥ || 3"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ज्ञातृ ज्ञेयं पदार्थौ द्वौ भास्य भासकलक्षणौ ।\nज्ञाता ब्रह्म जगत् ज्ञेय मिति वेदान्तडिण्डिमः ॥ 4",
+      "translit": "Jñātṛ jñeyaṁ padārthau dvau bhāsya bhāsakalakṣaṇau |\nJñātā brahma jagat jñeya miti vedāntaḍiṇḍimaḥ || 4"
+    },
+    {
+      "label": "Passage 5",
+      "text": "सुखदुःखे पदार्थौ द्वौ प्रियविप्रियकारकौ ।\nसुखं ब्रह्म जगहुःख मिति वेदान्तडिण्डिमः॥ 5",
+      "translit": "Sukhaduḥkhe padārthau dvau priyavipriyakārakau |\nSukhaṁ brahma jagahuḥkha miti vedāntaḍiṇḍimaḥ || 5"
+    },
+    {
+      "label": "Passage 6",
+      "text": "समष्टिव्यष्टिरूपौ द्वौ पदार्थौ सर्वसम्मतौ ।\nसमष्टिरीश्वरो व्यष्टिर्जीवो वेदान्तडिण्डिमः ॥ 6",
+      "translit": "Samaṣṭivyaṣṭirūpau dvau padārthau sarvasammatau |\nSamaṣṭirīśvaro vyaṣṭirjīvo vedāntaḍiṇḍimaḥ || 6"
+    },
+    {
+      "label": "Passage 7",
+      "text": "ज्ञानं कर्म पदार्थौ द्वौ वस्तुकत्रात्म तन्त्रकौ ।\nज्ञानान्मोक्षो न कर्मभ्य इति वेदान्तडिण्डिमः ॥ 7",
+      "translit": "Jñānaṁ karma padārthau dvau vastukatrātma tantrakau |\nJñānānmokṣo na karmabhya iti vedāntaḍiṇḍimaḥ || 7"
+    },
+    {
+      "label": "Passage 8",
+      "text": "श्रोतव्याऽश्रव्यरूपी द्वौ पदार्थों सुखदुःखदौ ।\nश्रोतव्यं ब्रह्म नैवाऽन्य दिति वेदान्तडिण्डिमः॥ 8",
+      "translit": "Śrotavyā’śravyarūpī dvau padārthoṁ sukhaduḥkhadau |\nŚrotavyaṁ brahma naivā’nya diti vedāntaḍiṇḍimaḥ || 8"
+    },
+    {
+      "label": "Passage 9",
+      "text": "चिन्त्याऽचिन्त्ये पदाथौ द्वौ विश्रान्ति श्रान्तिदायकौ ।\nचिन्त्यं ब्रह्म परं नाऽन्य दिति वेदान्तडिण्डिमः॥ 9",
+      "translit": "Cintyā’cintye padāthau dvau viśrānti śrāntidāyakau |\nCintyaṁ brahma paraṁ nā’nya diti vedāntaḍiṇḍimaḥ || 9"
+    },
+    {
+      "label": "Passage 10",
+      "text": "ध्येयाऽध्वेये पदार्थौ द्वौ द्वौ धीसमाध्यसमाधिदौ ।\nध्यातव्यं ब्रह्म नैवाऽन्य दिति वेदान्तडिण्डिमः॥ 10",
+      "translit": "Dhyeyā’dhveye padārthau dvau dvau dhīsamādhyasamādhidau |\nDhyātavyaṁ brahma naivā’nya diti vedāntaḍiṇḍimaḥ || 10"
+    },
+    {
+      "label": "Passage 11",
+      "text": "योगिनो भोगिनो वाऽपि त्यागिनो रागिणोऽपि च ।\nज्ञानान्मोक्षो न सन्देह इति वेदान्तडिण्डिमः ॥ 11",
+      "translit": "Yogino bhogino vā’pi tyāgino rāgiṇo’pi ca |\nJñānānmokṣo na sandeha iti vedāntaḍiṇḍimaḥ || 11"
+    },
+    {
+      "label": "Passage 12",
+      "text": "न वर्णाश्रम सङ्केतैः न कोपासनादिभिः।\nब्रह्मज्ञानं विना मोक्षः इति वेदान्तडिण्डिमः ॥ 12",
+      "translit": "Na varṇāśrama saṅketaiḥ na kopāsanādibhiḥ |\nBrahmajñānaṁ vinā mokṣaḥ iti vedāntaḍiṇḍimaḥ || 12"
+    },
+    {
+      "label": "Passage 13",
+      "text": "असत्यस्सर्वसंसारो रसामासादिदूषितः ।\nउपेक्ष्यो ब्रह्म विज्ञेय मिति वेदान्तडिण्डिमः ॥ 13",
+      "translit": "Asatyassarvasaṁsāro rasāmāsādidūṣitaḥ |\nUpekṣyo brahma vijñeya miti vedāntaḍiṇḍimaḥ || 13"
+    },
+    {
+      "label": "Passage 14",
+      "text": "वृथा क्रियां वृथाऽलापान् वृथावादान् मनोरथान् ।\nत्यत्वैकं ब्रह्म विज्ञेय मिति वेदान्तडिण्डिमः ॥ 14",
+      "translit": "Vṛthā kriyāṁ vṛthā’lāpān vṛthāvādān manorathān |\nTyatvaikaṁ brahma vijñeya miti vedāntaḍiṇḍimaḥ || 14"
+    },
+    {
+      "label": "Passage 15",
+      "text": "स्थितो ब्रह्मात्मना जीवो ब्रह्म जीवात्मना स्थितम् ।\nइति सम्पश्यतां मुक्ति रिति वेदान्तडिण्डिमः॥ 15",
+      "translit": "Sthito brahmātmanā jīvo brahma jīvātmanā sthitam |\nIti sampaśyatāṁ mukti riti vedāntaḍiṇḍimaḥ || 15"
+    },
+    {
+      "label": "Passage 16",
+      "text": "जीवो ब्रह्मात्मना ज्ञेयो ज्ञेयं जीवात्मना परम् ।\nमुक्तिस्त दैक्यविज्ञान मिति वेदान्तडिण्डिमः ॥ 16\nसर्वात्मना परं ब्रह्म श्रोतुरात्मतया स्थितम् ।\nनाऽऽयास स्तव विज्ञप्तौ इति वेदान्तडिण्डिमः ॥ 17",
+      "translit": "Jīvo brahmātmanā jñeyo jñeyaṁ jīvātmanā param |\nMuktista daikyavijñāna miti vedāntaḍiṇḍimaḥ || 16\nSarvātmanā paraṁ brahma śroturātmatayā sthitam |\nNā’’yāsa stava vijñaptau iti vedāntaḍiṇḍimaḥ || 17"
+    },
+    {
+      "label": "Passage 17",
+      "text": "ऐहिकं चाऽऽमुध्मिकं च तापान्तं कर्मसञ्चयम् ।\nत्यत्वा ब्रह्मैव विज्ञेय मिति वेदान्तडिण्डिमः ॥ 18",
+      "translit": "Aihikaṁ cā’’mudhmikaṁ ca tāpāntaṁ karmasañcayam |\nTyatvā brahmaiva vijñeya miti vedāntaḍiṇḍimaḥ || 18"
+    },
+    {
+      "label": "Passage 18",
+      "text": "अद्वैतद्वैतवादौ द्वौ सूक्ष्मस्थूलदशां गतौ ।\nअद्वैतवादान्मोक्षस्स्या दिति वेदान्तडिण्डिमः ॥19",
+      "translit": "Advaitadvaitavādau dvau sūkṣmasthūladaśāṁ gatau |\nAdvaitavādānmokṣassyā diti vedāntaḍiṇḍimaḥ ||19"
+    },
+    {
+      "label": "Passage 19",
+      "text": "कर्मिणो विनिवर्तन्ते निवर्तन्त उपासकाः।\nज्ञानिनो न निवर्तन्ते इति वेदान्तडिण्डिमः ॥ 20",
+      "translit": "Karmiṇo vinivartante nivartanta upāsakāḥ |\nJñānino na nivartante iti vedāntaḍiṇḍimaḥ || 20"
+    },
+    {
+      "label": "Passage 20",
+      "text": "परोक्षाऽसत्फलं कर्मज्ञानं प्रत्यक्षसत्फलम् ।\nज्ञानमेवाऽभ्यसेत्तस्मात् इति वेदान्तडिण्डिमः ॥21",
+      "translit": "Parokṣā’satphalaṁ karmajñānaṁ pratyakṣasatphalam |\nJñānamevā’bhyasettasmāt iti vedāntaḍiṇḍimaḥ ||21"
+    },
+    {
+      "label": "Passage 21",
+      "text": "वृथा श्रमोऽयं विदुषा वृथाऽयं-कर्मिणां श्रमः ।\nयदि न ब्रह्मविज्ञानं इति ॥ वेदान्तडिण्डिमः ॥ 22",
+      "translit": "Vṛthā śramo’yaṁ viduṣā vṛthā’yaṁ-karmiṇāṁ śramaḥ |\nYadi na brahmavijñānaṁ iti || vedāntaḍiṇḍimaḥ || 22"
+    },
+    {
+      "label": "Passage 22",
+      "text": "अलं यागैरलं योगैरलं भोगै रलं धनैः ।\nपरस्मिन्ब्रह्मणि ज्ञात इति वेदान्तडिण्डिमः ॥23",
+      "translit": "Alaṁ yāgairalaṁ yogairalaṁ bhogai ralaṁ dhanaiḥ |\nParasminbrahmaṇi jñāta iti vedāntaḍiṇḍimaḥ ||23"
+    },
+    {
+      "label": "Passage 23",
+      "text": "अलं वेदैरलं शास्त्रैरलमं स्मृतिपुराणकैः ।\nपरमात्मनि विज्ञाते इति वेदान्तडिण्डिमः ॥ 24",
+      "translit": "Alaṁ vedairalaṁ śāstrairalamaṁ smṛtipurāṇakaiḥ |\nParamātmani vijñāte iti vedāntaḍiṇḍimaḥ || 24"
+    },
+    {
+      "label": "Passage 24",
+      "text": "नर्चा न यजुषोऽर्थोऽस्ति न सान्नर्थोऽति कश्चन ।\nजाते ब्रह्मात्मविज्ञाने इति वेदान्तडिण्डिमः ॥ 25",
+      "translit": "Narcā na yajuṣo’rtho’sti na sānnartho’ti kaścana |\nJāte brahmātmavijñāne iti vedāntaḍiṇḍimaḥ || 25"
+    },
+    {
+      "label": "Passage 25",
+      "text": "कर्माणि चित्तशुद्ध्यर्थं मैकाग्र्यार्थ मुपासनम् ।\nमोक्षार्थं ब्रह्मविज्ञान मिति वेदान्तडिण्डिमः ॥ 26",
+      "translit": "Karmāṇi cittaśuddhyarthaṁ maikāgryārtha mupāsanam |\nMokṣārthaṁ brahmavijñāna miti vedāntaḍiṇḍimaḥ || 26"
+    },
+    {
+      "label": "Passage 26",
+      "text": "सञ्चितागामिकर्माणि दह्यन्ते ज्ञानकर्मणा ।\nप्रारब्धानुभवान्मोक्ष इति वेदान्तडिण्डिमः॥ 27",
+      "translit": "Sañcitāgāmikarmāṇi dahyante jñānakarmaṇā |\nPrārabdhānubhavānmokṣa iti vedāntaḍiṇḍimaḥ || 27"
+    },
+    {
+      "label": "Passage 27",
+      "text": "न पुण्यकर्मणा वृद्धिः न हानिः पापकर्मणा ।\nनित्यासङ्गात्मनिष्ठानामिति वेदान्तडिण्डिमः॥ 28",
+      "translit": "Na puṇyakarmaṇā vṛddhiḥ na hāniḥ pāpakarmaṇā |\nNityāsaṅgātmaniṣṭhānāmiti vedāntaḍiṇḍimaḥ || 28"
+    },
+    {
+      "label": "Passage 28",
+      "text": "दृग्दृश्यौ द्वौ पदार्थौ तौ परस्परविलक्षणौ ।\nदृग्ब्रह्म दृश्यं माया स्यादिति वेदान्तडिण्डिमः ॥ 29",
+      "translit": "Dṛgdṛśyau dvau padārthau tau parasparavilakṣaṇau |\nDṛgbrahma dṛśyaṁ māyā syāditi vedāntaḍiṇḍimaḥ || 29"
+    },
+    {
+      "label": "Passage 29",
+      "text": "अविद्योपाधिको जीवो मायोपाधिक ईश्वरः ।\nमायाऽविद्यागुणातीतः इति वेदान्तडिण्डिमः ॥ 30",
+      "translit": "Avidyopādhiko jīvo māyopādhika īśvaraḥ |\nMāyā’vidyāguṇātītaḥ iti vedāntaḍiṇḍimaḥ || 30"
+    },
+    {
+      "label": "Passage 30",
+      "text": "बुद्धिपूर्वाऽबुद्धिपूर्वकृतानां पापकर्मणाम् ।\nप्रायश्चित्तमहोज्ञान मिति वेदान्तडिण्डिमः ॥ 31",
+      "translit": "Buddhipūrvā’buddhipūrvakṛtānāṁ pāpakarmaṇām |\nPrāyaścittamahojñāna miti vedāntaḍiṇḍimaḥ || 31"
+    },
+    {
+      "label": "Passage 31",
+      "text": "साकारं च निराकारं निर्गुणं च गुणात्मकम् ।\nतत्त्वं तत्परमं ब्रह्म इति वेदान्तडिण्डिमः ॥ 32",
+      "translit": "Sākāraṁ ca nirākāraṁ nirguṇaṁ ca guṇātmakam |\nTattvaṁ tatparamaṁ brahma iti vedāntaḍiṇḍimaḥ || 32"
+    },
+    {
+      "label": "Passage 32",
+      "text": "द्विजत्वं विध्यनुष्ठानात् विप्रत्वं वेदपाठतः ।\nब्राह्मण्यं ब्रह्मविज्ञानात् इति वेदान्तडिण्डिमः ॥ 33",
+      "translit": "Dvijatvaṁ vidhyanuṣṭhānāt vipratvaṁ vedapāṭhataḥ |\nBrāhmaṇyaṁ brahmavijñānāt iti vedāntaḍiṇḍimaḥ || 33"
+    },
+    {
+      "label": "Passage 33",
+      "text": "सर्वात्मना स्थितं ब्रह्म सर्वं ब्रह्मात्मना स्थितम् ।\nन कार्यं कारणाद्भिन्न मिति वेदान्तडिण्डिमः ॥ 34",
+      "translit": "Sarvātmanā sthitaṁ brahma sarvaṁ brahmātmanā sthitam |\nNa kāryaṁ kāraṇādbhinna miti vedāntaḍiṇḍimaḥ || 34"
+    },
+    {
+      "label": "Passage 34",
+      "text": "सत्तास्फुरणसौख्यानि भासन्ते सर्ववस्तुषु ।\nतस्माद्ब्रह्ममयं सर्व मिति वेदान्तडिण्डिमः ॥ 35",
+      "translit": "Sattāsphuraṇasaukhyāni bhāsante sarvavastuṣu |\nTasmādbrahmamayaṁ sarva miti vedāntaḍiṇḍimaḥ || 35"
+    },
+    {
+      "label": "Passage 35",
+      "text": "अवस्थात्रितयं यस्य क्रीडाभूमितया स्थितम् ।\nतदेव ब्रह्म जानीयात् इति वेदान्तडिण्डिमः॥ 36",
+      "translit": "Avasthātritayaṁ yasya krīḍābhūmitayā sthitam |\nTadeva brahma jānīyāt iti vedāntaḍiṇḍimaḥ || 36"
+    },
+    {
+      "label": "Passage 36",
+      "text": "यन्नाऽऽदौ यश्च नाऽस्त्यन्ते तन्मध्ये भातमप्यसत् ।\nअतो मिथ्या जगत्सर्वमिति वेदान्तडिण्डिमः ॥ 37",
+      "translit": "Yannā’’dau yaśca nā’styante tanmadhye bhātamapyasat |\nAto mithyā jagatsarvamiti vedāntaḍiṇḍimaḥ || 37"
+    },
+    {
+      "label": "Passage 37",
+      "text": "यदस्त्यादौ यदस्त्यन्ते यन्मध्ये भाति तत्स्वयम् ।\nप्रौकमिदं सत्य मिति वेदान्तडिण्डिमः ॥ 38",
+      "translit": "Yadastyādau yadastyante yanmadhye bhāti tatsvayam |\nPraukamidaṁ satya miti vedāntaḍiṇḍimaḥ || 38"
+    },
+    {
+      "label": "Passage 38",
+      "text": "पुरुषार्थत्रयाविष्टाः पुरुषाः पशवो धृवम् ।\nमोक्षार्थी पुरुषः श्रेष्ठः इति वेदान्तडिण्डिमः ॥ 39",
+      "translit": "Puruṣārthatrayāviṣṭāḥ puruṣāḥ paśavo dhṛvam |\nMokṣārthī puruṣaḥ śreṣṭhaḥ iti vedāntaḍiṇḍimaḥ || 39"
+    },
+    {
+      "label": "Passage 39",
+      "text": "घटकुड्यादिकं सर्वं मृत्तिकामात्रमेव च ।\nतथा ब्रह्म जगत्सर्व मिति वेदान्तडिण्डिमः ॥ 40",
+      "translit": "Ghaṭakuḍyādikaṁ sarvaṁ mṛttikāmātrameva ca |\nTathā brahma jagatsarva miti vedāntaḍiṇḍimaḥ || 40"
+    },
+    {
+      "label": "Passage 40",
+      "text": "षण्णिहत्य त्रयं हित्वा द्वयं भिस्वाऽखिलागतिम् ।\nएकं बुद्धाऽऽश्रुते मोक्ष मिति वेदान्तडिण्डिमः ॥ 41",
+      "translit": "Ṣaṇṇihatya trayaṁ hitvā dvayaṁ bhisvā’khilāgatim |\nEkaṁ buddhā’’śrute mokṣa miti vedāntaḍiṇḍimaḥ || 41"
+    },
+    {
+      "label": "Passage 41",
+      "text": "भित्वा षट् पञ्च भित्त्वाऽथ भिश्वाऽथ चतुरखिकम् ।\nद्वयं हित्वा श्रयेदेक मिति वेदान्तडिण्डिमः ॥ 42",
+      "translit": "Bhitvā ṣaṭ pañca bhittvā’tha bhiśvā’tha caturakhikam |\nDvayaṁ hitvā śrayedeka miti vedāntaḍiṇḍimaḥ || 42"
+    },
+    {
+      "label": "Passage 42",
+      "text": "देहो नाह महं देही देहसाक्षीति निश्चयात् ।\nजन्ममृत्युपहीणोऽसौ इति वेदान्तडिण्डिमः ॥ 43",
+      "translit": "Deho nāha mahaṁ dehī dehasākṣīti niścayāt |\nJanmamṛtyupahīṇo’sau iti vedāntaḍiṇḍimaḥ || 43"
+    },
+    {
+      "label": "Passage 43",
+      "text": "प्राणोनाहमहं देवः प्राणस्साक्षीति निश्चयात् ।\nक्षुत्पिपासोपशान्ति स्स्यात् इति वेदान्तडिण्डिमः ॥ 44",
+      "translit": "Prāṇonāhamahaṁ devaḥ prāṇassākṣīti niścayāt |\nKṣutpipāsopaśānti ssyāt iti vedāntaḍiṇḍimaḥ || 44"
+    },
+    {
+      "label": "Passage 44",
+      "text": "मनो नाऽह महं देवो मनस्साक्षीति निश्चयात् ।\nशोकमोहापहानिरस्यात् वेदान्तडिण्डिमः ॥ 45",
+      "translit": "Mano nā’ha mahaṁ devo manassākṣīti niścayāt |\nŚokamohāpahānirasyāt vedāntaḍiṇḍimaḥ || 45"
+    },
+    {
+      "label": "Passage 45",
+      "text": "बुद्धिर्नाऽहमहं देवो बुद्धिसाक्षीति निश्चयात् ।\nकर्तृभावनिर्वृत्तिस्स्यात् इति वेदान्तडिण्डिमः ॥ 46",
+      "translit": "Buddhirnā’hamahaṁ devo buddhisākṣīti niścayāt |\nKartṛbhāvanirvṛttissyāt iti vedāntaḍiṇḍimaḥ || 46"
+    },
+    {
+      "label": "Passage 46",
+      "text": "नाज्ञानं स्यामहं देवोऽज्ञानसाक्षीति निश्चयात् ।\nसर्वानर्थनिवृत्तिस्यात् इति वेदान्तडिण्डिमः ॥ 47",
+      "translit": "Nājñānaṁ syāmahaṁ devo’jñānasākṣīti niścayāt |\nSarvānarthanivṛttisyāt iti vedāntaḍiṇḍimaḥ || 47"
+    },
+    {
+      "label": "Passage 47",
+      "text": "अहं साक्षीति यो विद्यात् विविच्यैवं पुन: पुनः ।\nस एव मुक्तोऽसौ विद्वान् इति वेदान्तडिण्डिमः ॥ 48",
+      "translit": "Ahaṁ sākṣīti yo vidyāt vivicyaivaṁ puna: punaḥ |\nSa eva mukto’sau vidvān iti vedāntaḍiṇḍimaḥ || 48"
+    },
+    {
+      "label": "Passage 48",
+      "text": "नाहं माया न तत्कार्यं न साक्षी परमोऽस्म्यहम् ।\nइति निस्संशयज्ञानात् मुक्तिर्वे वेदान्तडिण्डिमः ॥ 49",
+      "translit": "Nāhaṁ māyā na tatkāryaṁ na sākṣī paramo’smyaham |\nIti nissaṁśayajñānāt muktirve vedāntaḍiṇḍimaḥ || 49"
+    },
+    {
+      "label": "Passage 49",
+      "text": "नाऽहं सर्व महं सर्वं मयि सर्वमिति स्फुटम् ।\nज्ञाते तत्वे कुतो दुःख मिति वेदान्तडिण्डिमः ॥ 50",
+      "translit": "Nā’haṁ sarva mahaṁ sarvaṁ mayi sarvamiti sphuṭam |\nJñāte tatve kuto duḥkha miti vedāntaḍiṇḍimaḥ || 50"
+    },
+    {
+      "label": "Passage 50",
+      "text": "देहादिपञ्चकोशस्था या सत्ता प्रतिभासते ।\nसा सत्तास्स्त्मा न सन्देह इति वेदान्तडिण्डिमः ॥ 51",
+      "translit": "Dehādipañcakośasthā yā sattā pratibhāsate |\nSā sattāsstmā na sandeha iti vedāntaḍiṇḍimaḥ || 51"
+    },
+    {
+      "label": "Passage 51",
+      "text": "देहादिपञ्चकोशस्था या स्फूर्ति रनुभूयते ।\nसा स्फूर्तिरात्मा नैवाऽन्य दिति वेदान्तडिण्डिमः ॥ 52",
+      "translit": "Dehādipañcakośasthā yā sphūrti ranubhūyate |\nSā sphūrtirātmā naivā’nya diti vedāntaḍiṇḍimaḥ || 52"
+    },
+    {
+      "label": "Passage 52",
+      "text": "देहादिपञ्चकोशस्था या प्रीतिरनुभूयते ।\nसा प्रीतिरात्मा कूटस्थः इति वेदान्तडिण्डिमः ॥ 53",
+      "translit": "Dehādipañcakośasthā yā prītiranubhūyate |\nSā prītirātmā kūṭasthaḥ iti vedāntaḍiṇḍimaḥ || 53"
+    },
+    {
+      "label": "Passage 53",
+      "text": "व्योमादिपञ्चभूतस्था यासत्ता भासते नृणाम् ।\nसा सत्ता परमं ब्रह्म इति वेदान्तडिण्डिमः ॥ 54",
+      "translit": "Vyomādipañcabhūtasthā yāsattā bhāsate nṛṇām |\nSā sattā paramaṁ brahma iti vedāntaḍiṇḍimaḥ || 54"
+    },
+    {
+      "label": "Passage 54",
+      "text": "व्योमादिपञ्चभूतस्था या चिदेकाऽनुभूयते ।\nसा चिदेव परं ब्रह्म इति वेदान्तडिण्डिमः ॥ 55",
+      "translit": "Vyomādipañcabhūtasthā yā cidekā’nubhūyate |\nSā cideva paraṁ brahma iti vedāntaḍiṇḍimaḥ || 55"
+    },
+    {
+      "label": "Passage 55",
+      "text": "व्योमादिपञ्चभूतस्था या प्रीतिरनुभूयते ।\nसाप्रीतिरेव ब्रह्म स्यात् इति वेदान्तडिण्डिमः ॥ 56",
+      "translit": "Vyomādipañcabhūtasthā yā prītiranubhūyate |\nSāprītireva brahma syāt iti vedāntaḍiṇḍimaḥ || 56"
+    },
+    {
+      "label": "Passage 56",
+      "text": "देहादिकोशगा सत्ता या सा व्योमादिभूतगा ।\nमानोऽभावान्न तद्भेदः इति वेदान्तडिण्डिमः ॥ 57",
+      "translit": "Dehādikośagā sattā yā sā vyomādibhūtagā |\nMāno’bhāvānna tadbhedaḥ iti vedāntaḍiṇḍimaḥ || 57"
+    },
+    {
+      "label": "Passage 57",
+      "text": "देहाविकोशगा स्फूर्तिर्या सा व्योमादिभूतगा ।\nमानोऽभावा न तद्भेद इति वेदान्तडिण्डिमः ॥ 58",
+      "translit": "Dehāvikośagā sphūrtiryā sā vyomādibhūtagā |\nMāno’bhāvā na tadbheda iti vedāntaḍiṇḍimaḥ || 58"
+    },
+    {
+      "label": "Passage 58",
+      "text": "देहादिकोशगा प्रीतिर्या सा व्योमादिभूतगा ।\nमानाऽभावा न्न तद्भेद इति वेदान्तडिण्डिमः॥ 59",
+      "translit": "Dehādikośagā prītiryā sā vyomādibhūtagā |\nMānā’bhāvā nna tadbheda iti vedāntaḍiṇḍimaḥ || 59"
+    },
+    {
+      "label": "Passage 59",
+      "text": "सच्चिदानन्दरूपत्वात् ब्रह्मैवाऽत्मा न संशयः।\nप्रमाणकोटिसङ्घानात् इति वेदान्तडिण्डिमः॥60",
+      "translit": "Saccidānandarūpatvāt brahmaivā’tmā na saṁśayaḥ |\nPramāṇakoṭisaṅghānāt iti vedāntaḍiṇḍimaḥ ||60"
+    },
+    {
+      "label": "Passage 60",
+      "text": "न जीवब्रह्मणोर्भेदः सत्तारूपेण विद्यते।\nसत्ताभेदे न मानं स्यात् इति वेदान्तडिण्डिमः॥61",
+      "translit": "Na jīvabrahmaṇorbhedaḥ sattārūpeṇa vidyate |\nSattābhede na mānaṁ syāt iti vedāntaḍiṇḍimaḥ ||61"
+    },
+    {
+      "label": "Passage 61",
+      "text": "न जीवब्रह्मणोर्भेदः स्फूर्तिरूपेण विद्यते ।\nस्फूर्तिभेदे न मानं स्यात् इति वेदान्तडिण्डिमः ॥62",
+      "translit": "Na jīvabrahmaṇorbhedaḥ sphūrtirūpeṇa vidyate |\nSphūrtibhede na mānaṁ syāt iti vedāntaḍiṇḍimaḥ ||62"
+    },
+    {
+      "label": "Passage 62",
+      "text": "न जीवब्रह्मणोर्भेदः प्रियरूपेण विद्यते ।\nप्रियभेदे न मानं स्यात् इति वेदान्तडिण्डिमः ॥ 63",
+      "translit": "Na jīvabrahmaṇorbhedaḥ priyarūpeṇa vidyate |\nPriyabhede na mānaṁ syāt iti vedāntaḍiṇḍimaḥ || 63"
+    },
+    {
+      "label": "Passage 63",
+      "text": "न जीवब्रह्मणोर्भेदो नाना रूपेण विद्यते ।\nनाम्नो रूपस्य मिथ्यात्वात् इति वेदान्तडिण्डिमः ॥ 64",
+      "translit": "Na jīvabrahmaṇorbhedo nānā rūpeṇa vidyate |\nNāmno rūpasya mithyātvāt iti vedāntaḍiṇḍimaḥ || 64"
+    },
+    {
+      "label": "Passage 64",
+      "text": "न जीवब्रह्मणोर्भेदः पिण्डब्रह्माण्डभेदतः ।\nव्यष्टेस्समष्टेरेकत्वात् इति वेदान्तडिण्डिमः ॥ 65",
+      "translit": "Na jīvabrahmaṇorbhedaḥ piṇḍabrahmāṇḍabhedataḥ |\nVyaṣṭessamaṣṭerekatvāt iti vedāntaḍiṇḍimaḥ || 65"
+    },
+    {
+      "label": "Passage 65",
+      "text": "ब्रह्म सत्यं जगन्मिथ्या जीवो ब्रह्मैव ना¶ः ।\nजीवन्मुक्तस्तु तद्विद्वान् इति वेदान्तडिण्डिमः ॥ 66",
+      "translit": "Brahma satyaṁ jaganmithyā jīvo brahmaiva nā¶ḥ |\nJīvanmuktastu tadvidvān iti vedāntaḍiṇḍimaḥ || 66"
+    },
+    {
+      "label": "Passage 66",
+      "text": "न नामरूपे नियते सर्वत्र व्यभिचारतः ।\nअनामरूपं सर्वं स्यात् इति वेदान्तडिण्डिमः ॥ 67",
+      "translit": "Na nāmarūpe niyate sarvatra vyabhicārataḥ |\nAnāmarūpaṁ sarvaṁ syāt iti vedāntaḍiṇḍimaḥ || 67"
+    },
+    {
+      "label": "Passage 67",
+      "text": "अनामरूपं सकलं सन्मयं चिन्मयं परम् ।\nकुतो भेदः कुतो बन्धः इति वेदान्तडिण्डिमः ॥ 68",
+      "translit": "Anāmarūpaṁ sakalaṁ sanmayaṁ cinmayaṁ param |\nKuto bhedaḥ kuto bandhaḥ iti vedāntaḍiṇḍimaḥ || 68"
+    },
+    {
+      "label": "Passage 68",
+      "text": "न तत्त्वात्कथ्यते लोको नामाद्यैर्व्यभिचारतः।\nवटुर्जरठ इत्याद्यै रिति वेदान्तडिण्डिमः ॥ 69",
+      "translit": "Na tattvātkathyate loko nāmādyairvyabhicārataḥ |\nVaṭurjaraṭha ityādyai riti vedāntaḍiṇḍimaḥ || 69"
+    },
+    {
+      "label": "Passage 69",
+      "text": "नामरूपात्मकं विश्वमिन्द्रजालं विदुर्बुधाः ।\nअनामत्वादयुक्तत्वात् इति वेदान्तडिण्डिमः ॥ 70",
+      "translit": "Nāmarūpātmakaṁ viśvamindrajālaṁ vidurbudhāḥ |\nAnāmatvādayuktatvāt iti vedāntaḍiṇḍimaḥ || 70"
+    },
+    {
+      "label": "Passage 70",
+      "text": "अभेददर्शनं मोक्षः संसाये भेददर्शनम् ।\nसर्ववेदान्तसिद्धान्तः इति वेदान्तडिण्डिमः ॥ 71",
+      "translit": "Abhedadarśanaṁ mokṣaḥ saṁsāye bhedadarśanam |\nSarvavedāntasiddhāntaḥ iti vedāntaḍiṇḍimaḥ || 71"
+    },
+    {
+      "label": "Passage 71",
+      "text": "न मताभिनिवेशित्वात् न भाषावेशमात्रतः ।\nमुक्ति र्विनाऽऽत्मविज्ञानात् इति वेदान्तडिण्डिमः ॥ 72",
+      "translit": "Na matābhiniveśitvāt na bhāṣāveśamātrataḥ |\nMukti rvinā’’tmavijñānāt iti vedāntaḍiṇḍimaḥ || 72"
+    },
+    {
+      "label": "Passage 72",
+      "text": "न कास्यप्रतिषिद्धाभिः क्रियाभि मोक्षवासना ।\nईश्वरानुग्रहात्सा स्यात् इति वेदान्तडिण्डिमः ॥ 73",
+      "translit": "Na kāsyapratiṣiddhābhiḥ kriyābhi mokṣavāsanā |\nĪśvarānugrahātsā syāt iti vedāntaḍiṇḍimaḥ || 73"
+    },
+    {
+      "label": "Passage 73",
+      "text": "अविज्ञाते जन्म नष्टं विज्ञाते जन्म सार्थकम् ।\nज्ञातुरात्मा न दूरे स्यात् इति वेदान्तडिण्डिमः ॥ 74",
+      "translit": "Avijñāte janma naṣṭaṁ vijñāte janma sārthakam |\nJñāturātmā na dūre syāt iti vedāntaḍiṇḍimaḥ || 74"
+    },
+    {
+      "label": "Passage 74",
+      "text": "दशमस्य परिज्ञानेनाऽऽयासोऽस्ति यथाः तथा ।\nस्वस्थ ब्रह्मात्मविज्ञाने इति वेदान्तडिण्डिमः ॥ 75",
+      "translit": "Daśamasya parijñānenā’’yāso’sti yathāḥ tathā |\nSvastha brahmātmavijñāne iti vedāntaḍiṇḍimaḥ || 75"
+    },
+    {
+      "label": "Passage 75",
+      "text": "उपेक्ष्योपाधिकान् दोषान् गृह्यन्ते विषमा यथा ।\nउपेक्ष्य दृश्यं य द्ब्रह्म इति वेदान्तडिण्डिमः ॥ 76",
+      "translit": "Upekṣyopādhikān doṣān gṛhyante viṣamā yathā |\nUpekṣya dṛśyaṁ ya dbrahma iti vedāntaḍiṇḍimaḥ || 76"
+    },
+    {
+      "label": "Passage 76",
+      "text": "सुखमल्पं बहुः क्लेशोविषयमाहिणां नृणाम् ।\nअनन्तं ब्रह्मनिष्ठानां इति वेदान्तडिण्डिमः ॥ 77",
+      "translit": "Sukhamalpaṁ bahuḥ kleśoviṣayamāhiṇāṁ nṛṇām |\nAnantaṁ brahmaniṣṭhānāṁ iti vedāntaḍiṇḍimaḥ || 77"
+    },
+    {
+      "label": "Passage 77",
+      "text": "धनैर्वा धनदैः पुत्रैः दारागारसहोदरैः ।\nधृवं प्राणहरैर्दुःखं इति वेदान्तडिण्डिमः॥ 78",
+      "translit": "Dhanairvā dhanadaiḥ putraiḥ dārāgārasahodaraiḥ |\nDhṛvaṁ prāṇaharairduḥkhaṁ iti vedāntaḍiṇḍimaḥ || 78"
+    },
+    {
+      "label": "Passage 78",
+      "text": "सुप्ते रुत्थाय सुप्त्यन्त्यं ब्रह्मैकं प्रविचिन्त्यताम् ।\nनातिदूरे नृणां मृत्युः इति वेदान्तडिण्डिमः ॥ 79",
+      "translit": "Supte rutthāya suptyantyaṁ brahmaikaṁ pravicintyatām |\nNātidūre nṛṇāṁ mṛtyuḥ iti vedāntaḍiṇḍimaḥ || 79"
+    },
+    {
+      "label": "Passage 79",
+      "text": "पञ्चानामपिकोशानां मायाऽनर्थाव्ययोचिता ।\nतत्साक्षि ब्रह्म विज्ञान मिति वेदान्तडिण्डिमः ॥ 80",
+      "translit": "Pañcānāmapikośānāṁ māyā’narthāvyayocitā |\nTatsākṣi brahma vijñāna miti vedāntaḍiṇḍimaḥ || 80"
+    },
+    {
+      "label": "Passage 80",
+      "text": "दशमत्वपरिज्ञाने ननज्ञस्य यथा सुखम् ।\nतथा जीवस्य सत्प्राप्तौ इति वेदान्तडिण्डिमः॥ 81",
+      "translit": "Daśamatvaparijñāne nanajñasya yathā sukham |\nTathā jīvasya satprāptau iti vedāntaḍiṇḍimaḥ || 81"
+    },
+    {
+      "label": "Passage 81",
+      "text": "नवभ्योऽस्ति परं प्रत्यक्नस वेद परं परम् ।\nतद्विज्ञानाद्भवेत्तुर्या मुक्ति र्वेदान्तडिण्डिमः ॥ 82",
+      "translit": "Navabhyo’sti paraṁ pratyaknasa veda paraṁ param |\nTadvijñānādbhavetturyā mukti rvedāntaḍiṇḍimaḥ || 82"
+    },
+    {
+      "label": "Passage 82",
+      "text": "नवाऽऽभासानवज्ञत्वात् नवोपाधीन्नवात्मना ।\nमिथ्या ज्ञात्वाऽवशिष्टे तु मौनं वेदान्तडिण्डिमः॥ 83",
+      "translit": "Navā’’bhāsānavajñatvāt navopādhīnnavātmanā |\nMithyā jñātvā’vaśiṣṭe tu maunaṁ vedāntaḍiṇḍimaḥ || 83"
+    },
+    {
+      "label": "Passage 83",
+      "text": "परमे ब्रह्मणि स्वस्मिन् प्रविलाप्याऽखिलं जगत् ।\nगायनद्वतमानन्दं आस्ते वेदान्तडिण्डिमः ॥ 84",
+      "translit": "Parame brahmaṇi svasmin pravilāpyā’khilaṁ jagat |\nGāyanadvatamānandaṁ āste vedāntaḍiṇḍimaḥ || 84"
+    },
+    {
+      "label": "Passage 84",
+      "text": "प्रतिलोमानुलोमाभ्यां विश्वारोपापवादयोः ।\nचिन्तने शिष्यते तत्वं इति वेदान्तडिण्डिमः ॥ 85",
+      "translit": "Pratilomānulomābhyāṁ viśvāropāpavādayoḥ |\nCintane śiṣyate tatvaṁ iti vedāntaḍiṇḍimaḥ || 85"
+    },
+    {
+      "label": "Passage 85",
+      "text": "नामरूपाभिमानस्थात् संसारसर्वदेहिनाम् ।\nसच्चिदानन्ददृष्टिस्त्यात् मुक्तिर्वेदान्तडिण्डिमः ॥ 86",
+      "translit": "Nāmarūpābhimānasthāt saṁsārasarvadehinām |\nSaccidānandadṛṣṭistyāt muktirvedāntaḍiṇḍimaḥ || 86"
+    },
+    {
+      "label": "Passage 86",
+      "text": "सचिदानन्दसत्यत्वे मिथ्यात्वे नामरूपयोः।\nविज्ञाते किमिदं ज्ञेयं इति वेदान्तडिण्डिमः ॥ 86",
+      "translit": "Sacidānandasatyatve mithyātve nāmarūpayoḥ |\nVijñāte kimidaṁ jñeyaṁ iti vedāntaḍiṇḍimaḥ || 86"
+    },
+    {
+      "label": "Passage 87",
+      "text": "सालम्बनं निरालम्बं सर्वालम्बावलम्बितम् ।\nआलम्बेनाऽखिलालम्ब मिति वेदान्तडिण्डिमः॥ 88",
+      "translit": "Sālambanaṁ nirālambaṁ sarvālambāvalambitam |\nĀlambenā’khilālamba miti vedāntaḍiṇḍimaḥ || 88"
+    },
+    {
+      "label": "Passage 88",
+      "text": "न कुर्या न्न विजानीयात् सर्वं ब्रह्मेत्यनुस्मरन् ।\nयथा सुखं तथा तिष्ठेत् इति वेदान्तडिण्डिमः॥ 89",
+      "translit": "Na kuryā nna vijānīyāt sarvaṁ brahmetyanusmaran |\nYathā sukhaṁ tathā tiṣṭhet iti vedāntaḍiṇḍimaḥ || 89"
+    },
+    {
+      "label": "Passage 89",
+      "text": "स्वकर्मपाशवशगः प्राज्ञोऽन्यो वा जनो ध्रुवम् ।\nप्राज्ञस्सुखं नयेत्काल मिति वेदान्तडिण्डिमः॥ 90",
+      "translit": "Svakarmapāśavaśagaḥ prājño’nyo vā jano dhruvam |\nPrājñassukhaṁ nayetkāla miti vedāntaḍiṇḍimaḥ || 90"
+    },
+    {
+      "label": "Passage 90",
+      "text": "न विद्वान् सन्तपे चित्तं करणाकरणे ध्रुवम् ।\nसर्वमात्मेति विज्ञानात् इति वेदान्तडिण्डिमः. ॥ 91",
+      "translit": "Na vidvān santape cittaṁ karaṇākaraṇe dhruvam |\nSarvamātmeti vijñānāt iti vedāntaḍiṇḍimaḥ. || 91"
+    },
+    {
+      "label": "Passage 91",
+      "text": "नैवास्स्भासं स्पृशेत्कर्ममिथ्योपाधिमपि स्वयम् ।\nकुतोऽधिष्ठानमत्यच्छमिति वेदान्तडिण्डिमः॥ 92",
+      "translit": "Naivāssbhāsaṁ spṛśetkarmamithyopādhimapi svayam |\nKuto’dhiṣṭhānamatyacchamiti vedāntaḍiṇḍimaḥ || 92"
+    },
+    {
+      "label": "Passage 92",
+      "text": "अहोऽस्माक मलं मोहैरात्मा ब्रह्मेति निर्भयम् ।\nश्रुतिभेरीरवोऽद्याऽपि श्रूयते श्रुतिरञ्जनः ॥ 93",
+      "translit": "Aho’smāka malaṁ mohairātmā brahmeti nirbhayam |\nŚrutibherīravo’dyā’pi śrūyate śrutirañjanaḥ || 93"
+    },
+    {
+      "label": "Passage 93",
+      "text": "वेदान्तभेरीझवारः प्रतिवादिभयङ्करः ।\nश्रूयतां ब्राह्मणैः श्रीमद्दक्षिणामूर्त्यनुग्रहात् ॥ 94",
+      "translit": "Vedāntabherījhavāraḥ prativādibhayaṅkaraḥ |\nŚrūyatāṁ brāhmaṇaiḥ śrīmaddakṣiṇāmūrtyanugrahāt || 94"
+    },
+    {
+      "label": "Passage 94",
+      "text": "इति श्रीमत्परमहंस परिव्राजकाचार्य श्रीमच्छङ्कर-\nभगवत्पूज्यपादकृतिषु वेदान्तडिण्डिमः॥",
+      "translit": "Iti śrīmatparamahaṁsa parivrājakācārya śrīmacchaṅkara-\nBhagavatpūjyapādakṛtiṣu vedāntaḍiṇḍimaḥ ||"
+    }
+  ]
+}

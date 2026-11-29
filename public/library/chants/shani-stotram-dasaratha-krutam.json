@@ -1,0 +1,66 @@
+{
+  "id": "shani-stotram-dasaratha-krutam",
+  "slug": "shani-stotram-dasaratha-krutam",
+  "title": "Shani Stotram Dasaratha Krutam",
+  "sanskritTitle": "शनि स्तोत्रं दशरथ कृतम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नमः कृष्णाय नीलाय शिखिखण्डनिभाय च ।\nनमो नीलमधूकाय नीलोत्पलनिभाय च ॥ 1 ॥",
+      "translit": "Namaḥ kṛṣṇāya nīlāya śikhikhaṇḍanibhāya ca |\nNamo nīlamadhūkāya nīlotpalanibhāya ca || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "नमो निर्मांसदेहाय दीर्घश्रुतिजटाय च ।\nनमो विशालनेत्राय शुष्कोदर भयानक ॥ 2 ॥",
+      "translit": "Namo nirmāṁsadehāya dīrghaśrutijaṭāya ca |\nNamo viśālanetrāya śuṣkodara bhayānaka || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "नमः पौरुषगात्राय स्थूलरोमाय ते नमः ।\nनमो नित्यं क्षुधार्ताय नित्यतृप्ताय ते नमः ॥ 3 ॥",
+      "translit": "Namaḥ pauruṣagātrāya sthūlaromāya te namaḥ |\nNamo nityaṁ kṣudhārtāya nityatṛptāya te namaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "नमो घोराय रौद्राय भीषणाय करालिने ।\nनमो दीर्घाय शुष्काय कालदंष्ट्र नमोऽस्तु ते ॥ 4 ॥",
+      "translit": "Namo ghorāya raudrāya bhīṣaṇāya karāline |\nNamo dīrghāya śuṣkāya kāladaṁṣṭra namo’stu te || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नमस्ते घोररूपाय दुर्निरीक्ष्याय ते नमः ।\nनमस्ते सर्वभक्षाय वलीमुख नमोऽस्तु ते ॥ 5 ॥",
+      "translit": "Namaste ghorarūpāya durnirīkṣyāya te namaḥ |\nNamaste sarvabhakṣāya valīmukha namo’stu te || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "सूर्यपुत्त्र नमस्तेऽस्तु भास्वरोभयदायिने ।\nअधोदृष्टे नमस्तेऽस्तु संवर्तक नमोऽस्तु ते ॥ 6 ॥",
+      "translit": "Sūryaputtra namaste’stu bhāsvarobhayadāyine |\nAdhodṛṣṭe namaste’stu saṁvartaka namo’stu te || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "नमो मन्दगते तुभ्यं निष्प्रभाय नमोनमः ।\nतपसा ज्ञानदेहाय नित्ययोगरताय च ॥ 7 ॥",
+      "translit": "Namo mandagate tubhyaṁ niṣprabhāya namonamaḥ |\nTapasā jñānadehāya nityayogaratāya ca || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "ज्ञानचक्षुर्नमस्तेऽस्तु काश्यपात्मजसूनवे ।\nतुष्टो ददासि राज्यं त्वं क्रुद्धो हरसि तत्‍ क्षणात् ॥ 8 ॥",
+      "translit": "Jñānacakṣurnamaste’stu kāśyapātmajasūnave |\nTuṣṭo dadāsi rājyaṁ tvaṁ kruddho harasi tat kṣaṇāt || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "देवासुरमनुष्याश्च सिद्धविद्याधरोरगाः ।\nत्वयावलोकितास्सौरे दैन्यमाशुव्रजन्तिते ॥ 9 ॥",
+      "translit": "Devāsuramanuṣyāśca siddhavidyādharoragāḥ |\nTvayāvalokitāssaure dainyamāśuvrajantite || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "ब्रह्मा शक्रोयमश्चैव मुनयः सप्ततारकाः ।\nराज्यभ्रष्टाः पतन्तीह तव दृष्ट्याऽवलोकितः ॥ 10 ॥",
+      "translit": "Brahmā śakroyamaścaiva munayaḥ saptatārakāḥ |\nRājyabhraṣṭāḥ patantīha tava dṛṣṭyā’valokitaḥ || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "त्वयाऽवलोकितास्तेऽपि नाशं यान्ति समूलतः ।\nप्रसादं कुरु मे सौरे प्रणत्वाहित्वमर्थितः ॥ 11 ॥",
+      "translit": "Tvayā’valokitāste’pi nāśaṁ yānti samūlataḥ |\nPrasādaṁ kuru me saure praṇatvāhitvamarthitaḥ || 11 ||"
+    }
+  ]
+}

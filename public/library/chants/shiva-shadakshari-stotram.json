@@ -1,0 +1,56 @@
+{
+  "id": "shiva-shadakshari-stotram",
+  "slug": "shiva-shadakshari-stotram",
+  "title": "Shiva Shadakshari Stotram",
+  "sanskritTitle": "शिव षडक्षरी स्तोत्रम्",
+  "deity": "Lord Shiva",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "॥ॐ ॐ॥\nओङ्कारबिन्दु संयुक्तं नित्यं ध्यायन्ति योगिनः ।\nकामदं मोक्षदं तस्मादोङ्काराय नमोनमः ॥ 1 ॥",
+      "translit": "||oṁ oṁ ||\nOṅkārabindu saṁyuktaṁ nityaṁ dhyāyanti yoginaḥ |\nKāmadaṁ mokṣadaṁ tasmādoṅkārāya namonamaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "॥ॐ नं॥\nनमन्ति मुनयः सर्वे नमन्त्यप्सरसां गणाः ।\nनराणामादिदेवाय नकाराय नमोनमः ॥ 2 ॥",
+      "translit": "||oṁ naṁ ||\nNamanti munayaḥ sarve namantyapsarasāṁ gaṇāḥ |\nNarāṇāmādidevāya nakārāya namonamaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "॥ॐ मं॥\nमहातत्वं महादेव प्रियं ज्ञानप्रदं परम् ।\nमहापापहरं तस्मान्मकाराय नमोनमः ॥ 3 ॥",
+      "translit": "||oṁ maṁ ||\nMahātatvaṁ mahādeva priyaṁ jñānapradaṁ param |\nMahāpāpaharaṁ tasmānmakārāya namonamaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "॥ॐ शिं॥\nशिवं शान्तं शिवाकारं शिवानुग्रहकारणम् ।\nमहापापहरं तस्माच्छिकाराय नमोनमः ॥ 4 ॥",
+      "translit": "||oṁ śiṁ ||\nŚivaṁ śāntaṁ śivākāraṁ śivānugrahakāraṇam |\nMahāpāpaharaṁ tasmācchikārāya namonamaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "॥ॐ वां॥\nवाहनं वृषभोयस्य वासुकिः कण्ठभूषणम् ।\nवामे शक्तिधरं देवं वकाराय नमोनमः ॥ 5 ॥",
+      "translit": "||oṁ vāṁ ||\nVāhanaṁ vṛṣabhoyasya vāsukiḥ kaṇṭhabhūṣaṇam |\nVāme śaktidharaṁ devaṁ vakārāya namonamaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "॥ॐ यं॥\nयकारे संस्थितो देवो यकारं परमं शुभम् ।\nयं नित्यं परमानन्दं यकाराय नमोनमः ॥ 6 ॥",
+      "translit": "||oṁ yaṁ ||\nYakāre saṁsthito devo yakāraṁ paramaṁ śubham |\nYaṁ nityaṁ paramānandaṁ yakārāya namonamaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "षडक्षरमिदं स्तोत्रं यः पठेच्छिव सन्निधौ ।\nतस्य मृत्युभयं नास्ति ह्यपमृत्युभयं कुतः ॥",
+      "translit": "Ṣaḍakṣaramidaṁ stotraṁ yaḥ paṭhecchiva sannidhau |\nTasya mṛtyubhayaṁ nāsti hyapamṛtyubhayaṁ kutaḥ ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "शिवशिवेति शिवेति शिवेति वा\nभवभवेति भवेति भवेति वा ।\nहरहरेति हरेति हरेति वा\nभजमनश्शिवमेव निरन्तरम् ॥",
+      "translit": "Śivaśiveti śiveti śiveti vā\nBhavabhaveti bhaveti bhaveti vā |\nHarahareti hareti hareti vā\nBhajamanaśśivameva nirantaram ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इति श्रीमत्परमहंस परिव्राजकाचार्य\nश्रीमच्छङ्करभगवत्पादपूज्यकृत शिवषडक्षरीस्तोत्रं सम्पूर्णम् ।",
+      "translit": "Iti śrīmatparamahaṁsa parivrājakācārya\nŚrīmacchaṅkarabhagavatpādapūjyakṛta śivaṣaḍakṣarīstotraṁ sampūrṇam |"
+    }
+  ]
+}

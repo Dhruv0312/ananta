@@ -1,0 +1,61 @@
+{
+  "id": "shiva-mangalashtakam",
+  "slug": "shiva-mangalashtakam",
+  "title": "Shiva Mangalashtakam",
+  "sanskritTitle": "शिव मङ्गलाष्टकम्",
+  "deity": "Lord Shiva",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "भवाय चन्द्रचूडाय निर्गुणाय गुणात्मने ।\nकालकालाय रुद्राय नीलग्रीवाय मङ्गलम् ॥ 1 ॥",
+      "translit": "Bhavāya candracūḍāya nirguṇāya guṇātmane |\nKālakālāya rudrāya nīlagrīvāya maṅgalam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वृषारूढाय भीमाय व्याघ्रचर्माम्बराय च ।\nपशूनाम्पतये तुभ्यं गौरीकान्ताय मङ्गलम् ॥ 2 ॥",
+      "translit": "Vṛṣārūḍhāya bhīmāya vyāghracarmāmbarāya ca |\nPaśūnāmpataye tubhyaṁ gaurīkāntāya maṅgalam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "भस्मोद्धूलितदेहाय नागयज्ञोपवीतिने ।\nरुद्राक्षमालाभूषाय व्योमकेशाय मङ्गलम् ॥ 3 ॥",
+      "translit": "Bhasmoddhūlitadehāya nāgayajñopavītine |\nRudrākṣamālābhūṣāya vyomakeśāya maṅgalam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सूर्यचन्द्राग्निनेत्राय नमः कैलासवासिने ।\nसच्चिदानन्दरूपाय प्रमथेशाय मङ्गलम् ॥ 4 ॥",
+      "translit": "Sūryacandrāgninetrāya namaḥ kailāsavāsine |\nSaccidānandarūpāya pramatheśāya maṅgalam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "मृत्युञ्जयाय साम्बाय सृष्टिस्थित्यन्तकारिणे ।\nत्रयम्बकाय शान्ताय त्रिलोकेशाय मङ्गलम् ॥ 5 ॥",
+      "translit": "Mṛtyuñjayāya sāmbāya sṛṣṭisthityantakāriṇe |\nTrayambakāya śāntāya trilokeśāya maṅgalam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गङ्गाधराय सोमाय नमो हरिहरात्मने ।\nउग्राय त्रिपुरघ्नाय वामदेवाय मङ्गलम् ॥ 6 ॥",
+      "translit": "Gaṅgādharāya somāya namo hariharātmane |\nUgrāya tripuraghnāya vāmadevāya maṅgalam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "सद्योजाताय शर्वाय भव्य ज्ञानप्रदायिने ।\nईशानाय नमस्तुभ्यं पञ्चवक्राय मङ्गलम् ॥ 7 ॥",
+      "translit": "Sadyojātāya śarvāya bhavya jñānapradāyine |\nĪśānāya namastubhyaṁ pañcavakrāya maṅgalam || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "सदाशिव स्वरूपाय नमस्तत्पुरुषाय च ।\nअघोराय च घोराय महादेवाय मङ्गलम् ॥ 8 ॥",
+      "translit": "Sadāśiva svarūpāya namastatpuruṣāya ca |\nAghorāya ca ghorāya mahādevāya maṅgalam || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "श्रीचामुण्डाप्रेरितेन रचितं मङ्गलास्पदम् ।\nतस्याभीष्टप्रदं शम्भोः यः पठेन्मङ्गलाष्टकम् ॥ 9 ॥",
+      "translit": "Śrīcāmuṇḍāpreritena racitaṁ maṅgalāspadam |\nTasyābhīṣṭapradaṁ śambhoḥ yaḥ paṭhenmaṅgalāṣṭakam || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "महादेवस्य देवस्य यः पठेन्मङ्गलाष्टकम् ।\nसर्वार्थ सिद्धि माप्नोति स सायुज्यं ततः परम् ॥ 10 ॥",
+      "translit": "Mahādevasya devasya yaḥ paṭhenmaṅgalāṣṭakam |\nSarvārtha siddhi māpnoti sa sāyujyaṁ tataḥ param || 10 ||"
+    }
+  ]
+}

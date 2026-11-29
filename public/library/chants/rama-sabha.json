@@ -1,0 +1,56 @@
+{
+  "id": "rama-sabha",
+  "slug": "rama-sabha",
+  "title": "Rama Sabha",
+  "sanskritTitle": "राम सभ",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "राजसभ, रघु रामसभ\nसीता कान्त कल्याण सभ ।\nअरिषड्वर्गमुलरयु सभ\nपरमपदम्बुनु ऒसगु सभ ॥",
+      "translit": "Rājasabha, raghu rāmasabha\nSītā kānta kalyāṇa sabha |\nAriṣaḍvargamularayu sabha\nParamapadambunu ऒsagu sabha ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वेदान्तुलके ज्ञान सभ\nविप्रवरुलके दान सभ ।\nदुर्जनुलकु विरोधि सभ\nसज्जनुलकु सन्तोष सभ ॥",
+      "translit": "Vedāntulake jñāna sabha\nVipravarulake dāna sabha |\nDurjanulaku virodhi sabha\nSajjanulaku santoṣa sabha ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "राजसभ, रघु रामसभ\nसीता कान्त कल्याण सभ ।",
+      "translit": "Rājasabha, raghu rāmasabha\nSītā kānta kalyāṇa sabha |"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सुरलु, असुरुलु कॊलचु सभ\nअमरुलु, रुद्रुलु पॊगडु सभ ।\nवॆरुवक हरिविल्लु विरचु सभ\nजनकुनि मदि मॆप्पिञ्चु सभ ॥",
+      "translit": "Suralu, asurulu kaॊlacu sabha\nAmarulu, rudrulu paॊgaḍu sabha |\nVaॆruvaka harivillu viracu sabha\nJanakuni madi maॆppiñcu sabha ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "राजसभ, रघु रामसभ\nसीता कान्त कल्याण सभ ।",
+      "translit": "Rājasabha, raghu rāmasabha\nSītā kānta kalyāṇa sabha |"
+    },
+    {
+      "label": "Passage 6",
+      "text": "भक्ति ज्ञानमुलॊसगु सभ\nसृष्टि रहितुलै निलचु सभ ।\nउत्तम पुरुषुल मुक्ति सभ\nचित्त विश्रान्तिनॊसगु सभ ॥",
+      "translit": "Bhakti jñānamulaॊsagu sabha\nSṛṣṭi rahitulai nilacu sabha |\nUttama puruṣula mukti sabha\nCitta viśrāntinaॊsagu sabha ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "राजसभ, रघु रामसभ\nसीता कान्त कल्याण सभ ।",
+      "translit": "Rājasabha, raghu rāmasabha\nSītā kānta kalyāṇa sabha |"
+    },
+    {
+      "label": "Passage 8",
+      "text": "गं-धर्वुलु गानमु चेयु सभ\nरं-भादुलु नाट्यमुलाडु सभ ।\nपुष्प वर्षमुलु कुरियु सभ\nपूज्युलैन मुनुलुण्डु सभ ॥",
+      "translit": "Gaṁ-dharvulu gānamu ceyu sabha\nRaṁ-bhādulu nāṭyamulāḍu sabha |\nPuṣpa varṣamulu kuriyu sabha\nPūjyulaina munuluṇḍu sabha ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "राजसभ, रघु रामसभ\nसीता कान्त कल्याण सभ ।\nअरिषड्वर्गमुलरयु सभ\nअरिषड्वर्गमुलरयु सभ",
+      "translit": "Rājasabha, raghu rāmasabha\nSītā kānta kalyāṇa sabha |\nAriṣaḍvargamularayu sabha\nAriṣaḍvargamularayu sabha"
+    }
+  ]
+}

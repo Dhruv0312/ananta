@@ -1,0 +1,46 @@
+{
+  "id": "kamadhenu-stotram",
+  "slug": "kamadhenu-stotram",
+  "title": "Kamadhenu Stotram",
+  "sanskritTitle": "कामधेनु स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नमो देव्यै महा देव्यै सुराभयैच नमो नमः\nगवाम्बीज स्वरूपाय नमस्ते जगदम्बिके ॥",
+      "translit": "Namo devyai mahā devyai surābhayaica namo namaḥ\nGavāmbīja svarūpāya namaste jagadambike ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "नमो राध प्रिययैच पद्मांशायै नमो नमः\nनमः कृष्ण प्रियायै च गवां मात्रे नमो नमः ॥",
+      "translit": "Namo rādha priyayaica padmāṁśāyai namo namaḥ\nNamaḥ kṛṣṇa priyāyai ca gavāṁ mātre namo namaḥ ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कल्पवृक्ष स्वरूपायै पाद्माक्षे सर्व सम्पदाम्\nश्री दायॆ धन धायै च बुद्द्धि दायै नमो नमः ॥",
+      "translit": "Kalpavṛkṣa svarūpāyai pādmākṣe sarva sampadām\nŚrī dāyaॆ dhana dhāyai ca budddhi dāyai namo namaḥ ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "शुभ दायै प्रसन्नयै गोप्रदयै नमो नमः\nयशोदायै सौक्यदायै दर्मज्ञायै नमो नमः ॥",
+      "translit": "Śubha dāyai prasannayai gopradayai namo namaḥ\nYaśodāyai saukyadāyai darmajñāyai namo namaḥ ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "इध स्तोत्रं महा पुण्यम्भक्त युक्तस्च यः पटेत्\nसागोमान् धनवांश्चैव कीर्तिमान् पुण्य वान् भवेत् ॥",
+      "translit": "Idha stotraṁ mahā puṇyambhakta yuktasca yaḥ paṭet\nSāgomān dhanavāṁścaiva kīrtimān puṇya vān bhavet ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "नुस्नातः सर्व तीर्धे षु सर्व यग्नेतु दीक्षितः\nइह लोके सुखं चुक्‌त्वा यां थ्यन्तेकृष्ण मन्दिरम् ॥",
+      "translit": "Nusnātaḥ sarva tīrdhe ṣu sarva yagnetu dīkṣitaḥ\nIha loke sukhaṁ cuktvā yāṁ thyantekṛṣṇa mandiram ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "सुचिरं सवसे त्तत्र कुरुते कृष्ण सेवनं\nनपुनर्च वनन्तस्य ब्रह्मपुत्र भवे भवेत् ॥",
+      "translit": "Suciraṁ savase ttatra kurute kṛṣṇa sevanaṁ\nNapunarca vanantasya brahmaputra bhave bhavet ||"
+    }
+  ]
+}

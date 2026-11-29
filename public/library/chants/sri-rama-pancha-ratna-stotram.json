@@ -1,0 +1,46 @@
+{
+  "id": "sri-rama-pancha-ratna-stotram",
+  "slug": "sri-rama-pancha-ratna-stotram",
+  "title": "Sri Rama Pancha Ratna Stotram",
+  "sanskritTitle": "श्री राम पञ्च रत्न स्तोत्रम्",
+  "deity": "Lord Rama",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "कञ्जातपत्रायत लोचनाय कर्णावतंसोज्ज्वल कुण्डलाय\nकारुण्यपात्राय सुवंशजाय नमोऽस्तु रामाय सलक्ष्मणाय ॥ 1 ॥",
+      "translit": "Kañjātapatrāyata locanāya karṇāvataṁsojjvala kuṇḍalāya\nKāruṇyapātrāya suvaṁśajāya namo’stu rāmāya salakṣmaṇāya || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "विद्युन्निभाम्भोद सुविग्रहाय विद्याधरैस्संस्तुत सद्गुणाय\nवीरावताराय विरोधिहर्त्रे [विराधहन्त्रे] नमोऽस्तु रामाय सलक्ष्मणाय ॥ 2 ॥",
+      "translit": "Vidyunnibhāmbhoda suvigrahāya vidyādharaissaṁstuta sadguṇāya\nVīrāvatārāya virodhihartre [virādhahantre] namo’stu rāmāya salakṣmaṇāya || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "संसक्त दिव्यायुध कार्मुकाय समुद्र गर्वापहरायुधाय\nसुग्रीवमित्राय सुरारिहन्त्रे नमोऽस्तु रामाय सलक्ष्मणाय ॥ 3 ॥",
+      "translit": "Saṁsakta divyāyudha kārmukāya samudra garvāpaharāyudhāya\nSugrīvamitrāya surārihantre namo’stu rāmāya salakṣmaṇāya || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पीताम्बरालङ्कृत मध्यकाय पितामहेन्द्रामर वन्दिताय\nपित्रे स्वभक्तस्य जनस्य मात्रे नमोऽस्तु रामाय सलक्ष्मणाय ॥ 4 ॥",
+      "translit": "Pītāmbarālaṅkṛta madhyakāya pitāmahendrāmara vanditāya\nPitre svabhaktasya janasya mātre namo’stu rāmāya salakṣmaṇāya || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नमो नमस्तेऽखिल पूजिताय नमो नमस्तेन्दुनिभाननाय [नमो नमश्चन्द्रनिभाननाय]\nनमो नमस्ते रघुवंशजाय नमोऽस्तु रामाय सलक्ष्मणाय ॥ 5 ॥",
+      "translit": "Namo namaste’khila pūjitāya namo namastendunibhānanāya [namo namaścandranibhānanāya]\nNamo namaste raghuvaṁśajāya namo’stu rāmāya salakṣmaṇāya || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "इमानि पञ्चरत्नानि त्रिसन्ध्यं यः पठेन्नरः\nसर्वपाप विनिर्मुक्तः स याति परमां गतिम् ॥",
+      "translit": "Imāni pañcaratnāni trisandhyaṁ yaḥ paṭhennaraḥ\nSarvapāpa vinirmuktaḥ sa yāti paramāṁ gatim ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "इति श्रीशङ्कराचार्य विरचित श्रीरामपञ्चरत्नं सम्पूर्णं",
+      "translit": "Iti śrīśaṅkarācārya viracita śrīrāmapañcaratnaṁ sampūrṇaṁ"
+    }
+  ]
+}

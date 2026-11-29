@@ -1,0 +1,31 @@
+{
+  "id": "ganamurte-sri-krushnavenu",
+  "slug": "ganamurte-sri-krushnavenu",
+  "title": "Ganamurte Sri Krushnavenu",
+  "sanskritTitle": "गानमूर्ते श्रीकृष्णवेणु",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: गानमूर्ति\nतालं: आदि",
+      "translit": "Rāgaṁ: gānamūrti\nTālaṁ: ādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पल्लवि\nगानमूर्ते श्रीकृष्णवेणु\nगानलोल त्रिभुवनपाल पाहि (गा)",
+      "translit": "Pallavi\nGānamūrte śrīkṛṣṇaveṇu\nGānalola tribhuvanapāla pāhi (gā)"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनु पल्लवि\nमानिनीमणि श्री रुक्मिणि\nमानसापहार मारजनक दिव्य (गा)",
+      "translit": "Anu pallavi\nMāninīmaṇi śrī rukmiṇi\nMānasāpahāra mārajanaka divya (gā)"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चरणमु(लु)\nनवनीतचोर नन्दसत्किशोर\nनरमित्रधीर नरसिंह शूर\nनवमेघतेज नगजासहज\nनरकान्तकाज नरत्यागराज (गा)",
+      "translit": "Caraṇamu(lu)\nNavanītacora nandasatkiśora\nNaramitradhīra narasiṁha śūra\nNavameghateja nagajāsahaja\nNarakāntakāja naratyāgarāja (gā)"
+    }
+  ]
+}

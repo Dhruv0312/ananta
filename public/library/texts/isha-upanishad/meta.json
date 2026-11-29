@@ -1,0 +1,27 @@
+{
+  "slug": "isha-upanishad",
+  "title": "Isha Upanishad",
+  "subtitle": "The Inner Ruler — Seeing the Sacred Presence permeating every atom of creation.",
+  "symbol": "ई",
+  "tradition": "upanishad",
+  "traditionLabel": "Upanishad",
+  "chaptersCount": 1,
+  "versesCount": "18",
+  "readingTime": "18m",
+  "source": "Shukla Yajurveda (Sanskrit Wikisource & LibriVox)",
+  "recension": "18 Mantras",
+  "discourseTitle": "Isha Upanishad Recitation",
+  "discourseSpeaker": "LibriVox Public Domain",
+  "discourseDurationSec": 364,
+  "baseFreqHz": 136.1,
+  "chapters": [
+    {
+      "number": 1,
+      "sanskritLabel": "ईशोपनिषत्",
+      "title": "Isha Upanishad",
+      "subtitle": "18 Mantras",
+      "versesCount": 18,
+      "file": "ch-01.json"
+    }
+  ]
+}

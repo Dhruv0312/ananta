@@ -1,0 +1,41 @@
+{
+  "id": "aikamatya-suktam",
+  "slug": "aikamatya-suktam",
+  "title": "Aikamatya Suktam",
+  "sanskritTitle": "ऐकमत्य सूक्तम् (ऋग्वेद)",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(ऋग्वेदे अन्तिमं सूक्तं)",
+      "translit": "(ṛgvede antimaṁ sūktaṁ)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ॐ संस॒मिद्युवसे वृष॒न्नग्ने॒ विश्वा᳚न्य॒र्य आ ।\nइ॒लस्प॒दे समि॑ध्यसे॒ स नो॒ वसू॒न्याभर ॥",
+      "translit": "Oṁ saṁsamidyuvase vṛṣannagne viśvā᳚nyarya ā |\nIlaspade samidhyase sa no vasūnyābhara ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सङ्ग॑च्छध्वं॒ सं​वँदध्वं॒ सं-वोँ॒ मनां᳚सि जानताम् ।\nदे॒वा भा॒गं-यँथा॒ पूर्वे᳚ सञ्जाना॒ना उ॒पासते ॥",
+      "translit": "Saṅgacchadhvaṁ saṁvam̐dadhvaṁ saṁ-vom̐ manāṁ᳚si jānatām |\nDevā bhāgaṁ-yam̐thā pūrve᳚ sañjānānā upāsate ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "स॒मा॒नो मन्त्र॒-स्समिति-स्समा॒नी समा॒न-म्मन॑स्स॒ह चि॒त्तमे᳚षाम् ।\nस॒मा॒न-म्मन्त्रम॒भिम᳚न्त्रये व-स्समा॒नेन वो ह॒विषा᳚ जुहोमि ॥",
+      "translit": "Samāno mantra-ssamiti-ssamānī samāna-mmanassaha cittame᳚ṣām |\nSamāna-mmantramabhima᳚ntraye va-ssamānena vo haviṣā᳚ juhomi ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "स॒मा॒नी व॒ आकू᳚ति-स्समा॒ना हृदयानि वः ।\nस॒मा॒नम॑स्तु वो॒ मनो॒ यथा᳚ व॒-स्सुस॒हासति ॥",
+      "translit": "Samānī va ākū᳚ti-ssamānā hṛdayāni vaḥ |\nSamānamastu vo mano yathā᳚ va-ssusahāsati ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ॐ शान्ति॒-श्शन्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ śānti-śśanti-śśāntiḥ ||"
+    }
+  ]
+}

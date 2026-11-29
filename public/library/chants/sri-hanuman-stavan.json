@@ -1,0 +1,31 @@
+{
+  "id": "sri-hanuman-stavan",
+  "slug": "sri-hanuman-stavan",
+  "title": "Sri Hanuman Stavan",
+  "sanskritTitle": "श्री हनुमान् स्तवन्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "प्रनवुँ पवनकुमार खल बन पावक ज्ञानघन ।\nजासु हृदय आगार बसहिं राम सरचाप धर ॥1॥",
+      "translit": "Pranavum̐ pavanakumāra khala bana pāvaka jñānaghana |\nJāsu hṛdaya āgāra basahiṁ rāma saracāpa dhara || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अतुलितबलधामं हेमशैलाभदेहम् ।\nदनुजवनकृशानुं ज्ञानिनामग्रगण्यम् ॥2॥",
+      "translit": "Atulitabaladhāmaṁ hemaśailābhadeham |\nDanujavanakṛśānuṁ jñānināmagragaṇyam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सकलगुणनिधानं वानराणामधीशम् ।\nरघुपतिप्रियभक्तं वातजातं नमामि ॥3॥",
+      "translit": "Sakalaguṇanidhānaṁ vānarāṇāmadhīśam |\nRaghupatipriyabhaktaṁ vātajātaṁ namāmi || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "गोष्पदीकृतवारीशं मशकीकृतराक्षसम् ।\nरामायणमहामालारत्नं वन्देऽनिलात्मजम् ॥4॥",
+      "translit": "Goṣpadīkṛtavārīśaṁ maśakīkṛtarākṣasam |\nRāmāyaṇamahāmālāratnaṁ vande’nilātmajam || 4 ||"
+    }
+  ]
+}

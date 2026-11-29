@@ -1,0 +1,521 @@
+{
+  "id": "sankshepa-ramayanam",
+  "slug": "sankshepa-ramayanam",
+  "title": "Sankshepa Ramayanam",
+  "sanskritTitle": "सङ्क्षेप रामायणम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "श्रीमद्वाल्मीकीय रामायणे बालकाण्डम् ।\nअथ प्रथमस्सर्गः ।",
+      "translit": "Śrīmadvālmīkīya rāmāyaṇe bālakāṇḍam |\nAtha prathamassargaḥ |"
+    },
+    {
+      "label": "Passage 2",
+      "text": "तपस्स्वाध्यायनिरतं तपस्वी वाग्विदां वरम् ।\nनारदं परिपप्रच्छ वाल्मीकिर्मुनिपुङ्गवम् ॥ 1 ॥",
+      "translit": "Tapassvādhyāyanirataṁ tapasvī vāgvidāṁ varam |\nNāradaṁ paripapraccha vālmīkirmunipuṅgavam || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कोऽन्वस्मिन्साम्प्रतं लोके गुणवान् कश्च वीर्यवान् ।\nधर्मज्ञश्च कृतज्ञश्च सत्यवाक्यो दृढव्रतः ॥ 2 ॥",
+      "translit": "Ko’nvasminsāmprataṁ loke guṇavān kaśca vīryavān |\nDharmajñaśca kṛtajñaśca satyavākyo dṛḍhavrataḥ || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चारित्रेण च को युक्तः सर्वभूतेषु को हितः ।\nविद्वान् कः कः समर्थश्च कश्चैकप्रियदर्शनः ॥ 3 ॥",
+      "translit": "Cāritreṇa ca ko yuktaḥ sarvabhūteṣu ko hitaḥ |\nVidvān kaḥ kaḥ samarthaśca kaścaikapriyadarśanaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "आत्मवान् को जितक्रोधो द्युतिमान् कोऽनसूयकः ।\nकस्य बिभ्यति देवाश्च जातरोषस्य संयुगे ॥ 4 ॥",
+      "translit": "Ātmavān ko jitakrodho dyutimān ko’nasūyakaḥ |\nKasya bibhyati devāśca jātaroṣasya saṁyuge || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "एतदिच्छाम्यहं श्रोतुं परं कौतूहलं हि मे ।\nमहर्षे त्वं समर्थोऽसि ज्ञातुमेवंविधं नरम् ॥ 5 ॥",
+      "translit": "Etadicchāmyahaṁ śrotuṁ paraṁ kautūhalaṁ hi me |\nMaharṣe tvaṁ samartho’si jñātumevaṁvidhaṁ naram || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "श्रुत्वा चैतत्त्रिलोकज्ञो वाल्मीकेर्नारदो वचः ।\nश्रूयतामिति चामन्त्र्य प्रहृष्टो वाक्यमब्रवीत् ॥ 6 ॥",
+      "translit": "Śrutvā caitattrilokajño vālmīkernārado vacaḥ |\nŚrūyatāmiti cāmantrya prahṛṣṭo vākyamabravīt || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "बहवो दुर्लभाश्चैव ये त्वया कीर्तिता गुणाः ।\nमुने वक्ष्याम्यहं बुद्ध्वा तैर्युक्तः श्रूयतां नरः ॥ 7 ॥",
+      "translit": "Bahavo durlabhāścaiva ye tvayā kīrtitā guṇāḥ |\nMune vakṣyāmyahaṁ buddhvā tairyuktaḥ śrūyatāṁ naraḥ || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इक्ष्वाकुवंशप्रभवो रामो नाम जनैः श्रुतः ।\nनियतात्मा महावीर्यो द्युतिमान् धृतिमान् वशी ॥ 8 ॥",
+      "translit": "Ikṣvākuvaṁśaprabhavo rāmo nāma janaiḥ śrutaḥ |\nNiyatātmā mahāvīryo dyutimān dhṛtimān vaśī || 8 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "बुद्धिमान् नीतिमान् वाग्मी श्रीमान् शत्रुनिबर्हणः ।\nविपुलांसो महाबाहुः कम्बुग्रीवो महाहनुः ॥ 9 ॥",
+      "translit": "Buddhimān nītimān vāgmī śrīmān śatrunibarhaṇaḥ |\nVipulāṁso mahābāhuḥ kambugrīvo mahāhanuḥ || 9 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "महोरस्को महेष्वासो गूढजत्रुररिन्दमः ।\nआजानुबाहुः सुशिराः सुललाटः सुविक्रमः ॥ 10 ॥",
+      "translit": "Mahorasko maheṣvāso gūḍhajatrurarindamaḥ |\nĀjānubāhuḥ suśirāḥ sulalāṭaḥ suvikramaḥ || 10 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "समः समविभक्ताङ्गः स्निग्धवर्णः प्रतापवान् ।\nपीनवक्षा विशालाक्षो लक्ष्मीवान् शुभलक्षणः ॥ 11 ॥",
+      "translit": "Samaḥ samavibhaktāṅgaḥ snigdhavarṇaḥ pratāpavān |\nPīnavakṣā viśālākṣo lakṣmīvān śubhalakṣaṇaḥ || 11 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "धर्मज्ञः सत्यसन्धश्च प्रजानां च हिते रतः ।\nयशस्वी ज्ञानसम्पन्नः शुचिर्वश्यः समाधिमान् ॥ 12 ॥",
+      "translit": "Dharmajñaḥ satyasandhaśca prajānāṁ ca hite rataḥ |\nYaśasvī jñānasampannaḥ śucirvaśyaḥ samādhimān || 12 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "प्रजापतिसमः श्रीमान् धाता रिपुनिषूदनः ।\nरक्षिता जीवलोकस्य धर्मस्य परिरक्षिता ॥ 13 ॥",
+      "translit": "Prajāpatisamaḥ śrīmān dhātā ripuniṣūdanaḥ |\nRakṣitā jīvalokasya dharmasya parirakṣitā || 13 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "रक्षिता स्वस्य धर्मस्य स्वजनस्य च रक्षिता ।\nवेदवेदाङ्गतत्त्वज्ञो धनुर्वेदे च निष्ठितः ॥ 14 ॥",
+      "translit": "Rakṣitā svasya dharmasya svajanasya ca rakṣitā |\nVedavedāṅgatattvajño dhanurvede ca niṣṭhitaḥ || 14 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "सर्वशास्त्रार्थतत्त्वज्ञो स्मृतिमान्प्रतिभानवान् ।\nसर्वलोकप्रियः साधुरदीनात्मा विचक्षणः ॥ 15 ॥",
+      "translit": "Sarvaśāstrārthatattvajño smṛtimānpratibhānavān |\nSarvalokapriyaḥ sādhuradīnātmā vicakṣaṇaḥ || 15 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "सर्वदाभिगतः सद्भिः समुद्र इव सिन्धुभिः ।\nआर्यः सर्वसमश्चैव सदैकप्रियदर्शनः ॥ 16 ॥",
+      "translit": "Sarvadābhigataḥ sadbhiḥ samudra iva sindhubhiḥ |\nĀryaḥ sarvasamaścaiva sadaikapriyadarśanaḥ || 16 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "स च सर्वगुणोपेतः कौसल्यानन्दवर्धनः ।\nसमुद्र इव गाम्भीर्ये धैर्येण हिमवानिव ॥ 17 ॥",
+      "translit": "Sa ca sarvaguṇopetaḥ kausalyānandavardhanaḥ |\nSamudra iva gāmbhīrye dhairyeṇa himavāniva || 17 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "विष्णुना सदृशो वीर्ये सोमवत्प्रियदर्शनः ।\nकालाग्निसदृशः क्रोधे क्षमया पृथिवीसमः ॥ 18 ॥",
+      "translit": "Viṣṇunā sadṛśo vīrye somavatpriyadarśanaḥ |\nKālāgnisadṛśaḥ krodhe kṣamayā pṛthivīsamaḥ || 18 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "धनदेन समस्त्यागे सत्ये धर्म इवापरः ।\nतमेवं गुणसम्पन्नं रामं सत्यपराक्रमम् ॥ 19 ॥",
+      "translit": "Dhanadena samastyāge satye dharma ivāparaḥ |\nTamevaṁ guṇasampannaṁ rāmaṁ satyaparākramam || 19 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "ज्येष्ठं श्रेष्ठगुणैर्युक्तं प्रियं दशरथः सुतम् ।\nप्रकृतीनां हितैर्युक्तं प्रकृति प्रिय काम्यया ॥ 20 ॥",
+      "translit": "Jyeṣṭhaṁ śreṣṭhaguṇairyuktaṁ priyaṁ daśarathaḥ sutam |\nPrakṛtīnāṁ hitairyuktaṁ prakṛti priya kāmyayā || 20 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "यौवराज्येन संयोक्तुमैच्छत्प्रीत्या महीपतिः ।\nतस्याभिषेकसम्भारान् दृष्ट्वा भार्याऽथ कैकयी ॥ 21 ॥",
+      "translit": "Yauvarājyena saṁyoktumaicchatprītyā mahīpatiḥ |\nTasyābhiṣekasambhārān dṛṣṭvā bhāryā’tha kaikayī || 21 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "पूर्वं दत्तवरा देवी वरमेनमयाचत ।\nविवासनं च रामस्य भरतस्याभिषेचनम् ॥ 22 ॥",
+      "translit": "Pūrvaṁ dattavarā devī varamenamayācata |\nVivāsanaṁ ca rāmasya bharatasyābhiṣecanam || 22 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "स सत्यवचनाद्राजा धर्मपाशेन संयतः ।\nविवासयामास सुतं रामं दशरथः प्रियम् ॥ 23 ॥",
+      "translit": "Sa satyavacanādrājā dharmapāśena saṁyataḥ |\nVivāsayāmāsa sutaṁ rāmaṁ daśarathaḥ priyam || 23 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "स जगाम वनं वीरः प्रतिज्ञामनुपालयन् ।\nपितुर्वचननिर्देशात्कैकेय्याः प्रियकारणात् ॥ 24 ॥",
+      "translit": "Sa jagāma vanaṁ vīraḥ pratijñāmanupālayan |\nPiturvacananirdeśātkaikeyyāḥ priyakāraṇāt || 24 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "तं व्रजन्तं प्रियो भ्राता लक्ष्मणोऽनुजगाम ह ।\nस्नेहाद्विनयसम्पन्नः सुमित्रानन्दवर्धनः ॥ 25 ॥",
+      "translit": "Taṁ vrajantaṁ priyo bhrātā lakṣmaṇo’nujagāma ha |\nSnehādvinayasampannaḥ sumitrānandavardhanaḥ || 25 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "भ्रातरं दयितो भ्रातुः सौभ्रात्रमनुदर्शयन् ।\nरामस्य दयिता भार्या नित्यं प्राणसमाहिता ॥ 26 ॥",
+      "translit": "Bhrātaraṁ dayito bhrātuḥ saubhrātramanudarśayan |\nRāmasya dayitā bhāryā nityaṁ prāṇasamāhitā || 26 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "जनकस्य कुले जाता देवमायेव निर्मिता ।\nसर्वलक्षणसम्पन्ना नारीणामुत्तमा वधूः ॥ 27 ॥",
+      "translit": "Janakasya kule jātā devamāyeva nirmitā |\nSarvalakṣaṇasampannā nārīṇāmuttamā vadhūḥ || 27 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "सीताऽप्यनुगता रामं शशिनं रोहिणी यथा ।\nपौरैरनुगतो दूरं पित्रा दशरथेन च ॥ 28 ॥",
+      "translit": "Sītā’pyanugatā rāmaṁ śaśinaṁ rohiṇī yathā |\nPaurairanugato dūraṁ pitrā daśarathena ca || 28 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "शृङ्गिबेरपुरे सूतं गङ्गाकूले व्यसर्जयत् ।\nगुहमासाद्य धर्मात्मा निषादाधिपतिं प्रियम् ॥ 29 ॥",
+      "translit": "Śṛṅgiberapure sūtaṁ gaṅgākūle vyasarjayat |\nGuhamāsādya dharmātmā niṣādādhipatiṁ priyam || 29 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "गुहेन सहितो रामः लक्ष्मणेन च सीतया ।\nते वनेन वनं गत्वा नदीस्तीर्त्वा बहूदकाः ॥ 30 ॥",
+      "translit": "Guhena sahito rāmaḥ lakṣmaṇena ca sītayā |\nTe vanena vanaṁ gatvā nadīstīrtvā bahūdakāḥ || 30 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "चित्रकूटमनुप्राप्य भरद्वाजस्य शासनात् ।\nरम्यमावसथं कृत्वा रममाणा वने त्रयः ॥ 31 ॥",
+      "translit": "Citrakūṭamanuprāpya bharadvājasya śāsanāt |\nRamyamāvasathaṁ kṛtvā ramamāṇā vane trayaḥ || 31 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "देवगन्धर्वसङ्काशास्तत्र ते न्यवसन्सुखम् ।\nचित्रकूटं गते रामे पुत्रशोकातुरस्तथा ॥ 32 ॥",
+      "translit": "Devagandharvasaṅkāśāstatra te nyavasansukham |\nCitrakūṭaṁ gate rāme putraśokāturastathā || 32 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "राजा दशरथः स्वर्गं जगाम विलपन्सुतम् ।\nमृते तु तस्मिन्भरतो वसिष्ठप्रमुखैर्द्विजैः ॥ 33 ॥",
+      "translit": "Rājā daśarathaḥ svargaṁ jagāma vilapansutam |\nMṛte tu tasminbharato vasiṣṭhapramukhairdvijaiḥ || 33 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "नियुज्यमानो राज्याय नैच्छद्राज्यं महाबलः ।\nस जगाम वनं वीरो रामपादप्रसादकः ॥ 34 ॥",
+      "translit": "Niyujyamāno rājyāya naicchadrājyaṁ mahābalaḥ |\nSa jagāma vanaṁ vīro rāmapādaprasādakaḥ || 34 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "गत्वा तु स महात्मानं रामं सत्यपराक्रमम् ।\nअयाचद्भ्रातरं रामं आर्यभावपुरस्कृतः ॥ 35 ॥",
+      "translit": "Gatvā tu sa mahātmānaṁ rāmaṁ satyaparākramam |\nAyācadbhrātaraṁ rāmaṁ āryabhāvapuraskṛtaḥ || 35 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "त्वमेव राजा धर्मज्ञ इति रामं वचोऽब्रवीत् ।\nरामोऽपि परमोदारः सुमुखस्सुमहायशाः ॥ 36 ॥",
+      "translit": "Tvameva rājā dharmajña iti rāmaṁ vaco’bravīt |\nRāmo’pi paramodāraḥ sumukhassumahāyaśāḥ || 36 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "न चैच्छत्पितुरादेशाद्राज्यं रामो महाबलः ।\nपादुके चास्य राज्याय न्यासं दत्त्वा पुनः पुनः ॥ 37 ॥",
+      "translit": "Na caicchatpiturādeśādrājyaṁ rāmo mahābalaḥ |\nPāduke cāsya rājyāya nyāsaṁ dattvā punaḥ punaḥ || 37 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "निवर्तयामास ततो भरतं भरताग्रजः ।\nस काममनवाप्यैव रामपादावुपस्पृशन् ॥ 38 ॥",
+      "translit": "Nivartayāmāsa tato bharataṁ bharatāgrajaḥ |\nSa kāmamanavāpyaiva rāmapādāvupaspṛśan || 38 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "नन्दिग्रामेऽकरोद्राज्यं रामागमनकाङ्क्षया ।\nगते तु भरते श्रीमान् सत्यसन्धो जितेन्द्रियः ॥ 39 ॥",
+      "translit": "Nandigrāme’karodrājyaṁ rāmāgamanakāṅkṣayā |\nGate tu bharate śrīmān satyasandho jitendriyaḥ || 39 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "रामस्तु पुनरालक्ष्य नागरस्य जनस्य च ।\nतत्रागमनमेकाग्रो दण्डकान्प्रविवेश ह ॥ 40 ॥",
+      "translit": "Rāmastu punarālakṣya nāgarasya janasya ca |\nTatrāgamanamekāgro daṇḍakānpraviveśa ha || 40 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "प्रविश्य तु महारण्यं रामो राजीवलोचनः ।\nविराधं राक्षसं हत्वा शरभङ्गं ददर्श ह ॥ 41 ॥",
+      "translit": "Praviśya tu mahāraṇyaṁ rāmo rājīvalocanaḥ |\nVirādhaṁ rākṣasaṁ hatvā śarabhaṅgaṁ dadarśa ha || 41 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "सुतीक्ष्णं चाप्यगस्त्यं च अगस्त्यभ्रातरं तथा ।\nअगस्त्यवचनाच्चैव जग्राहैन्द्रं शरासनम् ॥ 42 ॥",
+      "translit": "Sutīkṣṇaṁ cāpyagastyaṁ ca agastyabhrātaraṁ tathā |\nAgastyavacanāccaiva jagrāhaindraṁ śarāsanam || 42 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "खड्गं च परमप्रीतस्तूणी चाक्षयसायकौ ।\nवसतस्तस्य रामस्य वने वनचरैः सह ॥ 43 ॥",
+      "translit": "Khaḍgaṁ ca paramaprītastūṇī cākṣayasāyakau |\nVasatastasya rāmasya vane vanacaraiḥ saha || 43 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "ऋषयोऽभ्यागमन्सर्वे वधायासुररक्षसाम् ।\nस तेषां प्रतिशुश्राव राक्षसानां तथा वने ॥ 44 ॥",
+      "translit": "Ṛṣayo’bhyāgamansarve vadhāyāsurarakṣasām |\nSa teṣāṁ pratiśuśrāva rākṣasānāṁ tathā vane || 44 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "प्रतिज्ञातश्च रामेण वधः संयति रक्षसाम् ।\nऋषीणामग्निकल्पानां दण्डकारण्यवासिनाम् ॥ 45 ॥",
+      "translit": "Pratijñātaśca rāmeṇa vadhaḥ saṁyati rakṣasām |\nṚṣīṇāmagnikalpānāṁ daṇḍakāraṇyavāsinām || 45 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "तेन तत्रैव वसता जनस्थाननिवासिनी ।\nविरूपिता शूर्पणखा राक्षसी कामरूपिणी ॥ 46 ॥",
+      "translit": "Tena tatraiva vasatā janasthānanivāsinī |\nVirūpitā śūrpaṇakhā rākṣasī kāmarūpiṇī || 46 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "ततः शूर्पणखावाक्यादुद्युक्तान्सर्वराक्षसान् ।\nखरं त्रिशिरसं चैव दूषणं चैव राक्षसम् ॥ 47 ॥",
+      "translit": "Tataḥ śūrpaṇakhāvākyādudyuktānsarvarākṣasān |\nKharaṁ triśirasaṁ caiva dūṣaṇaṁ caiva rākṣasam || 47 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "निजघान रणे रामस्तेषां चैव पदानुगान् ।\nवने तस्मिन्निवसता जनस्थाननिवासिनाम् ॥ 48 ॥",
+      "translit": "Nijaghāna raṇe rāmasteṣāṁ caiva padānugān |\nVane tasminnivasatā janasthānanivāsinām || 48 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "रक्षसां निहतान्यासन्सहस्राणि चतुर्दश ।\nततो ज्ञातिवधं श्रुत्वा रावणः क्रोधमूर्छितः ॥ 49 ॥",
+      "translit": "Rakṣasāṁ nihatānyāsansahasrāṇi caturdaśa |\nTato jñātivadhaṁ śrutvā rāvaṇaḥ krodhamūrchitaḥ || 49 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "सहायं वरयामास मारीचं नाम राक्षसम् ।\nवार्यमाणः सुबहुशो मारीचेन स रावणः ॥ 50 ॥",
+      "translit": "Sahāyaṁ varayāmāsa mārīcaṁ nāma rākṣasam |\nVāryamāṇaḥ subahuśo mārīcena sa rāvaṇaḥ || 50 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "न विरोधो बलवता क्षमो रावण तेन ते ।\nअनादृत्य तु तद्वाक्यं रावणः कालचोदितः ॥ 51 ॥",
+      "translit": "Na virodho balavatā kṣamo rāvaṇa tena te |\nAnādṛtya tu tadvākyaṁ rāvaṇaḥ kālacoditaḥ || 51 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "जगाम सहमारीचः तस्याश्रमपदं तदा ।\nतेन मायाविना दूरमपवाह्य नृपात्मजौ ॥ 52 ॥",
+      "translit": "Jagāma sahamārīcaḥ tasyāśramapadaṁ tadā |\nTena māyāvinā dūramapavāhya nṛpātmajau || 52 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "जहार भार्यां रामस्य गृध्रं हत्वा जटायुषम् ।\nगृध्रं च निहतं दृष्ट्वा हृतां श्रुत्वा च मैथिलीम् ॥ 53 ॥",
+      "translit": "Jahāra bhāryāṁ rāmasya gṛdhraṁ hatvā jaṭāyuṣam |\nGṛdhraṁ ca nihataṁ dṛṣṭvā hṛtāṁ śrutvā ca maithilīm || 53 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "राघवः शोकसन्तप्तो विललापाकुलेन्द्रियः ।\nततस्तेनैव शोकेन गृध्रं दग्ध्वा जटायुषम् ॥ 54 ॥",
+      "translit": "Rāghavaḥ śokasantapto vilalāpākulendriyaḥ |\nTatastenaiva śokena gṛdhraṁ dagdhvā jaṭāyuṣam || 54 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "मार्गमाणो वने सीतां राक्षसं सन्ददर्श ह ।\nकबन्धं नाम रूपेण विकृतं घोरदर्शनम् ॥ 55 ॥",
+      "translit": "Mārgamāṇo vane sītāṁ rākṣasaṁ sandadarśa ha |\nKabandhaṁ nāma rūpeṇa vikṛtaṁ ghoradarśanam || 55 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "तं निहत्य महाबाहुः ददाह स्वर्गतश्च सः ।\nस चास्य कथयामास शबरीं धर्मचारिणीम् ॥ 56 ॥",
+      "translit": "Taṁ nihatya mahābāhuḥ dadāha svargataśca saḥ |\nSa cāsya kathayāmāsa śabarīṁ dharmacāriṇīm || 56 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "श्रमणीं धर्मनिपुणामभिगच्छेति राघवम् ।\nसोऽभ्यगच्छन्महातेजाः शबरीं शत्रुसूदनः ॥ 57 ॥",
+      "translit": "Śramaṇīṁ dharmanipuṇāmabhigaccheti rāghavam |\nSo’bhyagacchanmahātejāḥ śabarīṁ śatrusūdanaḥ || 57 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "शबर्या पूजितः सम्यग्रामो दशरथात्मजः ।\nपम्पातीरे हनुमता सङ्गतो वानरेण ह ॥ 58 ॥",
+      "translit": "Śabaryā pūjitaḥ samyagrāmo daśarathātmajaḥ |\nPampātīre hanumatā saṅgato vānareṇa ha || 58 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "हनुमद्वचनाच्चैव सुग्रीवेण समागतः ।\nसुग्रीवाय च तत्सर्वं शंसद्रामो महाबलः ॥ 59 ॥",
+      "translit": "Hanumadvacanāccaiva sugrīveṇa samāgataḥ |\nSugrīvāya ca tatsarvaṁ śaṁsadrāmo mahābalaḥ || 59 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "आदितस्तद्यथावृत्तं सीतयाश्च विशेषतः ।\nसुग्रीवश्चापि तत्सर्वं श्रुत्वा रामस्य वानरः ॥ 60 ॥",
+      "translit": "Āditastadyathāvṛttaṁ sītayāśca viśeṣataḥ |\nSugrīvaścāpi tatsarvaṁ śrutvā rāmasya vānaraḥ || 60 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "चकार सख्यं रामेण प्रीतश्चैवाग्निसाक्षिकम् ।\nततो वानरराजेन वैरानुकथनं प्रति ॥ 61 ॥",
+      "translit": "Cakāra sakhyaṁ rāmeṇa prītaścaivāgnisākṣikam |\nTato vānararājena vairānukathanaṁ prati || 61 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "रामायावेदितं सर्वं प्रणयाद्दुःखितेन च ।\nप्रतिज्ञातं च रामेण तदा वालिवधं प्रति ॥ 62 ॥",
+      "translit": "Rāmāyāveditaṁ sarvaṁ praṇayādduḥkhitena ca |\nPratijñātaṁ ca rāmeṇa tadā vālivadhaṁ prati || 62 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "वालिनश्च बलं तत्र कथयामास वानरः ।\nसुग्रीवः शङ्कितश्चासीन्नित्यं वीर्येण राघवे ॥ 63 ॥",
+      "translit": "Vālinaśca balaṁ tatra kathayāmāsa vānaraḥ |\nSugrīvaḥ śaṅkitaścāsīnnityaṁ vīryeṇa rāghave || 63 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "राघवः प्रत्ययार्थं तु दुन्दुभेः कायमुत्तमम् ।\nदर्शयामास सुग्रीवो महापर्वत सन्निभम् ॥ 64 ॥",
+      "translit": "Rāghavaḥ pratyayārthaṁ tu dundubheḥ kāyamuttamam |\nDarśayāmāsa sugrīvo mahāparvata sannibham || 64 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "उत्स्मयित्वा महाबाहुः प्रेक्ष्य चास्थि महाबलः ।\nपादाङ्गुष्ठेन चिक्षेप सम्पूर्णं दशयोजनम् ॥ 65 ॥",
+      "translit": "Utsmayitvā mahābāhuḥ prekṣya cāsthi mahābalaḥ |\nPādāṅguṣṭhena cikṣepa sampūrṇaṁ daśayojanam || 65 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "बिभेद च पुनः सालान्सप्तैकेन महेषुणा ।\nगिरिं रसातलं चैव जनयन् प्रत्ययं तदा ॥ 66 ॥",
+      "translit": "Bibheda ca punaḥ sālānsaptaikena maheṣuṇā |\nGiriṁ rasātalaṁ caiva janayan pratyayaṁ tadā || 66 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "ततः प्रीतमनास्तेन विश्वस्तः स महाकपिः ।\nकिष्किन्धां रामसहितो जगाम च गुहां तदा ॥ 67 ॥",
+      "translit": "Tataḥ prītamanāstena viśvastaḥ sa mahākapiḥ |\nKiṣkindhāṁ rāmasahito jagāma ca guhāṁ tadā || 67 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "ततोऽगर्जद्धरिवरः सुग्रीवो हेमपिङ्गलः ।\nतेन नादेन महता निर्जगाम हरीश्वरः ॥ 68 ॥",
+      "translit": "Tato’garjaddharivaraḥ sugrīvo hemapiṅgalaḥ |\nTena nādena mahatā nirjagāma harīśvaraḥ || 68 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "अनुमान्य तदा तारां सुग्रीवेण समागतः ।\nनिजघान च तत्रैनं शरेणैकेन राघवः ॥ 69 ॥",
+      "translit": "Anumānya tadā tārāṁ sugrīveṇa samāgataḥ |\nNijaghāna ca tatrainaṁ śareṇaikena rāghavaḥ || 69 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "ततः सुग्रीववचनाद्धत्वा वालिनमाहवे ।\nसुग्रीवमेव तद्राज्ये राघवः प्रत्यपादयत् ॥ 70 ॥",
+      "translit": "Tataḥ sugrīvavacanāddhatvā vālinamāhave |\nSugrīvameva tadrājye rāghavaḥ pratyapādayat || 70 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "स च सर्वान्समानीय वानरान्वानरर्षभः ।\nदिशः प्रस्थापयामास दिदृक्षुर्जनकात्मजाम् ॥ 71 ॥",
+      "translit": "Sa ca sarvānsamānīya vānarānvānararṣabhaḥ |\nDiśaḥ prasthāpayāmāsa didṛkṣurjanakātmajām || 71 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "ततो गृध्रस्य वचनात्सम्पातेर्हनुमान्बली ।\nशतयोजनविस्तीर्णं पुप्लुवे लवणार्णवम् ॥ 72 ॥",
+      "translit": "Tato gṛdhrasya vacanātsampāterhanumānbalī |\nŚatayojanavistīrṇaṁ pupluve lavaṇārṇavam || 72 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "तत्र लङ्कां समासाद्य पुरीं रावणपालिताम् ।\nददर्श सीतां ध्यायन्तीं अशोकवनिकां गताम् ॥ 73 ॥",
+      "translit": "Tatra laṅkāṁ samāsādya purīṁ rāvaṇapālitām |\nDadarśa sītāṁ dhyāyantīṁ aśokavanikāṁ gatām || 73 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "निवेदयित्वाऽभिज्ञानं प्रवृत्तिं च निवेद्य च ।\nसमाश्वास्य च वैदेहीं मर्दयामास तोरणम् ॥ 74 ॥",
+      "translit": "Nivedayitvā’bhijñānaṁ pravṛttiṁ ca nivedya ca |\nSamāśvāsya ca vaidehīṁ mardayāmāsa toraṇam || 74 ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "पञ्च सेनाग्रगान्हत्वा सप्त मन्त्रिसुतानपि ।\nशूरमक्षं च निष्पिष्य ग्रहणं समुपागमत् ॥ 75 ॥",
+      "translit": "Pañca senāgragānhatvā sapta mantrisutānapi |\nŚūramakṣaṁ ca niṣpiṣya grahaṇaṁ samupāgamat || 75 ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "अस्त्रेणोन्मुक्तमात्मानं ज्ञात्वा पैतामहाद्वरात् ।\nमर्षयन्राक्षसान्वीरो यन्त्रिणस्तान्यदृच्छया ॥ 76 ॥",
+      "translit": "Astreṇonmuktamātmānaṁ jñātvā paitāmahādvarāt |\nMarṣayanrākṣasānvīro yantriṇastānyadṛcchayā || 76 ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "ततो दग्ध्वा पुरीं लङ्कां ऋते सीतां च मैथिलीम् ।\nरामाय प्रियमाख्यातुं पुनरायान्महाकपिः ॥ 77 ॥",
+      "translit": "Tato dagdhvā purīṁ laṅkāṁ ṛte sītāṁ ca maithilīm |\nRāmāya priyamākhyātuṁ punarāyānmahākapiḥ || 77 ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "सोऽभिगम्य महात्मानं कृत्वा रामं प्रदक्षिणम् ।\nन्यवेदयदमेयात्मा दृष्टा सीतेति तत्त्वतः ॥ 78 ॥",
+      "translit": "So’bhigamya mahātmānaṁ kṛtvā rāmaṁ pradakṣiṇam |\nNyavedayadameyātmā dṛṣṭā sīteti tattvataḥ || 78 ||"
+    },
+    {
+      "label": "Passage 80",
+      "text": "ततः सुग्रीवसहितो गत्वा तीरं महोदधेः ।\nसमुद्रं क्षोभयामास शरैरादित्यसन्निभैः ॥ 79 ॥",
+      "translit": "Tataḥ sugrīvasahito gatvā tīraṁ mahodadheḥ |\nSamudraṁ kṣobhayāmāsa śarairādityasannibhaiḥ || 79 ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "दर्शयामास चात्मानं समुद्रः सरितां पतिः ।\nसमुद्रवचनाच्चैव नलं सेतुमकारयत् ॥ 80 ॥",
+      "translit": "Darśayāmāsa cātmānaṁ samudraḥ saritāṁ patiḥ |\nSamudravacanāccaiva nalaṁ setumakārayat || 80 ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "तेन गत्वा पुरीं लङ्कां हत्वा रावणमाहवे ।\nरामः सीतामनुप्राप्य परां व्रीडामुपागमत् ॥ 81 ॥",
+      "translit": "Tena gatvā purīṁ laṅkāṁ hatvā rāvaṇamāhave |\nRāmaḥ sītāmanuprāpya parāṁ vrīḍāmupāgamat || 81 ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "तामुवाच ततो रामः परुषं जनसंसदि ।\nअमृष्यमाणा सा सीता विवेश ज्वलनं सती ॥ 82 ॥",
+      "translit": "Tāmuvāca tato rāmaḥ paruṣaṁ janasaṁsadi |\nAmṛṣyamāṇā sā sītā viveśa jvalanaṁ satī || 82 ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "ततोऽग्निवचनात्सीतां ज्ञात्वा विगतकल्मषाम् ।\nबभौ रामः सम्प्रहृष्टः पूजितः सर्वदैवतैः ॥ 83 ॥",
+      "translit": "Tato’gnivacanātsītāṁ jñātvā vigatakalmaṣām |\nBabhau rāmaḥ samprahṛṣṭaḥ pūjitaḥ sarvadaivataiḥ || 83 ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "कर्मणा तेन महता त्रैलोक्यं सचराचरम् ।\nसदेवर्षिगणं तुष्टं राघवस्य महात्मनः ॥ 84 ॥",
+      "translit": "Karmaṇā tena mahatā trailokyaṁ sacarācaram |\nSadevarṣigaṇaṁ tuṣṭaṁ rāghavasya mahātmanaḥ || 84 ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "अभिषिच्य च लङ्कायां राक्षसेन्द्रं विभीषणम् ।\nकृतकृत्यस्तदा रामो विज्वरः प्रमुमोद ह ॥ 85 ॥",
+      "translit": "Abhiṣicya ca laṅkāyāṁ rākṣasendraṁ vibhīṣaṇam |\nKṛtakṛtyastadā rāmo vijvaraḥ pramumoda ha || 85 ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "देवताभ्यो वरं प्राप्य समुत्थाप्य च वानरान् ।\nअयोध्यां प्रस्थितो रामः पुष्पकेण सुहृद्वृतः ॥ 86 ॥",
+      "translit": "Devatābhyo varaṁ prāpya samutthāpya ca vānarān |\nAyodhyāṁ prasthito rāmaḥ puṣpakeṇa suhṛdvṛtaḥ || 86 ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "भरद्वाजाश्रमं गत्वा रामः सत्यपराक्रमः ।\nभरतस्यान्तिकं रामो हनूमन्तं व्यसर्जयत् ॥ 87 ॥",
+      "translit": "Bharadvājāśramaṁ gatvā rāmaḥ satyaparākramaḥ |\nBharatasyāntikaṁ rāmo hanūmantaṁ vyasarjayat || 87 ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "पुनराख्यायिकां जल्पन्सुग्रीवसहितश्च सः ।\nपुष्पकं तत्समारुह्य नन्दिग्रामं ययौ तदा ॥ 88 ॥",
+      "translit": "Punarākhyāyikāṁ jalpansugrīvasahitaśca saḥ |\nPuṣpakaṁ tatsamāruhya nandigrāmaṁ yayau tadā || 88 ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "नन्दिग्रामे जटां हित्वा भ्रातृभिः सहितोऽनघः ।\nरामः सीतामनुप्राप्य राज्यं पुनरवाप्तवान् ॥ 89 ॥",
+      "translit": "Nandigrāme jaṭāṁ hitvā bhrātṛbhiḥ sahito’naghaḥ |\nRāmaḥ sītāmanuprāpya rājyaṁ punaravāptavān || 89 ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "प्रहृष्टमुदितो लोकस्तुष्टः पुष्टः सुधार्मिकः ।\nनिरामयो ह्यरोगश्च दुर्भिक्ष भयवर्जितः ॥ 90 ॥",
+      "translit": "Prahṛṣṭamudito lokastuṣṭaḥ puṣṭaḥ sudhārmikaḥ |\nNirāmayo hyarogaśca durbhikṣa bhayavarjitaḥ || 90 ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "न पुत्रमरणं किञ्चिद्द्रक्ष्यन्ति पुरुषाः क्वचित् ।\nनार्यश्चाविधवा नित्यं भविष्यन्ति पतिव्रताः ॥ 91 ॥",
+      "translit": "Na putramaraṇaṁ kiñciddrakṣyanti puruṣāḥ kvacit |\nNāryaścāvidhavā nityaṁ bhaviṣyanti pativratāḥ || 91 ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "न चाग्निजं भयं किञ्चिन्नाप्सु मज्जन्ति जन्तवः ।\nन वातजं भयं किञ्चिन्नापि ज्वरकृतं तथा ॥ 92 ॥",
+      "translit": "Na cāgnijaṁ bhayaṁ kiñcinnāpsu majjanti jantavaḥ |\nNa vātajaṁ bhayaṁ kiñcinnāpi jvarakṛtaṁ tathā || 92 ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "न चापि क्षुद्भयं तत्र न तस्करभयं तथा ।\nनगराणि च राष्ट्राणि धनधान्ययुतानि च ॥ 93 ॥",
+      "translit": "Na cāpi kṣudbhayaṁ tatra na taskarabhayaṁ tathā |\nNagarāṇi ca rāṣṭrāṇi dhanadhānyayutāni ca || 93 ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "नित्यं प्रमुदिताः सर्वे यथा कृतयुगे तथा ।\nअश्वमेधशतैरिष्ट्वा तथा बहुसुवर्णकैः ॥ 94 ॥",
+      "translit": "Nityaṁ pramuditāḥ sarve yathā kṛtayuge tathā |\nAśvamedhaśatairiṣṭvā tathā bahusuvarṇakaiḥ || 94 ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "गवां कोट्ययुतं दत्वा ब्रह्मलोकं प्रयास्यति ।\nअसङ्ख्येयं धनं दत्वा ब्राह्मणेभ्यो महायशाः ॥ 95 ॥",
+      "translit": "Gavāṁ koṭyayutaṁ datvā brahmalokaṁ prayāsyati |\nAsaṅkhyeyaṁ dhanaṁ datvā brāhmaṇebhyo mahāyaśāḥ || 95 ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "राजवंशान् शतगुणान् स्थापयिष्यति राघवः ।\nचातुर्वर्ण्यं च लोकेऽस्मिन् स्वे स्वे धर्मे नियोक्ष्यति ॥ 96 ॥",
+      "translit": "Rājavaṁśān śataguṇān sthāpayiṣyati rāghavaḥ |\nCāturvarṇyaṁ ca loke’smin sve sve dharme niyokṣyati || 96 ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "दशवर्षसहस्राणि दशवर्षशतानि च ।\nरामो राज्यमुपासित्वा ब्रह्मलोकं गमिष्यति ॥ 97 ॥",
+      "translit": "Daśavarṣasahasrāṇi daśavarṣaśatāni ca |\nRāmo rājyamupāsitvā brahmalokaṁ gamiṣyati || 97 ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "इदं पवित्रं पापघ्नं पुण्यं वेदैश्च सम्मितम् ।\nयः पठेद्रामचरितं सर्वपापैः प्रमुच्यते ॥ 98 ॥",
+      "translit": "Idaṁ pavitraṁ pāpaghnaṁ puṇyaṁ vedaiśca sammitam |\nYaḥ paṭhedrāmacaritaṁ sarvapāpaiḥ pramucyate || 98 ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "एतदाख्यानमायुष्यं पठन्रामायणं नरः ।\nसपुत्रपौत्रः सगणः प्रेत्य स्वर्गे महीयते ॥ 99 ॥",
+      "translit": "Etadākhyānamāyuṣyaṁ paṭhanrāmāyaṇaṁ naraḥ |\nSaputrapautraḥ sagaṇaḥ pretya svarge mahīyate || 99 ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "पठन् द्विजो वागृषभत्वमीयात्\nस्यात् क्षत्रियो भूमिपतित्वमीयात् ।\nवणिग्जनः पण्यफलत्वमीयात्\nजनश्च शूद्रोऽपि महत्त्वमीयात् ॥ 100 ॥",
+      "translit": "Paṭhan dvijo vāgṛṣabhatvamīyāt\nSyāt kṣatriyo bhūmipatitvamīyāt |\nVaṇigjanaḥ paṇyaphalatvamīyāt\nJanaśca śūdro’pi mahattvamīyāt || 100 ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "इत्यार्षे श्रीमद्रामायणे वाल्मीकीये आदिकाव्ये बालकाण्डे नारदवाक्यं नाम प्रथमः सर्गः ॥",
+      "translit": "Ityārṣe śrīmadrāmāyaṇe vālmīkīye ādikāvye bālakāṇḍe nāradavākyaṁ nāma prathamaḥ sargaḥ ||"
+    }
+  ]
+}

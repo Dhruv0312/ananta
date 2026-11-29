@@ -1,0 +1,41 @@
+{
+  "id": "lalitha-pancha-ratnam",
+  "slug": "lalitha-pancha-ratnam",
+  "title": "Lalitha Pancha Ratnam",
+  "sanskritTitle": "ललिता पञ्च रत्नम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "प्रातः स्मरामि ललिता वदनारविन्दं\nबिम्बाधरं पृथुल मौक्तिक शोभिनासम् ।\nआकर्णदीर्घनयनं मणिकुण्डलाढ्यं\nमन्दस्मितं मृगमदोज्ज्वल फालदेशम् ॥ 1 ॥",
+      "translit": "Prātaḥ smarāmi lalitā vadanāravindaṁ\nBimbādharaṁ pṛthula mauktika śobhināsam |\nĀkarṇadīrghanayanaṁ maṇikuṇḍalāḍhyaṁ\nMandasmitaṁ mṛgamadojjvala phāladeśam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "प्रातर्भजामि ललिता भुजकल्पवल्लीं\nरक्ताङ्गुलीय लसदङ्गुलि पल्लवाढ्याम् ।\nमाणिक्य हेमवलयाङ्गद शोभमानां\nपुण्ड्रेक्षुचाप कुसुमेषु सृणीर्दधानाम् ॥ 2 ॥",
+      "translit": "Prātarbhajāmi lalitā bhujakalpavallīṁ\nRaktāṅgulīya lasadaṅguli pallavāḍhyām |\nMāṇikya hemavalayāṅgada śobhamānāṁ\nPuṇḍrekṣucāpa kusumeṣu sṛṇīrdadhānām || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "प्रातर्नमामि ललिता चरणारविन्दं\nभक्तेष्ट दाननिरतं भवसिन्धुपोतम् ।\nपद्मासनादि सुरनायक पूजनीयं\nपद्माङ्कुशध्वज सुदर्शन लाञ्छनाढ्यम् ॥ 3 ॥",
+      "translit": "Prātarnamāmi lalitā caraṇāravindaṁ\nBhakteṣṭa dānanirataṁ bhavasindhupotam |\nPadmāsanādi suranāyaka pūjanīyaṁ\nPadmāṅkuśadhvaja sudarśana lāñchanāḍhyam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "प्रातः स्तुवे परशिवां ललितां भवानीं\nत्रय्यन्तवेद्य विभवां करुणानवद्याम् ।\nविश्वस्य सृष्टिविलय स्थितिहेतुभूतां\nविद्येश्वरीं निगमवाङ्मनसातिदूराम् ॥ 4 ॥",
+      "translit": "Prātaḥ stuve paraśivāṁ lalitāṁ bhavānīṁ\nTrayyantavedya vibhavāṁ karuṇānavadyām |\nViśvasya sṛṣṭivilaya sthitihetubhūtāṁ\nVidyeśvarīṁ nigamavāṅmanasātidūrām || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "प्रातर्वदामि ललिते तव पुण्यनाम\nकामेश्वरीति कमलेति महेश्वरीति ।\nश्रीशाम्भवीति जगतां जननी परेति\nवाग्देवतेति वचसा त्रिपुरेश्वरीति ॥ 5 ॥",
+      "translit": "Prātarvadāmi lalite tava puṇyanāma\nKāmeśvarīti kamaleti maheśvarīti |\nŚrīśāmbhavīti jagatāṁ jananī pareti\nVāgdevateti vacasā tripureśvarīti || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "यः श्लोकपञ्चकमिदं ललिताम्बिकायाः\nसौभाग्यदं सुललितं पठति प्रभाते ।\nतस्मै ददाति ललिता झटिति प्रसन्ना\nविद्यां श्रियं विमलसौख्यमनन्तकीर्तिम् ॥",
+      "translit": "Yaḥ ślokapañcakamidaṁ lalitāmbikāyāḥ\nSaubhāgyadaṁ sulalitaṁ paṭhati prabhāte |\nTasmai dadāti lalitā jhaṭiti prasannā\nVidyāṁ śriyaṁ vimalasaukhyamanantakīrtim ||"
+    }
+  ]
+}

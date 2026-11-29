@@ -1,0 +1,34 @@
+{
+  "id": "raghupati-raghav-raja-ram",
+  "slug": "raghupati-raghav-raja-ram",
+  "title": "Raghupati Raghav Raja Ram",
+  "deity": "Rama",
+  "tradition": "Bhajan",
+  "sourceBadge": "Stotra Ratnavali",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "रघुपति राघव राजाराम पतित पावन सीताराम ॥",
+      "translit": "Raghupati rāghava rājārāma patita pāvana sītārāma ||",
+      "meaning": "Raghupati Raghava Rajaram Patita Paavana Sitaram (Salutations to) Sri Ram who is the protector of clan of raghu and (Salutations to) Sita Ram who makes the sinner pure"
+    },
+    {
+      "label": "Verse 2",
+      "text": "सुंदर विग्रह मेघश्याम गंगा तुलसी शालग्राम ॥",
+      "translit": "Suṁdara vigraha meghaśyāma gaṁgā tulasī śālagrāma ||",
+      "meaning": "Sundara Vigraha Meghashyam Ganga Tulasi Salagram (Salutations to Sita Ram) who looks beautiful and (they) are as pure as Ganga, Tulasi and Shaligram"
+    },
+    {
+      "label": "Verse 3",
+      "text": "भद्रगिरीश्वर सीताराम भगत-जनप्रिय सीताराम ॥",
+      "translit": "Bhadragirīśvara sītārāma bhagata-janapriya sītārāma ||",
+      "meaning": "Bhadra Girishwara Sitaram Bhagat Janapriya Sitaram (Salutations to) Sita Ram who is the lord of Bhadrachalam and (Salutations to) Sita Ram whom their devotee loves"
+    },
+    {
+      "label": "Verse 4",
+      "text": "जानकीरमणा सीताराम जयजय राघव सीताराम ॥",
+      "translit": "Jānakīramaṇā sītārāma jayajaya rāghava sītārāma ||",
+      "meaning": "Janaki Ramana Sitaram Jaya Jaya Raghava Sitaram (Salutations to) Sri Ram who is dear of Janaki Victory to Raghav, Victory to Sita Ram"
+    }
+  ]
+}

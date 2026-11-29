@@ -1,0 +1,216 @@
+{
+  "id": "sri-durga-chalisa",
+  "slug": "sri-durga-chalisa",
+  "title": "Sri Durga Chalisa",
+  "sanskritTitle": "श्री दुर्गा चालीसा",
+  "deity": "Goddess Devi",
+  "tradition": "Bhajan",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नमो नमो दुर्गे सुख करनी ।\nनमो नमो अम्बे दुःख हरनी ॥ 1 ॥",
+      "translit": "Namo namo durge sukha karanī |\nNamo namo ambe duḥkha haranī || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "निरङ्कार है ज्योति तुम्हारी ।\nतिहू लोक फैली उजियारी ॥ 2 ॥",
+      "translit": "Niraṅkāra hai jyoti tumhārī |\nTihū loka phailī ujiyārī || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "शशि ललाट मुख महाविशाला ।\nनेत्र लाल भृकुटि विकराला ॥ 3 ॥",
+      "translit": "Śaśi lalāṭa mukha mahāviśālā |\nNetra lāla bhṛkuṭi vikarālā || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "रूप मातु को अधिक सुहावे ।\nदरश करत जन अति सुख पावे ॥ 4 ॥",
+      "translit": "Rūpa mātu ko adhika suhāve |\nDaraśa karata jana ati sukha pāve || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "तुम संसार शक्ति लय कीना ।\nपालन हेतु अन्न धन दीना ॥ 5 ॥",
+      "translit": "Tuma saṁsāra śakti laya kīnā |\nPālana hetu anna dhana dīnā || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "अन्नपूर्णा हुयि जग पाला ।\nतुम ही आदि सुन्दरी बाला ॥ 6 ॥",
+      "translit": "Annapūrṇā huyi jaga pālā |\nTuma hī ādi sundarī bālā || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "प्रलयकाल सब नाशन हारी ।\nतुम गौरी शिव शङ्कर प्यारी ॥ 7 ॥",
+      "translit": "Pralayakāla saba nāśana hārī |\nTuma gaurī śiva śaṅkara pyārī || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "शिव योगी तुम्हरे गुण गावेम् ।\nब्रह्मा विष्णु तुम्हें नित ध्यावेम् ॥ 8 ॥",
+      "translit": "Śiva yogī tumhare guṇa gāvem |\nBrahmā viṣṇu tumheṁ nita dhyāvem || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "रूप सरस्वती का तुम धारा ।\nदे सुबुद्धि ऋषि मुनिन उबारा ॥ 9 ॥",
+      "translit": "Rūpa sarasvatī kā tuma dhārā |\nDe subuddhi ṛṣi munina ubārā || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "धरा रूप नरसिंह को अम्बा ।\nपरगट भयि फाड के खम्बा ॥ 10 ॥",
+      "translit": "Dharā rūpa narasiṁha ko ambā |\nParagaṭa bhayi phāḍa ke khambā || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "रक्षा कर प्रह्लाद बचायो ।\nहिरण्याक्ष को स्वर्ग पठायो ॥ 11 ॥",
+      "translit": "Rakṣā kara prahlāda bacāyo |\nHiraṇyākṣa ko svarga paṭhāyo || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "लक्ष्मी रूप धरो जग माहीम् ।\nश्री नारायण अङ्ग समाहीम् ॥ 12 ॥",
+      "translit": "Lakṣmī rūpa dharo jaga māhīm |\nŚrī nārāyaṇa aṅga samāhīm || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "क्षीरसिन्धु में करत विलासा ।\nदयासिन्धु दीजै मन आसा ॥ 13 ॥",
+      "translit": "Kṣīrasindhu meṁ karata vilāsā |\nDayāsindhu dījai mana āsā || 13 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "हिङ्गलाज में तुम्हीं भवानी ।\nमहिमा अमित न जात बखानी ॥ 14 ॥",
+      "translit": "Hiṅgalāja meṁ tumhīṁ bhavānī |\nMahimā amita na jāta bakhānī || 14 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "मातङ्गी धूमावति माता ।\nभुवनेश्वरी बगला सुखदाता ॥ 15 ॥",
+      "translit": "Mātaṅgī dhūmāvati mātā |\nBhuvaneśvarī bagalā sukhadātā || 15 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "श्री भैरव तारा जग तारिणी ।\nछिन्न भाल भव दुःख निवारिणी ॥ 16 ॥",
+      "translit": "Śrī bhairava tārā jaga tāriṇī |\nChinna bhāla bhava duḥkha nivāriṇī || 16 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "केहरि वाहन सोह भवानी ।\nलाङ्गुर वीर चलत अगवानी ॥ 17 ॥",
+      "translit": "Kehari vāhana soha bhavānī |\nLāṅgura vīra calata agavānī || 17 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "कर में खप्पर खडग विराजे ।\nजाको देख काल डर भाजे ॥ 18 ॥",
+      "translit": "Kara meṁ khappara khaḍaga virāje |\nJāko dekha kāla ḍara bhāje || 18 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "तोहे कर में अस्त्र त्रिशूला ।\nजाते उठत शत्रु हिय शूला ॥ 19 ॥",
+      "translit": "Tohe kara meṁ astra triśūlā |\nJāte uṭhata śatru hiya śūlā || 19 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "नगरकोटि में तुम्हीं विराजत ।\nतिहुँ लोक में डङ्का बाजत ॥ 20 ॥",
+      "translit": "Nagarakoṭi meṁ tumhīṁ virājata |\nTihum̐ loka meṁ ḍaṅkā bājata || 20 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "शुम्भ निशुम्भ दानव तुम मारे ।\nरक्तबीज शङ्खन संहारे ॥ 21 ॥",
+      "translit": "Śumbha niśumbha dānava tuma māre |\nRaktabīja śaṅkhana saṁhāre || 21 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "महिषासुर नृप अति अभिमानी ।\nजेहि अघ भार मही अकुलानी ॥ 22 ॥",
+      "translit": "Mahiṣāsura nṛpa ati abhimānī |\nJehi agha bhāra mahī akulānī || 22 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "रूप कराल कालिका धारा ।\nसेन सहित तुम तिहि संहारा ॥ 23 ॥",
+      "translit": "Rūpa karāla kālikā dhārā |\nSena sahita tuma tihi saṁhārā || 23 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "पडी भीढ सन्तन पर जब जब ।\nभयि सहाय मातु तुम तब तब ॥ 24 ॥",
+      "translit": "Paḍī bhīḍha santana para jaba jaba |\nBhayi sahāya mātu tuma taba taba || 24 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "अमरपुरी अरु बासव लोका ।\nतब महिमा सब कहें अशोका ॥ 25 ॥",
+      "translit": "Amarapurī aru bāsava lokā |\nTaba mahimā saba kaheṁ aśokā || 25 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "ज्वाला में है ज्योति तुम्हारी ।\nतुम्हें सदा पूजें नर नारी ॥ 26 ॥",
+      "translit": "Jvālā meṁ hai jyoti tumhārī |\nTumheṁ sadā pūjeṁ nara nārī || 26 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "प्रेम भक्ति से जो यश गावेम् ।\nदुःख दारिद्र निकट नहिं आवेम् ॥ 27 ॥",
+      "translit": "Prema bhakti se jo yaśa gāvem |\nDuḥkha dāridra nikaṭa nahiṁ āvem || 27 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "ध्यावे तुम्हें जो नर मन लायि ।\nजन्म मरण ते सौं छुट जायि ॥ 28 ॥",
+      "translit": "Dhyāve tumheṁ jo nara mana lāyi |\nJanma maraṇa te sauṁ chuṭa jāyi || 28 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "जोगी सुर मुनि कहत पुकारी ।\nयोग न होयि बिन शक्ति तुम्हारी ॥ 29 ॥",
+      "translit": "Jogī sura muni kahata pukārī |\nYoga na hoyi bina śakti tumhārī || 29 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "शङ्कर आचारज तप कीनो ।\nकाम अरु क्रोध जीत सब लीनो ॥ 30 ॥",
+      "translit": "Śaṅkara ācāraja tapa kīno |\nKāma aru krodha jīta saba līno || 30 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "निशिदिन ध्यान धरो शङ्कर को ।\nकाहु काल नहिं सुमिरो तुमको ॥ 31 ॥",
+      "translit": "Niśidina dhyāna dharo śaṅkara ko |\nKāhu kāla nahiṁ sumiro tumako || 31 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "शक्ति रूप को मरम न पायो ।\nशक्ति गयी तब मन पछतायो ॥ 32 ॥",
+      "translit": "Śakti rūpa ko marama na pāyo |\nŚakti gayī taba mana pachatāyo || 32 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "शरणागत हुयि कीर्ति बखानी ।\nजय जय जय जगदम्ब भवानी ॥ 33 ॥",
+      "translit": "Śaraṇāgata huyi kīrti bakhānī |\nJaya jaya jaya jagadamba bhavānī || 33 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "भयि प्रसन्न आदि जगदम्बा ।\nदयि शक्ति नहिं कीन विलम्बा ॥ 34 ॥",
+      "translit": "Bhayi prasanna ādi jagadambā |\nDayi śakti nahiṁ kīna vilambā || 34 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "मोको मातु कष्ट अति घेरो ।\nतुम बिन कौन हरै दुःख मेरो ॥ 35 ॥",
+      "translit": "Moko mātu kaṣṭa ati ghero |\nTuma bina kauna harai duḥkha mero || 35 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "आशा तृष्णा निपट सतावेम् ।\nरिपु मूरख मॊहि अति दर पावैम् ॥ 36 ॥",
+      "translit": "Āśā tṛṣṇā nipaṭa satāvem |\nRipu mūrakha maॊhi ati dara pāvaim || 36 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "शत्रु नाश कीजै महारानी ।\nसुमिरौं इकचित तुम्हें भवानी ॥ 37 ॥",
+      "translit": "Śatru nāśa kījai mahārānī |\nSumirauṁ ikacita tumheṁ bhavānī || 37 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "करो कृपा हे मातु दयाला ।\nऋद्धि-सिद्धि दे करहु निहाला । 38 ॥",
+      "translit": "Karo kṛpā he mātu dayālā |\nṚddhi-siddhi de karahu nihālā | 38 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "जब लगि जियू दया फल पावू ।\nतुम्हरो यश मैं सदा सुनावू ॥ 39 ॥",
+      "translit": "Jaba lagi jiyū dayā phala pāvū |\nTumharo yaśa maiṁ sadā sunāvū || 39 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "दुर्गा चालीसा जो गावै ।\nसब सुख भोग परमपद पावै ॥ 40 ॥",
+      "translit": "Durgā cālīsā jo gāvai |\nSaba sukha bhoga paramapada pāvai || 40 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "देवीदास शरण निज जानी ।\nकरहु कृपा जगदम्ब भवानी ॥",
+      "translit": "Devīdāsa śaraṇa nija jānī |\nKarahu kṛpā jagadamba bhavānī ||"
+    }
+  ]
+}

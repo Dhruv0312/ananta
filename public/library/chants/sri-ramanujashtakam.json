@@ -1,0 +1,56 @@
+{
+  "id": "sri-ramanujashtakam",
+  "slug": "sri-ramanujashtakam",
+  "title": "Sri Ramanujashtakam",
+  "sanskritTitle": "श्री रामानुज अष्टकम्",
+  "deity": "Lord Rama",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रामानुजाय मुनये नम उक्ति मात्रं\nकामातुरोऽपि कुमतिः कलयन्नभीक्षम् ।\nयामामनन्ति यमिनां भगवज्जनानां\nतामेव विन्दति गतिं तमसः परस्तात् ॥ 1 ॥",
+      "translit": "Rāmānujāya munaye nama ukti mātraṁ\nKāmāturo’pi kumatiḥ kalayannabhīkṣam |\nYāmāmananti yamināṁ bhagavajjanānāṁ\nTāmeva vindati gatiṁ tamasaḥ parastāt || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सोमावचूडसुरशेखरदुष्करेण\nकामातिगोऽपि तपसा क्षपयन्नघानि ।\nरामानुजाय मुनये नम इत्यनुक्त्वा\nकोवा महीसहचरे कुरुतेऽनुरागम् ॥ 2 ॥",
+      "translit": "Somāvacūḍasuraśekharaduṣkareṇa\nKāmātigo’pi tapasā kṣapayannaghāni |\nRāmānujāya munaye nama ityanuktvā\nKovā mahīsahacare kurute’nurāgam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "रामानुजाय नम इत्यसकृद्गृणीते\nयो मान मात्सर मदस्मर दूषितोऽपि ।\nप्रेमातुरः प्रियतमामपहाय पद्मां\nभूमा भुजङ्गशयनस्तमनुप्रयाति ॥ 3 ॥",
+      "translit": "Rāmānujāya nama ityasakṛdgṛṇīte\nYo māna mātsara madasmara dūṣito’pi |\nPremāturaḥ priyatamāmapahāya padmāṁ\nBhūmā bhujaṅgaśayanastamanuprayāti || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "वामालकानयनवागुरिकागृहीतं\nक्षेमाय किञ्चिदपि कर्तुमनीहमानम् ।\nरामानुजो यतिपतिर्यदि नेक्षते मां\nमा मामकोऽयमिति मुञ्चति माधवोऽपि ॥ 4 ॥",
+      "translit": "Vāmālakānayanavāgurikāgṛhītaṁ\nKṣemāya kiñcidapi kartumanīhamānam |\nRāmānujo yatipatiryadi nekṣate māṁ\nMā māmako’yamiti muñcati mādhavo’pi || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "रामानुजेति यदितं विदितं जगत्यां\nनामीपि न श्रुतिसमीपमुपैति येषाम् ।\nमा मा मदीय इति सद्भिरुपेक्षितास्ते\nकामानुविद्धमनसो निपतन्त्यधोऽधः ॥ 5 ॥",
+      "translit": "Rāmānujeti yaditaṁ viditaṁ jagatyāṁ\nNāmīpi na śrutisamīpamupaiti yeṣām |\nMā mā madīya iti sadbhirupekṣitāste\nKāmānuviddhamanaso nipatantyadho’dhaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "नामानुकीर्त्य नरकार्तिहरं यदीयं\nव्योमाधिरोहति पदं सकलोऽपि लोकः ।\nरामानुजो यतिपतिर्यदि नाविरासीत्\nको मादृशः प्रभविता भवमुत्तरीतुम् ॥ 6 ॥",
+      "translit": "Nāmānukīrtya narakārtiharaṁ yadīyaṁ\nVyomādhirohati padaṁ sakalo’pi lokaḥ |\nRāmānujo yatipatiryadi nāvirāsīt\nKo mādṛśaḥ prabhavitā bhavamuttarītum || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "सीमामहीध्रपरिधिं पृथिवीमवाप्तुं\nवैमानिकेश्वरपुरीमधिवासितुं वा ।\nव्योमाधिरोढुमपि न स्पृहयन्ति नित्यं\nरामानुजाङ्घ्रियुगलं शरणं प्रपन्नाः ॥ 7 ॥",
+      "translit": "Sīmāmahīdhraparidhiṁ pṛthivīmavāptuṁ\nVaimānikeśvarapurīmadhivāsituṁ vā |\nVyomādhiroḍhumapi na spṛhayanti nityaṁ\nRāmānujāṅghriyugalaṁ śaraṇaṁ prapannāḥ || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "मा मा धुनोति मनसोऽपि न गोचरं यत्\nभूमासखेन पुरुषेण सहानुभूय ।\nप्रेमानुविद्धहृदयप्रियभक्तलभ्ये\nरामानुजाङ्घ्रिकमले रमतां मनो मे ॥ 8 ॥",
+      "translit": "Mā mā dhunoti manaso’pi na gocaraṁ yat\nBhūmāsakhena puruṣeṇa sahānubhūya |\nPremānuviddhahṛdayapriyabhaktalabhye\nRāmānujāṅghrikamale ramatāṁ mano me || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "श्लोकाष्टकमिदं पुण्यं यो भक्त्या प्रत्यहं पठेत् ।\nआकारत्रयसम्पन्नः शोकाब्धिं तरति द्रुतम् ॥",
+      "translit": "Ślokāṣṭakamidaṁ puṇyaṁ yo bhaktyā pratyahaṁ paṭhet |\nĀkāratrayasampannaḥ śokābdhiṁ tarati drutam ||"
+    }
+  ]
+}

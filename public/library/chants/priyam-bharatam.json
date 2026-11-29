@@ -1,0 +1,36 @@
+{
+  "id": "priyam-bharatam",
+  "slug": "priyam-bharatam",
+  "title": "Priyam Bharatam",
+  "sanskritTitle": "प्रियं भारतम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "प्रकृत्या सुरम्यं विशालं प्रकामं\nसरित्तारहारैः ललामं निकामम् ।\nहिमाद्रिर्ललाटे पदे चैव सिन्धुः\nप्रियं भारतं सर्वदा दर्शनीयम् ॥ 1 ॥",
+      "translit": "Prakṛtyā suramyaṁ viśālaṁ prakāmaṁ\nSarittārahāraiḥ lalāmaṁ nikāmam |\nHimādrirlalāṭe pade caiva sindhuḥ\nPriyaṁ bhārataṁ sarvadā darśanīyam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "धनानां निधानं धरायां प्रधानं\nइदं भारतं देवलोकेन तुल्यम् ।\nयशो यस्य शुभ्रं विदेशेषु गीतं\nप्रियं भारतं तत् सदा पूजनीयम् ॥ 2 ॥",
+      "translit": "Dhanānāṁ nidhānaṁ dharāyāṁ pradhānaṁ\nIdaṁ bhārataṁ devalokena tulyam |\nYaśo yasya śubhraṁ videśeṣu gītaṁ\nPriyaṁ bhārataṁ tat sadā pūjanīyam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनेके प्रदेशाः अनेके च वेषाः\nअनेकानि रुपाणि भाषा अनेकाः ।\nपरं यत्र सर्वे वयं भारतीयाः\nप्रियं भारतं तत् सदा रक्षणीयम् ॥ 3 ॥",
+      "translit": "Aneke pradeśāḥ aneke ca veṣāḥ\nAnekāni rupāṇi bhāṣā anekāḥ |\nParaṁ yatra sarve vayaṁ bhāratīyāḥ\nPriyaṁ bhārataṁ tat sadā rakṣaṇīyam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "वयं भारतीयाः स्वदेशं नमामः\nपरं धर्ममेकं सदा मानयामः ।\nतदर्थं धनं जीवनं चार्पयाम\nप्रियं भारतं मे सदा वन्दनीयम् ॥ 4 ॥",
+      "translit": "Vayaṁ bhāratīyāḥ svadeśaṁ namāmaḥ\nParaṁ dharmamekaṁ sadā mānayāmaḥ |\nTadarthaṁ dhanaṁ jīvanaṁ cārpayāma\nPriyaṁ bhārataṁ me sadā vandanīyam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "रचन: डा. चन्द्रभानु त्रिपाठी",
+      "translit": "Racana: ḍā. candrabhānu tripāṭhī"
+    }
+  ]
+}

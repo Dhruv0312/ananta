@@ -1,0 +1,46 @@
+{
+  "id": "atma-panchakam",
+  "slug": "atma-panchakam",
+  "title": "Atma Panchakam",
+  "sanskritTitle": "आत्म पञ्चकम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नाऽहं देहो नेन्द्रियाण्यन्तरङ्गं\nनाऽहङ्कारः प्राणवर्गो न चाऽहम् ।\nदारापत्यक्षेत्रवित्तादिदूर-\nस्साक्षी नित्यः प्रत्यगात्मा शिवोऽहम् ॥ 1 ॥",
+      "translit": "Nā’haṁ deho nendriyāṇyantaraṅgaṁ\nNā’haṅkāraḥ prāṇavargo na cā’ham |\nDārāpatyakṣetravittādidūra-\nSsākṣī nityaḥ pratyagātmā śivo’ham || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "रज्ज्वज्ञानाद्भाति रज्जुर्यथा हि-\nस्स्वात्माज्ञानादात्मनो जीवभावः ।\nआप्तोक्त्या हि भ्रान्तिनाशे स रज्जु-\nर्जीवो नाऽहं देशिकोक्त्या शिवोऽहम् ॥ 2 ॥",
+      "translit": "Rajjvajñānādbhāti rajjuryathā hi-\nSsvātmājñānādātmano jīvabhāvaḥ |\nĀptoktyā hi bhrāntināśe sa rajju-\nRjīvo nā’haṁ deśikoktyā śivo’ham || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अभातीदं विश्वमात्मन्यसत्यं\nसत्यज्ञानानन्दरूपे विमोहात् ।\nनिद्रामोहा-त्स्वप्नवत्तन्न सत्त्यं\nशुद्धः पूर्णो नित्य एकश्शिवोऽहम् ॥ 3 ॥",
+      "translit": "Abhātīdaṁ viśvamātmanyasatyaṁ\nSatyajñānānandarūpe vimohāt |\nNidrāmohā-tsvapnavattanna sattyaṁ\nŚuddhaḥ pūrṇo nitya ekaśśivo’ham || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "मत्तो नान्यत्किञ्चिदत्राप्ति विश्वं\nसत्यं बाह्यं वस्तुमायोपक्लुप्तम् ।\nआदर्शान्तर्भासमानस्य तुल्यं\nमय्यद्वैते भाति तस्माच्छिवोऽहम् ॥ 4 ॥",
+      "translit": "Matto nānyatkiñcidatrāpti viśvaṁ\nSatyaṁ bāhyaṁ vastumāyopakluptam |\nĀdarśāntarbhāsamānasya tulyaṁ\nMayyadvaite bhāti tasmācchivo’ham || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नाऽहं जातो न प्रवृद्धो न नष्टो\nदेहस्योक्ताः प्राकृतास्सर्वधर्माः ।\nकर्तृत्वादि-श्चिन्मयस्यास्ति नाऽहं\nकारस्यैव ह्यात्मनो मे शिवोऽहम् ॥ 5 ॥",
+      "translit": "Nā’haṁ jāto na pravṛddho na naṣṭo\nDehasyoktāḥ prākṛtāssarvadharmāḥ |\nKartṛtvādi-ścinmayasyāsti nā’haṁ\nKārasyaiva hyātmano me śivo’ham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "नाऽहं जातो जन्ममृत्युः कुतो मे\nनाऽहं प्राणः क्षुत्पिपासे कुतो मे ।\nनाऽहं चित्तं शोकमोहौ कुतो मे\nनाऽहं कर्ता बन्धमोक्षौ कुतो मे ॥ 6 ॥",
+      "translit": "Nā’haṁ jāto janmamṛtyuḥ kuto me\nNā’haṁ prāṇaḥ kṣutpipāse kuto me |\nNā’haṁ cittaṁ śokamohau kuto me\nNā’haṁ kartā bandhamokṣau kuto me || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "इति श्रीमच्छङ्करभवत्पादाचार्य स्वामि विरचितात्मपञ्चकम् ॥",
+      "translit": "Iti śrīmacchaṅkarabhavatpādācārya svāmi viracitātmapañcakam ||"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "ramayana-chaupayee",
+  "slug": "ramayana-chaupayee",
+  "title": "Ramayana Chaupayee",
+  "sanskritTitle": "रामायण चौपायी",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "जय श्री राम",
+      "translit": "Jaya śrī rāma"
+    },
+    {
+      "label": "Passage 2",
+      "text": "हो.. ंअङ्गल भवन अमङ्गल हारी\nद्रवहु सुदसरथ अचर बिहारी",
+      "translit": "Ho.. ṁaṅgala bhavana amaṅgala hārī\nDravahu sudasaratha acara bihārī"
+    },
+    {
+      "label": "Passage 3",
+      "text": "राम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Rāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 4",
+      "text": "हो.. धीरज धरम मित्र अरु नारी\nआपद काल परखिये चारी\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho.. dhīraja dharama mitra aru nārī\nĀpada kāla parakhiye cārī\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 5",
+      "text": "हो..  जिन हरि कथा सुनी नहीं काना!\nश्रवण रन्ध्र अहि भवन समाना!!",
+      "translit": "Ho.. jina hari kathā sunī nahīṁ kānā!\nŚravaṇa randhra ahi bhavana samānā!!"
+    },
+    {
+      "label": "Passage 6",
+      "text": "राम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Rāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 7",
+      "text": "हो.. जाकी रही भावना जैसी\nरघु मूरति देखी तिन तैसी\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho.. jākī rahī bhāvanā jaisī\nRaghu mūrati dekhī tina taisī\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 8",
+      "text": "हो.. सीताराम चरित अति पावन\nमधुर सरस अरु अति मनभावन\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho.. sītārāma carita ati pāvana\nMadhura sarasa aru ati manabhāvana\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 9",
+      "text": "हो.. रघुकुल रीत सदा चली आई\nप्राण जाए पर वचन न जाई",
+      "translit": "Ho.. raghukula rīta sadā calī āī\nPrāṇa jāe para vacana na jāī"
+    },
+    {
+      "label": "Passage 10",
+      "text": "राम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Rāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 11",
+      "text": "हो..  होइहै वही जो राम रचि राखा\nको करे तरफँ बढँआए साखा\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho.. hoihai vahī jo rāma raci rākhā\nKo kare tarapham̐ baḍham̐āe sākhā\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 12",
+      "text": "हो.. भीडँ पडँई भक्तों ने पुकारे,\nआओ हरो प्रभु कष्ट हमारे\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho.. bhīḍam̐ paḍam̐ī bhaktoṁ ne pukāre,\nĀo haro prabhu kaṣṭa hamāre\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 13",
+      "text": "हो.. जेहिके जेहि पर सत्य सनेहू\nसो तेहि मिलय न कछु सन्देहू\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho.. jehike jehi para satya sanehū\nSo tehi milaya na kachu sandehū\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 14",
+      "text": "हो….बिनु सत्सङ्ग विवेक न होई।\nराम कृपा बिनु सुलभ न सोई",
+      "translit": "Ho….binu satsaṅga viveka na hoī |\nRāma kṛpā binu sulabha na soī"
+    },
+    {
+      "label": "Passage 15",
+      "text": "राम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Rāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 16",
+      "text": "हो…ःरदय बिचारति बारहिं बारा,\nकवन भाँति लङ्कापति मारा\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho…ḥradaya bicārati bārahiṁ bārā,\nKavana bhām̐ti laṅkāpati mārā\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    },
+    {
+      "label": "Passage 17",
+      "text": "हो….,,हरि अनन्त हरि कथा अनन्ता\nकहहि सुनहि बहुविधि सब सन्ता\nराम सिया राम सिया राम जय जय राम\nराम सिया राम सिया राम जय जय राम",
+      "translit": "Ho….,,hari ananta hari kathā anantā\nKahahi sunahi bahuvidhi saba santā\nRāma siyā rāma siyā rāma jaya jaya rāma\nRāma siyā rāma siyā rāma jaya jaya rāma"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "budha-graha-pancharatna-stotram",
+  "slug": "budha-graha-pancharatna-stotram",
+  "title": "Budha Graha Pancharatna Stotram",
+  "sanskritTitle": "बुध ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "प्रियङ्गु कलिकाश्यामं रूपेणा प्रतिमं बुधम् ।\nसौम्यं सौम्यगुणोपेतं तं बुधं प्रणमाम्यहम् ॥ 1",
+      "translit": "Priyaṅgu kalikāśyāmaṁ rūpeṇā pratimaṁ budham |\nSaumyaṁ saumyaguṇopetaṁ taṁ budhaṁ praṇamāmyaham || 1"
+    },
+    {
+      "label": "Passage 2",
+      "text": "आत्रेय गोत्रजो अत्यन्त विनयो विश्वपावनः ।\nचाम्पेय पुष्प सङ्काश श्चारण श्चारुभूषणः॥ 2",
+      "translit": "Ātreya gotrajo atyanta vinayo viśvapāvanaḥ |\nCāmpeya puṣpa saṅkāśa ścāraṇa ścārubhūṣaṇaḥ || 2"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सत्यवाक् सत्ससङ्कल्प सत्यबन्धु स्सदादरः ।\nसर्वरोग प्रशमन स्सर्व मृत्युनिवारकः ॥ 3",
+      "translit": "Satyavāk satsasaṅkalpa satyabandhu ssadādaraḥ |\nSarvaroga praśamana ssarva mṛtyunivārakaḥ || 3"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सिंहारूढं चतुर्भुजां खड्गं चर्म गदाधरम् ।\nसोमपुत्रं महासौम्यं ध्यायेत् सर्वार्थ सिद्धदम् ॥ 4",
+      "translit": "Siṁhārūḍhaṁ caturbhujāṁ khaḍgaṁ carma gadādharam |\nSomaputraṁ mahāsaumyaṁ dhyāyet sarvārtha siddhadam || 4"
+    },
+    {
+      "label": "Passage 5",
+      "text": "बुधोबुधार्चित सौम्यसौम्यः चित्त श्शुभप्रदः ।\nवरदाङ्कित मुद्रितं देवं तं सौम्यं प्रणमाम्यहम् ॥ 5",
+      "translit": "Budhobudhārcita saumyasaumyaḥ citta śśubhapradaḥ |\nVaradāṅkita mudritaṁ devaṁ taṁ saumyaṁ praṇamāmyaham || 5"
+    }
+  ]
+}

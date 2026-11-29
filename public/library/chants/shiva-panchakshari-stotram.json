@@ -1,0 +1,46 @@
+{
+  "id": "shiva-panchakshari-stotram",
+  "slug": "shiva-panchakshari-stotram",
+  "title": "Shiva Panchakshari Stotram",
+  "sanskritTitle": "शिव पञ्चाक्षरि स्तोत्रम्",
+  "deity": "Lord Shiva",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ॐ नमः शिवाय शिवाय नमः ॐ\nॐ नमः शिवाय शिवाय नमः ॐ",
+      "translit": "Oṁ namaḥ śivāya śivāya namaḥ oṁ\nOṁ namaḥ śivāya śivāya namaḥ oṁ"
+    },
+    {
+      "label": "Passage 2",
+      "text": "नागेन्द्रहाराय त्रिलोचनाय\nभस्माङ्गरागाय महेश्वराय ।\nनित्याय शुद्धाय दिगम्बराय\nतस्मै \"न\" काराय नमः शिवाय ॥ 1 ॥",
+      "translit": "Nāgendrahārāya trilocanāya\nBhasmāṅgarāgāya maheśvarāya |\nNityāya śuddhāya digambarāya\nTasmai \"na\" kārāya namaḥ śivāya || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "मन्दाकिनी सलिल चन्दन चर्चिताय\nनन्दीश्वर प्रमथनाथ महेश्वराय ।\nमन्दार मुख्य बहुपुष्प सुपूजिताय\nतस्मै \"म\" काराय नमः शिवाय ॥ 2 ॥",
+      "translit": "Mandākinī salila candana carcitāya\nNandīśvara pramathanātha maheśvarāya |\nMandāra mukhya bahupuṣpa supūjitāya\nTasmai \"ma\" kārāya namaḥ śivāya || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "शिवाय गौरी वदनाब्ज बृन्द\nसूर्याय दक्षाध्वर नाशकाय ।\nश्री नीलकण्ठाय वृषभध्वजाय\nतस्मै \"शि\" काराय नमः शिवाय ॥ 3 ॥",
+      "translit": "Śivāya gaurī vadanābja bṛnda\nSūryāya dakṣādhvara nāśakāya |\nŚrī nīlakaṇṭhāya vṛṣabhadhvajāya\nTasmai \"śi\" kārāya namaḥ śivāya || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "वसिष्ठ कुम्भोद्भव गौतमार्य\nमुनीन्द्र देवार्चित शेखराय ।\nचन्द्रार्क वैश्वानर लोचनाय\nतस्मै \"व\" काराय नमः शिवाय ॥ 4 ॥",
+      "translit": "Vasiṣṭha kumbhodbhava gautamārya\nMunīndra devārcita śekharāya |\nCandrārka vaiśvānara locanāya\nTasmai \"va\" kārāya namaḥ śivāya || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "यज्ञ-स्वरूपाय जटाधराय [यक्ष-]\nपिनाक हस्ताय सनातनाय ।\nदिव्याय देवाय दिगम्बराय\nतस्मै \"य\" काराय नमः शिवाय ॥ 5 ॥",
+      "translit": "Yajña-svarūpāya jaṭādharāya [yakṣa-]\nPināka hastāya sanātanāya |\nDivyāya devāya digambarāya\nTasmai \"ya\" kārāya namaḥ śivāya || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पञ्चाक्षरमिदं पुण्यं यः पठेच्छिव सन्निधौ ।\nशिवलोकमवाप्नोति शिवेन सह मोदते ॥",
+      "translit": "Pañcākṣaramidaṁ puṇyaṁ yaḥ paṭhecchiva sannidhau |\nŚivalokamavāpnoti śivena saha modate ||"
+    }
+  ]
+}

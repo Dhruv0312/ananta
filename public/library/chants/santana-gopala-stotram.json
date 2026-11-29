@@ -1,0 +1,526 @@
+{
+  "id": "santana-gopala-stotram",
+  "slug": "santana-gopala-stotram",
+  "title": "Santana Gopala Stotram",
+  "sanskritTitle": "सन्तान गोपाल स्तोत्रम्",
+  "deity": "Lord Krishna",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ॐ गोपालाय विद्महे गोपीजन वल्लभाय धीमहि ।\nतन्नो गोपालः प्रचोदयात् ॥",
+      "translit": "Oṁ gopālāya vidmahe gopījana vallabhāya dhīmahi |\nTanno gopālaḥ pracodayāt ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ॐ श्रीं ह्रीं क्लीं ग्लौं देवकी सुत गोविन्द वासुदेव जगत्पते\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥\nभूर्भुवस्सुवरोम् । इति दिग्विमोकः ॥",
+      "translit": "Oṁ śrīṁ hrīṁ klīṁ glauṁ devakī suta govinda vāsudeva jagatpate\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ ||\nBhūrbhuvassuvarom | iti digvimokaḥ ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "श्रीशं कमलपत्राक्षं देवकीनन्दनं हरिम् ।\nसुतसम्प्राप्तये कृष्णं नमामि मधुसूदनम् ॥ 1 ॥",
+      "translit": "Śrīśaṁ kamalapatrākṣaṁ devakīnandanaṁ harim |\nSutasamprāptaye kṛṣṇaṁ namāmi madhusūdanam || 1 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "नमाम्यहं वासुदेवं सुतसम्प्राप्तये हरिम् ।\nयशोदाङ्कगतं बालं गोपालं नन्दनन्दनम् ॥ 2 ॥",
+      "translit": "Namāmyahaṁ vāsudevaṁ sutasamprāptaye harim |\nYaśodāṅkagataṁ bālaṁ gopālaṁ nandanandanam || 2 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अस्माकं पुत्रलाभाय गोविन्दं मुनिवन्दितम् ।\nनमाम्यहं वासुदेवं देवकीनन्दनं सदा ॥ 3 ॥",
+      "translit": "Asmākaṁ putralābhāya govindaṁ munivanditam |\nNamāmyahaṁ vāsudevaṁ devakīnandanaṁ sadā || 3 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गोपालं डिम्भकं वन्दे कमलापतिमच्युतम् ।\nपुत्रसम्प्राप्तये कृष्णं नमामि यदुपुङ्गवम् ॥ 4 ॥",
+      "translit": "Gopālaṁ ḍimbhakaṁ vande kamalāpatimacyutam |\nPutrasamprāptaye kṛṣṇaṁ namāmi yadupuṅgavam || 4 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पुत्रकामेष्टि फलदं कञ्जाक्षं कमलापतिम् ।\nदेवकीनन्दनं वन्दे सुतसम्प्राप्तये त्वहम् (मम) ॥ 5 ॥",
+      "translit": "Putrakāmeṣṭi phaladaṁ kañjākṣaṁ kamalāpatim |\nDevakīnandanaṁ vande sutasamprāptaye tvaham (mama) || 5 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "पद्मापते पद्मनेत्र पद्मनाभ जनार्दन ।\nदेहि मे तनयं श्रीश वासुदेव जगत्पते ॥ 6 ॥",
+      "translit": "Padmāpate padmanetra padmanābha janārdana |\nDehi me tanayaṁ śrīśa vāsudeva jagatpate || 6 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "यशोदाङ्कगतं बालं गोविन्दं मुनिवन्दितम् ।\nअनन्त (अस्माकं) पुत्रलाभाय नमामि श्रीशमच्युतम् ॥ 7 ॥",
+      "translit": "Yaśodāṅkagataṁ bālaṁ govindaṁ munivanditam |\nAnanta (asmākaṁ) putralābhāya namāmi śrīśamacyutam || 7 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "भूतकृत्-भूतभृद्भावो भुतात्मा भूतभावनः (श्रीपते देवदेवेश दीनार्तिर्हरणाच्युत) ।\nगोविन्द मे सुतं देहि नमामि त्वां जनार्दन ॥ 8 ॥",
+      "translit": "Bhūtakṛt-bhūtabhṛdbhāvo bhutātmā bhūtabhāvanaḥ (śrīpate devadeveśa dīnārtirharaṇācyuta) |\nGovinda me sutaṁ dehi namāmi tvāṁ janārdana || 8 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "भक्तकामद गोविन्द भक्तरक्ष शुभप्रद ।\nदेहि मे तनयं कृष्ण रुक्मिणीवल्लभ प्रभो ॥ 9 ॥",
+      "translit": "Bhaktakāmada govinda bhaktarakṣa śubhaprada |\nDehi me tanayaṁ kṛṣṇa rukmiṇīvallabha prabho || 9 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "रुक्मिणीनाथ सर्वेश देहि मे तनयं सदा ।\nभक्तमन्दार पद्माक्ष त्वामहं शरणं गतः ॥ 10 ॥",
+      "translit": "Rukmiṇīnātha sarveśa dehi me tanayaṁ sadā |\nBhaktamandāra padmākṣa tvāmahaṁ śaraṇaṁ gataḥ || 10 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "देवकीसुत गोविन्द वासुदेव जगत्पते ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 11 ॥",
+      "translit": "Devakīsuta govinda vāsudeva jagatpate |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 11 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "वासुदेव जगद्वन्द्य श्रीपते पुरुषोत्तम ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 12 ॥",
+      "translit": "Vāsudeva jagadvandya śrīpate puruṣottama |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 12 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "कञ्जाक्ष कमलानाथ परकारुणिकोत्तम ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 13 ॥",
+      "translit": "Kañjākṣa kamalānātha parakāruṇikottama |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 13 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "लक्ष्मीपते पद्मनाभ मुकुन्द मुनिवन्दित ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 14 ॥",
+      "translit": "Lakṣmīpate padmanābha mukunda munivandita |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 14 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "कार्यकारणरूपाय वासुदेवाय ते सदा ।\nनमामि पुत्रलाभार्थं सुखदाय बुधाय ते ॥ 15 ॥",
+      "translit": "Kāryakāraṇarūpāya vāsudevāya te sadā |\nNamāmi putralābhārthaṁ sukhadāya budhāya te || 15 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "राजीवनेत्र श्रीराम रावणारे हरे कवे ।\nतुभ्यं नमामि देवेश तनयं देहि मे हरे ॥ 16 ॥",
+      "translit": "Rājīvanetra śrīrāma rāvaṇāre hare kave |\nTubhyaṁ namāmi deveśa tanayaṁ dehi me hare || 16 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "अनन्त (अस्माकं) पुत्रलाभाय भजामि त्वां जगत्पते ।\nदेहि मे तनयं कृष्ण वासुदेव रमापते ॥ 17 ॥",
+      "translit": "Ananta (asmākaṁ) putralābhāya bhajāmi tvāṁ jagatpate |\nDehi me tanayaṁ kṛṣṇa vāsudeva ramāpate || 17 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "श्रीमानिनी मानहारि (श्रीमानिनी मानचोर) गोपीवस्त्रापहारक ।\nदेहि मे तनयं कृष्ण वासुदेव जगत्पते ॥ 18 ॥",
+      "translit": "Śrīmāninī mānahāri (śrīmāninī mānacora) gopīvastrāpahāraka |\nDehi me tanayaṁ kṛṣṇa vāsudeva jagatpate || 18 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "अस्माकं पुत्रसम्प्राप्तिं कुरुष्व यदुनन्दन ।\nरमापते वासुदेव मुकुन्द मुनिवन्दित ॥ 19 ॥",
+      "translit": "Asmākaṁ putrasamprāptiṁ kuruṣva yadunandana |\nRamāpate vāsudeva mukunda munivandita || 19 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "वासुदेव सुतं देहि तनयं देहि माधव ।\nपुत्रं मे देहि श्रीकृष्ण वत्सं देहि महाप्रभो ॥ 20 ॥",
+      "translit": "Vāsudeva sutaṁ dehi tanayaṁ dehi mādhava |\nPutraṁ me dehi śrīkṛṣṇa vatsaṁ dehi mahāprabho || 20 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "डिम्भकं देहि श्रीकृष्ण आत्मजं देहि राघव ।\nभक्तमन्दार मे देहि तनयं नन्दनन्दन ॥ 21 ॥",
+      "translit": "Ḍimbhakaṁ dehi śrīkṛṣṇa ātmajaṁ dehi rāghava |\nBhaktamandāra me dehi tanayaṁ nandanandana || 21 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "नन्दनं देहि मे कृष्ण वासुदेव जगत्पते ।\nकमलानाथ गोविन्द मुकुन्द मुनिवन्दित ॥ 22 ॥",
+      "translit": "Nandanaṁ dehi me kṛṣṇa vāsudeva jagatpate |\nKamalānātha govinda mukunda munivandita || 22 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "अन्यथा शरणं नास्ति त्वमेव शरणं मम ।\nसुतं देहि श्रियं देहि श्रियं पुत्रं प्रदेहि मे ॥ 23 ॥",
+      "translit": "Anyathā śaraṇaṁ nāsti tvameva śaraṇaṁ mama |\nSutaṁ dehi śriyaṁ dehi śriyaṁ putraṁ pradehi me || 23 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "यशोदास्तन्यपानज्ञं पिबन्तं यदुनन्दनम् ।\nवन्देऽहं पुत्रलाभार्थं कपिलाक्षं हरिं सदा ॥ 24 ॥",
+      "translit": "Yaśodāstanyapānajñaṁ pibantaṁ yadunandanam |\nVande’haṁ putralābhārthaṁ kapilākṣaṁ hariṁ sadā || 24 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "नन्दनन्दन देवेश नन्दनं देहि मे प्रभो ।\nरमापते वासुदेव श्रियं पुत्रं जगत्पते ॥ 25 ॥",
+      "translit": "Nandanandana deveśa nandanaṁ dehi me prabho |\nRamāpate vāsudeva śriyaṁ putraṁ jagatpate || 25 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "पुत्रं श्रियं श्रियं पुत्रं पुत्रं मे देहि माधव ।\nअस्माकं दीनवाक्यं च (दीनवाक्यस्य) अवधारय श्रीपते ॥ 26 ॥",
+      "translit": "Putraṁ śriyaṁ śriyaṁ putraṁ putraṁ me dehi mādhava |\nAsmākaṁ dīnavākyaṁ ca (dīnavākyasya) avadhāraya śrīpate || 26 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "गोपाल डिम्भ गोविन्द वासुदेव रमापते ।\nअस्माकं डिम्भकं देहि श्रियं देहि जगत्पते ॥ 27 ॥",
+      "translit": "Gopāla ḍimbha govinda vāsudeva ramāpate |\nAsmākaṁ ḍimbhakaṁ dehi śriyaṁ dehi jagatpate || 27 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "मद्वाञ्छितफलं देहि देवकीनन्दनाच्युत ।\nमान्द (मम) पुत्रार्थितं धन्यं कुरुष्व यदुनन्दन ॥ 28 ॥",
+      "translit": "Madvāñchitaphalaṁ dehi devakīnandanācyuta |\nMānda (mama) putrārthitaṁ dhanyaṁ kuruṣva yadunandana || 28 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "याचेऽहं त्वां श्रियं पुत्रं देहि मे पुत्रसम्पदम् ।\nभक्तचिन्तामणे राम कल्पवृक्ष महाप्रभो ॥ 29 ॥",
+      "translit": "Yāce’haṁ tvāṁ śriyaṁ putraṁ dehi me putrasampadam |\nBhaktacintāmaṇe rāma kalpavṛkṣa mahāprabho || 29 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "आत्मजं नन्दनं पुत्रं कुमारं डिम्भकं सुतम् ।\nअर्भकं तनयं देहि सदा मे रघुनन्दन ॥ 30 ॥",
+      "translit": "Ātmajaṁ nandanaṁ putraṁ kumāraṁ ḍimbhakaṁ sutam |\nArbhakaṁ tanayaṁ dehi sadā me raghunandana || 30 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "वन्दे सन्तानगोपालं माधवं भक्तकामदम् ।\nअस्माकं पुत्रसम्प्राप्त्यै सदा गोविन्दमच्युतम् ॥ 31 ॥",
+      "translit": "Vande santānagopālaṁ mādhavaṁ bhaktakāmadam |\nAsmākaṁ putrasamprāptyai sadā govindamacyutam || 31 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "ओङ्कारयुक्तं गोपालं श्रीयुक्तं यदुनन्दनम् ।\nक्लींयुक्तं देवकीपुत्रं नमामि यदुनायकम् ॥ 32 ॥",
+      "translit": "Oṅkārayuktaṁ gopālaṁ śrīyuktaṁ yadunandanam |\nKlīṁyuktaṁ devakīputraṁ namāmi yadunāyakam || 32 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "वासुदेव मुकुन्देश गोविन्द माधवाच्युत ।\nदेहि मे तनयं कृष्ण रमानाथ महाप्रभो ॥ 33 ॥",
+      "translit": "Vāsudeva mukundeśa govinda mādhavācyuta |\nDehi me tanayaṁ kṛṣṇa ramānātha mahāprabho || 33 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "राजीवनेत्र गोविन्द कपिलाक्ष हरे प्रभो ।\nसमस्त काम्यवरद देहि मे तनयं सदा ॥ 34 ॥",
+      "translit": "Rājīvanetra govinda kapilākṣa hare prabho |\nSamasta kāmyavarada dehi me tanayaṁ sadā || 34 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "पद्मनाभ श्यामपद्म बृन्दरूप जगद्पते (अब्जपद्मनिभ पद्मवृन्दरूप जगत्पते) ।\nसत्पुत्रं (वरसत्पुत्रं) देहि मे देव रमानायक (रूपनायक) माधव ॥ 35 ॥",
+      "translit": "Padmanābha śyāmapadma bṛndarūpa jagadpate (abjapadmanibha padmavṛndarūpa jagatpate) |\nSatputraṁ (varasatputraṁ) dehi me deva ramānāyaka (rūpanāyaka) mādhava || 35 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "नन्दपाल धरापाल गोविन्द यदुनन्दन ।\nदेहि मे तनयं कृष्ण रुक्मिणीवल्लभ प्रभो ॥ 36 ॥",
+      "translit": "Nandapāla dharāpāla govinda yadunandana |\nDehi me tanayaṁ kṛṣṇa rukmiṇīvallabha prabho || 36 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "दासमन्दार गोविन्द मुकुन्द माधवाच्युत ।\nगोपाल पुण्डरीकाक्ष देहि मे तनयं श्रियम् ॥ 37 ॥",
+      "translit": "Dāsamandāra govinda mukunda mādhavācyuta |\nGopāla puṇḍarīkākṣa dehi me tanayaṁ śriyam || 37 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "यदुनायक पद्मेश नन्दगोपवधूसुत ।\nदेहि मे तनयं कृष्ण श्रीराध (श्रीधर) प्राणनायक ॥ 38 ॥",
+      "translit": "Yadunāyaka padmeśa nandagopavadhūsuta |\nDehi me tanayaṁ kṛṣṇa śrīrādha (śrīdhara) prāṇanāyaka || 38 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "अस्माकं वाञ्छितं देहि देहि पुत्रं रमापते ।\nस्तुवदाम् (भगवन्) कृष्ण सर्वेश वासुदेव जगत्पते ॥ 39 ॥",
+      "translit": "Asmākaṁ vāñchitaṁ dehi dehi putraṁ ramāpate |\nStuvadām (bhagavan) kṛṣṇa sarveśa vāsudeva jagatpate || 39 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "रमाहृदयसम्भार सत्यभामामनःप्रिय ।\nदेहि मे तनयं कृष्ण रुक्मिणीवल्लभ प्रभो ॥ 40 ॥",
+      "translit": "Ramāhṛdayasambhāra satyabhāmāmanaḥpriya |\nDehi me tanayaṁ kṛṣṇa rukmiṇīvallabha prabho || 40 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "चन्द्रसूर्याक्ष गोविन्द पुण्डरीकाक्ष माधव ।\nअस्माकं भाग्यसत्पुत्रं देहि देव जगत्पते ॥ 41 ॥",
+      "translit": "Candrasūryākṣa govinda puṇḍarīkākṣa mādhava |\nAsmākaṁ bhāgyasatputraṁ dehi deva jagatpate || 41 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "कारुण्यरूप पद्माक्ष पद्मनाभ-समर्चित ।\nदेहि मे तनयं कृष्ण देवकीनन्दनन्दन ॥ 42 ॥",
+      "translit": "Kāruṇyarūpa padmākṣa padmanābha-samarcita |\nDehi me tanayaṁ kṛṣṇa devakīnandanandana || 42 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "देवकीसुत श्रीनाथ वासुदेव जगत्पते ।\nसमस्तकामफलद देहि मे तनयं सदा ॥ 43 ॥",
+      "translit": "Devakīsuta śrīnātha vāsudeva jagatpate |\nSamastakāmaphalada dehi me tanayaṁ sadā || 43 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "भक्तमन्दार गम्भीर शङ्कराच्युत माधव ।\nदेहि मे तनयं गोप-बालवत्सल रमापते (श्रीपते) ॥ 44 ॥",
+      "translit": "Bhaktamandāra gambhīra śaṅkarācyuta mādhava |\nDehi me tanayaṁ gopa-bālavatsala ramāpate (śrīpate) || 44 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "श्रीपते वासुदेवेश देवकीप्रियनन्दन ।\nभक्तमन्दार मे देहि तनयं जगतां प्रभो ॥ 45 ॥",
+      "translit": "Śrīpate vāsudeveśa devakīpriyanandana |\nBhaktamandāra me dehi tanayaṁ jagatāṁ prabho || 45 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "जगन्नाथ रमानाथ भूमिनाथ दयानिधे ।\nवासुदेवेश सर्वेश देहि मे तनयं प्रभो ॥ 46 ॥",
+      "translit": "Jagannātha ramānātha bhūminātha dayānidhe |\nVāsudeveśa sarveśa dehi me tanayaṁ prabho || 46 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "श्रीनाथ कमलपत्राक्ष वासुदेव जगत्पते ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 47 ॥",
+      "translit": "Śrīnātha kamalapatrākṣa vāsudeva jagatpate |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 47 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "दासमन्दार गोविन्द भक्तचिन्तामणे प्रभो ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 48 ॥",
+      "translit": "Dāsamandāra govinda bhaktacintāmaṇe prabho |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 48 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "गोविन्द पुण्डरीकाक्ष रमानाथ महाप्रभो ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 49 ॥",
+      "translit": "Govinda puṇḍarīkākṣa ramānātha mahāprabho |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 49 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "श्रीनाथ कमलपत्राक्ष गोविन्द मधुसूदन ।\nसत्पुत्रफल (मत्पुत्रफल)-सिद्ध्यर्थं भजामि त्वां जनार्दन ॥ 50 ॥",
+      "translit": "Śrīnātha kamalapatrākṣa govinda madhusūdana |\nSatputraphala (matputraphala)-siddhyarthaṁ bhajāmi tvāṁ janārdana || 50 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "स्तन्यं पिबन्तं जननीमुखाम्बुजं\nविलोक्य मन्दस्मितमुज्ज्वलाङ्गम् ।\nस्पृशन्तमन्यस्तनमङ्गुलीभिः\nवन्दे यशोदाङ्कगतं मुकुन्दम् ॥ 51 ॥",
+      "translit": "Stanyaṁ pibantaṁ jananīmukhāmbujaṁ\nVilokya mandasmitamujjvalāṅgam |\nSpṛśantamanyastanamaṅgulībhiḥ\nVande yaśodāṅkagataṁ mukundam || 51 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "याचेऽहं पुत्रसन्तानं भवन्तं पद्मलोचन ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 52 ॥",
+      "translit": "Yāce’haṁ putrasantānaṁ bhavantaṁ padmalocana |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 52 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "अस्माकं पुत्रसम्पत्ते-श्चिन्तयामि जगत्पते ।\nशीघ्रं मे देहि दातव्यं भवता मुनिवन्दित ॥ 53 ॥",
+      "translit": "Asmākaṁ putrasampatte-ścintayāmi jagatpate |\nŚīghraṁ me dehi dātavyaṁ bhavatā munivandita || 53 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "वासुदेव जगन्नाथ श्रीपते पुरुषोत्तम ।\nकुरु मां पुत्रदत्तं च कृष्ण देवेन्द्रपूजितः ॥ 54 ॥",
+      "translit": "Vāsudeva jagannātha śrīpate puruṣottama |\nKuru māṁ putradattaṁ ca kṛṣṇa devendrapūjitaḥ || 54 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "कुरु मां पुत्रदत्तं च यशोदाप्रियनन्दन ।\nमह्यं च पुत्रसन्तानं दातव्यं भवता हरे ॥ 55 ॥",
+      "translit": "Kuru māṁ putradattaṁ ca yaśodāpriyanandana |\nMahyaṁ ca putrasantānaṁ dātavyaṁ bhavatā hare || 55 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "वासुदेव जगन्नाथ गोविन्द देवकीसुत ।\nदेहि मे तनयं राम कौसल्याप्रियनन्दन ॥ 56 ॥",
+      "translit": "Vāsudeva jagannātha govinda devakīsuta |\nDehi me tanayaṁ rāma kausalyāpriyanandana || 56 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "पद्मपत्राक्ष गोविन्द विष्णो वामन माधव ।\nदेहि मे तनयं सीता-प्राणनायक राघव ॥ 57 ॥",
+      "translit": "Padmapatrākṣa govinda viṣṇo vāmana mādhava |\nDehi me tanayaṁ sītā-prāṇanāyaka rāghava || 57 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "कञ्जाक्ष कृष्ण देवेन्द्र-मण्डित मुनिवन्दित ।\nलक्ष्मणाग्रज श्रीराम देहि मे तनयं सदा ॥ 58 ॥",
+      "translit": "Kañjākṣa kṛṣṇa devendra-maṇḍita munivandita |\nLakṣmaṇāgraja śrīrāma dehi me tanayaṁ sadā || 58 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "देहि मे तनयं राम दशरथप्रियनन्दन ।\nसीतानायक कञ्जाक्ष मुचुकुन्दवरप्रद ॥ 59 ॥",
+      "translit": "Dehi me tanayaṁ rāma daśarathapriyanandana |\nSītānāyaka kañjākṣa mucukundavaraprada || 59 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "विभीषणाय या लङ्का भवता वलीयता प्रभो (विभीषणस्यया लङ्का प्रदत्ता भवता पुरा)   ।\nअस्माकं तत्प्रकारेण तनयं देहि माधव ॥ 60 ॥",
+      "translit": "Vibhīṣaṇāya yā laṅkā bhavatā valīyatā prabho (vibhīṣaṇasyayā laṅkā pradattā bhavatā purā) |\nAsmākaṁ tatprakāreṇa tanayaṁ dehi mādhava || 60 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "भवदीयपदाम्भोजे चिन्तयामि निरन्तरम् ।\nदेहि मे तनयं सीता-प्राणवल्लभ राघव ॥ 61 ॥",
+      "translit": "Bhavadīyapadāmbhoje cintayāmi nirantaram |\nDehi me tanayaṁ sītā-prāṇavallabha rāghava || 61 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "राम मत्काम्यवरद पुत्रोत्पत्तिफलप्रद ।\nदेहि मे तनयं श्रीश कमलासनवन्दित ॥ 62 ॥",
+      "translit": "Rāma matkāmyavarada putrotpattiphalaprada |\nDehi me tanayaṁ śrīśa kamalāsanavandita || 62 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "राम राघव सीतेश लक्ष्मणानुज देहि मे ।\nभाग्यवत्पुत्रसन्तानं दशरथात्मज श्रीपते ॥ 63 ॥",
+      "translit": "Rāma rāghava sīteśa lakṣmaṇānuja dehi me |\nBhāgyavatputrasantānaṁ daśarathātmaja śrīpate || 63 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "देवकीगर्भसञ्जात यशोदाप्रियनन्दन ।\nदेहि मे तनयं राम कृष्ण गोपाल माधव ॥ 64 ॥",
+      "translit": "Devakīgarbhasañjāta yaśodāpriyanandana |\nDehi me tanayaṁ rāma kṛṣṇa gopāla mādhava || 64 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "कृष्ण माधव गोविन्द वामनाच्युत शङ्कर ।\nदेहि मे तनयं श्रीश गोपबालकनायक ॥ 65 ॥",
+      "translit": "Kṛṣṇa mādhava govinda vāmanācyuta śaṅkara |\nDehi me tanayaṁ śrīśa gopabālakanāyaka || 65 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "गोपबाल महाधन्य गोविन्दाच्युत माधव ।\nदेहि मे तनयं कृष्ण वासुदेव जगत्पते ॥ 66 ॥",
+      "translit": "Gopabāla mahādhanya govindācyuta mādhava |\nDehi me tanayaṁ kṛṣṇa vāsudeva jagatpate || 66 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "दिशतु दिशतु पुत्रं देवकीनन्दनोऽयं\nदिशतु दिशतु शीघ्रं भाग्यवत्पुत्रलाभम् ।\nदिशतु दिशतु श्रीशो राघवो रामचन्द्रो\nदिशतु दिशतु पुत्रं वंशविस्तारहेतोः ॥ 67 ॥",
+      "translit": "Diśatu diśatu putraṁ devakīnandano’yaṁ\nDiśatu diśatu śīghraṁ bhāgyavatputralābham |\nDiśatu diśatu śrīśo rāghavo rāmacandro\nDiśatu diśatu putraṁ vaṁśavistārahetoḥ || 67 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "ददातु मां वासुदेवोही (दीयतां वासुदेवेन) तनयोमत्प्रियः सुतम् (सुतः) ।\nकुमारो नन्दनः सीता-नायकॊ-विशदा मम (नायकेन सदा मम) ॥ 68 ॥",
+      "translit": "Dadātu māṁ vāsudevohī (dīyatāṁ vāsudevena) tanayomatpriyaḥ sutam (sutaḥ) |\nKumāro nandanaḥ sītā-nāyakaॊ-viśadā mama (nāyakena sadā mama) || 68 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "राम राघव गोविन्द देवकीसुत माधव ।\nदेहि मे तनयं श्रीश गोपबालकनायक ॥ 69 ॥",
+      "translit": "Rāma rāghava govinda devakīsuta mādhava |\nDehi me tanayaṁ śrīśa gopabālakanāyaka || 69 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "वंशविस्तारकं पुत्रं देहि मे मधुसूदन ।\nसुतं देहि सुतं देहि त्वामहं शरणं गतः ॥ 70 ॥",
+      "translit": "Vaṁśavistārakaṁ putraṁ dehi me madhusūdana |\nSutaṁ dehi sutaṁ dehi tvāmahaṁ śaraṇaṁ gataḥ || 70 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "ममाभीष्टसुतं देहि कंसारे माधवाच्युत ।\nसुतं देहि सुतं देहि त्वामहं शरणं गतः ॥ 71 ॥",
+      "translit": "Mamābhīṣṭasutaṁ dehi kaṁsāre mādhavācyuta |\nSutaṁ dehi sutaṁ dehi tvāmahaṁ śaraṇaṁ gataḥ || 71 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "चन्द्रार्क-कल्पपर्यन्तं तनयं देहि माधव ।\nसुतं देहि सुतं देहि त्वामहं शरणं गतः ॥ 72 ॥",
+      "translit": "Candrārka-kalpaparyantaṁ tanayaṁ dehi mādhava |\nSutaṁ dehi sutaṁ dehi tvāmahaṁ śaraṇaṁ gataḥ || 72 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "विद्यावन्तं बुद्धिमन्तं श्रीमन्तं तनयं सदा ।\nदेहि मे तनयं कृष्ण देवकीनन्दनं सदा (देवकीनन्दन प्रभो) ॥ 73 ॥",
+      "translit": "Vidyāvantaṁ buddhimantaṁ śrīmantaṁ tanayaṁ sadā |\nDehi me tanayaṁ kṛṣṇa devakīnandanaṁ sadā (devakīnandana prabho) || 73 ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "नमामि त्वां पद्मनेत्र सुतलाभाय कामदम् ।\nमुकुन्दं पुण्डरीकाक्षं गोविन्दं मधुसूदनम् ॥ 74 ॥",
+      "translit": "Namāmi tvāṁ padmanetra sutalābhāya kāmadam |\nMukundaṁ puṇḍarīkākṣaṁ govindaṁ madhusūdanam || 74 ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "भगवन् कृष्ण गोविन्द सर्वकामफलप्रद ।\nदेहि मे तनयं स्वामिन् त्वामहं शरणं गतः ॥ 75 ॥",
+      "translit": "Bhagavan kṛṣṇa govinda sarvakāmaphalaprada |\nDehi me tanayaṁ svāmin tvāmahaṁ śaraṇaṁ gataḥ || 75 ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "स्वामिन् त्वं भगवन् राम कृष्ण माधव कामद ।\nदेहि मे तनयं नित्यं त्वामहं शरणं गतः ॥ 76 ॥",
+      "translit": "Svāmin tvaṁ bhagavan rāma kṛṣṇa mādhava kāmada |\nDehi me tanayaṁ nityaṁ tvāmahaṁ śaraṇaṁ gataḥ || 76 ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "तनयं देहि गोविन्द कञ्जाक्ष कमलापते ।\nसुतं देहि सुतं देहि त्वामहं शरणं गतः ॥ 77 ॥",
+      "translit": "Tanayaṁ dehi govinda kañjākṣa kamalāpate |\nSutaṁ dehi sutaṁ dehi tvāmahaṁ śaraṇaṁ gataḥ || 77 ||"
+    },
+    {
+      "label": "Passage 80",
+      "text": "पद्मापते पद्मनेत्र पद्मजनक माधव (प्रद्युम्नजनक प्रभो) ।\nसुतं देहि सुतं देहि त्वामहं शरणं गतः ॥ 78 ॥",
+      "translit": "Padmāpate padmanetra padmajanaka mādhava (pradyumnajanaka prabho) |\nSutaṁ dehi sutaṁ dehi tvāmahaṁ śaraṇaṁ gataḥ || 78 ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "शङ्खचक्रगदाखड्ग शार्ङ्गपाणे रमापते ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 79 ॥",
+      "translit": "Śaṅkhacakragadākhaḍga śārṅgapāṇe ramāpate |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 79 ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "नारायण रमानाथ राजीवपत्रलोचन ।\nसुतं मे देहि देवेश पद्मपद्मानुवन्दित ॥ 80 ॥",
+      "translit": "Nārāyaṇa ramānātha rājīvapatralocana |\nSutaṁ me dehi deveśa padmapadmānuvandita || 80 ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "राम माधव गोविन्द देवकीवरनन्दन ।\nरुक्मिणीनाथ सर्वेश नारदादिसुरार्चित ॥ 81 ॥",
+      "translit": "Rāma mādhava govinda devakīvaranandana |\nRukmiṇīnātha sarveśa nāradādisurārcita || 81 ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "देवकीसुत गोविन्द वासुदेव जगत्पते ।\nदेहि मे तनयं श्रीश गोपबालकनायक ॥ 82 ॥",
+      "translit": "Devakīsuta govinda vāsudeva jagatpate |\nDehi me tanayaṁ śrīśa gopabālakanāyaka || 82 ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "मुनिवन्दित गोविन्द रुक्मिणीवल्लभ प्रभो ।\nदेहि मे तनयं श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 83 ॥",
+      "translit": "Munivandita govinda rukmiṇīvallabha prabho |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 83 ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "गोपिका लूनपुष्पणां मकरन्द रथप्रिय (गोपिकार्जितपङ्केजमरन्दासक्तमानस)।\nदेहि मे तनयं श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः )॥ 84 ॥",
+      "translit": "Gopikā lūnapuṣpaṇāṁ makaranda rathapriya (gopikārjitapaṅkejamarandāsaktamānasa) |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ ) || 84 ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "र्रमा हृदय राजीव लोलमाधव कामद । (रमाहृदय पङ्केजलोल माधव कामद)\nममाभीष्टसुतं देहि त्वामहं शरणं गतः ॥ 85 ॥",
+      "translit": "Rramā hṛdaya rājīva lolamādhava kāmada | (ramāhṛdaya paṅkejalola mādhava kāmada)\nMamābhīṣṭasutaṁ dehi tvāmahaṁ śaraṇaṁ gataḥ || 85 ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "वासुदेव रमानाथ दासानां मङ्गलप्रद ।\nदेहि मे तनयं कृष्ण त्वामहं शरणं गतः ॥ 86 ॥",
+      "translit": "Vāsudeva ramānātha dāsānāṁ maṅgalaprada |\nDehi me tanayaṁ kṛṣṇa tvāmahaṁ śaraṇaṁ gataḥ || 86 ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "कल्याणप्रद गोविन्द मुरारे मुनिवन्दित ।\nदेहि मे तनयं  श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 87 ॥",
+      "translit": "Kalyāṇaprada govinda murāre munivandita |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 87 ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "पुत्रप्रद मुकुन्देश रुक्मिणीवल्लभ प्रभो ।\nदेहि मे तनयं  श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 88 ॥",
+      "translit": "Putraprada mukundeśa rukmiṇīvallabha prabho |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 88 ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "पुण्डरीकाक्ष गोविन्द वासुदेव जगत्पते ।\nदेहि मे तनयं श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 89 ॥",
+      "translit": "Puṇḍarīkākṣa govinda vāsudeva jagatpate |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 89 ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "दयानिधे वासुदेव मुकुन्द मुनिवन्दित ।\nदेहि मे तनयं श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 90 ॥",
+      "translit": "Dayānidhe vāsudeva mukunda munivandita |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 90 ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "पुत्रसम्पत्प्रदातारं गोविन्दं देवपूजितम् ।\nवन्दामहे सदा कृष्णं पुत्रलाभप्रदायिनम् ॥ 91 ॥",
+      "translit": "Putrasampatpradātāraṁ govindaṁ devapūjitam |\nVandāmahe sadā kṛṣṇaṁ putralābhapradāyinam || 91 ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "कारुण्यनिधये गोपीवल्लभाय मुरारये ।\nनमस्ते पुत्रलाभार्थं देहि मे तनयं विभो ॥ 92 ॥",
+      "translit": "Kāruṇyanidhaye gopīvallabhāya murāraye |\nNamaste putralābhārthaṁ dehi me tanayaṁ vibho || 92 ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "नमस्तस्मै रमेशाय रुक्मिणीवल्लभाय ते ।\nदेहि मे तनयं श्रीश गोपबालकनायक ॥ 93 ॥",
+      "translit": "Namastasmai rameśāya rukmiṇīvallabhāya te |\nDehi me tanayaṁ śrīśa gopabālakanāyaka || 93 ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "नमस्ते वासुदेवाय नित्यश्रीकामुकाय च ।\nपुत्रदाय च सर्पेन्द्र....शायिने रङ्गशायिने ॥ 94 ॥",
+      "translit": "Namaste vāsudevāya nityaśrīkāmukāya ca |\nPutradāya ca sarpendra....śāyine raṅgaśāyine || 94 ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "रङ्गशायिन् रमानाथ मङ्गलप्रद माधव ।\nदेहि मे तनयं श्रीश गोपबालकनायक ॥ 95 ॥",
+      "translit": "Raṅgaśāyin ramānātha maṅgalaprada mādhava |\nDehi me tanayaṁ śrīśa gopabālakanāyaka || 95 ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "दासस्य मे सुतं देहि दीनमन्दार राघव ।\nसुतं देहि सुतं देहि पुत्रं देहि रमापते ॥ 96 ॥",
+      "translit": "Dāsasya me sutaṁ dehi dīnamandāra rāghava |\nSutaṁ dehi sutaṁ dehi putraṁ dehi ramāpate || 96 ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "यशोदातनयाभीष्ट पुत्रदानरतः सदा ।\nदेहि मे तनयं  श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 97 ॥",
+      "translit": "Yaśodātanayābhīṣṭa putradānarataḥ sadā |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 97 ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "मदिष्टदेव गोविन्द वासुदेव जनार्दन ।\nदेहि मे तनयं श्रीश (कृष्ण) गोपबालकनायक (त्वामहं शरणं गतः) ॥ 98 ॥",
+      "translit": "Madiṣṭadeva govinda vāsudeva janārdana |\nDehi me tanayaṁ śrīśa (kṛṣṇa) gopabālakanāyaka (tvāmahaṁ śaraṇaṁ gataḥ) || 98 ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "नीतिमान् धनवान् पुत्रो विद्यावांश्च प्रजापते ।\nभगवंस्त्वत्कृपायाश्च वासुदेवेन्द्रपूजित ॥ 99 ॥",
+      "translit": "Nītimān dhanavān putro vidyāvāṁśca prajāpate |\nBhagavaṁstvatkṛpāyāśca vāsudevendrapūjita || 99 ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "यः पठेत् पुत्रशतकं सोऽपि सत्पुत्रवान् भवेत् ।\nश्रीवासुदेवकथितं स्तोत्ररत्नं सुखाय च ॥ 100 ॥",
+      "translit": "Yaḥ paṭhet putraśatakaṁ so’pi satputravān bhavet |\nŚrīvāsudevakathitaṁ stotraratnaṁ sukhāya ca || 100 ||"
+    },
+    {
+      "label": "Passage 103",
+      "text": "जपकाले पठेन्नित्यं पुत्रलाभं धनं श्रियम् ।\nऐश्वर्यं राजसम्मानं सद्यो याति न संशयः ॥ 101 ॥",
+      "translit": "Japakāle paṭhennityaṁ putralābhaṁ dhanaṁ śriyam |\nAiśvaryaṁ rājasammānaṁ sadyo yāti na saṁśayaḥ || 101 ||"
+    }
+  ]
+}

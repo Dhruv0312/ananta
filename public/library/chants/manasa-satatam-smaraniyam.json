@@ -1,0 +1,41 @@
+{
+  "id": "manasa-satatam-smaraniyam",
+  "slug": "manasa-satatam-smaraniyam",
+  "title": "Manasa Satatam Smaraniyam",
+  "sanskritTitle": "मनसा सततं स्मरणीयम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "मनसा सततं स्मरणीयम्\nवचसा सततं वदनीयम्\nलोकहितं मम करणीयम् ॥ लोकहितम् ॥",
+      "translit": "Manasā satataṁ smaraṇīyam\nVacasā satataṁ vadanīyam\nLokahitaṁ mama karaṇīyam || lokahitam ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "न भोगभवने रमणीयम्\nन च सुखशयने शयनीयनम्\nअहर्निशं जागरणीयम्\nलोकहितं मम करणीयम् ॥ मनसा ॥",
+      "translit": "Na bhogabhavane ramaṇīyam\nNa ca sukhaśayane śayanīyanam\nAharniśaṁ jāgaraṇīyam\nLokahitaṁ mama karaṇīyam || manasā ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "न जातु दुःखं गणनीयम्\nन च निजसौख्यं मननीयम्\nकार्यक्षेत्रे त्वरणीयम्\nलोकहितं मम करणीयम् ॥ मनसा ॥",
+      "translit": "Na jātu duḥkhaṁ gaṇanīyam\nNa ca nijasaukhyaṁ mananīyam\nKāryakṣetre tvaraṇīyam\nLokahitaṁ mama karaṇīyam || manasā ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "दुःखसागरे तरणीयम्\nकष्टपर्वते चरणीयम्\nविपत्तिविपिने भ्रमणीयम्\nलोकहितं मम करणीयम् ॥ मनसा ॥",
+      "translit": "Duḥkhasāgare taraṇīyam\nKaṣṭaparvate caraṇīyam\nVipattivipine bhramaṇīyam\nLokahitaṁ mama karaṇīyam || manasā ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "गहनारण्ये घनान्धकारे\nबन्धुजना ये स्थिता गह्वरे\nतत्रा मया सञ्चरणीयम्\nलोकहितं मम करणीयम् ॥ मनसा ॥",
+      "translit": "Gahanāraṇye ghanāndhakāre\nBandhujanā ye sthitā gahvare\nTatrā mayā sañcaraṇīyam\nLokahitaṁ mama karaṇīyam || manasā ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "रचन: सि. श्रीधर भास्कर वर्णॆकर",
+      "translit": "Racana: si. śrīdhara bhāskara varṇaॆkara"
+    }
+  ]
+}

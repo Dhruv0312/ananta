@@ -1,0 +1,90 @@
+{
+  "slug": "ashtavakra-gita",
+  "number": 5,
+  "sanskritLabel": "प्रकरण 5",
+  "subtitle": "Stages of Dissolution of Consciousness",
+  "title": "Laya — Stages of Dissolution of Consciousness",
+  "slokaRange": "Verses 1–4",
+  "summary": "Ashtavakra instructs Janaka that the world and its objects and the experiences in the world are all imagines and unreal and exhorts him therefore to gain equanimity of perception and get dissolved in the self.",
+  "audioUrl": "https://archive.org/download/ashtaavakra-gita/ASHTAAVAKRA%20GITA%201%20to%2017.mp3",
+  "audioDurationSec": 2362,
+  "chapterStartSec": 873.4,
+  "chapterEndSec": 931.9,
+  "hindiAudioUrl": "https://archive.org/download/AshtavakraGitaHindiAudiobook/Adhyaay%2004%20to%2009.mp3",
+  "hindiAudioDurationSec": 648,
+  "hindiStartSec": 118.5,
+  "hindiEndSec": 208.7,
+  "hindiLabel": "Adhyaay 5",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "अष्टावक्र उवाच ",
+        "न ते संगोऽस्ति केनापि",
+        "किं शुद्धस्त्यक्तुमिच्छसि।",
+        "संघातविलयं कुर्वन्-",
+        "नेवमेव लयं व्रज॥"
+      ],
+      "iast": [
+        "asht'aavakra uvaacha ",
+        "na te sango'sti kenaapi",
+        "kim shuddhastyaktumichchhasi.",
+        "sanghaatavilayam kurvan-",
+        "nevameva layam vraja.."
+      ],
+      "translation": "Ashtavakra said: You are not bound by anything. What does a pure person like you need to renounce? Putting the complex organism to rest, you can find peace.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "उदेति भवतो विश्वं",
+        "वारिधेरिव बुद्बुदः।",
+        "इति ज्ञात्वैकमात्मानं",
+        "एवमेव लयं व्रज॥"
+      ],
+      "iast": [
+        "udeti bhavato vishvam",
+        "vaaridheriva budbudah.",
+        "iti jnyaatvaikamaatmaanam",
+        "evameva layam vraja.."
+      ],
+      "translation": "All this arises out of you, like a bubble out of the sea. Knowing yourself like this to be but one, you can find peace.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "प्रत्यक्षमप्यवस्तुत्वाद्",
+        "विश्वं नास्त्यमले त्वयि।",
+        "रज्जुसर्प इव व्यक्तं",
+        "एवमेव लयं व्रज॥"
+      ],
+      "iast": [
+        "pratyakshamapyavastutvaad",
+        "vishvam naastyamale tvayi.",
+        "rajjusarpa iva vyaktam",
+        "evameva layam vraja.."
+      ],
+      "translation": "In spite of being in front of your eyes, all this, being insubstantial, does not exist in you, spotless as you are. It is an appearance like the snake in a rope, so you can find peace.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "समदुःखसुखः पूर्ण",
+        "आशानैराश्ययोः समः।",
+        "समजीवितमृत्युः सन्-",
+        "नेवमेव लयं व्रज॥"
+      ],
+      "iast": [
+        "samaduhkhasukhah poorna",
+        "aashaanairaashyayoh samah.",
+        "samajeevitamrityuh san-",
+        "nevameva layam vraja.."
+      ],
+      "translation": "Equal in pain and in pleasure, equal in hope and in disappointment, equal in life and in death, and complete as you are, you can find peace.",
+      "translator": "John Richards"
+    }
+  ]
+}

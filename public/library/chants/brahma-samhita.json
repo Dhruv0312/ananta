@@ -1,0 +1,326 @@
+{
+  "id": "brahma-samhita",
+  "slug": "brahma-samhita",
+  "title": "Brahma Samhita",
+  "sanskritTitle": "ब्रह्म संहिता",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ईश्वरः परमः कृष्णः सच्चिदानन्दविग्रहः ।\nअनादिरादिर्गोविन्दः सर्वकारणकारणम् ॥ 1 ॥",
+      "translit": "Īśvaraḥ paramaḥ kṛṣṇaḥ saccidānandavigrahaḥ |\nAnādirādirgovindaḥ sarvakāraṇakāraṇam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सहस्रपत्रकमलं गोकुलाख्यं महत्पदम् ।\nतत्कर्णिकारं तद्धाम तदनन्ताशसम्भवम् ॥ 2 ॥",
+      "translit": "Sahasrapatrakamalaṁ gokulākhyaṁ mahatpadam |\nTatkarṇikāraṁ taddhāma tadanantāśasambhavam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कर्णिकारं महद्यन्त्रं षट्कोणं वज्रकीलकम्\nषडङ्ग षट्पदीस्थानं प्रकृत्या पुरुषेण च ।\nप्रेमानन्दमहानन्दरसेनावस्थितं हि यत्\nज्योतीरूपेण मनुना कामबीजेन सङ्गतम् ॥ 3 ॥",
+      "translit": "Karṇikāraṁ mahadyantraṁ ṣaṭkoṇaṁ vajrakīlakam\nṢaḍaṅga ṣaṭpadīsthānaṁ prakṛtyā puruṣeṇa ca |\nPremānandamahānandarasenāvasthitaṁ hi yat\nJyotīrūpeṇa manunā kāmabījena saṅgatam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "तत्किञ्जल्कं तदंशानां तत्पत्राणि श्रियामपि ॥ 4 ॥",
+      "translit": "Tatkiñjalkaṁ tadaṁśānāṁ tatpatrāṇi śriyāmapi || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "चतुरस्रं तत्परितः श्वेतद्वीपाख्यमद्भुतम् ।\nचतुरस्रं चतुर्मूर्तेश्चतुर्धाम चतुष्कृतम् ।\nचतुर्भिः पुरुषार्थैश्च चतुर्भिर्हेतुभिर्वृतम् ।\nशूलैर्दशभिरानद्धमूर्ध्वाधो दिग्विदिक्ष्वपि ।\nअष्टभिर्निधिभिर्जुष्टमष्टभिः सिद्धिभिस्तथा ।\nमनुरूपैश्च दशभिर्दिक्पालैः परितो वृतम् ।\nश्यामैर्गौरैश्च रक्तैश्च शुक्लैश्च पार्षदर्षभैः ।\nशोभितं शक्तिभिस्ताभिरद्भुताभिः समन्ततः ॥ 5 ॥",
+      "translit": "Caturasraṁ tatparitaḥ śvetadvīpākhyamadbhutam |\nCaturasraṁ caturmūrteścaturdhāma catuṣkṛtam |\nCaturbhiḥ puruṣārthaiśca caturbhirhetubhirvṛtam |\nŚūlairdaśabhirānaddhamūrdhvādho digvidikṣvapi |\nAṣṭabhirnidhibhirjuṣṭamaṣṭabhiḥ siddhibhistathā |\nManurūpaiśca daśabhirdikpālaiḥ parito vṛtam |\nŚyāmairgauraiśca raktaiśca śuklaiśca pārṣadarṣabhaiḥ |\nŚobhitaṁ śaktibhistābhiradbhutābhiḥ samantataḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "एवं ज्योतिर्मयो देवः सदानन्दं परात्परः ।\nआत्मारामस्य तस्यास्ति प्रकृत्या न समागमः ॥ 6 ॥",
+      "translit": "Evaṁ jyotirmayo devaḥ sadānandaṁ parātparaḥ |\nĀtmārāmasya tasyāsti prakṛtyā na samāgamaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "माययाऽरममाणस्य न वियोगस्तया सह ।\nआत्मना रमया रेमे त्यक्तकालं सिसृक्षया ॥ 7 ॥",
+      "translit": "Māyayā’ramamāṇasya na viyogastayā saha |\nĀtmanā ramayā reme tyaktakālaṁ sisṛkṣayā || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "नियतिः सा रमादेवी तत्प्रिया तद्वशं तदा ।\nतल्लिङ्गं भगवान् शम्भुर्जोतिरूपः सनातनः ।\nया योनिः सापराशक्तिः कामो बीजं महद्धरेः ॥ 8 ॥",
+      "translit": "Niyatiḥ sā ramādevī tatpriyā tadvaśaṁ tadā |\nTalliṅgaṁ bhagavān śambhurjotirūpaḥ sanātanaḥ |\nYā yoniḥ sāparāśaktiḥ kāmo bījaṁ mahaddhareḥ || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "लिङ्गयोन्यात्मिका जाता इमा माहेश्वरी प्रजाः ॥ 9 ॥",
+      "translit": "Liṅgayonyātmikā jātā imā māheśvarī prajāḥ || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "शक्तिमान् पुरुषः सोऽयं लिङ्गरूपी महेश्वरः ।\nतस्मिन्नाविरभूल्लिङ्गे महाविष्णुर्जगत्पतिः ॥ 10 ॥",
+      "translit": "Śaktimān puruṣaḥ so’yaṁ liṅgarūpī maheśvaraḥ |\nTasminnāvirabhūlliṅge mahāviṣṇurjagatpatiḥ || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "सहस्रशीर्षा पुरुषः सहस्राक्षः सहस्रपात् ।\nसहस्रबाहुर्विश्वात्मा सहस्रांशः सहस्रसूः ॥ 11 ॥",
+      "translit": "Sahasraśīrṣā puruṣaḥ sahasrākṣaḥ sahasrapāt |\nSahasrabāhurviśvātmā sahasrāṁśaḥ sahasrasūḥ || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "नारायणः स भगवानापस्तस्मात्सनातनात् ।\nआविरासीत्कारणार्णो निधिः सङ्कर्षणात्मकः ।\nयोगनिद्रां गतस्तस्मिन् सहस्रांशः स्वयं महान् ॥ 12 ॥",
+      "translit": "Nārāyaṇaḥ sa bhagavānāpastasmātsanātanāt |\nĀvirāsītkāraṇārṇo nidhiḥ saṅkarṣaṇātmakaḥ |\nYoganidrāṁ gatastasmin sahasrāṁśaḥ svayaṁ mahān || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "तद्रोमबिल जालेषु बीजं सङ्कर्षणस्य च ।\nहैमान्यण्डानि जातानि महाभूतावृतानि तु ॥ 13 ॥",
+      "translit": "Tadromabila jāleṣu bījaṁ saṅkarṣaṇasya ca |\nHaimānyaṇḍāni jātāni mahābhūtāvṛtāni tu || 13 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "प्रत्यण्डमेवमेकांशादेकांशाद्विशति स्वयम् ।\nसहस्रमूर्धा विश्वात्मा महाविष्णुः सनातनः ॥ 14 ॥",
+      "translit": "Pratyaṇḍamevamekāṁśādekāṁśādviśati svayam |\nSahasramūrdhā viśvātmā mahāviṣṇuḥ sanātanaḥ || 14 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "वामाङ्गादसृजद्विष्णुं दक्षिणाङ्गात्प्रजापतिम् ।\nज्योतिर्लिङ्गमयं शम्भुं कूर्चदेशादवासृजत् ॥ 15 ॥",
+      "translit": "Vāmāṅgādasṛjadviṣṇuṁ dakṣiṇāṅgātprajāpatim |\nJyotirliṅgamayaṁ śambhuṁ kūrcadeśādavāsṛjat || 15 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "अहङ्कारात्मकं विश्वं तस्मादेतद्व्यजायत ॥ 16 ॥",
+      "translit": "Ahaṅkārātmakaṁ viśvaṁ tasmādetadvyajāyata || 16 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "अथ तैस्त्रिविधैर्वेशैर्लीलामुद्वहतः किल ।\nयोगनिद्रा भगवती तस्य श्रीरिव सङ्गता ॥ 17 ॥",
+      "translit": "Atha taistrividhairveśairlīlāmudvahataḥ kila |\nYoganidrā bhagavatī tasya śrīriva saṅgatā || 17 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "ससृक्षायां ततो नाभेस्तस्य पद्मं विनिर्ययौ ।\nतन्नालं हेमनलिनं ब्रह्मणो लोकमद्भुतम् ॥ 18 ॥",
+      "translit": "Sasṛkṣāyāṁ tato nābhestasya padmaṁ viniryayau |\nTannālaṁ hemanalinaṁ brahmaṇo lokamadbhutam || 18 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "तत्त्वानि पूर्वरूढानि कारणानि परस्परम् ।\nसमवायाप्रयोगाच्च विभिन्नानि पृथक् पृथक् ।\nचिच्छक्त्या सज्जमानोऽथ भगवानादिपूरुषः ।\nयोजयन्मायया देवो योगनिद्रामकल्पयत् ॥ 19 ॥",
+      "translit": "Tattvāni pūrvarūḍhāni kāraṇāni parasparam |\nSamavāyāprayogācca vibhinnāni pṛthak pṛthak |\nCicchaktyā sajjamāno’tha bhagavānādipūruṣaḥ |\nYojayanmāyayā devo yoganidrāmakalpayat || 19 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "योजयित्वा तु तान्येव प्रविवेश स्वयं गुहाम् ।\nगुहां प्रविष्टे तस्मिंस्तु जीवात्मा प्रतिबुध्यते ॥ 20 ॥",
+      "translit": "Yojayitvā tu tānyeva praviveśa svayaṁ guhām |\nGuhāṁ praviṣṭe tasmiṁstu jīvātmā pratibudhyate || 20 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "स नित्यो नित्यसम्बन्धः प्रकृतिश्च परैव सा ॥ 21 ॥",
+      "translit": "Sa nityo nityasambandhaḥ prakṛtiśca paraiva sā || 21 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "एवं सर्वात्मसम्बन्धं नाभ्यां पद्मं हरेरभूत् ।\nतत्र ब्रह्माभवद्भूयश्चतुर्वेदी चतुर्मुखः ॥ 22 ॥",
+      "translit": "Evaṁ sarvātmasambandhaṁ nābhyāṁ padmaṁ harerabhūt |\nTatra brahmābhavadbhūyaścaturvedī caturmukhaḥ || 22 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "स जातो भगवच्छक्त्या तत्कालं किल चोदितः ।\nसिसृक्षायां मतिं चक्रे पूर्वसंस्कारसंस्कृतः ।\nददर्श केवलं ध्वान्तं नान्यत्किमपि सर्वतः ॥ 23 ॥",
+      "translit": "Sa jāto bhagavacchaktyā tatkālaṁ kila coditaḥ |\nSisṛkṣāyāṁ matiṁ cakre pūrvasaṁskārasaṁskṛtaḥ |\nDadarśa kevalaṁ dhvāntaṁ nānyatkimapi sarvataḥ || 23 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "उवाच पुरतस्तस्मै तस्य दिव्या सरस्वती ।\nकामः कृष्णाय गोविन्द हे गोपीजन इत्यपि ।\nवल्लभाय प्रिया वह्नेर्मन्त्रं ते दास्यति प्रियम् ॥ 24 ॥",
+      "translit": "Uvāca puratastasmai tasya divyā sarasvatī |\nKāmaḥ kṛṣṇāya govinda he gopījana ityapi |\nVallabhāya priyā vahnermantraṁ te dāsyati priyam || 24 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "तपस्त्वं तप एतेन तव सिद्धिर्भविष्यति ॥ 25 ॥",
+      "translit": "Tapastvaṁ tapa etena tava siddhirbhaviṣyati || 25 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "अथ तेपे स सुचिरं प्रीणन् गोविन्दमव्ययम् ।\nश्वेतद्वीपपतिं कृष्णं गोलोकस्थं परात्परम् ।\nप्रकृत्या गुणरूपिण्या रूपिण्या पर्युपासितम् ।\nसहस्रदलसम्पन्ने कोटिकिञ्जल्कबृंहिते ।\nभूमिश्चिन्तामणिस्तत्र कर्णिकारे महासने ।\nसमासीनं चिदानन्दं ज्योतिरूपं सनातनम् ।\nशब्दब्रह्ममयं वेणुं वादयन्तं मुखाम्बुजे ।\nविलासिनीगणवृतं स्वैः स्वैरंशैरभिष्टुतम् ॥ 26 ॥",
+      "translit": "Atha tepe sa suciraṁ prīṇan govindamavyayam |\nŚvetadvīpapatiṁ kṛṣṇaṁ golokasthaṁ parātparam |\nPrakṛtyā guṇarūpiṇyā rūpiṇyā paryupāsitam |\nSahasradalasampanne koṭikiñjalkabṛṁhite |\nBhūmiścintāmaṇistatra karṇikāre mahāsane |\nSamāsīnaṁ cidānandaṁ jyotirūpaṁ sanātanam |\nŚabdabrahmamayaṁ veṇuṁ vādayantaṁ mukhāmbuje |\nVilāsinīgaṇavṛtaṁ svaiḥ svairaṁśairabhiṣṭutam || 26 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "अथ वेणुनिनादस्य त्रयीमूर्तिमयी गतिः ।\nस्फुरन्ती प्रविवेशाशु मुखाब्जानि स्वयम्भुवः ।\nगायत्रीं गायतस्तस्मादधिगत्य सरोजजः ।\nसंस्कृतश्चादिगुरुणा द्विजतामगमत्ततः ॥ 27 ॥",
+      "translit": "Atha veṇuninādasya trayīmūrtimayī gatiḥ |\nSphurantī praviveśāśu mukhābjāni svayambhuvaḥ |\nGāyatrīṁ gāyatastasmādadhigatya sarojajaḥ |\nSaṁskṛtaścādiguruṇā dvijatāmagamattataḥ || 27 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "त्रय्या प्रबुद्धोऽथ विधिर्विज्ञाततत्त्वसागरः ।\nतुष्टाव वेदसारेण स्तोत्रेणानेन केशवम् ॥ 28 ॥",
+      "translit": "Trayyā prabuddho’tha vidhirvijñātatattvasāgaraḥ |\nTuṣṭāva vedasāreṇa stotreṇānena keśavam || 28 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "चिन्तामणिप्रकरसद्मसु कल्पवृक्ष\nलक्षावृतेषु सुरभीरभिपालयन्तम् ।\nलक्ष्मीसहस्रशतसम्भ्रमसेव्यमानं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 29 ॥",
+      "translit": "Cintāmaṇiprakarasadmasu kalpavṛkṣa\nLakṣāvṛteṣu surabhīrabhipālayantam |\nLakṣmīsahasraśatasambhramasevyamānaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 29 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "वेणुं क्वणन्तमरविन्ददलायताक्षं\nबर्हावतंसमसिताम्बुदसुन्दराङ्गम् ।\nकन्दर्पकोटिकमनीयविशेषशोभं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 30 ॥",
+      "translit": "Veṇuṁ kvaṇantamaravindadalāyatākṣaṁ\nBarhāvataṁsamasitāmbudasundarāṅgam |\nKandarpakoṭikamanīyaviśeṣaśobhaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 30 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "आलोलचन्द्रकलसद्वनमाल्यवंशी-\n-रत्नाङ्गदं प्रणयकेलिकलाविलासम् ।\nश्यामं त्रिभङ्गललितं नियतप्रकाशं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 31 ॥",
+      "translit": "Ālolacandrakalasadvanamālyavaṁśī-\n-ratnāṅgadaṁ praṇayakelikalāvilāsam |\nŚyāmaṁ tribhaṅgalalitaṁ niyataprakāśaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 31 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "अङ्गानि यस्य सकलेन्द्रियवृत्तिमन्ति\nपश्यन्ति पान्ति कलयन्ति चिरं जगन्ति ।\nआनन्दचिन्मयसदुज्ज्वलविग्रहस्य\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 32 ॥",
+      "translit": "Aṅgāni yasya sakalendriyavṛttimanti\nPaśyanti pānti kalayanti ciraṁ jaganti |\nĀnandacinmayasadujjvalavigrahasya\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 32 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "अद्वैतमच्युतमनादिमनन्तरूपं\nआद्यं पुराणपुरुषं नवयौवनं च ।\nवेदेषु दुर्लभमदुर्लभमात्मभक्तौ\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 33 ॥",
+      "translit": "Advaitamacyutamanādimanantarūpaṁ\nĀdyaṁ purāṇapuruṣaṁ navayauvanaṁ ca |\nVedeṣu durlabhamadurlabhamātmabhaktau\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 33 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "पन्थास्तु कोटिशतवत्सरसम्प्रगम्यो\nवायोरथापि मनसो मुनिपुङ्गवानाम् ।\nसोऽप्यस्ति यत्प्रपदसीम्न्यविचिन्त्यतत्त्वे\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 34 ॥",
+      "translit": "Panthāstu koṭiśatavatsarasampragamyo\nVāyorathāpi manaso munipuṅgavānām |\nSo’pyasti yatprapadasīmnyavicintyatattve\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 34 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "एकोऽप्यसौ रचयितुं जगदण्डकोटिं\nयच्छक्तिरस्ति जगदण्डचया यदन्तः ।\nअण्डान्तरस्थपरमाणुचयान्तरस्थं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 35 ॥",
+      "translit": "Eko’pyasau racayituṁ jagadaṇḍakoṭiṁ\nYacchaktirasti jagadaṇḍacayā yadantaḥ |\nAṇḍāntarasthaparamāṇucayāntarasthaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 35 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "यद्भावभावितधियो मनुजास्तथैव\nसम्प्राप्य रूपमहिमासनयानभूषाः ।\nसूक्तैर्यमेव निगमप्रथितैः स्तुवन्ति\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 36 ॥",
+      "translit": "Yadbhāvabhāvitadhiyo manujāstathaiva\nSamprāpya rūpamahimāsanayānabhūṣāḥ |\nSūktairyameva nigamaprathitaiḥ stuvanti\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 36 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "आनन्दचिन्मयरसप्रतिभाविताभि-\n-स्ताभिर्य एव निजरूपतया कलाभिः ।\nगोलोक एव निवसत्यखिलात्मभूतो\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 37 ॥",
+      "translit": "Ānandacinmayarasapratibhāvitābhi-\n-stābhirya eva nijarūpatayā kalābhiḥ |\nGoloka eva nivasatyakhilātmabhūto\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 37 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "प्रेमाञ्जनच्छुरितभक्तिविलोचनेन\nसन्तः सदैव हृदयेषु विलोकयन्ति ।\nयं श्यामसुन्दरमचिन्त्यगुणस्वरूपं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 38 ॥",
+      "translit": "Premāñjanacchuritabhaktivilocanena\nSantaḥ sadaiva hṛdayeṣu vilokayanti |\nYaṁ śyāmasundaramacintyaguṇasvarūpaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 38 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "रामादिमूर्तिषु कलानियमेन तिष्ठन्\nनानावतारमकरोद्भुवनेषु किन्तु ।\nकृष्णः स्वयं समभवत्परमः पुमान् यो\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 39 ॥",
+      "translit": "Rāmādimūrtiṣu kalāniyamena tiṣṭhan\nNānāvatāramakarodbhuvaneṣu kintu |\nKṛṣṇaḥ svayaṁ samabhavatparamaḥ pumān yo\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 39 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "यस्य प्रभा प्रभवतो जगदण्डकोटि-\n-कोटिष्वशेषवसुधादि विभूतिभिन्नम् ।\nतद्ब्रह्म निष्कलमनन्तमशेषभूतं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 40 ॥",
+      "translit": "Yasya prabhā prabhavato jagadaṇḍakoṭi-\n-koṭiṣvaśeṣavasudhādi vibhūtibhinnam |\nTadbrahma niṣkalamanantamaśeṣabhūtaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 40 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "माया हि यस्य जगदण्डशतानि सूते\nत्रैगुण्यतद्विषयवेदवितायमाना ।\nसत्त्वावलम्बिपरसत्त्वं विशुद्धसत्त्वं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 41 ॥",
+      "translit": "Māyā hi yasya jagadaṇḍaśatāni sūte\nTraiguṇyatadviṣayavedavitāyamānā |\nSattvāvalambiparasattvaṁ viśuddhasattvaṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 41 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "आनन्दचिन्मयरसात्मतया मनःसु\nयः प्राणिनां प्रतिफलन् स्मरतामुपेत्य ।\nलीलायितेन भुवनानि जयत्यजस्रं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 42 ॥",
+      "translit": "Ānandacinmayarasātmatayā manaḥsu\nYaḥ prāṇināṁ pratiphalan smaratāmupetya |\nLīlāyitena bhuvanāni jayatyajasraṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 42 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "गोलोकनाम्नि निजधाम्नि तले च तस्य\nदेवि महेशहरिधामसु तेषु तेषु ।\nते ते प्रभावनिचया विहिताश्च येन\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 43 ॥",
+      "translit": "Golokanāmni nijadhāmni tale ca tasya\nDevi maheśaharidhāmasu teṣu teṣu |\nTe te prabhāvanicayā vihitāśca yena\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 43 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "सृष्टिस्थितिप्रलयसाधनशक्तिरेका\nछायेव यस्य भुवनानि बिभर्ति दुर्गा ।\nइच्छानुरूपमपि यस्य च चेष्टते सा\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 44 ॥",
+      "translit": "Sṛṣṭisthitipralayasādhanaśaktirekā\nChāyeva yasya bhuvanāni bibharti durgā |\nIcchānurūpamapi yasya ca ceṣṭate sā\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 44 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "क्षीरं यथा दधि विकारविशेषयोगात्\nसञ्जायते न हि ततः पृथगस्ति हेतोः ।\nयः शम्भुतामपि तथा समुपैति कार्या-\n-द्गोविन्दमादिपुरुषं तमहं भजामि ॥ 45 ॥",
+      "translit": "Kṣīraṁ yathā dadhi vikāraviśeṣayogāt\nSañjāyate na hi tataḥ pṛthagasti hetoḥ |\nYaḥ śambhutāmapi tathā samupaiti kāryā-\n-dgovindamādipuruṣaṁ tamahaṁ bhajāmi || 45 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "दीपार्चिरेव हि दशान्तरमभ्युपेत्य\nदीपायते विवृतहेतुसमानधर्मा ।\nयस्तादृगेव हि च विष्णुतया विभाति\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 46 ॥",
+      "translit": "Dīpārcireva hi daśāntaramabhyupetya\nDīpāyate vivṛtahetusamānadharmā |\nYastādṛgeva hi ca viṣṇutayā vibhāti\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 46 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "यः कारणार्णवजले भजति स्म योग-\n-निद्रामनन्तजगदण्डसरोमकूपः ।\nआधारशक्तिमवलम्ब्य परां स्वमूर्तिं\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 47 ॥",
+      "translit": "Yaḥ kāraṇārṇavajale bhajati sma yoga-\n-nidrāmanantajagadaṇḍasaromakūpaḥ |\nĀdhāraśaktimavalambya parāṁ svamūrtiṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 47 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "यस्यैकनिश्वसितकालमथावलम्ब्य\nजीवन्ति लोमबिलजा जगदण्डनाथाः ।\nविष्णुर्महान् स इह यस्य कलाविशेषो\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 48 ॥",
+      "translit": "Yasyaikaniśvasitakālamathāvalambya\nJīvanti lomabilajā jagadaṇḍanāthāḥ |\nViṣṇurmahān sa iha yasya kalāviśeṣo\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 48 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "भास्वान् यथाश्मशकलेषु निजेषु तेजः\nस्वीयं कियत्प्रकटयत्यपि तद्वदत्र ।\nब्रह्मा य एष जगदण्डविधानकर्ता\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 49 ॥",
+      "translit": "Bhāsvān yathāśmaśakaleṣu nijeṣu tejaḥ\nSvīyaṁ kiyatprakaṭayatyapi tadvadatra |\nBrahmā ya eṣa jagadaṇḍavidhānakartā\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 49 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "यत्पादपल्लवयुगं विनिधाय कुम्भ-\n-द्वन्द्वे प्रणामसमये स गणाधिराजः ।\nविघ्नान् विहन्तुमलमस्य जगत्त्रयस्य\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 50 ॥",
+      "translit": "Yatpādapallavayugaṁ vinidhāya kumbha-\n-dvandve praṇāmasamaye sa gaṇādhirājaḥ |\nVighnān vihantumalamasya jagattrayasya\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 50 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "अग्निर्मही गगनमम्बु मरुद्दिशश्च\nकालस्तथात्ममनसीति जगत्त्रयाणि ।\nयस्माद्भवन्ति विभवन्ति विशन्ति यं च\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 51 ॥",
+      "translit": "Agnirmahī gaganamambu maruddiśaśca\nKālastathātmamanasīti jagattrayāṇi |\nYasmādbhavanti vibhavanti viśanti yaṁ ca\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 51 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "यच्चक्षुरेष सविता सकलग्रहाणां\nराजा समस्तसुरमूर्तिरशेषतेजाः ।\nयस्याज्ञया भ्रमति सम्भृतकालचक्रो\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 52 ॥",
+      "translit": "Yaccakṣureṣa savitā sakalagrahāṇāṁ\nRājā samastasuramūrtiraśeṣatejāḥ |\nYasyājñayā bhramati sambhṛtakālacakro\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 52 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "धर्मोऽथ पापनिचयः श्रुतयस्तपांसि\nब्रह्मादिकीटपतगावधयश्च जीवाः ।\nयद्दतमात्रविभवप्रकटप्रभावा\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 53 ॥",
+      "translit": "Dharmo’tha pāpanicayaḥ śrutayastapāṁsi\nBrahmādikīṭapatagāvadhayaśca jīvāḥ |\nYaddatamātravibhavaprakaṭaprabhāvā\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 53 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "यस्त्विन्द्रगोपमथवेन्द्रमहो स्वकर्म-\n-बन्धानुरूपफलभाजनमातनोति ।\nकर्माणि निर्दहति किन्तु च भक्तिभाजां\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 54 ॥",
+      "translit": "Yastvindragopamathavendramaho svakarma-\n-bandhānurūpaphalabhājanamātanoti |\nKarmāṇi nirdahati kintu ca bhaktibhājāṁ\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 54 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "यं क्रोधकामसहजप्रणयादिभीति-\n-वात्सल्यमोहगुरुगौरवसेव्यभावैः ।\nसञ्चिन्त्य तस्य सदृशीं तनुमापुरेते\nगोविन्दमादिपुरुषं तमहं भजामि ॥ 55 ॥",
+      "translit": "Yaṁ krodhakāmasahajapraṇayādibhīti-\n-vātsalyamohagurugauravasevyabhāvaiḥ |\nSañcintya tasya sadṛśīṁ tanumāpurete\nGovindamādipuruṣaṁ tamahaṁ bhajāmi || 55 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "श्रियः कान्ताः कान्तः परमपुरुषः कल्पतरवो\nद्रुमा भूमिश्चिन्तामणिगणमयि तोयममृतम् ।\nकथा गानं नाट्यं गमनमपि वंशी प्रियसखि\nचिदानन्दं ज्योतिः परमपि तदास्वाद्यमपि च ।\nस यत्र क्षीराब्धिः स्रवति सुरभीभ्यश्च सुमहान्\nनिमेषार्धाख्यो वा व्रजति न हि यत्रापि समयः ।\nभजे श्वेतद्वीपं तमहमिह गोलोकमिति यं\nविदन्तस्ते सन्तः क्षितिविरलचाराः कतिपये ॥ 56 ॥",
+      "translit": "Śriyaḥ kāntāḥ kāntaḥ paramapuruṣaḥ kalpataravo\nDrumā bhūmiścintāmaṇigaṇamayi toyamamṛtam |\nKathā gānaṁ nāṭyaṁ gamanamapi vaṁśī priyasakhi\nCidānandaṁ jyotiḥ paramapi tadāsvādyamapi ca |\nSa yatra kṣīrābdhiḥ sravati surabhībhyaśca sumahān\nNimeṣārdhākhyo vā vrajati na hi yatrāpi samayaḥ |\nBhaje śvetadvīpaṁ tamahamiha golokamiti yaṁ\nVidantaste santaḥ kṣitiviralacārāḥ katipaye || 56 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "अथोवाच महाविष्णुर्भगवन्तं प्रजापतिम् ।\nब्रह्मन् महत्त्वविज्ञाने प्रजासर्गे च चेन्मतिः ।\nपञ्चश्लोकीमिमां विद्यां वत्स दत्तां निबोध मे ॥ 57 ॥",
+      "translit": "Athovāca mahāviṣṇurbhagavantaṁ prajāpatim |\nBrahman mahattvavijñāne prajāsarge ca cenmatiḥ |\nPañcaślokīmimāṁ vidyāṁ vatsa dattāṁ nibodha me || 57 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "प्रबुद्धे ज्ञानभक्तिभ्यामात्मन्यानन्दचिन्मयी ।\nउदेत्यनुत्तमा भक्तिर्भगवत्प्रेमलक्षणा ॥ 58 ॥",
+      "translit": "Prabuddhe jñānabhaktibhyāmātmanyānandacinmayī |\nUdetyanuttamā bhaktirbhagavatpremalakṣaṇā || 58 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "प्रमाणैस्तत् सदाचारैस्तदभ्यासैर्निरन्तरम् ।\nबोधयनात्मनात्मानं भक्तिमप्युत्तमां लभेत् ॥ 59 ॥",
+      "translit": "Pramāṇaistat sadācāraistadabhyāsairnirantaram |\nBodhayanātmanātmānaṁ bhaktimapyuttamāṁ labhet || 59 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "यस्याः श्रेयस्करं नास्ति यया निर्वृतिमाप्नुयात् ।\nया साधयति मामेव भक्तिं तामेव साधयेत् ॥ 60 ॥",
+      "translit": "Yasyāḥ śreyaskaraṁ nāsti yayā nirvṛtimāpnuyāt |\nYā sādhayati māmeva bhaktiṁ tāmeva sādhayet || 60 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "धर्मानन्यान् परित्यज्य मामेकं भज विश्वसन् ।\nयादृशी यादृशी श्रद्धा सिद्धिर्भवति तादृशी ।\nकुर्वन्निरन्तरं कर्म लोकोऽयमनुवर्तते ।\nतेनैव कर्मणा ध्यायन्मां परां भक्तिमिच्छति ॥ 61 ॥",
+      "translit": "Dharmānanyān parityajya māmekaṁ bhaja viśvasan |\nYādṛśī yādṛśī śraddhā siddhirbhavati tādṛśī |\nKurvannirantaraṁ karma loko’yamanuvartate |\nTenaiva karmaṇā dhyāyanmāṁ parāṁ bhaktimicchati || 61 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "अहं हि विश्वस्य चराचरस्य\nबीजं प्रधानं प्रकृतिः पुमांश्च ।\nमयाहितं तेज इदं बिभर्षि\nविधे विधेहि त्वमथो जगन्ति ॥ 62 ॥",
+      "translit": "Ahaṁ hi viśvasya carācarasya\nBījaṁ pradhānaṁ prakṛtiḥ pumāṁśca |\nMayāhitaṁ teja idaṁ bibharṣi\nVidhe vidhehi tvamatho jaganti || 62 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "इति श्री ब्रह्म संहिता सम्पूर्णम् ।",
+      "translit": "Iti śrī brahma saṁhitā sampūrṇam |"
+    }
+  ]
+}

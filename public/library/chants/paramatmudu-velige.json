@@ -1,0 +1,31 @@
+{
+  "id": "paramatmudu-velige",
+  "slug": "paramatmudu-velige",
+  "title": "Paramatmudu Velige",
+  "sanskritTitle": "परमात्मुडु वॆलिगे",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: वागधीश्वरी\nतालं: आदि",
+      "translit": "Rāgaṁ: vāgadhīśvarī\nTālaṁ: ādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पल्लवि\nपरमात्मुडु वॆलिगे मुच्चट बाग तॆलुसुकोरे",
+      "translit": "Pallavi\nParamātmuḍu vaॆlige muccaṭa bāga taॆlusukore"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनुपल्लवि\nहरियट हरुडट सुरुलट नरुलट\nअखिलाण्ड कोटुलटयन्दरिलो (परम)",
+      "translit": "Anupallavi\nHariyaṭa haruḍaṭa surulaṭa narulaṭa\nAkhilāṇḍa koṭulaṭayandarilo (parama)"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चरनम्\nगगनाअनिल तेजो-जल भू-मयमगु\nमृग खग नग तरु कोटुललो\n5सगुणमुलो 6विगुणमुलो सततमु\nसाधु त्यागराजादियाश्रितुललो (परम)",
+      "translit": "Caranam\nGaganāanila tejo-jala bhū-mayamagu\nMṛga khaga naga taru koṭulalo\n5saguṇamulo 6viguṇamulo satatamu\nSādhu tyāgarājādiyāśritulalo (parama)"
+    }
+  ]
+}

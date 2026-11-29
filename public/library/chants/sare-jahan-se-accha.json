@@ -1,0 +1,31 @@
+{
+  "id": "sare-jahan-se-accha",
+  "slug": "sare-jahan-se-accha",
+  "title": "Sare Jahan Se Accha",
+  "sanskritTitle": "सारे जहा से अच्छा",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "सारे जहासॆ अच्छा हिन्दुस्तान् हमारा\nहं बुल् बुले है इस्​के, ये गुल् सिता हमारा॥",
+      "translit": "Sāre jahāsaॆ acchā hindustān hamārā\nHaṁ bul bule hai iske, ye gul sitā hamārā ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "परबत् वो सब् से ऊञ्छा हम्​साया आस्​मान् का\nवो सन्तरी हमारा ! वो पास्​बा हमारा॥",
+      "translit": "Parabat vo sab se ūñchā hamsāyā āsmān kā\nVo santarī hamārā ! vo pāsbā hamārā ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "गोदिमे खेल्​तीहै इस्​की हजारो नदिया\nगुल्​षन् है जिन्​के दम्​से रष्​के जिना हमारा॥",
+      "translit": "Godime kheltīhai iskī hajāro nadiyā\nGulṣan hai jinke damse raṣke jinā hamārā ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "मज् - हब् नही सिखाता आपस्​मॆ बैर् रख्​ना\nहिन्दी है हं वतन् है हिन्दुस्तान् हमारा॥",
+      "translit": "Maj - hab nahī sikhātā āpasmaॆ bair rakhnā\nHindī hai haṁ vatan hai hindustān hamārā ||"
+    }
+  ]
+}

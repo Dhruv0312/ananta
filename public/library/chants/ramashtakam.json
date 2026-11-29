@@ -1,0 +1,64 @@
+{
+  "id": "ramashtakam",
+  "slug": "ramashtakam",
+  "title": "Ramashtakam",
+  "deity": "Rama",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Stotra Ratnavali",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "भजे विशेषसुन्दरं समस्तपापखण्डनम् ।स्वभक्तचित्तरञ्जनं सदैव राममद्वयम् ॥ 1 ॥",
+      "translit": "Bhaje viśeṣasundaraṁ samastapāpakhaṇḍanam |svabhaktacittarañjanaṁ sadaiva rāmamadvayam || 1 ||",
+      "meaning": "Bhaje Vishesha Sundaram, Samastha Papa Khandanam,Swabhakta Chitta Ranjanam, Sadaiva Rama Madvayam. ॥ 1 ॥ I always worship Lord Rama,Who is incomparable and supremely beautiful,Who destroys all sins,And who forever delightsThe hearts of His devotees."
+    },
+    {
+      "label": "Verse 2",
+      "text": "जटाकलापशोभितं समस्तपापनाशकम् ।स्वभक्तभीतिभञ्जनं भजे ह राममद्वयम् ॥ 2 ॥",
+      "translit": "Jaṭākalāpaśobhitaṁ samastapāpanāśakam |svabhaktabhītibhañjanaṁ bhaje ha rāmamadvayam || 2 ||",
+      "meaning": "Jatakalapa Shobhitam, Samastha Papa Nashakam,Swabhakta Bheethi Bhanjanam, Bhajeha Rama Madvayam. ॥ 2 ॥ I always worship Lord Rama,Who is adorned with shining matted locks,Who destroys all sins,And who removes the fearsOf His devotees."
+    },
+    {
+      "label": "Verse 3",
+      "text": "निजस्वरूपबोधकं कृपाकरं भवापहम् ।समं शिवं निरञ्जनं भजे ह राममद्वयम् ॥ 3 ॥",
+      "translit": "Nijasvarūpabodhakaṁ kṛpākaraṁ bhavāpaham |samaṁ śivaṁ nirañjanaṁ bhaje ha rāmamadvayam || 3 ||",
+      "meaning": "Nija Swaroopa Bodhakam, Krupakaram Bhavapaham,Samam Shivam Niranjanam, Bhajeha Rama Madvayam. ॥ 3 ॥ I always worship Lord Rama,Who reveals His true divine nature,Who is full of compassion,Who removes the sorrows of worldly existence,Who sees all beings equally,Who is auspicious and pure."
+    },
+    {
+      "label": "Verse 4",
+      "text": "सदा प्रपञ्चकल्पितं ह्यनामरूपवास्तवम् ।निराकृतिं निरामयं भजे ह राममद्वयम् ॥ 4 ॥",
+      "translit": "Sadā prapañcakalpitaṁ hyanāmarūpavāstavam |nirākṛtiṁ nirāmayaṁ bhaje ha rāmamadvayam || 4 ||",
+      "meaning": "Sada Prapancha Kalpitam, Hyanama Roopa Vastavam,Nirakruthim Niramayam, Bhajeha Rama Madvayam. ॥ 4 ॥ I always worship Lord Rama,Who appears as the entire universe,Yet whose true nature is beyond name and form,Who is formless,And free from all suffering and imperfections."
+    },
+    {
+      "label": "Verse 5",
+      "text": "निष्प्रपञ्च निर्विकल्प निर्मलं निरामयम् ।चिदेकरूपसन्ततं भजे ह राममद्वयम् ॥ 5 ॥",
+      "translit": "Niṣprapañca nirvikalpa nirmalaṁ nirāmayam |cidekarūpasantataṁ bhaje ha rāmamadvayam || 5 ||",
+      "meaning": "Nishprapancha Nirvikalpa Nirmalam Niramayam,Chideka Roopa Santhatham, Bhajeha Rama Madvayam. ॥ 5 ॥ I always worship Lord Rama,Who transcends the material world,Who is beyond all duality and distinctions,Who is pure and untouched by suffering,And who eternally existsAs the very form of pure consciousness."
+    },
+    {
+      "label": "Verse 6",
+      "text": "भवाब्धिपोतरूपकं ह्यशेषदेहकल्पितम् ।गुणाकरं कृपाकरं भजे ह राममद्वयम् ॥ 6 ॥",
+      "translit": "Bhavābdhipotarūpakaṁ hyaśeṣadehakalpitam |guṇākaraṁ kṛpākaraṁ bhaje ha rāmamadvayam || 6 ||",
+      "meaning": "Bhavabdhi Potha Roopakam, Hyasesha Deha Kalpitham,Gunakaram Krupakaram, Bhajeha Rama Madvayam. ॥ 6 ॥ I always worship Lord Rama,Who is the boat that carries beingsAcross the ocean of worldly existence,Who manifests through all forms of life,Who is the treasure house of virtues,And who is full of mercy."
+    },
+    {
+      "label": "Verse 7",
+      "text": "महासुवाक्यबोधकैर्विराजमानवाक्पदैः ।परं च ब्रह्म व्यापकं भजे ह राममद्वयम् ॥ 7 ॥",
+      "translit": "Mahāsuvākyabodhakairvirājamānavākpadaiḥ |paraṁ ca brahma vyāpakaṁ bhaje ha rāmamadvayam || 7 ||",
+      "meaning": "Maha Vakya Bodhakair Virajamana Vakpadai,Param Cha Brahma Vyapakam, Bhajeha Rama Madvayam. ॥ 7 ॥ I always worship Lord Rama,Who is revealed throughThe great declarations of the Vedas,Who is the Supreme Brahman,And who pervades all existence."
+    },
+    {
+      "label": "Verse 8",
+      "text": "शिवप्रदं सुखप्रदं भवच्छिदं भ्रमापहम् ।विराजमानदेशिकं भजे ह राममद्वयम् ॥ 8 ॥",
+      "translit": "Śivapradaṁ sukhapradaṁ bhavacchidaṁ bhramāpaham |virājamānadeśikaṁ bhaje ha rāmamadvayam || 8 ||",
+      "meaning": "Shiva Pradham Sukha Pradham, Bhavaschidham Bhramapaham,Virajamana Desikam, Bhajeha Rama Madvayam. ॥ 8 ॥ I always worship Lord Rama,Who grants auspiciousness and happiness,Who destroys the bondage of worldly existence,Who removes illusion and delusion,And who shines as the supreme Guru."
+    },
+    {
+      "label": "Verse 9",
+      "text": "रामाष्टकं पठति यः सुखदं सुपुण्यंव्यासेन भाषितमिदं शृणुते मनुष्यः ।विद्यां श्रियं विपुलसौख्यमनन्तकीर्तिंसम्प्राप्य देहविलये लभते च मोक्षम् ॥ 9 ॥",
+      "translit": "Rāmāṣṭakaṁ paṭhati yaḥ sukhadaṁ supuṇyaṁvyāsena bhāṣitamidaṁ śṛṇute manuṣyaḥ |vidyāṁ śriyaṁ vipulasaukhyamanantakīrtiṁsamprāpya dehavilaye labhate ca mokṣam || 9 ||",
+      "meaning": "Ramashtakam Pathati Yah Sukhadam Supunyam,Vyasena Bhashitamidam, Shrunute Manushyaha,Vidhyam Shriyam Vipula Soukhyamanantha Keerthim,Samprapya Deha Vilaye Labhathe Cha Moksham. ॥ 9 ॥ Whoever recites or listens to this sacred Ramashtakam,Composed by Sage Vyasa,Attains knowledge, prosperity,Great happiness, and endless fame.And at the end of life,Such a person also attains liberation. Read Ram Stuti with English Translation"
+    }
+  ]
+}

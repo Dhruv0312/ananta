@@ -1,0 +1,36 @@
+{
+  "id": "rahu-graha-pancharatna-stotram",
+  "slug": "rahu-graha-pancharatna-stotram",
+  "title": "Rahu Graha Pancharatna Stotram",
+  "sanskritTitle": "राहु ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अर्धकायं महावीर्यं चन्द्रादित्य विमर्धनम् ।\nसिंहिकागर्भ सम्भूतं तं राहुं प्रणमाम्यहम् ॥ 1 ॥",
+      "translit": "Ardhakāyaṁ mahāvīryaṁ candrāditya vimardhanam |\nSiṁhikāgarbha sambhūtaṁ taṁ rāhuṁ praṇamāmyaham || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "प्रणमामि सदा राहुं सर्पाकारं किरीटिनम् ।\nसैंहिकेयं करालास्यं भक्तानामभय प्रदम् ॥ 2 ॥",
+      "translit": "Praṇamāmi sadā rāhuṁ sarpākāraṁ kirīṭinam |\nSaiṁhikeyaṁ karālāsyaṁ bhaktānāmabhaya pradam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "शूर्पाकारासन स्थश्च गोमेधाभरणप्रियः ।\nमाषप्रियः काश्यपर्षि नन्दनोभुजगेश्वरः ॥ 3 ॥",
+      "translit": "Śūrpākārāsana sthaśca gomedhābharaṇapriyaḥ |\nMāṣapriyaḥ kāśyaparṣi nandanobhujageśvaraḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "आरोग्यमायु रखिलांश्च मनोरथार्दान् ।\nतमोरूप नमस्तुभ्यं प्रसादं कुरुसर्वदा ॥ 4 ॥",
+      "translit": "Ārogyamāyu rakhilāṁśca manorathārdān |\nTamorūpa namastubhyaṁ prasādaṁ kurusarvadā || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "करालवदनं खड्ग चर्मशूल वरान्वितम् ।\nनीलसिंहासनं ध्यायेत् राहुं तं च प्रशान्तये ॥ 5 ॥",
+      "translit": "Karālavadanaṁ khaḍga carmaśūla varānvitam |\nNīlasiṁhāsanaṁ dhyāyet rāhuṁ taṁ ca praśāntaye || 5 ||"
+    }
+  ]
+}

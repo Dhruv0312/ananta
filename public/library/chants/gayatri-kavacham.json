@@ -1,0 +1,151 @@
+{
+  "id": "gayatri-kavacham",
+  "slug": "gayatri-kavacham",
+  "title": "Gayatri Kavacham",
+  "sanskritTitle": "गायत्री कवचम्",
+  "deity": "Goddess Devi",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नारद उवाच",
+      "translit": "Nārada uvāca"
+    },
+    {
+      "label": "Passage 2",
+      "text": "स्वामिन् सर्वजगन्नाध संशयोऽस्ति मम प्रभो\nचतुषष्टि कलाभिज्ञ पातका द्योगविद्वर",
+      "translit": "Svāmin sarvajagannādha saṁśayo’sti mama prabho\nCatuṣaṣṭi kalābhijña pātakā dyogavidvara"
+    },
+    {
+      "label": "Passage 3",
+      "text": "मुच्यते केन पुण्येन ब्रह्मरूपः कथं भवेत्\nदेहश्च देवतारूपो मन्त्र रूपो विशेषतः",
+      "translit": "Mucyate kena puṇyena brahmarūpaḥ kathaṁ bhavet\nDehaśca devatārūpo mantra rūpo viśeṣataḥ"
+    },
+    {
+      "label": "Passage 4",
+      "text": "कर्मत च्छ्रोतु मिच्छामि न्यासं च विधिपूर्वकम्\nऋषि श्छन्दोऽधि दैवञ्च ध्यानं च विधिव त्प्रभो",
+      "translit": "Karmata cchrotu micchāmi nyāsaṁ ca vidhipūrvakam\nṚṣi śchando’dhi daivañca dhyānaṁ ca vidhiva tprabho"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नारायण उवाच",
+      "translit": "Nārāyaṇa uvāca"
+    },
+    {
+      "label": "Passage 6",
+      "text": "अस्य्तेकं परमं गुह्यं गायत्री कवचं तथा\nपठना द्धारणा न्मर्त्य स्सर्वपापैः प्रमुच्यते",
+      "translit": "Asytekaṁ paramaṁ guhyaṁ gāyatrī kavacaṁ tathā\nPaṭhanā ddhāraṇā nmartya ssarvapāpaiḥ pramucyate"
+    },
+    {
+      "label": "Passage 7",
+      "text": "सर्वाङ्कामानवाप्नोति देवी रूपश्च जायते\nगायत्त्री कवचस्यास्य ब्रह्मविष्णुमहेश्वराः",
+      "translit": "Sarvāṅkāmānavāpnoti devī rūpaśca jāyate\nGāyattrī kavacasyāsya brahmaviṣṇumaheśvarāḥ"
+    },
+    {
+      "label": "Passage 8",
+      "text": "ऋषयो ऋग्यजुस्सामाथर्व च्छन्दांसि नारद\nब्रह्मरूपा देवतोक्ता गायत्री परमा कला",
+      "translit": "Ṛṣayo ṛgyajussāmātharva cchandāṁsi nārada\nBrahmarūpā devatoktā gāyatrī paramā kalā"
+    },
+    {
+      "label": "Passage 9",
+      "text": "तद्बीजं भर्ग इत्येषा शक्ति रुक्ता मनीषिभिः\nकीलकञ्च धियः प्रोक्तं मोक्षार्धे विनियोजनम्",
+      "translit": "Tadbījaṁ bharga ityeṣā śakti ruktā manīṣibhiḥ\nKīlakañca dhiyaḥ proktaṁ mokṣārdhe viniyojanam"
+    },
+    {
+      "label": "Passage 10",
+      "text": "चतुर्भिर्हृदयं प्रोक्तं त्रिभि र्वर्णै श्शिर स्स्मृतम्\nचतुर्भिस्स्याच्छिखा पश्चात्त्रिभिस्तु कवचं स्स्मुतम्",
+      "translit": "Caturbhirhṛdayaṁ proktaṁ tribhi rvarṇai śśira ssmṛtam\nCaturbhissyācchikhā paścāttribhistu kavacaṁ ssmutam"
+    },
+    {
+      "label": "Passage 11",
+      "text": "चतुर्भि र्नेत्र मुद्धिष्टं चतुर्भिस्स्यात्तदस्र्तकम्\nअथ ध्यानं प्रवक्ष्यामि साधकाभीष्टदायकम्",
+      "translit": "Caturbhi rnetra muddhiṣṭaṁ caturbhissyāttadasrtakam\nAtha dhyānaṁ pravakṣyāmi sādhakābhīṣṭadāyakam"
+    },
+    {
+      "label": "Passage 12",
+      "text": "मुक्ता विद्रुम हेमनील धवल च्छायैर्मुखै स्त्रीक्षणैः\nयुक्तामिन्दु निबद्ध रत्न मकुटां तत्वार्ध वर्णात्मिकाम् ।\nगायत्त्रीं वरदाभयां कुशकशाश्शुभ्रं कपालं गदां\nशङ्खं चक्र मथारविन्द युगलं हस्तैर्वहन्तीं भजे ॥",
+      "translit": "Muktā vidruma hemanīla dhavala cchāyairmukhai strīkṣaṇaiḥ\nYuktāmindu nibaddha ratna makuṭāṁ tatvārdha varṇātmikām |\nGāyattrīṁ varadābhayāṁ kuśakaśāśśubhraṁ kapālaṁ gadāṁ\nŚaṅkhaṁ cakra mathāravinda yugalaṁ hastairvahantīṁ bhaje ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "गायत्त्री पूर्वतः पातु सावित्री पातु दक्षिणे\nब्रह्म सन्ध्यातु मे पश्चादुत्तरायां सरस्वती",
+      "translit": "Gāyattrī pūrvataḥ pātu sāvitrī pātu dakṣiṇe\nBrahma sandhyātu me paścāduttarāyāṁ sarasvatī"
+    },
+    {
+      "label": "Passage 14",
+      "text": "पार्वती मे दिशं राक्षे त्पावकीं जलशायिनी\nयातूधानीं दिशं रक्षे द्यातुधानभयङ्करी",
+      "translit": "Pārvatī me diśaṁ rākṣe tpāvakīṁ jalaśāyinī\nYātūdhānīṁ diśaṁ rakṣe dyātudhānabhayaṅkarī"
+    },
+    {
+      "label": "Passage 15",
+      "text": "पावमानीं दिशं रक्षेत्पवमान विलासिनी\nदिशं रौद्रीञ्च मे पातु रुद्राणी रुद्र रूपिणी",
+      "translit": "Pāvamānīṁ diśaṁ rakṣetpavamāna vilāsinī\nDiśaṁ raudrīñca me pātu rudrāṇī rudra rūpiṇī"
+    },
+    {
+      "label": "Passage 16",
+      "text": "ऊर्ध्वं ब्रह्माणी मे रक्षे दधस्ता द्वैष्णवी तथा\nएवं दश दिशो रक्षे त्सर्वाङ्गं भुवनेश्वरी",
+      "translit": "Ūrdhvaṁ brahmāṇī me rakṣe dadhastā dvaiṣṇavī tathā\nEvaṁ daśa diśo rakṣe tsarvāṅgaṁ bhuvaneśvarī"
+    },
+    {
+      "label": "Passage 17",
+      "text": "तत्पदं पातु मे पादौ जङ्घे मे सवितुःपदम्\nवरेण्यं कटि देशेतु नाभिं भर्ग स्तथैवच",
+      "translit": "Tatpadaṁ pātu me pādau jaṅghe me savituḥpadam\nVareṇyaṁ kaṭi deśetu nābhiṁ bharga stathaivaca"
+    },
+    {
+      "label": "Passage 18",
+      "text": "देवस्य मे तद्धृदयं धीमहीति च गल्लयोः\nधियः पदं च मे नेत्रे यः पदं मे ललाटकम्",
+      "translit": "Devasya me taddhṛdayaṁ dhīmahīti ca gallayoḥ\nDhiyaḥ padaṁ ca me netre yaḥ padaṁ me lalāṭakam"
+    },
+    {
+      "label": "Passage 19",
+      "text": "नः पदं पातु मे मूर्ध्नि शिखायां मे प्रचोदयात्\nतत्पदं पातु मूर्धानं सकारः पातु फालकम्",
+      "translit": "Naḥ padaṁ pātu me mūrdhni śikhāyāṁ me pracodayāt\nTatpadaṁ pātu mūrdhānaṁ sakāraḥ pātu phālakam"
+    },
+    {
+      "label": "Passage 20",
+      "text": "चक्षुषीतु विकारार्णो तुकारस्तु कपोलयोः\nनासापुटं वकारार्णो रकारस्तु मुखे तथा",
+      "translit": "Cakṣuṣītu vikārārṇo tukārastu kapolayoḥ\nNāsāpuṭaṁ vakārārṇo rakārastu mukhe tathā"
+    },
+    {
+      "label": "Passage 21",
+      "text": "णिकार ऊर्ध्व मोष्ठन्तु यकारस्त्वधरोष्ठकम्\nआस्यमध्ये भकारार्णो गोकार श्चुबुके तथा",
+      "translit": "Ṇikāra ūrdhva moṣṭhantu yakārastvadharoṣṭhakam\nĀsyamadhye bhakārārṇo gokāra ścubuke tathā"
+    },
+    {
+      "label": "Passage 22",
+      "text": "देकारः कण्ठ देशेतु वकार स्स्कन्ध देशकम्\nस्यकारो दक्षिणं हस्तं धीकारो वाम हस्तकम्",
+      "translit": "Dekāraḥ kaṇṭha deśetu vakāra sskandha deśakam\nSyakāro dakṣiṇaṁ hastaṁ dhīkāro vāma hastakam"
+    },
+    {
+      "label": "Passage 23",
+      "text": "मकारो हृदयं रक्षेद्धिकार उदरे तथा\nधिकारो नाभि देशेतु योकारस्तु कटिं तथा",
+      "translit": "Makāro hṛdayaṁ rakṣeddhikāra udare tathā\nDhikāro nābhi deśetu yokārastu kaṭiṁ tathā"
+    },
+    {
+      "label": "Passage 24",
+      "text": "गुह्यं रक्षतु योकार ऊरू द्वौ नः पदाक्षरम्\nप्रकारो जानुनी रक्षे च्छोकारो जङ्घ देशकम्",
+      "translit": "Guhyaṁ rakṣatu yokāra ūrū dvau naḥ padākṣaram\nPrakāro jānunī rakṣe cchokāro jaṅgha deśakam"
+    },
+    {
+      "label": "Passage 25",
+      "text": "दकारं गुल्फ देशेतु याकारः पदयुग्मकम्\nतकार व्यञ्जनं चैव सर्वाङ्गे मे सदावतु",
+      "translit": "Dakāraṁ gulpha deśetu yākāraḥ padayugmakam\nTakāra vyañjanaṁ caiva sarvāṅge me sadāvatu"
+    },
+    {
+      "label": "Passage 26",
+      "text": "इदन्तु कवचं दिव्यं बाधा शत विनाशनम्\nचतुष्षष्टि कला विद्यादायकं मोक्षकारकम्",
+      "translit": "Idantu kavacaṁ divyaṁ bādhā śata vināśanam\nCatuṣṣaṣṭi kalā vidyādāyakaṁ mokṣakārakam"
+    },
+    {
+      "label": "Passage 27",
+      "text": "मुच्यते सर्व पापेभ्यः परं ब्रह्माधिगच्छति\nपठना च्छ्रवणा द्वापि गो सहस्र फलं लभेत्",
+      "translit": "Mucyate sarva pāpebhyaḥ paraṁ brahmādhigacchati\nPaṭhanā cchravaṇā dvāpi go sahasra phalaṁ labhet"
+    },
+    {
+      "label": "Passage 28",
+      "text": "श्री देवीभागवतान्तर्गत गायत्त्री कवचं सम्पूर्णं",
+      "translit": "Śrī devībhāgavatāntargata gāyattrī kavacaṁ sampūrṇaṁ"
+    }
+  ]
+}

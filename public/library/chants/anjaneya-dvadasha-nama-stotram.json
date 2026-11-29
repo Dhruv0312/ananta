@@ -1,0 +1,26 @@
+{
+  "id": "anjaneya-dvadasha-nama-stotram",
+  "slug": "anjaneya-dvadasha-nama-stotram",
+  "title": "Anjaneya Dvadasha Nama Stotram",
+  "sanskritTitle": "आञ्जनेय द्वादश नाम स्तोत्रम्",
+  "deity": "Lord Hanuman",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "हनुमानञ्जनासूनुः वायुपुत्रो महाबलः ।\nरामेष्टः फल्गुणसखः पिङ्गाक्षोऽमितविक्रमः ॥ 1 ॥",
+      "translit": "Hanumānañjanāsūnuḥ vāyuputro mahābalaḥ |\nRāmeṣṭaḥ phalguṇasakhaḥ piṅgākṣo’mitavikramaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "उदधिक्रमणश्चैव सीताशोकविनाशकः ।\nलक्ष्मण प्राणदाताच दशग्रीवस्य दर्पहा ॥ 2 ॥",
+      "translit": "Udadhikramaṇaścaiva sītāśokavināśakaḥ |\nLakṣmaṇa prāṇadātāca daśagrīvasya darpahā || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "द्वादशैतानि नामानि कपीन्द्रस्य महात्मनः ।\nस्वापकाले पठेन्नित्यं यात्राकाले विशेषतः ।\nतस्यमृत्यु भयं नास्ति सर्वत्र विजयी भवेत् ॥ 3 ॥",
+      "translit": "Dvādaśaitāni nāmāni kapīndrasya mahātmanaḥ |\nSvāpakāle paṭhennityaṁ yātrākāle viśeṣataḥ |\nTasyamṛtyu bhayaṁ nāsti sarvatra vijayī bhavet || 3 ||"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "saraswati-dwadasa-nama-stotram",
+  "slug": "saraswati-dwadasa-nama-stotram",
+  "title": "Saraswati Dwadasa Nama Stotram",
+  "sanskritTitle": "सरस्वती द्वादश नाम स्तोत्रम्",
+  "deity": "Goddess Saraswati",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "सरस्वती त्वयं दृष्ट्या वीणापुस्तकधारिणी ।\nहंसवाह समायुक्ता विद्यादानकरी मम ॥ 1 ॥",
+      "translit": "Sarasvatī tvayaṁ dṛṣṭyā vīṇāpustakadhāriṇī |\nHaṁsavāha samāyuktā vidyādānakarī mama || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "प्रथमं भारती नामा द्वितीयं च सरस्वती ।\nतृतीयं शारदादेवी चतुर्थं हंसवाहना ॥ 2 ॥",
+      "translit": "Prathamaṁ bhāratī nāmā dvitīyaṁ ca sarasvatī |\nTṛtīyaṁ śāradādevī caturthaṁ haṁsavāhanā || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "पञ्चमं जगतीख्यातं षष्ठं वागीश्वरी तथा ।\nकौमारी सप्तमं प्रोक्तमष्टमं ब्रह्मचारिणी ॥ 3 ॥",
+      "translit": "Pañcamaṁ jagatīkhyātaṁ ṣaṣṭhaṁ vāgīśvarī tathā |\nKaumārī saptamaṁ proktamaṣṭamaṁ brahmacāriṇī || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "नवमं बुद्धिधात्री च दशमं वरदायिनी ।\nएकादशं क्षुद्रघण्टा द्वादशं भुवनेश्वरी ॥ 4 ॥",
+      "translit": "Navamaṁ buddhidhātrī ca daśamaṁ varadāyinī |\nEkādaśaṁ kṣudraghaṇṭā dvādaśaṁ bhuvaneśvarī || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "ब्राह्मी द्वादश नामानि त्रिसन्ध्यं यः पठेन्नरः ।\nसर्वसिद्धिकरी तस्य प्रसन्ना परमेश्वरी ।\nसा मे वसतु जिह्वाग्रे ब्रह्मरूपा सरस्वती ॥ 5 ॥",
+      "translit": "Brāhmī dvādaśa nāmāni trisandhyaṁ yaḥ paṭhennaraḥ |\nSarvasiddhikarī tasya prasannā parameśvarī |\nSā me vasatu jihvāgre brahmarūpā sarasvatī || 5 ||"
+    }
+  ]
+}

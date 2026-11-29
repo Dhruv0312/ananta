@@ -1,0 +1,21 @@
+{
+  "id": "maitrim-bhajata",
+  "slug": "maitrim-bhajata",
+  "title": "Maitrim Bhajata",
+  "sanskritTitle": "मैत्रीं भजत",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "मैत्रीं भजत अखिलहृज्जेत्रीम्\nआत्मवदेव परानपि पश्यत ।\nयुद्धं त्यजत स्पर्धां त्यजत\nत्यजत परेषु अक्रममाक्रमणम् ॥",
+      "translit": "Maitrīṁ bhajata akhilahṛjjetrīm\nĀtmavadeva parānapi paśyata |\nYuddhaṁ tyajata spardhāṁ tyajata\nTyajata pareṣu akramamākramaṇam ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "जननी पृथिवी कामदुघाऽऽस्ते\nजनको देवः सकलदयालुः ।\nदाम्यत दत्त दयध्वं जनताः\nश्रेयो भूयात् सकलजनानाम् ॥",
+      "translit": "Jananī pṛthivī kāmadughā’’ste\nJanako devaḥ sakaladayāluḥ |\nDāmyata datta dayadhvaṁ janatāḥ\nŚreyo bhūyāt sakalajanānām ||"
+    }
+  ]
+}

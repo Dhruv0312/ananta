@@ -1,0 +1,222 @@
+{
+  "slug": "dhammapada",
+  "number": 21,
+  "sanskritLabel": "वग्ग 21",
+  "subtitle": "DHP290-305",
+  "title": "Vagga 21",
+  "slokaRange": "16 Verses",
+  "audioUrl": "https://archive.org/download/dhammapada_2105_librivox/dhammapada_21_unknown.mp3",
+  "audioDurationSec": 260,
+  "audioLabel": "English Audiobook",
+  "verses": [
+    {
+      "n": 290,
+      "devanagari": [],
+      "iast": [
+        "Khuddakanikāya",
+        "Dhammapada",
+        "Pakiṇṇakavagga",
+        "Attanopubbakammavatthu",
+        "Mattāsukhapariccāgā,",
+        "passe ce vipulaṁ sukhaṁ;",
+        "Caje mattāsukhaṁ dhīro,",
+        "sampassaṁ vipulaṁ sukhaṁ."
+      ],
+      "translation": "Minor Collection Sayings of the Dhamma 290–305 21. Miscellaneous If by giving up material happiness one sees abundant happiness, the attentive would give up material happiness, seeing the abundant happiness.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 291,
+      "devanagari": [],
+      "iast": [
+        "Kukkuṭaṇḍakhādikāvatthu",
+        "Paradukkhūpadhānena,",
+        "attano sukhamicchati;",
+        "Verasaṁsaggasaṁsaṭṭho,",
+        "verā so na parimuccati."
+      ],
+      "translation": "Seeking their own happiness by imposing suffering on others, intimate with enmity, they’re not freed from enmity.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 292,
+      "devanagari": [],
+      "iast": [
+        "Bhaddiyānaṁbhikkhūnaṁvatthu",
+        "Yañhi kiccaṁ apaviddhaṁ,",
+        "akiccaṁ pana karīyati;",
+        "Unnaḷānaṁ pamattānaṁ,",
+        "tesaṁ vaḍḍhanti āsavā."
+      ],
+      "translation": "They dump what should be done, and do what should not be done. For the insolent and the negligent, their defilements only grow.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 293,
+      "devanagari": [],
+      "iast": [
+        "Yesañca susamāraddhā,",
+        "niccaṁ kāyagatā sati;",
+        "Akiccaṁ te na sevanti,",
+        "kicce sātaccakārino;",
+        "Satānaṁ sampajānānaṁ,",
+        "atthaṁ gacchanti āsavā."
+      ],
+      "translation": "Those that have properly undertaken constant mindfulness of the body, don’t cultivate what should not be done, but always do what should be done. Mindful and aware, their defilements come to an end.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 294,
+      "devanagari": [],
+      "iast": [
+        "Lakuṇḍakabhaddiyavatthu",
+        "Mātaraṁ pitaraṁ hantvā,",
+        "rājāno dve ca khattiye;",
+        "Raṭṭhaṁ sānucaraṁ hantvā,",
+        "anīgho yāti brāhmaṇo."
+      ],
+      "translation": "Having slain mother and father, and two aristocratic kings, and having wiped out the kingdom with its tax collector, the brahmin walks on untroubled.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 295,
+      "devanagari": [],
+      "iast": [
+        "Mātaraṁ pitaraṁ hantvā,",
+        "rājāno dve ca sotthiye;",
+        "Veyagghapañcamaṁ hantvā,",
+        "anīgho yāti brāhmaṇo."
+      ],
+      "translation": "Having slain mother and father, and two prosperous kings, and a tiger as the fifth, the brahmin walks on untroubled.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 296,
+      "devanagari": [],
+      "iast": [
+        "Dārusākaṭikaputtavatthu",
+        "Suppabuddhaṁ pabujjhanti,",
+        "sadā gotamasāvakā;",
+        "Yesaṁ divā ca ratto ca,",
+        "niccaṁ buddhagatā sati."
+      ],
+      "translation": "The disciples of Gotama always wake up refreshed, who day and night constantly recollect the Buddha.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 297,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhaṁ pabujjhanti,",
+        "sadā gotamasāvakā;",
+        "Yesaṁ divā ca ratto ca,",
+        "niccaṁ dhammagatā sati."
+      ],
+      "translation": "The disciples of Gotama always wake up refreshed, who day and night constantly recollect the teaching.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 298,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhaṁ pabujjhanti,",
+        "sadā gotamasāvakā;",
+        "Yesaṁ divā ca ratto ca,",
+        "niccaṁ saṅghagatā sati."
+      ],
+      "translation": "The disciples of Gotama always wake up refreshed, who day and night constantly recollect the Saṅgha.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 299,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhaṁ pabujjhanti,",
+        "sadā gotamasāvakā;",
+        "Yesaṁ divā ca ratto ca,",
+        "niccaṁ kāyagatā sati."
+      ],
+      "translation": "The disciples of Gotama always wake up refreshed, who day and night are constantly mindful of the body.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 300,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhaṁ pabujjhanti,",
+        "sadā gotamasāvakā;",
+        "Yesaṁ divā ca ratto ca,",
+        "ahiṁsāya rato mano."
+      ],
+      "translation": "The disciples of Gotama always wake up refreshed, whose minds day and night delight in harmlessness.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 301,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhaṁ pabujjhanti,",
+        "sadā gotamasāvakā;",
+        "Yesaṁ divā ca ratto ca,",
+        "bhāvanāya rato mano."
+      ],
+      "translation": "The disciples of Gotama always wake up refreshed, whose minds day and night delight in meditation.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 302,
+      "devanagari": [],
+      "iast": [
+        "Vajjiputtakabhikkhuvatthu",
+        "Duppabbajjaṁ durabhiramaṁ,",
+        "Durāvāsā gharā dukhā;",
+        "Dukkhosamānasaṁvāso,",
+        "Dukkhānupatitaddhagū;",
+        "Tasmā na caddhagū siyā,",
+        "Na ca dukkhānupatito siyā."
+      ],
+      "translation": "Going forth is hard, it’s hard to be happy; life at home is hard too, and painful, it’s painful to stay when you’ve nothing in common. A traveler is a prey to pain, so don’t be a traveler, don’t be prey to pain.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 303,
+      "devanagari": [],
+      "iast": [
+        "Cittagahapativatthu",
+        "Saddho sīlena sampanno,",
+        "yasobhogasamappito;",
+        "Yaṁ yaṁ padesaṁ bhajati,",
+        "tattha tattheva pūjito."
+      ],
+      "translation": "One who is faithful, accomplished in ethics, blessed with fame and wealth, is honored in whatever place they frequent.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 304,
+      "devanagari": [],
+      "iast": [
+        "Cūḷasubhaddāvatthu",
+        "Dūre santo pakāsenti,",
+        "himavantova pabbato;",
+        "Asantettha na dissanti,",
+        "rattiṁ khittā yathā sarā."
+      ],
+      "translation": "The good shine from afar, like the Himalayan peaks, but the wicked are not seen, like arrows scattered in the night.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 305,
+      "devanagari": [],
+      "iast": [
+        "Ekavihārittheravatthu",
+        "Ekāsanaṁ ekaseyyaṁ,",
+        "eko caramatandito;",
+        "Eko damayamattānaṁ,",
+        "vanante ramito siyā.",
+        "Pakiṇṇakavaggo ekavīsatimo."
+      ],
+      "translation": "Sitting alone, sleeping alone, tirelessly wandering alone; one who tames themselves alone would delight within a forest.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    }
+  ]
+}

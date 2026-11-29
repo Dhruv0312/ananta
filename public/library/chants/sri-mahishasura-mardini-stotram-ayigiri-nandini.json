@@ -1,0 +1,74 @@
+{
+  "id": "sri-mahishasura-mardini-stotram-ayigiri-nandini",
+  "slug": "sri-mahishasura-mardini-stotram-ayigiri-nandini",
+  "title": "Sri Mahishasura Mardini Stotram (Ayigiri Nandini)",
+  "sanskritTitle": "श्री महिषासुर मर्दिनी स्तोत्रम् (अयिगिरि नन्दिनि)",
+  "sourceBadge": "Stotra Ratnavali",
+  "tradition": "Stotra",
+  "deity": "Goddess Devi",
+  "stanzaCount": 22,
+  "duration": "10 min",
+  "durationSec": 600,
+  "freqHz": 136.1,
+  "hasMeaning": false,
+  "previewSanskrit": "अयि गिरिनन्दिनि नन्दितमेदिनि विश्वविनोदिनि नन्दिनुते\nगिरिवरविन्ध्यशिरोधिनिवासिनि विष्णुविलासिनि जिष्णुनुते ।",
+  "previewTranslit": "Ayi girinandini nanditamedini viśvavinodini nandinute\nGirivaravindhyaśirodhinivāsini viṣṇuvilāsini jiṣṇunute |",
+  "previewMeaning": "Complete Devanagari and Roman IAST edition from Vaidika Vignanam (22 passages).",
+  "shardUrl": "/library/chants/sri-mahishasura-mardini-stotram-ayigiri-nandini.json",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "रवि रुद्र पितामह विष्णु नुतं,\nहरि चन्दन कुंकुम पंक युतम्,\nमुनि वृन्द गजेन्द्र समान युतं,\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Ravi rudra pitāmaha viṣṇu nutaṁ,\nHari candana kuṁkuma paṁka yutam,\nMuni vṛnda gajendra samāna yutaṁ,\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "ravi rudra pitaamah vishnu nutam\nhari chandan kunkum pank yutam\nmuni vrind gajendra samaan yutam\ntava naumi Saraswati! paad yugam I bow to the sacred feet of Saraswati, worshipped by the Sun, Rudra, Brahma, and Vishnu.\nHer feet are adorned with sandalwood paste and saffron, surrounded by sages and mighty beings like elephants."
+    },
+    {
+      "label": "Verse 2",
+      "text": "शशि शुद्ध सुधा हिम धाम युतं,\nशरदम्बर बिम्ब समान करम्,\nबहु रत्न मनोहर कान्ति युतं,\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Śaśi śuddha sudhā hima dhāma yutaṁ,\nŚaradambara bimba samāna karam,\nBahu ratna manohara kānti yutaṁ,\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "shashi shuddha sudha him dhaam yutam\nsharadambar bimb samaan karam\nbahu ratna manohar kaanti yutam\ntava naumi Saraswati! paad yugam I bow to the divine feet of Saraswati, whose radiance resembles the pure nectar of the moon and the coolness of snow.\nHer hands are as luminous as the autumn moon and adorned with the brilliance of countless precious gems."
+    },
+    {
+      "label": "Verse 3",
+      "text": "कनकाब्ज विभूषित भीति युतं,\nभव भाव विभावित भिन्न पदम्,\nप्रभु चित्त समाहित साधु पदं,\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Kanakābja vibhūṣita bhīti yutaṁ,\nBhava bhāva vibhāvita bhinna padam,\nPrabhu citta samāhita sādhu padaṁ,\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "kanakabja vibhooshit bheeti yutam\nbhava bhaav vibhaavit bhinn padam\nprabhu chitt samaahit saadhu padam\ntava naumi Saraswati! paad yugam I bow to Saraswati&rsquo;s golden-lotus-adorned feet, which provide refuge and protection.\nThey are revered by enlightened beings and transcend worldly distinctions, reflecting the essence of truth."
+    },
+    {
+      "label": "Verse 4",
+      "text": "भव सागर मज्जन भीति नुतं,\nप्रति पादित सन्तति कारमिदम्,\nविमलादिक शुद्ध विशुद्ध पदं,\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Bhava sāgara majjana bhīti nutaṁ,\nPrati pādita santati kāramidam,\nVimalādika śuddha viśuddha padaṁ,\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "bhava saagar majjan bheeti nutam\nprati paadit santati kaar midam\nvimaladik shuddh vishuddh padam\ntava naumi Saraswati! paad yugam I bow to Saraswati&rsquo;s feet, which remove the fear of drowning in the ocean of worldly existence.\nThey grant support and prosperity, radiating purity and supreme sanctity."
+    },
+    {
+      "label": "Verse 5",
+      "text": "मति हीन जनाश्रय पारमिदं,\nसकलागम भाषित भिन्न पदम्,\nपरि पूरित विशवमनेक भवं,\nतव नौमि सरस्वति! पाद-युगम्।",
+      "translit": "Mati hīna janāśraya pāramidaṁ,\nSakalāgama bhāṣita bhinna padam,\nPari pūrita viśavamaneka bhavaṁ,\nTava naumi sarasvati! pāda-yugam |",
+      "meaning": "I bow to the sacred feet of Saraswati, the refuge of the intellectless and ignorant.\nHer divine essence encompasses the wisdom of all scriptures and fills the universe with countless manifestations."
+    },
+    {
+      "label": "Verse 6",
+      "text": "परिपूर्ण मनोरथ धाम निधिं,\nपरमार्थ विचार विवेक विधिम्,\nसुर योषित सेवित पाद तमं,\nतव नौमि सरस्वति! पाद-युगम्।",
+      "translit": "Paripūrṇa manoratha dhāma nidhiṁ,\nParamārtha vicāra viveka vidhim,\nSura yoṣita sevita pāda tamaṁ,\nTava naumi sarasvati! pāda-yugam |",
+      "meaning": "I bow to the divine feet of Saraswati, the treasure house of fulfilled desires.\nShe imparts the wisdom of supreme truth and is served by celestial maidens."
+    },
+    {
+      "label": "Verse 7",
+      "text": "सुर मौलि मणि द्युति शुभ्र करं,\nविषयादि महा भय वर्ण हरम्,\nनिज कान्ति विलायित चन्द्र शिवं,\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Sura mauli maṇi dyuti śubhra karaṁ,\nViṣayādi mahā bhaya varṇa haram,\nNija kānti vilāyita candra śivaṁ,\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "sur mauli mani dyuti shubhra karam\nvishayaadi maha bhaya varna haram\nnija kaanti vilaayit chandra shivam\ntava naumi Saraswati! paad yugam I bow to Saraswati&rsquo;s feet, as radiant as jewels on divine crowns.\nThey remove the great fears of worldly attachments and shine with the serene glow of the moon."
+    },
+    {
+      "label": "Verse 8",
+      "text": "गुणनैक कुल स्थिति भीति पदं,\nगुण गौरव गर्वित सत्य पदम्,\nकमलोदर कोमल पाद तलं,\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Guṇanaika kula sthiti bhīti padaṁ,\nGuṇa gaurava garvita satya padam,\nKamalodara komala pāda talaṁ,\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "gunanaika kul sthiti bheeti padam\nguna gaurav garvit satya padam\nkamalodara komal paad talam\ntava naumi Saraswati! paad yugam I bow to the tender lotus-like feet of Saraswati, the foundation of all virtuous qualities.\nHer feet embody truth and inspire reverence through the brilliance of their virtues."
+    },
+    {
+      "label": "Verse 9",
+      "text": "रवि रुद्र पितामह विष्णु नुतं,\nहरि चन्दन कुंकुम पंक युतम्,\nमुनि वृन्द गजेन्द्र समान युतं,\nतव नौमि सरस्वति! पाद युगम्।\nतव नौमि सरस्वति! पाद युगम्।\nतव नौमि सरस्वति! पाद युगम्।",
+      "translit": "Ravi rudra pitāmaha viṣṇu nutaṁ,\nHari candana kuṁkuma paṁka yutam,\nMuni vṛnda gajendra samāna yutaṁ,\nTava naumi sarasvati! pāda yugam |\nTava naumi sarasvati! pāda yugam |\nTava naumi sarasvati! pāda yugam |",
+      "meaning": "ravi rudra pitaamah vishnu nutam\nhari chandan kunkum pank yutam\nmuni vrind gajendra samaan yutam\ntava naumi Saraswati! paad yugam\ntava naumi Saraswati! paad yugam\ntava naumi Saraswati! paad yugam I bow repeatedly to the sacred feet of Saraswati, worshipped by the Sun, Rudra, Brahma, and Vishnu.\nHer feet are adorned with sandalwood paste and saffron, revered by sages and mighty beings like elephants. Found any spelling or\ntranslation error on Saraswati Stotram page? Give us your valuable feedback.\nWe appreciate your thoughts on how we can improve Saraswati Stotram page. Divine Saraswati Stotram: Hymn of Wisdom, Knowledge, and Enlightenment The Saraswati Stotram is composed of elegant Sanskrit verses, each filled with rich imagery and deep meaning. The stotra is addressed to Goddess Saraswati, who is depicted as the source of all forms of knowledge and creative energy. Through these verses, the devotee seeks her blessings to overcome ignorance, achieve intellectual clarity, and excel in their endeavors. Each verse of this stotra is a masterpiece, praising specific attributes of the goddess: Divine Attributes of Saraswati\nThe stotra beautifully describes the goddess's divine form, adorned with sandalwood paste, saffron, and precious jewels. Her hands, luminous and serene, hold the veena, symbolizing the harmony of music and learning. Her lotus-like feet are revered as the ultimate refuge for devotees seeking wisdom and liberation. Symbolism of Saraswati's Form\nThe radiance of Saraswati is compared to the moon, pure nectar, and snow, emphasizing her serene and nurturing qualities. The golden lotus embellishments highlight her transcendence and divinity, while her association with the celestial maidens signifies her exalted position in the divine realm. Role as the Dispeller of Ignorance\nThe Saraswati Stotram underscores the goddess&rsquo;s role in dispelling ignorance and providing clarity of thought. Her feet are described as the foundation of virtuous qualities, inspiring seekers to overcome fear and worldly distractions. Spiritual and Material Fulfillment\nThe stotra acknowledges Saraswati as the source of spiritual wisdom and material success. Devotees invoke her blessings to attain knowledge, fulfill desires, and lead a life guided by truth and righteousness. To make the Saraswati Stotram accessible to a global audience, this page features: Each verse is carefully translated to retain its essence, enabling readers to connect deeply with the hymn. The translations highlight the goddess&rsquo;s divine qualities, her cosmic role, and the spiritual significance of invoking her blessings. Academic Excellence\nStudents and scholars often recite the Saraswati Stotram to seek blessings for success in education and intellectual pursuits. The hymn is believed to enhance concentration, memory, and comprehension. Artistic Growth\nArtists, musicians, and writers invoke Saraswati to gain inspiration and refine their creative skills. Her blessings are thought to foster creativity and harmony in artistic expressions. Spiritual Upliftment\nFor spiritual seekers, the Saraswati Stotram serves as a meditative tool, helping them connect with the higher realms of consciousness. The stotra inspires devotion, self-realization, and a deeper understanding of the universe. Removal of Obstacles\nReciting this stotra with devotion is believed to remove obstacles in life, dispel fear, and provide inner strength to navigate challenges. In Hindu philosophy, Saraswati represents the higher knowledge that leads to liberation (moksha). Her association with the river Saraswati signifies the free flow of wisdom and creativity. By worshipping Saraswati, devotees aspire to purify their minds and align themselves with the universal truth. The stotra also emphasizes the importance of humility and gratitude, reminding us that true knowledge is a gift from the divine. To derive maximum benefit from this sacred hymn: The wisdom imparted by the Saraswati Stotram transcends religious boundaries, offering universal lessons: The Saraswati Stotram is not just a hymn of praise but a timeless guide to wisdom, creativity, and self-realization. By reciting and reflecting on its verses, one can connect with the divine essence of Saraswati, overcome ignorance, and lead a life of purpose and enlightenment. This page invites you to delve into the profound beauty of the Saraswati Stotram, understand its spiritual significance, and incorporate its teachings into your daily life. Whether you are a student, artist, or spiritual seeker, this sacred hymn offers a path to inner peace and fulfillment."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dhati-panchakam",
+  "slug": "dhati-panchakam",
+  "title": "Dhati Panchakam",
+  "sanskritTitle": "धाती पञ्चकम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "पादुके यतिराजस्य कथयन्ति यदाख्यया ।\nतस्य दाशरथेः पादौ शिरसा धारयाम्यहम् ॥",
+      "translit": "Pāduke yatirājasya kathayanti yadākhyayā |\nTasya dāśaratheḥ pādau śirasā dhārayāmyaham ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पाषण्डद्रुमषण्डदावदहनश्चार्वाकशैलाशनिः\nबौद्धध्वान्तनिरासवासरपतिर्जैनेभकण्ठीरवः ।\nमायावादि भुजङ्गभङ्गगरुडस्त्रैविद्य चूडामणिः\nश्रीरङ्गेशजयध्वजो विजयते रामानुजोऽयं मुनिः ॥ 1 ॥",
+      "translit": "Pāṣaṇḍadrumaṣaṇḍadāvadahanaścārvākaśailāśaniḥ\nBauddhadhvāntanirāsavāsarapatirjainebhakaṇṭhīravaḥ |\nMāyāvādi bhujaṅgabhaṅgagaruḍastraividya cūḍāmaṇiḥ\nŚrīraṅgeśajayadhvajo vijayate rāmānujo’yaṁ muniḥ || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "पाषण्ड षण्डगिरिखण्डनवज्रदण्डाः\nप्रच्छन्नबौद्धमकरालयमन्थदण्डाः ।\nवेदान्तसारसुखदर्शनदीपदण्डाः\nरामानुजस्य विलसन्तिमुनेस्त्रिदण्डाः ॥ 2 ॥",
+      "translit": "Pāṣaṇḍa ṣaṇḍagirikhaṇḍanavajradaṇḍāḥ\nPracchannabauddhamakarālayamanthadaṇḍāḥ |\nVedāntasārasukhadarśanadīpadaṇḍāḥ\nRāmānujasya vilasantimunestridaṇḍāḥ || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चारित्रोद्धारदण्डं चतुरनयपथालङ्क्रियाकेतुदण्डं\nसद्विद्यादीपदण्डं सकलकलिकथासंहृतेः कालदण्डम् ।\nत्रय्यन्तालम्बदण्डं त्रिभुवनविजयच्छत्रसौवर्णदण्डम्\nधत्तेरामानुजार्यः प्रतिकथकशिरो वज्रदण्डं त्रिदण्डम् ॥ 3 ॥",
+      "translit": "Cāritroddhāradaṇḍaṁ caturanayapathālaṅkriyāketudaṇḍaṁ\nSadvidyādīpadaṇḍaṁ sakalakalikathāsaṁhṛteḥ kāladaṇḍam |\nTrayyantālambadaṇḍaṁ tribhuvanavijayacchatrasauvarṇadaṇḍam\nDhatterāmānujāryaḥ pratikathakaśiro vajradaṇḍaṁ tridaṇḍam || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "त्रय्या माङ्गल्यसूत्रं त्रिथायुगपयुग रोहणालम्बसूत्रं\nसद्विद्यादीपसूत्रं सगुणनयविदां सम्बदांहारसूत्रम् ।\nप्रज्ञासूत्रं बुधानां प्रशमधनमनः पद्मिनीनालसूत्रं\nरक्षासूत्रं मुनीनां जयति यतिपतेर्वक्षसि ब्रह्मसूत्रम् ॥ 4 ॥",
+      "translit": "Trayyā māṅgalyasūtraṁ trithāyugapayuga rohaṇālambasūtraṁ\nSadvidyādīpasūtraṁ saguṇanayavidāṁ sambadāṁhārasūtram |\nPrajñāsūtraṁ budhānāṁ praśamadhanamanaḥ padminīnālasūtraṁ\nRakṣāsūtraṁ munīnāṁ jayati yatipatervakṣasi brahmasūtram || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "पाषण्डसागरमहाबडबामुखाग्निः\nश्रीरङ्गराजचरणाम्बुजमूलदासः ।\nश्रीविष्णुलोकमणि मण्डपमार्गदायी\nरामानुजो विजयते यतिराजराजः ॥ 5 ॥",
+      "translit": "Pāṣaṇḍasāgaramahābaḍabāmukhāgniḥ\nŚrīraṅgarājacaraṇāmbujamūladāsaḥ |\nŚrīviṣṇulokamaṇi maṇḍapamārgadāyī\nRāmānujo vijayate yatirājarājaḥ || 5 ||"
+    }
+  ]
+}

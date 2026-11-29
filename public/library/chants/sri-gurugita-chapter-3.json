@@ -1,0 +1,611 @@
+{
+  "id": "sri-gurugita-chapter-3",
+  "slug": "sri-gurugita-chapter-3",
+  "title": "Sri Gurugita Chapter 3",
+  "sanskritTitle": "श्री गुरुगीता तृतीयोध्यायः",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अथ तृतीयोऽध्यायः ॥",
+      "translit": "Atha tṛtīyo’dhyāyaḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अथ काम्यजपस्थानं कथयामि वरानने ।\nसागरान्ते सरित्तीरे तीर्थे हरिहरालये ॥ 236 ॥",
+      "translit": "Atha kāmyajapasthānaṁ kathayāmi varānane |\nSāgarānte sarittīre tīrthe hariharālaye || 236 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "शक्तिदेवालये गोष्ठे सर्वदेवालये शुभे ।\nवटस्य धात्र्या मूले वा मठे बृन्दावने तथा ॥ 237 ॥",
+      "translit": "Śaktidevālaye goṣṭhe sarvadevālaye śubhe |\nVaṭasya dhātryā mūle vā maṭhe bṛndāvane tathā || 237 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पवित्रे निर्मले देशे नित्यानुष्ठानतोऽपि वा ।\nनिर्वेदनेन मौनेन जपमेतत् समारभेत् ॥ 238 ॥",
+      "translit": "Pavitre nirmale deśe nityānuṣṭhānato’pi vā |\nNirvedanena maunena japametat samārabhet || 238 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "जाप्येन जयमाप्नोति जपसिद्धिं फलं तथा ।\nहीनं कर्म त्यजेत्सर्वं गर्हितस्थानमेव च ॥ 239 ॥",
+      "translit": "Jāpyena jayamāpnoti japasiddhiṁ phalaṁ tathā |\nHīnaṁ karma tyajetsarvaṁ garhitasthānameva ca || 239 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "श्मशाने बिल्वमूले वा वटमूलान्तिके तथा ।\nसिद्ध्यन्ति कानके मूले चूतवृक्षस्य सन्निधौ ॥ 240 ॥",
+      "translit": "Śmaśāne bilvamūle vā vaṭamūlāntike tathā |\nSiddhyanti kānake mūle cūtavṛkṣasya sannidhau || 240 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पीतासनं मोहने तु ह्यसितं चाभिचारिके ।\nज्ञेयं शुक्लं च शान्त्यर्थं वश्ये रक्तं प्रकीर्तितम् ॥ 241 ॥",
+      "translit": "Pītāsanaṁ mohane tu hyasitaṁ cābhicārike |\nJñeyaṁ śuklaṁ ca śāntyarthaṁ vaśye raktaṁ prakīrtitam || 241 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "जपं हीनासनं कुर्वन् हीनकर्मफलप्रदम् ।\nगुरुगीतां प्रयाणे वा सङ्ग्रामे रिपुसङ्कटे ॥ 242 ॥",
+      "translit": "Japaṁ hīnāsanaṁ kurvan hīnakarmaphalapradam |\nGurugītāṁ prayāṇe vā saṅgrāme ripusaṅkaṭe || 242 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "जपन् जयमवाप्नोति मरणे मुक्तिदायिका ।\nसर्वकर्माणि सिद्ध्यन्ति गुरुपुत्रे न संशयः ॥ 243 ॥",
+      "translit": "Japan jayamavāpnoti maraṇe muktidāyikā |\nSarvakarmāṇi siddhyanti guruputre na saṁśayaḥ || 243 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "गुरुमन्त्रो मुखे यस्य तस्य सिद्ध्यन्ति नाऽन्यथा ।\nदीक्षया सर्वकर्माणि सिद्ध्यन्ति गुरुपुत्रके ॥ 244 ॥",
+      "translit": "Gurumantro mukhe yasya tasya siddhyanti nā’nyathā |\nDīkṣayā sarvakarmāṇi siddhyanti guruputrake || 244 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "भवमूलविनाशाय चाष्टपाशनिवृत्तये ।\nगुरुगीताम्भसि स्नानं तत्त्वज्ञः कुरुते सदा ॥ 245 ॥",
+      "translit": "Bhavamūlavināśāya cāṣṭapāśanivṛttaye |\nGurugītāmbhasi snānaṁ tattvajñaḥ kurute sadā || 245 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "स एवं सद्गुरुः साक्षात् सदसद्ब्रह्मवित्तमः ।\nतस्य स्थानानि सर्वाणि पवित्राणि न संशयः ॥ 246 ॥",
+      "translit": "Sa evaṁ sadguruḥ sākṣāt sadasadbrahmavittamaḥ |\nTasya sthānāni sarvāṇi pavitrāṇi na saṁśayaḥ || 246 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "सर्वशुद्धः पवित्रोऽसौ स्वभावाद्यत्र तिष्ठति ।\nतत्र देवगणाः सर्वे क्षेत्रपीठे चरन्ति च ॥ 247 ॥",
+      "translit": "Sarvaśuddhaḥ pavitro’sau svabhāvādyatra tiṣṭhati |\nTatra devagaṇāḥ sarve kṣetrapīṭhe caranti ca || 247 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "आसनस्थाः शयाना वा गच्छन्तस्तिष्ठतोऽपि वा ।\nअश्वारूढा गजारूढाः सुषुप्ता जाग्रतोऽपि वा ॥ 248 ॥",
+      "translit": "Āsanasthāḥ śayānā vā gacchantastiṣṭhato’pi vā |\nAśvārūḍhā gajārūḍhāḥ suṣuptā jāgrato’pi vā || 248 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "शुचिर्भूता ज्ञानवन्तो गुरुगीतां जपन्ति ये ।\nतेषां दर्शनसंस्पर्शात् दिव्यज्ञानं प्रजायते ॥ 249 ॥",
+      "translit": "Śucirbhūtā jñānavanto gurugītāṁ japanti ye |\nTeṣāṁ darśanasaṁsparśāt divyajñānaṁ prajāyate || 249 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "समुद्रे वै यथा तोयं क्षीरे क्षीरं जले जलम् ।\nभिन्ने कुम्भे यथाऽऽकाशं तथाऽऽत्मा परमात्मनि ॥ 250 ॥",
+      "translit": "Samudre vai yathā toyaṁ kṣīre kṣīraṁ jale jalam |\nBhinne kumbhe yathā’’kāśaṁ tathā’’tmā paramātmani || 250 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "तथैव ज्ञानवान् जीवः परमात्मनि सर्वदा ।\nऐक्येन रमते ज्ञानी यत्र कुत्र दिवानिशम् ॥ 251 ॥",
+      "translit": "Tathaiva jñānavān jīvaḥ paramātmani sarvadā |\nAikyena ramate jñānī yatra kutra divāniśam || 251 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "एवंविधो महायुक्तः सर्वत्र वर्तते सदा ।\nतस्मात्सर्वप्रकारेण गुरुभक्तिं समाचरेत् ॥ 252 ॥",
+      "translit": "Evaṁvidho mahāyuktaḥ sarvatra vartate sadā |\nTasmātsarvaprakāreṇa gurubhaktiṁ samācaret || 252 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "गुरुसन्तोषणादेव मुक्तो भवति पार्वति ।\nअणिमादिषु भोक्तृत्वं कृपया देवि जायते ॥ 253 ॥",
+      "translit": "Gurusantoṣaṇādeva mukto bhavati pārvati |\nAṇimādiṣu bhoktṛtvaṁ kṛpayā devi jāyate || 253 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "साम्येन रमते ज्ञानी दिवा वा यदि वा निशि ।\nएवंविधो महामौनी त्रैलोक्यसमतां व्रजेत् ॥ 254 ॥",
+      "translit": "Sāmyena ramate jñānī divā vā yadi vā niśi |\nEvaṁvidho mahāmaunī trailokyasamatāṁ vrajet || 254 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "अथ संसारिणः सर्वे गुरुगीता जपेन तु ।\nसर्वान् कामांस्तु भुञ्जन्ति त्रिसत्यं मम भाषितम् ॥ 255 ॥",
+      "translit": "Atha saṁsāriṇaḥ sarve gurugītā japena tu |\nSarvān kāmāṁstu bhuñjanti trisatyaṁ mama bhāṣitam || 255 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "सत्यं सत्यं पुनः सत्यं धर्मसारं मयोदितम् ।\nगुरुगीतासमं स्तोत्रं नास्ति तत्त्वं गुरोः परम् ॥ 256 ॥",
+      "translit": "Satyaṁ satyaṁ punaḥ satyaṁ dharmasāraṁ mayoditam |\nGurugītāsamaṁ stotraṁ nāsti tattvaṁ guroḥ param || 256 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "गुरुर्देवो गुरुर्धर्मो गुरौ निष्ठा परं तपः ।\nगुरोः परतरं नास्ति त्रिवारं कथयामि ते ॥ 257 ॥",
+      "translit": "Gururdevo gururdharmo gurau niṣṭhā paraṁ tapaḥ |\nGuroḥ parataraṁ nāsti trivāraṁ kathayāmi te || 257 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "धन्या माता पिता धन्यो गोत्रं धन्यं कुलोद्भवः ।\nधन्या च वसुधा देवि यत्र स्याद्गुरुभक्तता ॥ 258 ॥",
+      "translit": "Dhanyā mātā pitā dhanyo gotraṁ dhanyaṁ kulodbhavaḥ |\nDhanyā ca vasudhā devi yatra syādgurubhaktatā || 258 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "आकल्पजन्म कोटीनां यज्ञव्रततपः क्रियाः ।\nताः सर्वाः सफला देवि गुरूसन्तोषमात्रतः ॥ 259 ॥",
+      "translit": "Ākalpajanma koṭīnāṁ yajñavratatapaḥ kriyāḥ |\nTāḥ sarvāḥ saphalā devi gurūsantoṣamātrataḥ || 259 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "शरीरमिन्द्रियं प्राणमर्थं स्वजनबन्धुता ।\nमातृकुलं पितृकुलं गुरुरेव न संशयः ॥ 260 ॥",
+      "translit": "Śarīramindriyaṁ prāṇamarthaṁ svajanabandhutā |\nMātṛkulaṁ pitṛkulaṁ gurureva na saṁśayaḥ || 260 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "मन्दभाग्या ह्यशक्ताश्च ये जना नानुमन्वते ।\nगुरुसेवासु विमुखाः पच्यन्ते नरकेऽशुचौ ॥ 261 ॥",
+      "translit": "Mandabhāgyā hyaśaktāśca ye janā nānumanvate |\nGurusevāsu vimukhāḥ pacyante narake’śucau || 261 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "विद्या धनं बलं चैव तेषां भाग्यं निरर्थकम् ।\nयेषां गुरूकृपा नास्ति अधो गच्छन्ति पार्वति ॥ 262 ॥",
+      "translit": "Vidyā dhanaṁ balaṁ caiva teṣāṁ bhāgyaṁ nirarthakam |\nYeṣāṁ gurūkṛpā nāsti adho gacchanti pārvati || 262 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "ब्रह्मा विष्णुश्च रुद्रश्च देवाश्च पितृकिन्नराः ।\nसिद्धचारणयक्षाश्च अन्ये च मुनयो जनाः ॥ 263 ॥",
+      "translit": "Brahmā viṣṇuśca rudraśca devāśca pitṛkinnarāḥ |\nSiddhacāraṇayakṣāśca anye ca munayo janāḥ || 263 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "गुरुभावः परं तीर्थमन्यतीर्थं निरर्थकम् ।\nसर्वतीर्थमयं देवि श्रीगुरोश्चरणाम्बुजम् ॥ 264 ॥",
+      "translit": "Gurubhāvaḥ paraṁ tīrthamanyatīrthaṁ nirarthakam |\nSarvatīrthamayaṁ devi śrīguroścaraṇāmbujam || 264 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "कन्याभोगरता मन्दाः स्वकान्तायाः पराङ्मुखाः ।\nअतः परं मया देवि कथितं न मम प्रिये ॥ 265 ॥",
+      "translit": "Kanyābhogaratā mandāḥ svakāntāyāḥ parāṅmukhāḥ |\nAtaḥ paraṁ mayā devi kathitaṁ na mama priye || 265 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "इदं रहस्यमस्पष्टं वक्तव्यं च वरानने ।\nसुगोप्यं च तवाग्रे तु ममात्मप्रीतये सति ॥ 266 ॥",
+      "translit": "Idaṁ rahasyamaspaṣṭaṁ vaktavyaṁ ca varānane |\nSugopyaṁ ca tavāgre tu mamātmaprītaye sati || 266 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "स्वामिमुख्यगणेशाद्यान् वैष्णवादींश्च पार्वति ।\nन वक्तव्यं महामाये पादस्पर्शं कुरुष्व मे ॥ 267 ॥",
+      "translit": "Svāmimukhyagaṇeśādyān vaiṣṇavādīṁśca pārvati |\nNa vaktavyaṁ mahāmāye pādasparśaṁ kuruṣva me || 267 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "अभक्ते वञ्चके धूर्ते पाषण्डे नास्तिकादिषु ।\nमनसाऽपि न वक्तव्या गुरुगीता कदाचन ॥ 268 ॥",
+      "translit": "Abhakte vañcake dhūrte pāṣaṇḍe nāstikādiṣu |\nManasā’pi na vaktavyā gurugītā kadācana || 268 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "गुरवो बहवः सन्ति शिष्यवित्तापहारकाः ।\nतमेकं दुर्लभं मन्ये शिष्यहृत्तापहारकम् ॥ 269 ॥",
+      "translit": "Guravo bahavaḥ santi śiṣyavittāpahārakāḥ |\nTamekaṁ durlabhaṁ manye śiṣyahṛttāpahārakam || 269 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "चातुर्यवान् विवेकी च अध्यात्मज्ञानवान् शुचिः ।\nमानसं निर्मलं यस्य गुरुत्वं तस्य शोभते ॥ 270 ॥",
+      "translit": "Cāturyavān vivekī ca adhyātmajñānavān śuciḥ |\nMānasaṁ nirmalaṁ yasya gurutvaṁ tasya śobhate || 270 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "गुरवो निर्मलाः शान्ताः साधवो मितभाषिणः ।\nकामक्रोधविनिर्मुक्ताः सदाचाराः जितेन्द्रियाः ॥ 271 ॥",
+      "translit": "Guravo nirmalāḥ śāntāḥ sādhavo mitabhāṣiṇaḥ |\nKāmakrodhavinirmuktāḥ sadācārāḥ jitendriyāḥ || 271 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "सूचकादिप्रभेदेन गुरवो बहुधा स्मृताः ।\nस्वयं सम्यक् परीक्ष्याथ तत्त्वनिष्ठं भजेत्सुधीः ॥ 272 ॥",
+      "translit": "Sūcakādiprabhedena guravo bahudhā smṛtāḥ |\nSvayaṁ samyak parīkṣyātha tattvaniṣṭhaṁ bhajetsudhīḥ || 272 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "वर्णजालमिदं तद्वद्बाह्यशास्त्रं तु लौकिकम् ।\nयस्मिन् देवि समभ्यस्तं स गुरुः सुचकः स्मृतः ॥ 273 ॥",
+      "translit": "Varṇajālamidaṁ tadvadbāhyaśāstraṁ tu laukikam |\nYasmin devi samabhyastaṁ sa guruḥ sucakaḥ smṛtaḥ || 273 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "वर्णाश्रमोचितां विद्यां धर्माधर्मविधायिनीम् ।\nप्रवक्तारं गुरुं विद्धि वाचकं त्विति पार्वति ॥ 274 ॥",
+      "translit": "Varṇāśramocitāṁ vidyāṁ dharmādharmavidhāyinīm |\nPravaktāraṁ guruṁ viddhi vācakaṁ tviti pārvati || 274 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "पञ्चाक्षर्यादिमन्त्राणामुपदेष्टा तु पार्वति ।\nस गुरुर्बोधको भूयादुभयोरयमुत्तमः ॥ 275 ॥",
+      "translit": "Pañcākṣaryādimantrāṇāmupadeṣṭā tu pārvati |\nSa gururbodhako bhūyādubhayorayamuttamaḥ || 275 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "मोहमारणवश्यादितुच्छमन्त्रोपदेशिनम् ।\nनिषिद्धगुरुरित्याहुः पण्डितास्तत्त्वदर्शिनः ॥ 276 ॥",
+      "translit": "Mohamāraṇavaśyāditucchamantropadeśinam |\nNiṣiddhagururityāhuḥ paṇḍitāstattvadarśinaḥ || 276 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "अनित्यमिति निर्दिश्य संसारं सङ्कटालयम् ।\nवैराग्यपथदर्शी यः स गुरुर्विहितः प्रिये ॥ 277 ॥",
+      "translit": "Anityamiti nirdiśya saṁsāraṁ saṅkaṭālayam |\nVairāgyapathadarśī yaḥ sa gururvihitaḥ priye || 277 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "तत्त्वमस्यादिवाक्यानामुपदेष्टा तु पार्वति ।\nकारणाख्यो गुरुः प्रोक्तो भवरोगनिवारकः ॥ 278 ॥",
+      "translit": "Tattvamasyādivākyānāmupadeṣṭā tu pārvati |\nKāraṇākhyo guruḥ prokto bhavaroganivārakaḥ || 278 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "सर्वसन्देहसन्दोहनिर्मूलनविचक्षणः ।\nजन्ममृत्युभयघ्नो यः स गुरुः परमो मतः ॥ 279 ॥",
+      "translit": "Sarvasandehasandohanirmūlanavicakṣaṇaḥ |\nJanmamṛtyubhayaghno yaḥ sa guruḥ paramo mataḥ || 279 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "बहुजन्मकृतात् पुण्याल्लभ्यतेऽसौ महागुरुः ।\nलब्ध्वाऽमुं न पुनर्याति शिष्यः संसारबन्धनम् ॥ 280 ॥",
+      "translit": "Bahujanmakṛtāt puṇyāllabhyate’sau mahāguruḥ |\nLabdhvā’muṁ na punaryāti śiṣyaḥ saṁsārabandhanam || 280 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "एवं बहुविधा लोके गुरवः सन्ति पार्वति ।\nतेषु सर्वप्रयत्नेन सेव्यो हि परमो गुरुः ॥ 281 ॥",
+      "translit": "Evaṁ bahuvidhā loke guravaḥ santi pārvati |\nTeṣu sarvaprayatnena sevyo hi paramo guruḥ || 281 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "निषिद्धगुरुशिष्यस्तु दुष्टसङ्कल्पदूषितः ।\nब्रह्मप्रलयपर्यन्तं न पुनर्याति मर्त्यताम् ॥ 282 ॥",
+      "translit": "Niṣiddhaguruśiṣyastu duṣṭasaṅkalpadūṣitaḥ |\nBrahmapralayaparyantaṁ na punaryāti martyatām || 282 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "एवं श्रुत्वा महादेवी महादेववचस्तथा ।\nअत्यन्तविह्वलमनाः शङ्करं परिपृच्छति ॥ 283 ॥",
+      "translit": "Evaṁ śrutvā mahādevī mahādevavacastathā |\nAtyantavihvalamanāḥ śaṅkaraṁ paripṛcchati || 283 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "पार्वत्युवाच ।\nनमस्ते देवदेवात्र श्रोतव्यं किञ्चिदस्ति मे ।\nश्रुत्वा त्वद्वाक्यमधुना भृशं स्याद्विह्वलं मनः ॥ 284 ॥",
+      "translit": "Pārvatyuvāca |\nNamaste devadevātra śrotavyaṁ kiñcidasti me |\nŚrutvā tvadvākyamadhunā bhṛśaṁ syādvihvalaṁ manaḥ || 284 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "स्वयं मूढा मृत्युभीताः सुकृताद्विरतिं गताः ।\nदैवान्निषिद्धगुरुगा यदि तेषां तु का गतिः ॥ 285 ॥",
+      "translit": "Svayaṁ mūḍhā mṛtyubhītāḥ sukṛtādviratiṁ gatāḥ |\nDaivānniṣiddhagurugā yadi teṣāṁ tu kā gatiḥ || 285 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "श्री महादेव उवाच ।\nशृणु तत्त्वमिदं देवि यदा स्याद्विरतो नरः ।\nतदाऽसावधिकारीति प्रोच्यते श्रुतिमस्तकैः ॥ 286 ॥",
+      "translit": "Śrī mahādeva uvāca |\nŚṛṇu tattvamidaṁ devi yadā syādvirato naraḥ |\nTadā’sāvadhikārīti procyate śrutimastakaiḥ || 286 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "अखण्डैकरसं ब्रह्म नित्यमुक्तं निरामयम् ।\nस्वस्मिन् सन्दर्शितं येन स भवेदस्यं देशिकः ॥ 287 ॥",
+      "translit": "Akhaṇḍaikarasaṁ brahma nityamuktaṁ nirāmayam |\nSvasmin sandarśitaṁ yena sa bhavedasyaṁ deśikaḥ || 287 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "जलानां सागरो राजा यथा भवति पार्वति ।\nगुरूणां तत्र सर्वेषां राजाऽयं परमो गुरुः ॥ 288 ॥",
+      "translit": "Jalānāṁ sāgaro rājā yathā bhavati pārvati |\nGurūṇāṁ tatra sarveṣāṁ rājā’yaṁ paramo guruḥ || 288 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "मोहादिरहितः शान्तो नित्यतृप्तो निराश्रयः ।\nतृणीकृतब्रह्मविष्णुवैभवः परमो गुरुः ॥ 289 ॥",
+      "translit": "Mohādirahitaḥ śānto nityatṛpto nirāśrayaḥ |\nTṛṇīkṛtabrahmaviṣṇuvaibhavaḥ paramo guruḥ || 289 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "सर्वकालविदेशेषु स्वतन्त्रो निश्चलस्सुखी ।\nअखण्डैकरसास्वादतृप्तो हि परमो गुरुः ॥ 290 ॥",
+      "translit": "Sarvakālavideśeṣu svatantro niścalassukhī |\nAkhaṇḍaikarasāsvādatṛpto hi paramo guruḥ || 290 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "द्वैताद्वैतविनिर्मुक्तः स्वानुभूतिप्रकाशवान् ।\nअज्ञानान्धतमश्छेत्ता सर्वज्ञः परमो गुरुः ॥ 291 ॥",
+      "translit": "Dvaitādvaitavinirmuktaḥ svānubhūtiprakāśavān |\nAjñānāndhatamaśchettā sarvajñaḥ paramo guruḥ || 291 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "यस्य दर्शनमात्रेण मनसः स्यात् प्रसन्नता ।\nस्वयं भूयात् धृतिश्शान्तिः स भवेत् परमो गुरुः ॥ 292 ॥",
+      "translit": "Yasya darśanamātreṇa manasaḥ syāt prasannatā |\nSvayaṁ bhūyāt dhṛtiśśāntiḥ sa bhavet paramo guruḥ || 292 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "सिद्धिजालं समालोक्य योगिनां मन्त्रवादिनाम् ।\nतुच्छाकारमनोवृत्तिः यस्यासौ परमो गुरुः ॥ 293 ॥",
+      "translit": "Siddhijālaṁ samālokya yogināṁ mantravādinām |\nTucchākāramanovṛttiḥ yasyāsau paramo guruḥ || 293 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "स्वशरीरं शवं पश्यन् तथा स्वात्मानमद्वयम् ।\nयः स्त्रीकनकमोहघ्नः स भवेत् परमो गुरुः ॥ 294 ॥",
+      "translit": "Svaśarīraṁ śavaṁ paśyan tathā svātmānamadvayam |\nYaḥ strīkanakamohaghnaḥ sa bhavet paramo guruḥ || 294 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "मौनी वाग्मीति तत्त्वज्ञो द्विधाऽभूच्छृणु पार्वति ।\nन कश्चिन्मौनिनां लोभो लोकेऽस्मिन्भवति प्रिये ॥ 295 ॥",
+      "translit": "Maunī vāgmīti tattvajño dvidhā’bhūcchṛṇu pārvati |\nNa kaścinmaunināṁ lobho loke’sminbhavati priye || 295 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "वाग्मी तूत्कटसंसारसागरोत्तारणक्षमः ।\nयतोऽसौ संशयच्छेत्ता शास्त्रयुक्त्यनुभूतिभिः ॥ 296 ॥",
+      "translit": "Vāgmī tūtkaṭasaṁsārasāgarottāraṇakṣamaḥ |\nYato’sau saṁśayacchettā śāstrayuktyanubhūtibhiḥ || 296 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "गुरुनामजपाद्देवि बहुजन्मार्जितान्यपि ।\nपापानि विलयं यान्ति नास्ति सन्देहमण्वपि ॥ 297 ॥",
+      "translit": "Gurunāmajapāddevi bahujanmārjitānyapi |\nPāpāni vilayaṁ yānti nāsti sandehamaṇvapi || 297 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "श्रीगुरोस्सदृशं दैवं श्रीगुरोसदृशः पिता ।\nगुरुध्यानसमं कर्म नास्ति नास्ति महीतले ॥ 298 ॥",
+      "translit": "Śrīgurossadṛśaṁ daivaṁ śrīgurosadṛśaḥ pitā |\nGurudhyānasamaṁ karma nāsti nāsti mahītale || 298 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "कुलं धनं बलं शास्त्रं बान्धवास्सोदरा इमे ।\nमरणे नोपयुज्यन्ते गुरुरेको हि तारकः ॥ 299 ॥",
+      "translit": "Kulaṁ dhanaṁ balaṁ śāstraṁ bāndhavāssodarā ime |\nMaraṇe nopayujyante gurureko hi tārakaḥ || 299 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "कुलमेव पवित्रं स्यात् सत्यं स्वगुरुसेवया ।\nतृप्ताः स्युस्सकला देवा ब्रह्माद्या गुरुतर्पणात् ॥ 300 ॥",
+      "translit": "Kulameva pavitraṁ syāt satyaṁ svagurusevayā |\nTṛptāḥ syussakalā devā brahmādyā gurutarpaṇāt || 300 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "गुरुरेको हि जानाति स्वरूपं देवमव्ययम् ।\nतद्​ज्ञानं यत्प्रसादेन नान्यथा शास्त्रकोटिभिः ॥ 301 ॥",
+      "translit": "Gurureko hi jānāti svarūpaṁ devamavyayam |\nTadjñānaṁ yatprasādena nānyathā śāstrakoṭibhiḥ || 301 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "स्वरूपज्ञानशून्येन कृतमप्यकृतं भवेत् ।\nतपोजपादिकं देवि सकलं बालजल्पवत् ॥ 302 ॥",
+      "translit": "Svarūpajñānaśūnyena kṛtamapyakṛtaṁ bhavet |\nTapojapādikaṁ devi sakalaṁ bālajalpavat || 302 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "शिवं केचिद्धरिं केचिद्विधिं केचित्तु केचन ।\nशक्तिं दैवमिति ज्ञात्वा विवदन्ति वृथा नराः ॥ 303 ॥",
+      "translit": "Śivaṁ keciddhariṁ kecidvidhiṁ kecittu kecana |\nŚaktiṁ daivamiti jñātvā vivadanti vṛthā narāḥ || 303 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "न जानन्ति परं तत्त्वं गुरुदीक्षापराङ्मुखाः ।\nभ्रान्ताः पशुसमा ह्येते स्वपरिज्ञानवर्जिताः ॥ 304 ॥",
+      "translit": "Na jānanti paraṁ tattvaṁ gurudīkṣāparāṅmukhāḥ |\nBhrāntāḥ paśusamā hyete svaparijñānavarjitāḥ || 304 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "तस्मात्कैवल्यसिद्ध्यर्थं गुरुमेव भजेत्प्रिये ।\nगुरुं विना न जानन्ति मूढास्तत्परमं पदम् ॥ 305 ॥",
+      "translit": "Tasmātkaivalyasiddhyarthaṁ gurumeva bhajetpriye |\nGuruṁ vinā na jānanti mūḍhāstatparamaṁ padam || 305 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "भिद्यते हृदयग्रन्थिश्छिद्यन्ते सर्वसंशयाः ।\nक्षीयन्ते सर्वकर्माणि गुरोः करुणया शिवे ॥ 306 ॥",
+      "translit": "Bhidyate hṛdayagranthiśchidyante sarvasaṁśayāḥ |\nKṣīyante sarvakarmāṇi guroḥ karuṇayā śive || 306 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "कृताया गुरुभक्तेस्तु वेदशास्त्रानुसारतः ।\nमुच्यते पातकाद्घोरात् गुरुभक्तो विशेषतः ॥ 307 ॥",
+      "translit": "Kṛtāyā gurubhaktestu vedaśāstrānusārataḥ |\nMucyate pātakādghorāt gurubhakto viśeṣataḥ || 307 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "दुस्सङ्गं च परित्यज्य पापकर्म परित्यजेत् ।\nचित्तचिह्नमिदं यस्य तस्य दीक्षा विधीयते ॥ 308 ॥",
+      "translit": "Dussaṅgaṁ ca parityajya pāpakarma parityajet |\nCittacihnamidaṁ yasya tasya dīkṣā vidhīyate || 308 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "चित्तत्यागनियुक्तश्च क्रोधगर्वविवर्जितः ।\nद्वैतभावपरित्यागी तस्य दीक्षा विधीयते ॥ 309 ॥",
+      "translit": "Cittatyāganiyuktaśca krodhagarvavivarjitaḥ |\nDvaitabhāvaparityāgī tasya dīkṣā vidhīyate || 309 ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "एतल्लक्षणयुक्तत्वं सर्वभूतहिते रतम् ।\nनिर्मलं जीवितं यस्य तस्य दीक्षा विधीयते ॥ 310 ॥",
+      "translit": "Etallakṣaṇayuktatvaṁ sarvabhūtahite ratam |\nNirmalaṁ jīvitaṁ yasya tasya dīkṣā vidhīyate || 310 ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "क्रियया चान्वितं पूर्वं दीक्षाजालं निरूपितम् ।\nमन्त्रदीक्षाभिधं साङ्गोपाङ्गं सर्वं शिवोदितम् ॥ 311 ॥",
+      "translit": "Kriyayā cānvitaṁ pūrvaṁ dīkṣājālaṁ nirūpitam |\nMantradīkṣābhidhaṁ sāṅgopāṅgaṁ sarvaṁ śivoditam || 311 ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "क्रियया स्याद्विरहितां गुरुसायुज्यदायिनीम् ।\nगुरुदीक्षां विना को वा गुरुत्वाचारपालकः ॥ 312 ॥",
+      "translit": "Kriyayā syādvirahitāṁ gurusāyujyadāyinīm |\nGurudīkṣāṁ vinā ko vā gurutvācārapālakaḥ || 312 ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "शक्तो न चापि शक्तो वा दैशिकाङ्घ्रि समाश्रयेत् ।\nतस्य जन्मास्ति सफलं भोगमोक्षफलप्रदम् ॥ 313 ॥",
+      "translit": "Śakto na cāpi śakto vā daiśikāṅghri samāśrayet |\nTasya janmāsti saphalaṁ bhogamokṣaphalapradam || 313 ||"
+    },
+    {
+      "label": "Passage 80",
+      "text": "अत्यन्तचित्तपक्वस्य श्रद्धाभक्तियुतस्य च ।\nप्रवक्तव्यमिदं देवि ममात्मप्रीतये सदा ॥ 314 ॥",
+      "translit": "Atyantacittapakvasya śraddhābhaktiyutasya ca |\nPravaktavyamidaṁ devi mamātmaprītaye sadā || 314 ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "रहस्यं सर्वशास्त्रेषु गीताशास्त्रमिदं शिवे ।\nसम्यक्परीक्ष्य वक्तव्यं साधकस्य महात्मनः ॥ 315 ॥",
+      "translit": "Rahasyaṁ sarvaśāstreṣu gītāśāstramidaṁ śive |\nSamyakparīkṣya vaktavyaṁ sādhakasya mahātmanaḥ || 315 ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "सत्कर्मपरिपाकाच्च चित्तशुद्धिश्च धीमतः ।\nसाधकस्यैव वक्तव्या गुरुगीता प्रयत्नतः ॥ 316 ॥",
+      "translit": "Satkarmaparipākācca cittaśuddhiśca dhīmataḥ |\nSādhakasyaiva vaktavyā gurugītā prayatnataḥ || 316 ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "नास्तिकाय कृतघ्नाय दाम्भिकाय शठाय च ।\nअभक्ताय विभक्ताय न वाच्येयं कदाचन ॥ 317 ॥",
+      "translit": "Nāstikāya kṛtaghnāya dāmbhikāya śaṭhāya ca |\nAbhaktāya vibhaktāya na vācyeyaṁ kadācana || 317 ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "स्त्रीलोलुपाय मूर्खाय कामोपहतचेतसे ।\nनिन्दकाय न वक्तव्या गुरुगीता स्वभावतः ॥ 318 ॥",
+      "translit": "Strīlolupāya mūrkhāya kāmopahatacetase |\nNindakāya na vaktavyā gurugītā svabhāvataḥ || 318 ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "सर्वपापप्रशमनं सर्वोपद्रववारकम् ।\nजन्ममृत्युहरं देवि गीताशास्त्रमिदं शिवे ॥ 319 ॥",
+      "translit": "Sarvapāpapraśamanaṁ sarvopadravavārakam |\nJanmamṛtyuharaṁ devi gītāśāstramidaṁ śive || 319 ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "श्रुतिसारमिदं देवि सर्वमुक्तं समासतः ।\nनान्यथा सद्गतिः पुंसां विना गुरुपदं शिवे ॥ 320 ॥",
+      "translit": "Śrutisāramidaṁ devi sarvamuktaṁ samāsataḥ |\nNānyathā sadgatiḥ puṁsāṁ vinā gurupadaṁ śive || 320 ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "बहुजन्मकृतात्पापादयमर्थो न रोचते ।\nजन्मबन्धनिवृत्त्यर्थं गुरुमेव भजेत्सदा ॥ 321 ॥",
+      "translit": "Bahujanmakṛtātpāpādayamartho na rocate |\nJanmabandhanivṛttyarthaṁ gurumeva bhajetsadā || 321 ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "अहमेव जगत्सर्वमहमेव परं पदम् ।\nएतद्​ज्ञानं यतो भूयात्तं गुरुं प्रणमाम्यहम् ॥ 322 ॥",
+      "translit": "Ahameva jagatsarvamahameva paraṁ padam |\nEtadjñānaṁ yato bhūyāttaṁ guruṁ praṇamāmyaham || 322 ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "अलं विकल्पैरहमेव केवलं\nमयि स्थितं विश्वमिदं चराचरम् ।\nइदं रहस्यं मम येन दर्शितं\nस वन्दनीयो गुरुरेव केवलम् ॥ 323 ॥",
+      "translit": "Alaṁ vikalpairahameva kevalaṁ\nMayi sthitaṁ viśvamidaṁ carācaram |\nIdaṁ rahasyaṁ mama yena darśitaṁ\nSa vandanīyo gurureva kevalam || 323 ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "यस्यान्तं नादिमध्यं न हि करचरणं नामगोत्रं न सूत्रम् ।\nनो जातिर्नैव वर्णो न भवति पुरुषो नो नपुंसो न च स्त्री ॥ 324 ॥",
+      "translit": "Yasyāntaṁ nādimadhyaṁ na hi karacaraṇaṁ nāmagotraṁ na sūtram |\nNo jātirnaiva varṇo na bhavati puruṣo no napuṁso na ca strī || 324 ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "नाकारं नो विकारं न हि जनिमरणं नास्ति पुण्यं न पापम् ।\nनोऽतत्त्वं तत्त्वमेकं सहजसमरसं सद्गुरुं तं नमामि ॥ 325 ॥",
+      "translit": "Nākāraṁ no vikāraṁ na hi janimaraṇaṁ nāsti puṇyaṁ na pāpam |\nNo’tattvaṁ tattvamekaṁ sahajasamarasaṁ sadguruṁ taṁ namāmi || 325 ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "नित्याय सत्याय चिदात्मकाय\nनव्याय भव्याय परात्पराय ।\nशुद्धाय बुद्धाय निरञ्जनाय\nनमोऽस्तु नित्यं गुरुशेखराय ॥ 326 ॥",
+      "translit": "Nityāya satyāya cidātmakāya\nNavyāya bhavyāya parātparāya |\nŚuddhāya buddhāya nirañjanāya\nNamo’stu nityaṁ guruśekharāya || 326 ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "सच्चिदानन्दरूपाय व्यापिने परमात्मने ।\nनमः श्रीगुरुनाथाय प्रकाशानन्दमूर्तये ॥ 327 ॥",
+      "translit": "Saccidānandarūpāya vyāpine paramātmane |\nNamaḥ śrīgurunāthāya prakāśānandamūrtaye || 327 ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "सत्यानन्दस्वरूपाय बोधैकसुखकारिणे ।\nनमो वेदान्तवेद्याय गुरवे बुद्धिसाक्षिणे ॥ 328 ॥",
+      "translit": "Satyānandasvarūpāya bodhaikasukhakāriṇe |\nNamo vedāntavedyāya gurave buddhisākṣiṇe || 328 ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "नमस्ते नाथ भगवन् शिवाय गुरुरूपिणे ।\nविद्यावतारसंसिद्ध्यै स्वीकृतानेकविग्रह ॥ 329 ॥",
+      "translit": "Namaste nātha bhagavan śivāya gururūpiṇe |\nVidyāvatārasaṁsiddhyai svīkṛtānekavigraha || 329 ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "नवाय नवरूपाय परमार्थैकरूपिणे ।\nसर्वाज्ञानतमोभेदभानवे चिद्घनाय ते ॥ 330 ॥",
+      "translit": "Navāya navarūpāya paramārthaikarūpiṇe |\nSarvājñānatamobhedabhānave cidghanāya te || 330 ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "स्वतन्त्राय दयाक्लुप्तविग्रहाय शिवात्मने ।\nपरतन्त्राय भक्तानां भव्यानां भव्यरूपिणे ॥ 331 ॥",
+      "translit": "Svatantrāya dayākluptavigrahāya śivātmane |\nParatantrāya bhaktānāṁ bhavyānāṁ bhavyarūpiṇe || 331 ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "विवेकिनां विवेकाय विमर्शाय विमर्शिनाम् ।\nप्रकाशिनां प्रकाशाय ज्ञानिनां ज्ञानरूपिणे ॥ 332 ॥",
+      "translit": "Vivekināṁ vivekāya vimarśāya vimarśinām |\nPrakāśināṁ prakāśāya jñānināṁ jñānarūpiṇe || 332 ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "पुरस्तात्पार्श्वयोः पृष्ठे नमस्कुर्यादुपर्यधः ।\nसदा मच्चित्तरूपेण विधेहि भवदासनम् ॥ 333 ॥",
+      "translit": "Purastātpārśvayoḥ pṛṣṭhe namaskuryāduparyadhaḥ |\nSadā maccittarūpeṇa vidhehi bhavadāsanam || 333 ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "श्रीगुरुं परमानन्दं वन्दे ह्यानन्दविग्रहम् ।\nयस्य सन्निधिमात्रेण चिदानन्दाय ते मनः ॥ 334 ॥",
+      "translit": "Śrīguruṁ paramānandaṁ vande hyānandavigraham |\nYasya sannidhimātreṇa cidānandāya te manaḥ || 334 ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "नमोऽस्तु गुरवे तुभ्यं सहजानन्दरूपिणे ।\nयस्य वागमृतं हन्ति विषं संसारसञ्ज्ञकम् ॥ 335 ॥",
+      "translit": "Namo’stu gurave tubhyaṁ sahajānandarūpiṇe |\nYasya vāgamṛtaṁ hanti viṣaṁ saṁsārasañjñakam || 335 ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "नानायुक्तोपदेशेन तारिता शिष्यसन्ततिः ।\nतत्कृपासारवेदेन गुरुचित्पदमच्युतम् ॥ 336 ॥",
+      "translit": "Nānāyuktopadeśena tāritā śiṣyasantatiḥ |\nTatkṛpāsāravedena gurucitpadamacyutam || 336 ||"
+    },
+    {
+      "label": "Passage 103",
+      "text": "[पाठभेदः -\nअच्युताय नमस्तुभ्यं गुरवे परमात्मने ।\nस्वारामोक्तपदेच्छूनां दत्तं येनाच्युतं पदम् ॥\n]\nअच्युताय नमस्तुभ्यं गुरवे परमात्मने ।\nसर्वतन्त्रस्वतन्त्राय चिद्घनानन्दमूर्तये ॥ 337 ॥",
+      "translit": "[pāṭhabhedaḥ -\nAcyutāya namastubhyaṁ gurave paramātmane |\nSvārāmoktapadecchūnāṁ dattaṁ yenācyutaṁ padam ||\n]\nAcyutāya namastubhyaṁ gurave paramātmane |\nSarvatantrasvatantrāya cidghanānandamūrtaye || 337 ||"
+    },
+    {
+      "label": "Passage 104",
+      "text": "नमोऽच्युताय गुरवेऽज्ञानध्वान्तैकभानवे ।\nशिष्यसन्मार्गपटवे कृपापीयूषसिन्धवे ॥ 338 ॥",
+      "translit": "Namo’cyutāya gurave’jñānadhvāntaikabhānave |\nŚiṣyasanmārgapaṭave kṛpāpīyūṣasindhave || 338 ||"
+    },
+    {
+      "label": "Passage 105",
+      "text": "ओमच्युताय गुरवे शिष्यसंसारसेतवे ।\nभक्तकार्यैकसिंहाय नमस्ते चित्सुखात्मने ॥ 339 ॥",
+      "translit": "Omacyutāya gurave śiṣyasaṁsārasetave |\nBhaktakāryaikasiṁhāya namaste citsukhātmane || 339 ||"
+    },
+    {
+      "label": "Passage 106",
+      "text": "गुरुनामसमं दैवं न पिता न च बान्धवाः ।\nगुरुनामसमः स्वामी नेदृशं परमं पदम् ॥ 340 ॥",
+      "translit": "Gurunāmasamaṁ daivaṁ na pitā na ca bāndhavāḥ |\nGurunāmasamaḥ svāmī nedṛśaṁ paramaṁ padam || 340 ||"
+    },
+    {
+      "label": "Passage 107",
+      "text": "एकाक्षरप्रदातारं यो गुरुं नैव मन्यते ।\nश्वानयोनिशतं गत्वा चाण्डालेष्वपि जायते ॥ 341 ॥",
+      "translit": "Ekākṣarapradātāraṁ yo guruṁ naiva manyate |\nŚvānayoniśataṁ gatvā cāṇḍāleṣvapi jāyate || 341 ||"
+    },
+    {
+      "label": "Passage 108",
+      "text": "गुरुत्यागाद्भवेन्मृत्युः मन्त्रत्यागाद्दरिद्रता ।\nगुरुमन्त्रपरित्यागी रौरवं नरकं व्रजेत् ॥ 342 ॥",
+      "translit": "Gurutyāgādbhavenmṛtyuḥ mantratyāgāddaridratā |\nGurumantraparityāgī rauravaṁ narakaṁ vrajet || 342 ||"
+    },
+    {
+      "label": "Passage 109",
+      "text": "शिवक्रोधाद्गुरुस्त्राता गुरुक्रोधाच्छिवो न हि ।\nतस्मात्सर्वप्रयत्नेन गुरोराज्ञां न लङ्घयेत् ॥ 343 ॥",
+      "translit": "Śivakrodhādgurustrātā gurukrodhācchivo na hi |\nTasmātsarvaprayatnena gurorājñāṁ na laṅghayet || 343 ||"
+    },
+    {
+      "label": "Passage 110",
+      "text": "संसारसागरसमुद्धरणैकमन्त्रं\nब्रह्मादिदेवमुनिपूजितसिद्धमन्त्रम् ।\nदारिद्र्यदुःखभवरोगविनाशमन्त्रं\nवन्दे महाभयहरं गुरुराजमन्त्रम् ॥ 344 ॥",
+      "translit": "Saṁsārasāgarasamuddharaṇaikamantraṁ\nBrahmādidevamunipūjitasiddhamantram |\nDāridryaduḥkhabhavarogavināśamantraṁ\nVande mahābhayaharaṁ gururājamantram || 344 ||"
+    },
+    {
+      "label": "Passage 111",
+      "text": "सप्तकोटिमहामन्त्राश्चित्तविभ्रमकारकाः ।\nएक एव महामन्त्रो गुरुरित्यक्षरद्वयम् ॥ 345 ॥",
+      "translit": "Saptakoṭimahāmantrāścittavibhramakārakāḥ |\nEka eva mahāmantro gururityakṣaradvayam || 345 ||"
+    },
+    {
+      "label": "Passage 112",
+      "text": "एवमुक्त्वा महादेवः पार्वतीं पुनरब्रवीत् ।\nइदमेव परं तत्त्वं शृणु देवि सुखावहम् ॥ 346 ॥",
+      "translit": "Evamuktvā mahādevaḥ pārvatīṁ punarabravīt |\nIdameva paraṁ tattvaṁ śṛṇu devi sukhāvaham || 346 ||"
+    },
+    {
+      "label": "Passage 113",
+      "text": "गुरुतत्त्वमिदं देवि सर्वमुक्तं समासतः ।\nरहस्यमिदमव्यक्तं न वदेद्यस्य कस्यचित् ॥ 347 ॥",
+      "translit": "Gurutattvamidaṁ devi sarvamuktaṁ samāsataḥ |\nRahasyamidamavyaktaṁ na vadedyasya kasyacit || 347 ||"
+    },
+    {
+      "label": "Passage 114",
+      "text": "न मृषा स्यादियं देवि मदुक्तिः सत्यरूपिणी ।\nगुरुगीतासमं स्तोत्रं नास्ति नास्ति महीतले ॥ 348 ॥",
+      "translit": "Na mṛṣā syādiyaṁ devi maduktiḥ satyarūpiṇī |\nGurugītāsamaṁ stotraṁ nāsti nāsti mahītale || 348 ||"
+    },
+    {
+      "label": "Passage 115",
+      "text": "गुरुगीतामिमां देवि भवदुःखविनाशिनीम् ।\nगुरुदीक्षाविहीनस्य पुरतो न पठेत् क्वचित् ॥ 349 ॥",
+      "translit": "Gurugītāmimāṁ devi bhavaduḥkhavināśinīm |\nGurudīkṣāvihīnasya purato na paṭhet kvacit || 349 ||"
+    },
+    {
+      "label": "Passage 116",
+      "text": "रहस्यमत्यन्तरहस्यमेतन्न पापिना लभ्यमिदं महेश्वरि ।\nअनेकजन्मार्जितपुण्यपाकाद्गुरोस्तु तत्त्वं लभते मनुष्यः ॥ 350 ॥",
+      "translit": "Rahasyamatyantarahasyametanna pāpinā labhyamidaṁ maheśvari |\nAnekajanmārjitapuṇyapākādgurostu tattvaṁ labhate manuṣyaḥ || 350 ||"
+    },
+    {
+      "label": "Passage 117",
+      "text": "यस्य प्रसादादहमेव सर्वं\nमय्येव सर्वं परिकल्पितं च ।\nइत्थं विजानामि सदात्मरूपं\nतस्याङ्घ्रिपद्मं प्रणतोऽस्मि नित्यम् ॥ 351 ॥",
+      "translit": "Yasya prasādādahameva sarvaṁ\nMayyeva sarvaṁ parikalpitaṁ ca |\nItthaṁ vijānāmi sadātmarūpaṁ\nTasyāṅghripadmaṁ praṇato’smi nityam || 351 ||"
+    },
+    {
+      "label": "Passage 118",
+      "text": "अज्ञानतिमिरान्धस्य विषयाक्रान्तचेतसः ।\nज्ञानप्रभाप्रदानेन प्रसादं कुरु मे प्रभो ॥ 352 ॥",
+      "translit": "Ajñānatimirāndhasya viṣayākrāntacetasaḥ |\nJñānaprabhāpradānena prasādaṁ kuru me prabho || 352 ||"
+    },
+    {
+      "label": "Passage 119",
+      "text": "इति श्रीस्कन्दपुराणे उत्तरखण्डे उमामहेश्वर संवादे श्री गुरुगीता समाप्त ॥",
+      "translit": "Iti śrīskandapurāṇe uttarakhaṇḍe umāmaheśvara saṁvāde śrī gurugītā samāpta ||"
+    },
+    {
+      "label": "Passage 120",
+      "text": "मङ्गलं\nमङ्गलं गुरुदेवाय महनीयगुणात्मने ।\nसर्वलोकशरण्याय साधुरूपाय मङ्गलम् ॥",
+      "translit": "Maṅgalaṁ\nMaṅgalaṁ gurudevāya mahanīyaguṇātmane |\nSarvalokaśaraṇyāya sādhurūpāya maṅgalam ||"
+    }
+  ]
+}

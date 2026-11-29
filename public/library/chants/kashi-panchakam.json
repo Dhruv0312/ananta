@@ -1,0 +1,41 @@
+{
+  "id": "kashi-panchakam",
+  "slug": "kashi-panchakam",
+  "title": "Kashi Panchakam",
+  "sanskritTitle": "काशी पञ्चकं",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "मनो निवृत्तिः परमोपशान्तिः सा तीर्थवर्या मणिकर्णिका च\nज्ञानप्रवाहा विमलादिगङ्गा सा काशिकाहं निजबोधरूपा ॥ 1 ॥",
+      "translit": "Mano nivṛttiḥ paramopaśāntiḥ sā tīrthavaryā maṇikarṇikā ca\nJñānapravāhā vimalādigaṅgā sā kāśikāhaṁ nijabodharūpā || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "यस्यामिदं कल्पितमिन्द्रजालं चराचरं भाति मनोविलासं\nसच्चित्सुखैका परमात्मरूपा सा काशिकाहं निजबोधरूपा ॥ 2 ॥",
+      "translit": "Yasyāmidaṁ kalpitamindrajālaṁ carācaraṁ bhāti manovilāsaṁ\nSaccitsukhaikā paramātmarūpā sā kāśikāhaṁ nijabodharūpā || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कोशेषु पञ्चस्वधिराजमाना बुद्धिर्भवानी प्रतिदेहगेहं\nसाक्षी शिवः सर्वगतोऽन्तरात्मा सा काशिकाहं निजबोधरूपा ॥ 3 ॥",
+      "translit": "Kośeṣu pañcasvadhirājamānā buddhirbhavānī pratidehagehaṁ\nSākṣī śivaḥ sarvagato’ntarātmā sā kāśikāhaṁ nijabodharūpā || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "काश्या हि काशत काशी काशी सर्वप्रकाशिका\nसा काशी विदिता येन तेन प्राप्ता हि काशिका ॥ 4 ॥",
+      "translit": "Kāśyā hi kāśata kāśī kāśī sarvaprakāśikā\nSā kāśī viditā yena tena prāptā hi kāśikā || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "काशीक्षेत्रं शरीरं त्रिभुवनजननी व्यापिनी ज्ञानगङ्गा\nभक्ति श्रद्धा गयेयं निजगुरुचरणध्यानयोगः प्रयागः\nविश्वेशोऽयं तुरीयः सकलजनमनः साक्षिभूतोऽन्तरात्मा\nदेहे सर्वं मदीये यदि वसति पुनस्तीर्थमन्यत्किमस्ति ॥ 5 ॥",
+      "translit": "Kāśīkṣetraṁ śarīraṁ tribhuvanajananī vyāpinī jñānagaṅgā\nBhakti śraddhā gayeyaṁ nijagurucaraṇadhyānayogaḥ prayāgaḥ\nViśveśo’yaṁ turīyaḥ sakalajanamanaḥ sākṣibhūto’ntarātmā\nDehe sarvaṁ madīye yadi vasati punastīrthamanyatkimasti || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "॥ इति श्रीमच्छङ्कराचार्यविरचिता काशी पञ्चकं प्रयाताष्टकम् ॥",
+      "translit": "|| iti śrīmacchaṅkarācāryaviracitā kāśī pañcakaṁ prayātāṣṭakam ||"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "10",
+  "slug": "sri-suktam",
+  "title": "Sri Suktam",
+  "deity": "Goddess Sri / Lakshmi",
+  "tradition": "Vedic",
+  "sourceBadge": "Rigveda Parishishta",
+  "stanzas": [
+    {
+      "text": "हिरण्यवर्णां हरिणीं सुवर्णरजतस्रजाम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥१॥",
+      "translit": "Hiraṇyavarṇāṁ hariṇīṁ suvarṇarajatasrajām |\nCandrāṁ hiraṇmayīṁ lakṣmīṁ jātavedo ma āvaha || 1 ||",
+      "label": "Mantra 1",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "O Jatavedas, all-knowing Fire of Consciousness, invoke for me Goddess Lakshmi—golden-hued, radiant, adorned with garlands of gold and silver, serene as moonlight and luminous with grace."
+    },
+    {
+      "text": "तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं विन्देयं गामश्वं पुरुषानहम् ॥२॥",
+      "translit": "Tāṁ ma āvaha jātavedo lakṣmīmanapagāminīm |\nYasyāṁ hiraṇyaṁ vindeyaṁ gāmaśvaṁ puruṣānaham || 2 ||",
+      "label": "Mantra 2",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Invoke for me, O Sacred Fire, that unfailing Lakshmi, blessed by whom I may realize spiritual gold, nourishment, vitality, and noble companions."
+    },
+    {
+      "text": "अश्वपूर्वां रथमध्यां हस्तिनादप्रबोधिनीम् ।\nश्रियं देवीमुपह्वये श्रीर्मा देवी जुषताम् ॥३॥",
+      "translit": "Aśvapūrvāṁ rathamadhyāṁ hastinādaprabodhinīm |\nŚriyaṁ devīmupahvaye śrīrmā devī juṣatām || 3 ||",
+      "label": "Mantra 3",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Preceded by swift energy, centered in chariot-poise, awakening consciousness like the trumpet of royal elephants—I invoke Goddess Sri; may divine Sri delight to abide in me."
+    },
+    {
+      "text": "कांसोस्मितां हिरण्यप्राकारामार्द्रां ज्वलन्तीं तृप्तांतर्पयन्तीम् ।\nपद्मे स्थितां पद्मवर्णां तामिहोपह्वये श्रियम् ॥४॥",
+      "translit": "Kāṁsosmitāṁ hiraṇyaprākārāmārdrāṁ jvalantīṁ tṛptāṁtarpayantīm |\nPadme sthitāṁ padmavarṇāṁ tāmihopahvaye śriyam || 4 ||",
+      "label": "Mantra 4",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Whose smile is gentle ineffable bliss, encircled by golden light, moist with compassion, radiant, eternally fulfilled and fulfilling all—seated on the lotus and lotus-hued, I invoke Sri here within."
+    },
+    {
+      "text": "चन्द्रां प्रभासां यशसा ज्वलन्तीं श्रियं लोके देवजुष्टामुदाराम् ।\nतां पद्मिनीमीं शरणमहं प्रपद्येऽलक्ष्मीर्मे नश्यतां त्वां वृणे ॥५॥",
+      "translit": "Candrāṁ prabhāsāṁ yaśasā jvalantīṁ śriyaṁ loke devajuṣṭāmudārām |\nTāṁ padminīmīṁ śaraṇamahaṁ prapadye’lakṣmīrme naśyatāṁ tvāṁ vṛṇe || 5 ||",
+      "label": "Mantra 5",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Moon-bright in splendor, shining with renown, revered by the luminous gods across the worlds and boundless in generosity—I take refuge in that lotus-bearing Goddess; may inner poverty vanish as I choose You."
+    },
+    {
+      "text": "आदित्यवर्णे तपसोऽधिजातो वनस्पतिस्तव वृक्षोऽथ बिल्वः ।\nतस्य फलानि तपसा नुदन्तु मायान्तरायाश्च बाह्या अलक्ष्मीः ॥६॥",
+      "translit": "Ādityavarṇe tapaso’dhijāto vanaspatistava vṛkṣo’tha bilvaḥ |\nTasya phalāni tapasā nudantu māyāntarāyāśca bāhyā alakṣmīḥ || 6 ||",
+      "label": "Mantra 6",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "O Sun-bright Goddess, born of Your spiritual radiance is the sacred Bilva tree; through contemplation may its fruits dispel both inner delusion and outer scarcity."
+    },
+    {
+      "text": "उपैतु मां देवसखः कीर्तिश्च मणिना सह ।\nप्रादुर्भूतोऽस्मि राष्ट्रेऽस्मिन् कीर्तिमृद्धिं ददातु मे ॥७॥",
+      "translit": "Upaitu māṁ devasakhaḥ kīrtiśca maṇinā saha |\nPrādurbhūto’smi rāṣṭre’smin kīrtimṛddhiṁ dadātu me || 7 ||",
+      "label": "Mantra 7",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "May celestial friendship and noble renown, led by Kubera, draw near to me; born in this realm, may that grace bestow clarity, dignity, and true abundance."
+    },
+    {
+      "text": "क्षुत्पिपासामलां ज्येष्ठामलक्ष्मीं नाशयाम्यहम् ।\nअभूतिमसमृद्धिं च सर्वान् निर्णुद मे गृहात् ॥८॥",
+      "translit": "Kṣutpipāsāmalāṁ jyeṣṭhāmalakṣmīṁ nāśayāmyaham |\nAbhūtimasamṛddhiṁ ca sarvān nirṇuda me gṛhāt || 8 ||",
+      "label": "Mantra 8",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "I banish spiritual hunger, restless thirst, and misfortune—all scarcity and disharmony, O Goddess, drive far from my dwelling."
+    },
+    {
+      "text": "गन्धद्वारां दुराधर्षान् नित्यपुष्टां करीषिणीम् ।\nईश्वरीं सर्वभूतानां तामिहोपह्वये श्रियम् ॥९॥",
+      "translit": "Gandhadvārāṁ durādharṣān nityapuṣṭāṁ karīṣiṇīm |\nĪśvarīṁ sarvabhūtānāṁ tāmihopahvaye śriyam || 9 ||",
+      "label": "Mantra 9",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Perceived through subtle fragrance, unconquerable, ever-nourishing and overflowing with plenitude—Sovereign Mother of all beings, I invoke Sri here within."
+    },
+    {
+      "text": "मनसः काममाकूतिं वाचः सत्यमशीमहि ।\nपशूनां रूपमन्नस्य मयि श्रीः श्रयतां यशः ॥१०॥",
+      "translit": "Manasaḥ kāmamākūtiṁ vācaḥ satyamaśīmahi |\nPaśūnāṁ rūpamannasya mayi śrīḥ śrayatāṁ yaśaḥ || 10 ||",
+      "label": "Mantra 10",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "May we realize the pure aspiration and truth of heart and speech, abundance of nourishment and beauty of life; may Sri and noble grace abide in me."
+    },
+    {
+      "text": "कर्दमेन प्रजा भूता मयि सम्भव कर्दम ।\nश्रियं वासय मे कुले मातरं पद्ममालिनीम् ॥११॥",
+      "translit": "Kardamena prajā bhūtā mayi sambhava kardama |\nŚriyaṁ vāsaya me kule mātaraṁ padmamālinīm || 11 ||",
+      "label": "Mantra 11",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Through Sage Kardama is creation sustained; O Kardama, abide with us and cause the Mother crowned with lotuses, radiant Sri, to dwell within our family."
+    },
+    {
+      "text": "आपः सृजन्तु स्निग्धानि चिक्लीत वस मे गृहे ।\nनि च देवीं मातरं श्रियं वासय मे कुले ॥१२॥",
+      "translit": "Āpaḥ sṛjantu snigdhāni ciklīta vasa me gṛhe |\nNi ca devīṁ mātaraṁ śriyaṁ vāsaya me kule || 12 ||",
+      "label": "Mantra 12",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "May the cosmic waters flow with gentle harmony; O Chiklita, joy of awareness, dwell in my home and invite the divine Mother Sri to abide forever in our lineage."
+    },
+    {
+      "text": "आर्द्रां पुष्करिणीं पुष्टिं पिङ्गलां पद्ममालिनीम् ।\nचन्द्रां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥१३॥",
+      "translit": "Ārdrāṁ puṣkariṇīṁ puṣṭiṁ piṅgalāṁ padmamālinīm |\nCandrāṁ hiraṇmayīṁ lakṣmīṁ jātavedo ma āvaha || 13 ||",
+      "label": "Mantra 13",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Tender with compassion, dwelling in the lotus pond, nourishing, golden-glowing and lotus-garlanded, moon-cool and radiant—O Jatavedas, invoke Lakshmi for me."
+    },
+    {
+      "text": "आर्द्रां यः करिणीं यष्टिं सुवर्णां हेममालिनीम् ।\nसूर्यां हिरण्मयीं लक्ष्मीं जातवेदो म आवह ॥१४॥",
+      "translit": "Ārdrāṁ yaḥ kariṇīṁ yaṣṭiṁ suvarṇāṁ hemamālinīm |\nSūryāṁ hiraṇmayīṁ lakṣmīṁ jātavedo ma āvaha || 14 ||",
+      "label": "Mantra 14",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Compassionate wielder of sovereign grace, slender, golden and crowned with light, sun-radiant Lakshmi—O Jatavedas, invoke Her for me."
+    },
+    {
+      "text": "तां म आवह जातवेदो लक्ष्मीमनपगामिनीम् ।\nयस्यां हिरण्यं प्रभूतं गावो दास्योऽश्वान् विन्देयं पुरुषानहम् ॥१५॥",
+      "translit": "Tāṁ ma āvaha jātavedo lakṣmīmanapagāminīm |\nYasyāṁ hiraṇyaṁ prabhūtaṁ gāvo dāsyo’śvān vindeyaṁ puruṣānaham || 15 ||",
+      "label": "Mantra 15",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Invoke for me, O Jatavedas, that imperishable Lakshmi through whom abundant spiritual wealth, vitality, harmony, and noble fellowship flourish."
+    },
+    {
+      "text": "यः शुचिः प्रयतो भूत्वा जुहुयादाज्यमन्वहम् ।\nसूक्तं पञ्चदशर्चं च श्रीकामः सततं जपेत् ॥१६॥",
+      "translit": "Yaḥ śuciḥ prayato bhūtvā juhuyādājyamanvaham |\nSūktaṁ pañcadaśarcaṁ ca śrīkāmaḥ satataṁ japet || 16 ||",
+      "label": "Mantra 16",
+      "section": "I · Mūla Śrī Sūktam (Mantras 1–16)",
+      "meaning": "Whoever, pure in heart and self-composed, contemplates this fifteen-versed hymn daily with devotion attains radiant Sri and enduring peace."
+    },
+    {
+      "text": "पद्मानने पद्म-ऊरु पद्माक्षि पद्मसम्भवे ।\nत्वं मां भजस्व पद्माक्षि येन सौख्यं लभाम्यहम् ॥१७॥",
+      "translit": "Padmānane padma-ūru padmākṣi padmasambhave |\nTvaṁ māṁ bhajasva padmākṣi yena saukhyaṁ labhāmyaham || 17 ||",
+      "label": "Lakṣmī Stuti 1",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "अश्वदायि गोदायि धनदायि महाधने ।\nधनं मे जुषतां देवि सर्वकामांश्च देहि मे ॥१८॥",
+      "translit": "Aśvadāyi godāyi dhanadāyi mahādhane |\nDhanaṁ me juṣatāṁ devi sarvakāmāṁśca dehi me || 18 ||",
+      "label": "Lakṣmī Stuti 2",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "पुत्रपौत्र धनं धान्यं हस्त्यश्वादिगवे रथम् ।\nप्रजानां भवसि माता आयुष्मन्तं करोतु माम् ॥१९॥",
+      "translit": "Putrapautra dhanaṁ dhānyaṁ hastyaśvādigave ratham |\nPrajānāṁ bhavasi mātā āyuṣmantaṁ karotu mām || 19 ||",
+      "label": "Lakṣmī Stuti 3",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "धनमग्निर्धनं वायुर्धनं सूर्यो धनं वसुः ।\nधनमिन्द्रो बृहस्पतिर्वरुणं धनमश्नुते ॥२०॥",
+      "translit": "Dhanamagnirdhanaṁ vāyurdhanaṁ sūryo dhanaṁ vasuḥ |\nDhanamindro bṛhaspatirvaruṇaṁ dhanamaśnute || 20 ||",
+      "label": "Lakṣmī Stuti 4",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "वैनतेय सोमं पिब सोमं पिबतु वृत्रहा ।\nसोमं धनस्य सोमिनो मह्यं ददातु सोमिनः ॥२१॥",
+      "translit": "Vainateya somaṁ piba somaṁ pibatu vṛtrahā |\nSomaṁ dhanasya somino mahyaṁ dadātu sominaḥ || 21 ||",
+      "label": "Lakṣmī Stuti 5",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "न क्रोधो न च मात्सर्यं न लोभो नाशुभा मतिः ।\nभवन्ति कृतपुण्यानां भक्तानां श्रीसूक्तं जपेत्सदा ॥२२॥",
+      "translit": "Na krodho na ca mātsaryaṁ na lobho nāśubhā matiḥ |\nBhavanti kṛtapuṇyānāṁ bhaktānāṁ śrīsūktaṁ japetsadā || 22 ||",
+      "label": "Lakṣmī Stuti 6",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "वर्षन्तु ते विभावरि दिवो अभ्रस्य विद्युतः ।\nरोहन्तु सर्वबीजान्यव ब्रह्मद्विषो जहि ॥२३॥",
+      "translit": "Varṣantu te vibhāvari divo abhrasya vidyutaḥ |\nRohantu sarvabījānyava brahmadviṣo jahi || 23 ||",
+      "label": "Lakṣmī Stuti 7",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "पद्मप्रिये पद्मिनि पद्महस्ते पद्मालये पद्मदलायताक्षि ।\nविश्व (विष्णु) प्रिये विष्णुमनोऽनुकूले त्वत्पादपद्मं मयि सन्निधत्स्व ॥२४॥",
+      "translit": "Padmapriye padmini padmahaste padmālaye padmadalāyatākṣi |\nViśva (viṣṇu) priye viṣṇumano’nukūle tvatpādapadmaṁ mayi sannidhatsva || 24 ||",
+      "label": "Lakṣmī Stuti 8",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "या सा पद्मासनस्था विपुलकटितटी पद्मपत्रायताक्षी ।\nगम्भीरावर्तनाभिः स्तनभर नमिता शुभ्र वस्त्रोत्तरीया ॥२५॥",
+      "translit": "Yā sā padmāsanasthā vipulakaṭitaṭī padmapatrāyatākṣī |\nGambhīrāvartanābhiḥ stanabhara namitā śubhra vastrottarīyā || 25 ||",
+      "label": "Lakṣmī Stuti 9",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "लक्ष्मीर्दिव्यैर्गजेन्द्रैर्मणिगणखचितैः स्नापिता हेमकुम्भैः ।\nनित्यं सा पद्महस्ता मम वसतु गृहे सर्वमाङ्गल्ययुक्ता॥२६॥",
+      "translit": "Lakṣmīrdivyairgajendrairmaṇigaṇakhacitaiḥ snāpitā hemakumbhaiḥ |\nNityaṁ sā padmahastā mama vasatu gṛhe sarvamāṅgalyayuktā || 26 ||",
+      "label": "Lakṣmī Stuti 10",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "लक्ष्मीं क्षीरसमुद्रराजतनयां श्रीरङ्गधामेश्वरीम् ।\nदासीभूतसमस्तदेववनितां लोकैकदीपांकुराम् ॥२७॥",
+      "translit": "Lakṣmīṁ kṣīrasamudrarājatanayāṁ śrīraṅgadhāmeśvarīm |\nDāsībhūtasamastadevavanitāṁ lokaikadīpāṁkurām || 27 ||",
+      "label": "Lakṣmī Stuti 11",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "श्रीमन्मन्दकटाक्षलब्धविभवब्रह्मेन्द्रगङ्गाधराम् ।\nत्वां त्रैलोक्यकुटुम्बिनीं सरसिजां वन्दे मुकुन्दप्रियाम् ॥२८॥",
+      "translit": "Śrīmanmandakaṭākṣalabdhavibhavabrahmendragaṅgādharām |\nTvāṁ trailokyakuṭumbinīṁ sarasijāṁ vande mukundapriyām || 28 ||",
+      "label": "Lakṣmī Stuti 12",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "सिद्धलक्ष्मीर्मोक्षलक्ष्मीर्जयलक्ष्मीः सरस्वती ।\nश्रीलक्ष्मीर्वरलक्ष्मीश्च प्रसन्ना मम सर्वदा ॥२९॥",
+      "translit": "Siddhalakṣmīrmokṣalakṣmīrjayalakṣmīḥ sarasvatī |\nŚrīlakṣmīrvaralakṣmīśca prasannā mama sarvadā || 29 ||",
+      "label": "Lakṣmī Stuti 13",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "वरांकुशौ पाशमभीतिमुद्रां करैर्वहन्तीं कमलासनस्थाम् ।\nबालार्क कोटि प्रतिभां त्रिनेत्रां भजेहमाद्यां जगदीश्वरीं त्वाम् ॥३०॥",
+      "translit": "Varāṁkuśau pāśamabhītimudrāṁ karairvahantīṁ kamalāsanasthām |\nBālārka koṭi pratibhāṁ trinetrāṁ bhajehamādyāṁ jagadīśvarīṁ tvām || 30 ||",
+      "label": "Lakṣmī Stuti 14",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "सर्वमङ्गलमाङ्गल्ये शिवे सर्वार्थसाधके ।\nशरण्ये त्र्यम्बके देवि नारायणि नमोऽस्तु ते ॥\nनारायणि नमोऽस्तु ते ॥ नारायणि नमोऽस्तु ते ॥३१॥",
+      "translit": "Sarvamaṅgalamāṅgalye śive sarvārthasādhake |\nŚaraṇye tryambake devi nārāyaṇi namo’stu te ||\nNārāyaṇi namo’stu te || nārāyaṇi namo’stu te || 31 ||",
+      "label": "Lakṣmī Stuti 15",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "सरसिजनिलये सरोजहस्ते धवलतरांशुक गन्धमाल्यशोभे।\nभगवति हरिवल्लभे मनोज्ञे त्रिभुवनभूतिकरि प्रसीद मह्यम् ॥३२॥",
+      "translit": "Sarasijanilaye sarojahaste dhavalatarāṁśuka gandhamālyaśobhe |\nBhagavati harivallabhe manojñe tribhuvanabhūtikari prasīda mahyam || 32 ||",
+      "label": "Lakṣmī Stuti 16",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "विष्णुपत्नीं क्षमां देवीं माधवीं माधवप्रियाम् ।\nविष्णोः प्रियसखीं देवीं नमाम्यच्युतवल्लभाम् ॥३३॥",
+      "translit": "Viṣṇupatnīṁ kṣamāṁ devīṁ mādhavīṁ mādhavapriyām |\nViṣṇoḥ priyasakhīṁ devīṁ namāmyacyutavallabhām || 33 ||",
+      "label": "Lakṣmī Stuti 17",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "महालक्ष्म्यै च विद्महे विष्णुपत्न्यै च धीमहि ।\nतन्नो लक्ष्मीः प्रचोदयात् ॥३४॥",
+      "translit": "Mahālakṣmyai ca vidmahe viṣṇupatnyai ca dhīmahi |\nTanno lakṣmīḥ pracodayāt || 34 ||",
+      "label": "Lakṣmī Stuti 18",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "श्रीवर्चस्यमायुष्यमारोग्यमाविधात् पवमानं महीयते ।\nधनं धान्यं पशुं बहुपुत्रलाभं शतसंवत्सरं दीर्घमायुः ॥३५॥",
+      "translit": "Śrīvarcasyamāyuṣyamārogyamāvidhāt pavamānaṁ mahīyate |\nDhanaṁ dhānyaṁ paśuṁ bahuputralābhaṁ śatasaṁvatsaraṁ dīrghamāyuḥ || 35 ||",
+      "label": "Lakṣmī Stuti 19",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    },
+    {
+      "text": "ऋणरोगादिदारिद्र्यपापक्षुदपमृत्यवः ।\nभयशोकमनस्तापा नश्यन्तु मम सर्वदा ॥३६॥",
+      "translit": "Ṛṇarogādidāridryapāpakṣudapamṛtyavaḥ |\nBhayaśokamanastāpā naśyantu mama sarvadā || 36 ||",
+      "label": "Lakṣmī Stuti 20",
+      "section": "II · Lakṣmī Sūktam & Phalaśruti"
+    }
+  ]
+}

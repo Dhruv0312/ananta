@@ -1,0 +1,88 @@
+{
+  "slug": "ashtavakra-gita",
+  "number": 14,
+  "sanskritLabel": "प्रकरण 14",
+  "subtitle": "Natural Dissolution of the Mind",
+  "title": "Isvara — Natural Dissolution of the Mind",
+  "slokaRange": "Verses 1–4",
+  "summary": "Janaka states that none can comprehend the ways of a jnani who roams the world with perfect freedom with content less (devoid of thoughts) mind as his very nature and therefore desire less and anchored firmly in the awareness of 'Being'.",
+  "audioUrl": "https://archive.org/download/ashtaavakra-gita/ASHTAAVAKRA%20GITA%201%20to%2017.mp3",
+  "audioDurationSec": 2362,
+  "chapterStartSec": 1644,
+  "chapterEndSec": 1705.2,
+  "hindiAudioUrl": "https://archive.org/download/AshtavakraGitaHindiAudiobook/Adhyaay%2014%20to%2015.mp3",
+  "hindiAudioDurationSec": 520,
+  "hindiStartSec": 0,
+  "hindiEndSec": 105.7,
+  "hindiLabel": "Adhyaay 14",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "प्रकृत्या शून्यचित्तो यः",
+        "प्रमादाद् भावभावनः।",
+        "निद्रितो बोधित इव क्षीण-",
+        "संस्मरणो हि सः॥"
+      ],
+      "iast": [
+        "prakrityaa shoonyachitto yah",
+        "pramaadaad bhaavabhaavanah.",
+        "nidrito bodhita iva ksheena-",
+        "samsmarano hi sah.."
+      ],
+      "translation": "Janaka said: He who by nature is empty-minded, and who thinks of things only unintentionally, is freed from deliberate remembering like one awakened from a dream.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "क्व धनानि क्व मित्राणि",
+        "क्व मे विषयदस्यवः।",
+        "क्व शास्त्रं क्व च विज्ञानं",
+        "यदा मे गलिता स्पृहा॥"
+      ],
+      "iast": [
+        "kva dhanaani kva mitraani",
+        "kva me vishayadasyavah.",
+        "kva shaastram kva cha vijnyaanam",
+        "yadaa me galitaa sprihaa.."
+      ],
+      "translation": "When my desire has been eliminated, I have no wealth, friends, robbers, senses, scriptures or knowledge.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "विज्ञाते साक्षिपुरुषे",
+        "परमात्मनि चेश्वरे।",
+        "नैराश्ये बंधमोक्षे च",
+        "न चिंता मुक्तये मम॥"
+      ],
+      "iast": [
+        "vijnyaate saakshipurushe",
+        "paramaatmani cheshvare.",
+        "nairaashye bandhamokshe cha",
+        "na chintaa muktaye mama.."
+      ],
+      "translation": "Realising my supreme self-nature in the Person of the Witness, the Lord, and the state of desirelessness in bondage or liberation, I feel no inclination for liberation.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "अंतर्विकल्पशून्यस्य",
+        "बहिः स्वच्छन्दचारिणः।",
+        "भ्रान्तस्येव दशास्तास्तास्-",
+        "तादृशा एव जानते॥"
+      ],
+      "iast": [
+        "antarvikalpashoonyasya",
+        "bahih svachchhandachaarinah.",
+        "bhraantasyeva dashaastaastaas-",
+        "taadrishaa eva jaanate.."
+      ],
+      "translation": "The various states of one who is free of uncertainty within, and who outwardly wanders about as he pleases like an idiot, can only be known by someone in the same condition.",
+      "translator": "John Richards"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #faf7f2;
+  --bg-elevated: #f3eee6;
+  --bg-modal: #fdfbf8;
+  --ink-primary: #1c1917;
+  --ink-secondary: #6b635b;
+  --ink-muted: #9c9288;
+  --accent: #843208;
+  --accent-teal: #1d6b66;
+  --rule: #e6dfd5;
+}
+
+.dark {
+  --bg-canvas: #141210;
+  --bg-elevated: #1d1a17;
+  --bg-modal: #1b1815;
+  --ink-primary: #ede7de;
+  --ink-secondary: #a69d93;
+  --ink-muted: #6e665e;
+  --accent: #df8859;
+  --accent-teal: #64bdb7;
+  --rule: #29241f;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    -webkit-font-smoothing: antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--rule);
+}
+.hairline-t {
+  border-top: 1px solid var(--rule);
+}
+.hairline-r {
+  border-right: 1px solid var(--rule);
+}
+.hairline-border {
+  border: 1px solid var(--rule);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+  user-select: none;
+}
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 20;
+}

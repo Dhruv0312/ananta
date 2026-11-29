@@ -1,0 +1,36 @@
+{
+  "id": "sukra-graha-pancharatna-stotram",
+  "slug": "sukra-graha-pancharatna-stotram",
+  "title": "Sukra Graha Pancharatna Stotram",
+  "sanskritTitle": "शुक्र ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "हिमकुन्द मृणालाभं दैत्यानां परमं गुरुम् ।\nसर्वशास्त्र प्रवक्तारं भार्गवं प्रणमाम्यहम् ॥ 1 ॥",
+      "translit": "Himakunda mṛṇālābhaṁ daityānāṁ paramaṁ gurum |\nSarvaśāstra pravaktāraṁ bhārgavaṁ praṇamāmyaham || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "शुक्लाम्बरं शुक्ल माल्यं शुक्ल गन्धानुलेपनम् ।\nवज्र माणिक्य भूषाढ्यं किरीट मकुटोज्ज्वलम् ॥ 2 ॥",
+      "translit": "Śuklāmbaraṁ śukla mālyaṁ śukla gandhānulepanam |\nVajra māṇikya bhūṣāḍhyaṁ kirīṭa makuṭojjvalam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "श्वेताम्बर श्वेतवपुश्चतुर्भुज समन्वितः ।\nरत्न सिंहासनारूडो रथस्थोरजतप्रभः ॥ 3 ॥",
+      "translit": "Śvetāmbara śvetavapuścaturbhuja samanvitaḥ |\nRatna siṁhāsanārūḍo rathasthorajataprabhaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "भृगुर्भोगकरो भूमीसुरपालन तत्परः ।\nसर्वैश्वर्य प्रद स्वर्वगीर्वाण गणसन्नुतः ॥ 4 ॥",
+      "translit": "Bhṛgurbhogakaro bhūmīsurapālana tatparaḥ |\nSarvaiśvarya prada svarvagīrvāṇa gaṇasannutaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "दण्डहस्तञ्च वरदां भानुज्वालाङ्ग शोभितम् ।\nअक्षमाला कमण्डलं देवं तं भार्गवं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Daṇḍahastañca varadāṁ bhānujvālāṅga śobhitam |\nAkṣamālā kamaṇḍalaṁ devaṁ taṁ bhārgavaṁ praṇamāmyaham || 5 ||"
+    }
+  ]
+}

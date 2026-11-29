@@ -1,0 +1,61 @@
+{
+  "id": "agni-suktam-rugveda",
+  "slug": "agni-suktam-rugveda",
+  "title": "Agni Suktam (Rugveda)",
+  "sanskritTitle": "अग्नि सूक्तम् (ऋग्वेद)",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(ऋ.वे.1.1.1)",
+      "translit": "(ṛ.ve.1.1.1)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अ॒ग्निमी॑ले पु॒रोहि॑तं-यँ॒ज्ञस्य॑ दे॒वमृ॒त्विज॑म् ।\nहोता॑रं रत्न॒धात॑मम् ॥ 1",
+      "translit": "Agnimīle purohitaṁ-yam̐jñasya devamṛtvijam |\nHotāraṁ ratnadhātamam || 1"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अ॒ग्निः पूर्वे॑भि॒र्-ऋषि॑भि॒रीड्यो॒ नूत॑नैरु॒त ।\nस दे॒वा।ण् एह व॑क्षति ॥ 2",
+      "translit": "Agniḥ pūrvebhir-ṛṣibhirīḍyo nūtanairuta |\nSa devā |ṇ eha vakṣati || 2"
+    },
+    {
+      "label": "Passage 4",
+      "text": "अ॒ग्निना॑ र॒यिम॑श्नव॒त्पोष॑मे॒व दि॒वेदि॑वे ।\nय॒शसं॑-वीँ॒रव॑त्तमम् ॥ 3",
+      "translit": "Agninā rayimaśnavatpoṣameva divedive |\nYaśasaṁ-vīm̐ravattamam || 3"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अग्ने॒ यं-यँ॒ज्ञम॑ध्व॒रं-विँ॒श्वतः॑ परि॒भूरसि॑ ।\nस इद्दे॒वेषु॑ गच्छति ॥ 4",
+      "translit": "Agne yaṁ-yam̐jñamadhvaraṁ-vim̐śvataḥ paribhūrasi |\nSa iddeveṣu gacchati || 4"
+    },
+    {
+      "label": "Passage 6",
+      "text": "अ॒ग्निर्​होता॑ क॒विक्र॑तु-स्स॒त्यश्चि॒त्रश्र॑वस्तमः ।\nदे॒वो दे॒वेभि॒रा ग॑मत् ॥ 5",
+      "translit": "Agnirhotā kavikratu-ssatyaścitraśravastamaḥ |\nDevo devebhirā gamat || 5"
+    },
+    {
+      "label": "Passage 7",
+      "text": "यद॒ङ्ग दा॒शुषे॒ त्वमग्ने॑ भ॒द्र-ङ्क॑रि॒ष्यसि॑ ।\nतवेत्तत्स॒त्यम॑ङ्गिरः ॥ 6",
+      "translit": "Yadaṅga dāśuṣe tvamagne bhadra-ṅkariṣyasi |\nTavettatsatyamaṅgiraḥ || 6"
+    },
+    {
+      "label": "Passage 8",
+      "text": "उप॑ त्वाग्ने दि॒वेदि॑वे॒ दोषा॑वस्तर्धि॒या व॒यम् ।\nनमो॒ भर॑न्त॒ एम॑सि ॥ 7",
+      "translit": "Upa tvāgne divedive doṣāvastardhiyā vayam |\nNamo bharanta emasi || 7"
+    },
+    {
+      "label": "Passage 9",
+      "text": "राज॑न्तमध्व॒राणा॑-ङ्गो॒पामृ॒तस्य॒ दीदि॑विम् ।\nवर्ध॑मानं॒ स्वे दमे॑ ॥ 8",
+      "translit": "Rājantamadhvarāṇā-ṅgopāmṛtasya dīdivim |\nVardhamānaṁ sve dame || 8"
+    },
+    {
+      "label": "Passage 10",
+      "text": "स नः॑ पि॒तेव॑ सू॒नवे-ऽग्ने॑ सूपाय॒नो भ॑व ।\nसच॑स्वा न-स्स्व॒स्तये॑ ॥ 9",
+      "translit": "Sa naḥ piteva sūnave-’gne sūpāyano bhava |\nSacasvā na-ssvastaye || 9"
+    }
+  ]
+}

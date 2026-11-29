@@ -1,0 +1,813 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "secondary-container": "#93f0e9", "on-secondary": "#ffffff", "on-error-container": "#93000a", "secondary-fixed": "#96f2ec", "inverse-on-surface": "#f6f0e7", "on-surface-variant": "#56423b", "surface-container-high": "#ede7df", "surface-container-low": "#f9f3ea", "inverse-surface": "#32302a", "on-secondary-fixed-variant": "#00504c", "tertiary": "#003635", "outline-variant": "#ddc1b7", "primary-container": "#7d2b00", "surface-variant": "#e7e2d9", "outline": "#897269", "surface-container-highest": "#e7e2d9", "on-primary-fixed": "#370e00", "tertiary-fixed": "#a0f1ed", "inverse-primary": "#ffb598", "error": "#ba1a1a", "on-surface": "#1d1b16", "surface-container-lowest": "#ffffff", "surface-tint": "#9e4218", "tertiary-fixed-dim": "#84d4d0", "error-container": "#ffdad6", "on-tertiary-container": "#72c2be", "on-background": "#1d1b16", "on-primary-fixed-variant": "#7e2c01", "tertiary-container": "#004f4d", "background": "#fff9ef", "surface-bright": "#fff9ef", "primary": "#581c00", "on-error": "#ffffff", "secondary-fixed-dim": "#79d6d0", "on-primary-container": "#ff9a70", "on-tertiary-fixed": "#00201f", "secondary": "#006a66", "on-tertiary-fixed-variant": "#00504e", "surface-dim": "#dfd9d1", "on-primary": "#ffffff", "primary-fixed-dim": "#ffb598", "on-tertiary": "#ffffff", "surface-container": "#f3ede4", "on-secondary-container": "#006f6a", "surface": "#fff9ef", "on-secondary-fixed": "#00201e", "primary-fixed": "#ffdbce" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "margin": "3rem", "margin-mobile": "1.25rem", "space-lg": "1.5rem", "space-xs": "0.25rem", "gutter": "1.5rem", "gutter-mobile": "1rem", "space-sm": "0.5rem", "space-md": "1rem", "space-xl": "2.5rem" }, "fontFamily": { "body-lg": [ "DM Sans" ], "title-lg": [ "Newsreader" ], "body-sm": [ "DM Sans" ], "label-md": [ "DM Sans" ], "headline-lg": [ "Newsreader" ], "headline-lg-mobile": [ "Newsreader" ], "label-sm": [ "DM Sans" ], "body-md": [ "DM Sans" ], "display-lg-mobile": [ "Newsreader" ], "display-lg": [ "Newsreader" ], "headline-sm": [ "Newsreader" ], "label-lg": [ "DM Sans" ], "headline-md": [ "Newsreader" ] }, "fontSize": { "body-lg": [ "18px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400" } ], "title-lg": [ "19px", { "lineHeight": "26px", "letterSpacing": "0em", "fontWeight": "500" } ], "body-sm": [ "13px", { "lineHeight": "18px", "letterSpacing": "0.01em", "fontWeight": "400" } ], "label-md": [ "11px", { "lineHeight": "14px", "letterSpacing": "0.08em", "fontWeight": "600" } ], "headline-lg": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "label-sm": [ "10px", { "lineHeight": "12px", "letterSpacing": "0.1em", "fontWeight": "600" } ], "body-md": [ "15px", { "lineHeight": "24px", "letterSpacing": "0.005em", "fontWeight": "400" } ], "display-lg-mobile": [ "38px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "400" } ], "display-lg": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" } ], "headline-sm": [ "22px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "500" } ], "label-lg": [ "13px", { "lineHeight": "16px", "letterSpacing": "0.06em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" } ] } } } };</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased selection:bg-primary-fixed selection:text-on-primary-fixed"><header class="fixed top-0 left-0 w-full z-50 bg-surface/90 backdrop-blur-md shadow-[0_1px_8px_rgba(45,32,27,0.05)]"><div class="h-20 max-w-[1280px] mx-auto px-margin-mobile md:px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><a class="flex items-center gap-3 group text-decoration-none" data-path="home" href="#"><img alt="Darshan Emblem" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCVQogfm9WDdzVnUD_MvnQROonrBAUH3ecvHmKWh8EO6Dhcho4P5GMAL-a9aIihprOByVYdoJuIqdThr30SgCnEZO65u9r_D10_4UCC8VrhEZpHERi1O1TLXsHXisX0go9i7ersgJ2B4Qbr4oDx3kY2N03R2TuO3hA_Ec5-L8Iorxcqx_rKYlqqte_dv_ZQVJ76NVCuJFSqe044KkdbbCW0KpMKGBxC5sX_5RCo_UWT"><div class="flex flex-col"><span class="font-title-lg text-title-lg font-medium text-primary tracking-tight leading-none group-hover:text-primary-container transition-colors">Darshan</span><span class="font-label-sm text-label-sm uppercase tracking-widest text-on-surface-variant font-semibold mt-1">Sacred Wisdom &amp; Philosophy</span></div></a></div><nav class="hidden lg:flex items-center gap-1 p-1 bg-surface-container-low/70 rounded-full shadow-[0_1px_4px_rgba(45,32,27,0.03)]" data-active-classes="bg-surface-container-high text-primary font-semibold rounded-lg"><a class="px-space-md py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-full" data-path="texts" href="#">Texts</a><a class="px-space-md py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-full" data-path="chants" href="#">Chants</a><a class="px-space-md py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-full" data-path="meditations" href="#">Meditations</a><a aria-current="page" class="px-space-md py-space-xs transition-all bg-surface-container-high text-primary font-semibold rounded-lg" data-path="explore" href="#">Explore</a><a class="px-space-md py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-full" data-path="wisdom" href="#">Wisdom</a><a class="px-space-md py-space-xs font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-high transition-all rounded-full" data-path="home" href="#">Home</a></nav><div class="flex items-center gap-space-md"><a class="hidden sm:inline-flex items-center justify-center px-space-md py-space-sm bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-[0_4px_12px_-2px_rgba(45,32,27,0.12)] transition-colors" data-path="begin-journey" href="#">Begin Journey</a><a class="relative flex items-center justify-center rounded-full p-0.5 ring-1 ring-outline-variant hover:ring-primary transition-all" data-path="seeker-profile" href="#"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKCDhg-mBi2XrP05iTDiPyRCfd55o_Cgz2in2_nZlr-t6oOyUlDgoVjR_96OXYxoaRScx1Y0BFF0WkLKWd9-ogqCAEcXuxwDed58YBp2zAJSvujJoswbFfa8gP9YpIk6--WdE-4WTLB5jwMBzzDEec1dmY8YXZXq7GrQvJT6AxN3WMtb6gKzkNMlHiQrsANsao2FADopX1XShcYyhQR3U57X5naqVD8NKuCT5SDdU"></a></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-80px)]"><div class="flex flex-col w-full">
+<!-- Search & Command Header Canvas -->
+<div class="w-full bg-surface-container-low shadow-[0_1px_8px_rgba(45,32,27,0.03)] py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<!-- Overline & Section Narrative -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs text-primary mb-1">
+<span class="material-symbols-outlined text-base">auto_stories</span>
+<span class="font-label-sm text-label-sm uppercase tracking-widest font-semibold">Universal Archive &amp; Seekers Index</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">Explore the Repository</h1>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
+          A living concordance of ancient Upanishadic texts, master discourses, and consecrated primordial chants.
+        </p>
+</div>
+<!-- Main Search Unit -->
+<div class="bg-surface-container-lowest rounded-xl shadow-md p-2 flex flex-col md:flex-row items-center gap-2"><!-- Scope Selector -->
+<div class="relative w-full md:w-52 flex-shrink-0">
+  <label class="sr-only" for="scope-selector">Scope Selector</label>
+  <select class="w-full appearance-none bg-surface-container-low hover:bg-surface-container text-on-surface font-label-lg text-label-lg py-3 pl-4 pr-10 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary-container cursor-pointer transition-colors border-0" id="scope-selector">
+    <option>All Categories</option>
+    <option>Scriptures</option>
+    <option>Chants</option>
+    <option>Meditations</option>
+    <option>Discourses</option>
+  </select>
+  <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-lg">expand_more</span>
+</div>
+<!-- Input Query Field -->
+<div class="relative flex-grow w-full flex items-center">
+  <span class="material-symbols-outlined absolute left-3.5 text-outline text-xl pointer-events-none">search</span>
+  <input class="w-full bg-surface-container-low/40 hover:bg-surface-container-low/70 focus:bg-surface-container-lowest text-on-surface placeholder:text-outline font-body-md text-body-md py-3 pl-11 pr-4 rounded-lg focus:outline-none focus:ring-1 focus:ring-primary-container transition-all" placeholder="Search scriptures, chants, meditations, discourses..." type="search" value="Self-inquiry and Advaita">
+</div>
+<!-- Filter Modal Trigger Button -->
+<button class="w-full md:w-auto flex-shrink-0 inline-flex items-center justify-center gap-2 px-space-md py-3 bg-surface-container hover:bg-surface-container-high text-on-surface font-label-lg text-label-lg rounded-lg transition-colors border-0" id="filter-drawer-toggle">
+  <span class="material-symbols-outlined text-base text-on-surface-variant">tune</span>
+  <span>Filters</span>
+  <span class="inline-flex items-center justify-center px-1.5 py-0.5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm leading-none">3</span>
+</button></div>
+<!-- Quick Category Horizontal Filter Chips -->
+<div class="flex items-center gap-2 overflow-x-auto pt-space-md pb-1 scrollbar-none"><button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label-md text-label-md whitespace-nowrap shadow-sm transition-transform active:scale-95">
+  <span class="material-symbols-outlined text-sm">menu_book</span>
+  <span>Hindu Scriptures</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors">
+  <span class="material-symbols-outlined text-sm">music_note</span>
+  <span>Vedic Chants</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors">
+  <span class="material-symbols-outlined text-sm">self_improvement</span>
+  <span>Guided Meditations</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors">
+  <span class="material-symbols-outlined text-sm">nature_people</span>
+  <span>Osho Discourses</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors">
+  <span class="material-symbols-outlined text-sm">psychology</span>
+  <span>J. Krishnamurti</span>
+</button>
+<button class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-surface-container hover:bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md whitespace-nowrap transition-colors">
+  <span class="material-symbols-outlined text-sm">spa</span>
+  <span>Gurudev Sri Sri Ravi Shankar</span>
+</button></div>
+</div>
+</div>
+<!-- Curated Reading Paths Carousel / Highlights Section -->
+<section class="w-full py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<div class="flex items-center justify-between mb-space-lg">
+<div class="flex items-baseline gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-primary">Curated Reading Paths</h2>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest font-semibold hidden sm:inline">Disciplined Progressions</span>
+</div>
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-primary hover:text-primary-container group transition-colors" href="#">
+<span>See All Paths</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg"><!-- Item 1 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/60 shadow-sm transition-all hover:shadow-md hover:bg-surface-container-low duration-300">
+  <div class="flex items-center gap-space-md">
+    <div class="relative flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden shadow-sm bg-surface-container-highest">
+      <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Serene morning meditation circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWM0uKpNT4CbBWUH502e7uEF7v0dhUtKqur8JDoMat452HoZg-SK0PwlOufLngrOn1HY6PF95XDu-cNYJhNTzOVNENDxNoZyt_ueZJV4mI9uRs_OlbrPewRX8fTKGbMTs8NNjePhP73aWBKiQZc2_9wP0qenSZU15e8FdZTUCIO4vnETKzR2RVIR6X-cQcSUWVxKaLKZmaD4C-NrySDBz1498ijaZciebxS_IvxMU">
+      <span class="absolute inset-0 bg-primary/10 mix-blend-multiply pointer-events-none"></span>
+    </div>
+    <div class="flex flex-col min-w-0 flex-grow">
+      <div class="flex items-center justify-between gap-1 mb-1">
+        <span class="px-2 py-0.5 rounded bg-primary-fixed/80 text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">Popular</span>
+        <span class="font-label-sm text-label-sm text-secondary font-medium">75%</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface truncate group-hover:text-primary transition-colors leading-snug">Journey to Inner Peace</h3>
+      <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+        <span class="material-symbols-outlined text-sm text-secondary">calendar_today</span>
+        <span>7-Day Guided Path</span>
+      </p>
+      <div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden mt-2">
+        <div class="bg-secondary w-3/4 h-full rounded-full transition-all"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Item 2 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/60 shadow-sm transition-all hover:shadow-md hover:bg-surface-container-low duration-300">
+  <div class="flex items-center gap-space-md">
+    <div class="relative flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden shadow-sm bg-surface-container-highest">
+      <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Singing bowl and palm-leaf manuscript" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG1dGjt5U8wRz1K1LDaix3Ii5bRhRGjiAlaE1WFLuXgodUBoi0QnaeKOThzuG-wlyf5kZfciiDmQK1hMgR34DARP1SAq9wJdMnk2pSW5Ynn-9yo2WLroV5ZD0x86vLg4u1TTjm1ifivOKKRSHD7meJwy3pOwosnkKua_5k3GAIlcEMeKRIKWHnKfARvaj3PXxnFFVL1x2tEIIlovo4VqFUeZR7TE63jA0c9XYhIu4">
+      <span class="absolute inset-0 bg-secondary/10 mix-blend-multiply pointer-events-none"></span>
+    </div>
+    <div class="flex flex-col min-w-0 flex-grow">
+      <div class="flex items-center justify-between gap-1 mb-1">
+        <span class="px-2 py-0.5 rounded bg-secondary-container/80 text-on-secondary-container font-label-sm text-label-sm uppercase tracking-wider font-semibold">New</span>
+        <span class="font-label-sm text-label-sm text-secondary font-medium">25%</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface truncate group-hover:text-primary transition-colors leading-snug">Vedic Chanting Fundamentals</h3>
+      <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+        <span class="material-symbols-outlined text-sm text-secondary">graphic_eq</span>
+        <span>14-Day Path</span>
+      </p>
+      <div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden mt-2">
+        <div class="bg-secondary w-1/4 h-full rounded-full transition-all"></div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Item 3 -->
+<div class="group relative bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/60 shadow-sm transition-all hover:shadow-md hover:bg-surface-container-low duration-300">
+  <div class="flex items-center gap-space-md">
+    <div class="relative flex-shrink-0 w-20 h-20 rounded-xl overflow-hidden shadow-sm bg-surface-container-highest">
+      <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Contemplative stone temple courtyard" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUn5jqKRGdp5xFR23dxSvjjxdEFBnBWxX5bZoGbnjsn-Xacygby9AmI4LNjAwNUOfAF0W5sma1JyqNIwBa5NVVarylOwP7qI7Fh9QWuEb0E4FS6mo0lGON1mvq-S0tU4f0uKH6ryY4bdcX7Wo26nKfu4PT_yzOqxAzVhfk5pkIlqBCAM7R7irbTA4QBHbc3psIiVLOmMPyRO-jRZ_wsIS9qUWa6QiJG6qkD1eTSV0">
+      <span class="absolute inset-0 bg-primary/10 mix-blend-multiply pointer-events-none"></span>
+    </div>
+    <div class="flex flex-col min-w-0 flex-grow">
+      <div class="flex items-center justify-between gap-1 mb-1">
+        <span class="px-2 py-0.5 rounded bg-surface-container-high text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold">Featured</span>
+        <span class="font-label-sm text-label-sm text-outline font-medium">Start</span>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface truncate group-hover:text-primary transition-colors leading-snug">Wisdom of the Masters</h3>
+      <p class="font-body-sm text-body-sm text-on-surface-variant flex items-center gap-1.5 mt-0.5">
+        <span class="material-symbols-outlined text-sm text-secondary">psychology_alt</span>
+        <span>21-Day Discourse Series</span>
+      </p>
+      <div class="w-full bg-surface-container-high h-1.5 rounded-full overflow-hidden mt-2">
+        <div class="bg-secondary w-0 h-full rounded-full transition-all"></div>
+      </div>
+    </div>
+  </div>
+</div></div>
+</div>
+</section>
+<!-- Editorial Main Feed Area -->
+<section class="w-full pb-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<!-- List Toolbar & Refinement Bar -->
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md py-space-sm mb-space-lg bg-surface-container-low rounded-xl px-space-md"><!-- Card 1 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">menu_book</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Advaita Classic</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.9</span>
+          <span class="text-outline font-normal text-xs">(3.2k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Ashtavakra Gita</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        The radical uncompromised dialogue between Sage Ashtavakra and King Janaka on the nature of unconditional self-liberation.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">format_list_numbered</span> 85 Verses</span>
+        <span>•</span>
+        <span>King Janaka &amp; Rishi Ashtavakra</span>
+        <span>•</span>
+        <span>English &amp; Devanagari Translation</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Verse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">temple_hindu</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">Essential</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.9</span>
+          <span class="text-outline font-normal text-xs">(8.8k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Bhagavad Gita Chapter 2</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        Sankhya Yoga Discourse: The eternal reality of the immortal soul, mastery over the senses, and the description of the Stithaprajna.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">format_list_numbered</span> 72 Verses</span>
+        <span>•</span>
+        <span>Lord Sri Krishna</span>
+        <span>•</span>
+        <span>Audio Recitation Included</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Verse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">local_fire_department</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Master Discourse</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.8</span>
+          <span class="text-outline font-normal text-xs">(4.1k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">The Book of Secrets</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        Osho on 112 Meditation Techniques from the Vigyan Bhairav Tantra: modern inquiries into direct breath, sensory withdrawal, and voidness.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">auto_stories</span> 420 Pages</span>
+        <span>•</span>
+        <span>Osho Discourses</span>
+        <span>•</span>
+        <span>Vigyan Bhairava Exegesis</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Discourse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 4 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">cognition</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Inquiry</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.9</span>
+          <span class="text-outline font-normal text-xs">(5.6k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Freedom from the Known</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        J. Krishnamurti explores how to unburden the mind from psychological conditioning, accumulated fear, and the dualistic trap of observer and observed.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">auto_stories</span> 128 Pages</span>
+        <span>•</span>
+        <span>J. Krishnamurti Foundation</span>
+        <span>•</span>
+        <span>Philosophical Synthesis</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Discourse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 5 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">self_improvement</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Commentary</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.8</span>
+          <span class="text-outline font-normal text-xs">(2.7k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Celebrating Silence</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        Gurudev Sri Sri Ravi Shankar on quietude, dealing with turbulent emotion, dispassion, and finding peace amid modern societal demands.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">auto_stories</span> 210 Pages</span>
+        <span>•</span>
+        <span>Art of Living Library</span>
+        <span>•</span>
+        <span>Weekly Intimate Excerpts</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Discourse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 6 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">wb_sunny</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Upanishad</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>5.0</span>
+          <span class="text-outline font-normal text-xs">(6.4k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Mandukya Upanishad</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        The shortest yet most potent Upanishad elucidating the four states of consciousness (Jagrat, Swapna, Sushupti, Turiya) through the sacred syllable AUM.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">format_list_numbered</span> 12 Verses</span>
+        <span>•</span>
+        <span>Atharva Veda</span>
+        <span>•</span>
+        <span>Includes Gaudapada Karika Notes</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Scripture">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article></div>
+<!-- Feed Grid: 6 Full-Width Master Cards -->
+<div class="flex flex-col gap-space-md"><!-- Card 1 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">menu_book</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Advaita Classic</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.9</span>
+          <span class="text-outline font-normal text-xs">(3.2k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Ashtavakra Gita</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        The radical uncompromised dialogue between Sage Ashtavakra and King Janaka on the nature of unconditional self-liberation.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">format_list_numbered</span> 85 Verses</span>
+        <span>•</span>
+        <span>King Janaka &amp; Rishi Ashtavakra</span>
+        <span>•</span>
+        <span>English &amp; Devanagari Translation</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Verse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">temple_hindu</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm uppercase tracking-wider font-semibold">Essential</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.9</span>
+          <span class="text-outline font-normal text-xs">(8.8k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Bhagavad Gita Chapter 2</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        Sankhya Yoga Discourse: The eternal reality of the immortal soul, mastery over the senses, and the description of the Stithaprajna.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">format_list_numbered</span> 72 Verses</span>
+        <span>•</span>
+        <span>Lord Sri Krishna</span>
+        <span>•</span>
+        <span>Audio Recitation Included</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Verse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">local_fire_department</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Master Discourse</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.8</span>
+          <span class="text-outline font-normal text-xs">(4.1k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">The Book of Secrets</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        Osho on 112 Meditation Techniques from the Vigyan Bhairav Tantra: modern inquiries into direct breath, sensory withdrawal, and voidness.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">auto_stories</span> 420 Pages</span>
+        <span>•</span>
+        <span>Osho Discourses</span>
+        <span>•</span>
+        <span>Vigyan Bhairava Exegesis</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Discourse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 4 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">cognition</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Inquiry</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.9</span>
+          <span class="text-outline font-normal text-xs">(5.6k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Freedom from the Known</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        J. Krishnamurti explores how to unburden the mind from psychological conditioning, accumulated fear, and the dualistic trap of observer and observed.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">auto_stories</span> 128 Pages</span>
+        <span>•</span>
+        <span>J. Krishnamurti Foundation</span>
+        <span>•</span>
+        <span>Philosophical Synthesis</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Discourse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 5 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">self_improvement</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Commentary</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>4.8</span>
+          <span class="text-outline font-normal text-xs">(2.7k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Celebrating Silence</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        Gurudev Sri Sri Ravi Shankar on quietude, dealing with turbulent emotion, dispassion, and finding peace amid modern societal demands.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">auto_stories</span> 210 Pages</span>
+        <span>•</span>
+        <span>Art of Living Library</span>
+        <span>•</span>
+        <span>Weekly Intimate Excerpts</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Discourse">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article>
+<!-- Card 6 -->
+<article class="group bg-surface-container-lowest rounded-xl p-space-md ring-1 ring-outline-variant/50 transition-all hover:shadow-md hover:ring-primary/20 flex flex-col md:flex-row md:items-center justify-between gap-space-md">
+  <div class="flex items-start gap-space-md">
+    <div class="w-12 h-12 rounded-xl bg-surface-container flex items-center justify-center text-primary flex-shrink-0 mt-0.5 group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+      <span class="material-symbols-outlined text-2xl">wb_sunny</span>
+    </div>
+    <div class="flex flex-col">
+      <div class="flex flex-wrap items-center gap-2 mb-1">
+        <span class="px-2.5 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-semibold">Upanishad</span>
+        <div class="flex items-center gap-1 text-primary text-sm font-semibold">
+          <span class="material-symbols-outlined text-sm text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+          <span>5.0</span>
+          <span class="text-outline font-normal text-xs">(6.4k)</span>
+        </div>
+      </div>
+      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Mandukya Upanishad</h3>
+      <p class="font-body-md text-body-md text-on-surface-variant mt-1 max-w-2xl leading-relaxed">
+        The shortest yet most potent Upanishad elucidating the four states of consciousness (Jagrat, Swapna, Sushupti, Turiya) through the sacred syllable AUM.
+      </p>
+      <div class="flex flex-wrap items-center gap-space-md mt-2 text-outline font-body-sm text-body-sm">
+        <span class="flex items-center gap-1"><span class="material-symbols-outlined text-xs">format_list_numbered</span> 12 Verses</span>
+        <span>•</span>
+        <span>Atharva Veda</span>
+        <span>•</span>
+        <span>Includes Gaudapada Karika Notes</span>
+      </div>
+    </div>
+  </div>
+  <div class="flex items-center justify-between md:justify-end gap-space-md md:flex-shrink-0 pt-2 md:pt-0">
+    <button class="text-outline hover:text-primary p-2 rounded-full hover:bg-surface-container transition-colors" title="Bookmark Scripture">
+      <span class="material-symbols-outlined text-xl">bookmark_border</span>
+    </button>
+    <a class="inline-flex items-center justify-center px-space-lg py-2.5 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-colors whitespace-nowrap" href="#">
+      Read Now
+    </a>
+  </div>
+</article></div>
+</div>
+</section>
+<!-- Featured Vedic Chants Audio Section -->
+<section class="w-full bg-surface-container-low py-space-xl">
+<div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin">
+<!-- Section Header -->
+<div class="flex items-center justify-between mb-space-lg">
+<div class="flex items-center gap-space-sm">
+<h2 class="font-headline-md text-headline-md text-primary">Featured Vedic Chants</h2>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-semibold">24 Audio Tracks</span>
+</div>
+<a class="inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:text-tertiary group transition-colors" href="#">
+<span>View All</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-0.5 transition-transform">arrow_forward</span>
+</a>
+</div>
+<!-- 8 Rows List with Audio Players -->
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden divide-y divide-surface-container"><!-- Track 1 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Sri Rudram Chamakam</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Krishna Yajurveda • 18 min • Sanskrit • Vedic Chant
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">18:42</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 2 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Purusha Suktam</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Rigveda Mandala 10 • 12 min • Sanskrit • Vedic Chant
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">12:15</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 3 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Gayatri Mantra 108 Chants</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Rigveda 3.62.10 • 35 min • Sanskrit • Daily Practice
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">35:00</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 4 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Maha Mrityunjaya Mantra</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Rigveda 7.59.12 • 20 min • Sanskrit • Healing Chant
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">20:30</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 5 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Shanti Mantra</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Upanishad Invocation • 8 min • Sanskrit • Peace Chant
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">08:12</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 6 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Durga Suktam</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Taittiriya Aranyaka • 15 min • Sanskrit • Devotional
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">15:45</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 7 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Nasadiya Suktam (Hymn of Creation)</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Rigveda 10.129 • 14 min • Sanskrit • Philosophical Chant
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">14:02</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div>
+<!-- Track 8 -->
+<div class="flex items-center justify-between px-space-md py-4 hover:bg-surface-container-low transition-colors group cursor-pointer">
+  <div class="flex items-center gap-space-md min-w-0">
+    <button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-all flex-shrink-0 shadow-sm">
+      <span class="material-symbols-outlined text-xl leading-none" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+    </button>
+    <div class="flex flex-col min-w-0">
+      <h4 class="font-title-lg text-title-lg text-on-surface truncate group-hover:text-primary transition-colors font-medium">Nirvana Shatakam (Adi Shankara)</h4>
+      <p class="font-body-sm text-body-sm text-outline truncate mt-0.5">
+        Advaita Vedanta • 10 min • Sanskrit • Meditative Chant
+      </p>
+    </div>
+  </div>
+  <div class="flex items-center gap-space-md flex-shrink-0 pl-4">
+    <span class="font-label-sm text-label-sm text-outline hidden sm:inline tracking-wider">10:18</span>
+    <button class="w-8 h-8 rounded-full flex items-center justify-center text-outline hover:text-primary hover:bg-surface-container transition-colors" title="Download Audio">
+      <span class="material-symbols-outlined text-lg">download</span>
+    </button>
+  </div>
+</div></div>
+</div>
+</section>
+<!-- Editorial Pagination -->
+<div class="w-full py-space-xl flex flex-col items-center justify-center gap-space-sm">
+<button class="inline-flex items-center gap-3 px-space-xl py-3.5 bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-lg text-label-lg rounded-xl shadow-sm transition-all hover:shadow hover:-translate-y-0.5 active:translate-y-0" id="load-more-btn">
+<span>Load More Results</span>
+<span class="flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-primary/70 animate-bounce"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary/70 animate-bounce [animation-delay:0.15s]"></span>
+<span class="w-1.5 h-1.5 rounded-full bg-primary/70 animate-bounce [animation-delay:0.3s]"></span>
+</span>
+</button>
+<p class="font-label-sm text-label-sm text-outline tracking-wider uppercase">Showing 6 of 1,420 Entries</p>
+</div>
+</div>
+<script>
+  (function() {
+    const playButtons = document.querySelectorAll('section button span:contains("play_arrow")');
+    const loadBtn = document.getElementById('load-more-btn');
+    if (loadBtn) {
+      loadBtn.addEventListener('click', function() {
+        const textSpan = this.querySelector('span');
+        if (textSpan) {
+          textSpan.textContent = 'Retrieving Verses...';
+          setTimeout(() => {
+            textSpan.textContent = 'Showing 12 of 1,420 Entries';
+          }, 600);
+        }
+      });
+    }
+  })();
+</script></main><footer class="w-full bg-surface-container-low shadow-[0_-1px_6px_rgba(45,32,27,0.03)] mt-space-xl"><div class="max-w-[1280px] mx-auto px-margin-mobile md:px-margin pt-space-xl pb-space-lg"><div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-space-xl mb-space-xl"><div class="flex flex-col gap-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary font-semibold mb-space-xs">Scriptures</h4><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Upanishads</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Bhagavad Gita</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Ashtavakra Gita</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Vedas</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary font-semibold mb-space-xs">Masters</h4><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Osho Discourses</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">J. Krishnamurti</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Sri Sri Ravi Shankar</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Ramana Maharshi</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary font-semibold mb-space-xs">Practice</h4><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Vedic Chants</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Daily Meditation</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Reading Paths</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Satsang Schedule</li></ul></div><div class="flex flex-col gap-space-sm"><h4 class="font-label-md text-label-md uppercase tracking-widest text-primary font-semibold mb-space-xs">Support</h4><ul class="flex flex-col gap-space-xs"><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Help Center</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Audio Downloads</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Privacy Policy</li><li class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors cursor-pointer">Contact Us</li></ul></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm"><p class="font-body-sm text-body-sm text-on-surface-variant text-center md:text-left">© 2026 Darshan. All rights reserved. Grounded in eternal wisdom, illuminated for modern consciousness.</p><div class="flex items-center gap-space-md"><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Sanatana Dharma</span><span class="font-label-sm text-label-sm text-outline">•</span><span class="font-label-sm text-label-sm text-outline uppercase tracking-wider">Advaita Vedanta</span></div></div></div></footer>
+
+</body></html>

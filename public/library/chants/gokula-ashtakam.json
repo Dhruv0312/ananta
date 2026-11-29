@@ -1,0 +1,61 @@
+{
+  "id": "gokula-ashtakam",
+  "slug": "gokula-ashtakam",
+  "title": "Gokula Ashtakam",
+  "sanskritTitle": "गोकुल अष्टकं",
+  "deity": "Vedic / Universal",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "श्रीमद्गोकुलसर्वस्वं श्रीमद्गोकुलमण्डनम् ।\nश्रीमद्गोकुलदृक्तारा श्रीमद्गोकुलजीवनम् ॥ 1 ॥",
+      "translit": "Śrīmadgokulasarvasvaṁ śrīmadgokulamaṇḍanam |\nŚrīmadgokuladṛktārā śrīmadgokulajīvanam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "श्रीमद्गोकुलमात्रेशः श्रीमद्गोकुलपालकः ।\nश्रीमद्गोकुललीलाब्धिः श्रीमद्गोकुलसंश्रयः ॥ 2 ॥",
+      "translit": "Śrīmadgokulamātreśaḥ śrīmadgokulapālakaḥ |\nŚrīmadgokulalīlābdhiḥ śrīmadgokulasaṁśrayaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "श्रीमद्गोकुलजीवात्मा श्रीमद्गोकुलमानसः ।\nश्रीमद्गोकुलदुःखघ्नः श्रीमद्गोकुलवीक्षितः ॥ 3 ॥",
+      "translit": "Śrīmadgokulajīvātmā śrīmadgokulamānasaḥ |\nŚrīmadgokuladuḥkhaghnaḥ śrīmadgokulavīkṣitaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "श्रीमद्गोकुलसौन्दर्यं श्रीमद्गोकुलसत्फलम् ।\nश्रीमद्गोकुलगोप्राणः श्रीमद्गोकुलकामदः ॥ 4 ॥",
+      "translit": "Śrīmadgokulasaundaryaṁ śrīmadgokulasatphalam |\nŚrīmadgokulagoprāṇaḥ śrīmadgokulakāmadaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "श्रीमद्गोकुलराकेशः श्रीमद्गोकुलतारकः ।\nश्रीमद्गोकुलपद्मालिः श्रीमद्गोकुलसंस्तुतः ॥ 5 ॥",
+      "translit": "Śrīmadgokularākeśaḥ śrīmadgokulatārakaḥ |\nŚrīmadgokulapadmāliḥ śrīmadgokulasaṁstutaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "श्रीमद्गोकुलसङ्गीतः श्रीमद्गोकुललास्यकृत् ।\nश्रीमद्गोकुलभावात्मा श्रीमद्गोकुलपोषकः ॥ 6 ॥",
+      "translit": "Śrīmadgokulasaṅgītaḥ śrīmadgokulalāsyakṛt |\nŚrīmadgokulabhāvātmā śrīmadgokulapoṣakaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "श्रीमद्गोकुलहृत्स्थानः श्रीमद्गोकुलसंवृतः ।\nश्रीमद्गोकुलदृक्पुष्पः श्रीमद्गोकुलमोदितः ॥ 7 ॥",
+      "translit": "Śrīmadgokulahṛtsthānaḥ śrīmadgokulasaṁvṛtaḥ |\nŚrīmadgokuladṛkpuṣpaḥ śrīmadgokulamoditaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "श्रीमद्गोकुलगोपीशः श्रीमद्गोकुललालितः ।\nश्रीमद्गोकुलभोग्यश्रीः श्रीमद्गोकुलसर्वकृत् ॥ 8 ॥",
+      "translit": "Śrīmadgokulagopīśaḥ śrīmadgokulalālitaḥ |\nŚrīmadgokulabhogyaśrīḥ śrīmadgokulasarvakṛt || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इमानि श्रीगोकुलेशनामानि वदने मम ।\nवसन्तु सन्ततं चैव लीला च हृदये सदा ॥ 9 ॥",
+      "translit": "Imāni śrīgokuleśanāmāni vadane mama |\nVasantu santataṁ caiva līlā ca hṛdaye sadā || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "इति श्रीविठ्ठलेश्वर विरचितं श्री गोकुलाष्टकम् ।",
+      "translit": "Iti śrīviṭhṭhaleśvara viracitaṁ śrī gokulāṣṭakam |"
+    }
+  ]
+}

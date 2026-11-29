@@ -1,0 +1,36 @@
+{
+  "id": "mrudapi-cha-chandanam",
+  "slug": "mrudapi-cha-chandanam",
+  "title": "Mrudapi Cha Chandanam",
+  "sanskritTitle": "मृदपि च चन्दनम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "मृदपि च चन्दनमस्मिन् देशे ग्रामो ग्रामः सिद्धवनम् ।\nयत्र च बाला देवीस्वरूपा बालाः सर्वे श्रीरामाः ॥",
+      "translit": "Mṛdapi ca candanamasmin deśe grāmo grāmaḥ siddhavanam |\nYatra ca bālā devīsvarūpā bālāḥ sarve śrīrāmāḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "हरिमन्दिरमिदमखिलशरीरं\nधनशक्ती जनसेवायै\nयत्र च क्रीडायै वनराजः\nधेनुर्माता परमशिवा\nनित्यं प्रातः शिवगुणगानं\nदीपनुतिः खलु शत्रुपरा ॥ 1 ॥",
+      "translit": "Harimandiramidamakhilaśarīraṁ\nDhanaśaktī janasevāyai\nYatra ca krīḍāyai vanarājaḥ\nDhenurmātā paramaśivā\nNityaṁ prātaḥ śivaguṇagānaṁ\nDīpanutiḥ khalu śatruparā || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "भाग्यविधायि निजार्जितकर्म\nयत्र श्रमः श्रियमर्जयति\nत्यागधनानां तपोनिधीनां\nगाथां गायति कविवाणी\nगङ्गाजलमिव नित्यनिर्मलं\nज्ञानं शंसति यतिवाणी ॥ 2 ॥",
+      "translit": "Bhāgyavidhāyi nijārjitakarma\nYatra śramaḥ śriyamarjayati\nTyāgadhanānāṁ taponidhīnāṁ\nGāthāṁ gāyati kavivāṇī\nGaṅgājalamiva nityanirmalaṁ\nJñānaṁ śaṁsati yativāṇī || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "यत्र हि नैव स्वदेहविमोहः\nयुद्धरतानां वीराणां\nयत्र हि कृषकः कार्यरतः सन्\nपश्यति जीवनसाफल्यं\nजीवनलक्ष्यं न हि धनपदवी\nयत्र च परशिवपदसेवा ॥ 3 ॥",
+      "translit": "Yatra hi naiva svadehavimohaḥ\nYuddharatānāṁ vīrāṇāṁ\nYatra hi kṛṣakaḥ kāryarataḥ san\nPaśyati jīvanasāphalyaṁ\nJīvanalakṣyaṁ na hi dhanapadavī\nYatra ca paraśivapadasevā || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "रचन: श्री जनार्दन हेग्डे",
+      "translit": "Racana: śrī janārdana hegḍe"
+    }
+  ]
+}

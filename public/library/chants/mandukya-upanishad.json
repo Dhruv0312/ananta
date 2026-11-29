@@ -1,0 +1,86 @@
+{
+  "id": "mandukya-upanishad",
+  "slug": "mandukya-upanishad",
+  "title": "Mandukya Upanishad",
+  "sanskritTitle": "माण्डूक्य उपनिषद्",
+  "deity": "Vedic / Universal",
+  "tradition": "Upanishad",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ओ-म्भ॒द्र-ङ्कर्णे॑भि-श्शृणु॒याम॑ देवाः । भ॒द्र-म्प॑श्येमा॒क्षभि॒-र्यज॑त्राः । स्थि॒रैरङ्गै᳚स्तुष्टु॒वाग्ं स॑स्त॒नूभिः॑ । व्यशे॑म दे॒वहि॑तं॒-यँदायुः॑ । स्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः । स्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः । स्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमिः । स्व॒स्ति नो॒ बृह॒स्पति॑-र्दधातु ॥\nॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "O-mbhadra-ṅkarṇebhi-śśṛṇuyāma devāḥ | bhadra-mpaśyemākṣabhi-ryajatrāḥ | sthirairaṅgai᳚stuṣṭuvāgṁ sastanūbhiḥ | vyaśema devahitaṁ-yam̐dāyuḥ | svasti na indro vṛddhaśravāḥ | svasti naḥ pūṣā viśvavedāḥ | svasti nastārkṣyo ariṣṭanemiḥ | svasti no bṛhaspati-rdadhātu ||\nOṁ śānti-śśānti-śśāntiḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "॥ अथ माण्डूक्योपनिषत् ॥",
+      "translit": "|| atha māṇḍūkyopaniṣat ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "हरिः ओम् ।\nओमित्येतदक्षरमिदग्ं सर्व-न्तस्योपव्याख्यानं\nभूत-म्भवद् भविष्यदिति सर्वमोङ्कार एव\nयच्चान्य-त्त्रिकालातीत-न्तदप्योङ्कार एव  ॥ 1 ॥",
+      "translit": "Hariḥ om |\nOmityetadakṣaramidagṁ sarva-ntasyopavyākhyānaṁ\nBhūta-mbhavad bhaviṣyaditi sarvamoṅkāra eva\nYaccānya-ttrikālātīta-ntadapyoṅkāra eva || 1 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सर्वग्ं ह्येतद् ब्रह्मायमात्मा ब्रह्म सो-ऽयमात्मा चतुष्पात् ॥ 2 ॥",
+      "translit": "Sarvagṁ hyetad brahmāyamātmā brahma so-’yamātmā catuṣpāt || 2 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "जागरितस्थानो बहिष्प्रज्ञ-स्सप्ताङ्ग एकोनविंशतिमुखः\nस्थूलभुग्वैश्वानरः प्रथमः पादः ॥ 3 ॥",
+      "translit": "Jāgaritasthāno bahiṣprajña-ssaptāṅga ekonaviṁśatimukhaḥ\nSthūlabhugvaiśvānaraḥ prathamaḥ pādaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "स्वप्नस्थानो-ऽन्तःप्रज्ञ-स्सप्ताङ्ग एकोनविंशतिमुखः\nप्रविविक्तभुक्तैजसो द्वितीयः पादः ॥ 4 ॥",
+      "translit": "Svapnasthāno-’ntaḥprajña-ssaptāṅga ekonaviṁśatimukhaḥ\nPraviviktabhuktaijaso dvitīyaḥ pādaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "यत्र सुप्तो न कञ्चन काम-ङ्कामयते न कञ्चन स्वप्नं\nपश्यति त-थ्सुषुप्तम् । सुषुप्तस्थान एकीभूतः प्रज्ञानघन\nएवानन्दमयो ह्यानन्दभुक्चेतोमुखः प्राज्ञस्तृतीयः पादः ॥ 5 ॥",
+      "translit": "Yatra supto na kañcana kāma-ṅkāmayate na kañcana svapnaṁ\nPaśyati ta-thsuṣuptam | suṣuptasthāna ekībhūtaḥ prajñānaghana\nEvānandamayo hyānandabhukcetomukhaḥ prājñastṛtīyaḥ pādaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "एष सर्वेश्वरः एष सर्वज्ञ एषो-ऽन्तर्याम्येष योनि-स्सर्वस्य\nप्रभवाप्ययौ हि भूतानाम् ॥ 6 ॥",
+      "translit": "Eṣa sarveśvaraḥ eṣa sarvajña eṣo-’ntaryāmyeṣa yoni-ssarvasya\nPrabhavāpyayau hi bhūtānām || 6 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "नान्तःप्रज्ञ-न्न बहिष्प्रज्ञ-न्नोभयतःप्रज्ञ-न्न प्रज्ञानघनं\nन प्रज्ञ-न्नाप्रज्ञम् । अदृष्टमव्यवहार्यमग्राह्यमलक्षणं\nअचिन्त्यमव्यपदेश्यमेकात्मप्रत्ययसार-म्प्रपञ्चोपशमं\nशान्तं शिवमद्वैत-ञ्चतुर्थ-म्मन्यन्ते स आत्मा स विज्ञेयः ॥ 7 ॥",
+      "translit": "Nāntaḥprajña-nna bahiṣprajña-nnobhayataḥprajña-nna prajñānaghanaṁ\nNa prajña-nnāprajñam | adṛṣṭamavyavahāryamagrāhyamalakṣaṇaṁ\nAcintyamavyapadeśyamekātmapratyayasāra-mprapañcopaśamaṁ\nŚāntaṁ śivamadvaita-ñcaturtha-mmanyante sa ātmā sa vijñeyaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "सो-ऽयमात्माध्यक्षरमोङ्कारो-ऽधिमात्र-म्पादा मात्रा मात्राश्च पादा\nअकार उकारो मकार इति ॥ 8 ॥",
+      "translit": "So-’yamātmādhyakṣaramoṅkāro-’dhimātra-mpādā mātrā mātrāśca pādā\nAkāra ukāro makāra iti || 8 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "जागरितस्थानो वैश्वानरो-ऽकारः प्रथमा मात्रा-ऽऽप्तेरादिमत्त्वाद्\nवा-ऽऽप्नोति ह वै सर्वान् कामानादिश्च भवति य एवं-वेँद ॥ 9 ॥",
+      "translit": "Jāgaritasthāno vaiśvānaro-’kāraḥ prathamā mātrā-’’pterādimattvād\nVā-’’pnoti ha vai sarvān kāmānādiśca bhavati ya evaṁ-vem̐da || 9 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "स्वप्नस्थानस्तैजस उकारो द्वितीया मात्रोत्कर्​षात्\nउभयत्वाद्वोत्कर्​षति ह वै ज्ञानसन्ततिं समानश्च भवति\nनास्याब्रह्मवित्कुले भवति य एवं-वेँद ॥ 10 ॥",
+      "translit": "Svapnasthānastaijasa ukāro dvitīyā mātrotkarṣāt\nUbhayatvādvotkarṣati ha vai jñānasantatiṁ samānaśca bhavati\nNāsyābrahmavitkule bhavati ya evaṁ-vem̐da || 10 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "सुषुप्तस्थानः प्राज्ञो मकारस्तृतीया मात्रा मितेरपीतेर्वा\nमिनोति ह वा इदं सर्वमपीतिश्च भवति य एवं-वेँद ॥ 11 ॥",
+      "translit": "Suṣuptasthānaḥ prājño makārastṛtīyā mātrā miterapītervā\nMinoti ha vā idaṁ sarvamapītiśca bhavati ya evaṁ-vem̐da || 11 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "अमात्रश्चतुर्थो-ऽव्यवहार्यः प्रपञ्चोपशम-श्शिवो-ऽद्वैत\nएवमोङ्कार आत्मैव सं​विँशत्यात्मना-ऽऽत्मानं-यँ एवं-वेँद ॥ 12 ॥",
+      "translit": "Amātraścaturtho-’vyavahāryaḥ prapañcopaśama-śśivo-’dvaita\nEvamoṅkāra ātmaiva saṁvim̐śatyātmanā-’’tmānaṁ-yam̐ evaṁ-vem̐da || 12 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "॥ इति माण्डूक्योपनिष-थ्समाप्ता ॥",
+      "translit": "|| iti māṇḍūkyopaniṣa-thsamāptā ||"
+    }
+  ]
+}

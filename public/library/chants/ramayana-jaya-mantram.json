@@ -1,0 +1,21 @@
+{
+  "id": "ramayana-jaya-mantram",
+  "slug": "ramayana-jaya-mantram",
+  "title": "Ramayana Jaya Mantram",
+  "sanskritTitle": "रामायण जय मन्त्रम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "जयत्यतिबलो रामो लक्ष्मणश्च महाबलः\nराजा जयति सुग्रीवो राघवेणाभिपालितः ।\nदासोहं कोसलेन्द्रस्य रामस्याक्लिष्टकर्मणः\nहनुमान् शत्रुसैन्यानां निहन्ता    मारुतात्मजः ॥",
+      "translit": "Jayatyatibalo rāmo lakṣmaṇaśca mahābalaḥ\nRājā jayati sugrīvo rāghaveṇābhipālitaḥ |\nDāsohaṁ kosalendrasya rāmasyākliṣṭakarmaṇaḥ\nHanumān śatrusainyānāṁ nihantā mārutātmajaḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "न रावण सहस्रं मे युद्धे प्रतिबलं    भवेत्\nशिलाभिस्तु प्रहरतः   पादपैश्च   सहस्रशः ।\nअर्धयित्वा पुरीं   लङ्कामभिवाद्य च   मैथिलीं\nसमृद्धार्धो गमिष्यामि   मिषतां सर्वरक्षसाम् ॥",
+      "translit": "Na rāvaṇa sahasraṁ me yuddhe pratibalaṁ bhavet\nŚilābhistu praharataḥ pādapaiśca sahasraśaḥ |\nArdhayitvā purīṁ laṅkāmabhivādya ca maithilīṁ\nSamṛddhārdho gamiṣyāmi miṣatāṁ sarvarakṣasām ||"
+    }
+  ]
+}

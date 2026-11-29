@@ -1,0 +1,56 @@
+{
+  "id": "sri-hanuman-mangalashtakam",
+  "slug": "sri-hanuman-mangalashtakam",
+  "title": "Sri Hanuman Mangalashtakam",
+  "sanskritTitle": "श्री हनुमान् मङ्गलाष्टकम्",
+  "deity": "Lord Hanuman",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "वैशाखे मासि कृष्णायां दशम्यां मन्दवासरे ।\nपूर्वाभाद्रा प्रभूताय मङ्गलं श्रीहनूमते ॥ 1 ॥",
+      "translit": "Vaiśākhe māsi kṛṣṇāyāṁ daśamyāṁ mandavāsare |\nPūrvābhādrā prabhūtāya maṅgalaṁ śrīhanūmate || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "करुणारसपूर्णाय फलापूपप्रियाय च ।\nमाणिक्यहारकण्ठाय मङ्गलं श्रीहनूमते ॥ 2 ॥",
+      "translit": "Karuṇārasapūrṇāya phalāpūpapriyāya ca |\nMāṇikyahārakaṇṭhāya maṅgalaṁ śrīhanūmate || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सुवर्चलाकलत्राय चतुर्भुजधराय च ।\nउष्ट्रारूढाय वीराय मङ्गलं श्रीहनूमते ॥ 3 ॥",
+      "translit": "Suvarcalākalatrāya caturbhujadharāya ca |\nUṣṭrārūḍhāya vīrāya maṅgalaṁ śrīhanūmate || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "दिव्यमङ्गलदेहाय पीताम्बरधराय च ।\nतप्तकाञ्चनवर्णाय मङ्गलं श्रीहनूमते ॥ 4 ॥",
+      "translit": "Divyamaṅgaladehāya pītāmbaradharāya ca |\nTaptakāñcanavarṇāya maṅgalaṁ śrīhanūmate || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "भक्तरक्षणशीलाय जानकीशोकहारिणे ।\nसृष्टिकारणभूताय मङ्गलं श्रीहनूमते ॥ 5 ॥",
+      "translit": "Bhaktarakṣaṇaśīlāya jānakīśokahāriṇe |\nSṛṣṭikāraṇabhūtāya maṅgalaṁ śrīhanūmate || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "रम्भावनविहाराय गन्धमादनवासिने ।\nसर्वलोकैकनाथाय मङ्गलं श्रीहनूमते ॥ 6 ॥",
+      "translit": "Rambhāvanavihārāya gandhamādanavāsine |\nSarvalokaikanāthāya maṅgalaṁ śrīhanūmate || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पञ्चाननाय भीमाय कालनेमिहराय च ।\nकौण्डिन्यगोत्रजाताय मङ्गलं श्रीहनूमते ॥ 7 ॥",
+      "translit": "Pañcānanāya bhīmāya kālanemiharāya ca |\nKauṇḍinyagotrajātāya maṅgalaṁ śrīhanūmate || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "केसरीपुत्र दिव्याय सीतान्वेषपराय च ।\nवानराणां वरिष्ठाय मङ्गलं श्रीहनूमते ॥ 8 ॥",
+      "translit": "Kesarīputra divyāya sītānveṣaparāya ca |\nVānarāṇāṁ variṣṭhāya maṅgalaṁ śrīhanūmate || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इति श्री हनुमान् मङ्गलाष्टकम् ।",
+      "translit": "Iti śrī hanumān maṅgalāṣṭakam |"
+    }
+  ]
+}

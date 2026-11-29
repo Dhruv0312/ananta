@@ -1,0 +1,227 @@
+{
+  "slug": "dhammapada",
+  "title": "Dhammapada",
+  "subtitle": "Sayings of the Buddha on mindfulness, clarity, and the path of awakening.",
+  "symbol": "ध",
+  "tradition": "yoga",
+  "traditionLabel": "Contemplative",
+  "chaptersCount": 26,
+  "versesCount": "423",
+  "readingTime": "1h 30m",
+  "source": "SuttaCentral (Bhikkhu Sujato, CC0)",
+  "recension": "423 Verses · 26 Vaggas",
+  "discourseTitle": "Dhammapada Stillness",
+  "discourseSpeaker": "432Hz Tanpura Drone",
+  "discourseDurationSec": 900,
+  "baseFreqHz": 144.72,
+  "chapters": [
+    {
+      "number": 1,
+      "sanskritLabel": "वग्ग 1",
+      "title": "Vagga 1",
+      "subtitle": "DHP1-20",
+      "versesCount": 20,
+      "file": "ch-01.json"
+    },
+    {
+      "number": 2,
+      "sanskritLabel": "वग्ग 2",
+      "title": "Vagga 2",
+      "subtitle": "DHP21-32",
+      "versesCount": 12,
+      "file": "ch-02.json"
+    },
+    {
+      "number": 3,
+      "sanskritLabel": "वग्ग 3",
+      "title": "Vagga 3",
+      "subtitle": "DHP33-43",
+      "versesCount": 11,
+      "file": "ch-03.json"
+    },
+    {
+      "number": 4,
+      "sanskritLabel": "वग्ग 4",
+      "title": "Vagga 4",
+      "subtitle": "DHP44-59",
+      "versesCount": 16,
+      "file": "ch-04.json"
+    },
+    {
+      "number": 5,
+      "sanskritLabel": "वग्ग 5",
+      "title": "Vagga 5",
+      "subtitle": "DHP60-75",
+      "versesCount": 16,
+      "file": "ch-05.json"
+    },
+    {
+      "number": 6,
+      "sanskritLabel": "वग्ग 6",
+      "title": "Vagga 6",
+      "subtitle": "DHP76-89",
+      "versesCount": 14,
+      "file": "ch-06.json"
+    },
+    {
+      "number": 7,
+      "sanskritLabel": "वग्ग 7",
+      "title": "Vagga 7",
+      "subtitle": "DHP90-99",
+      "versesCount": 10,
+      "file": "ch-07.json"
+    },
+    {
+      "number": 8,
+      "sanskritLabel": "वग्ग 8",
+      "title": "Vagga 8",
+      "subtitle": "DHP100-115",
+      "versesCount": 16,
+      "file": "ch-08.json"
+    },
+    {
+      "number": 9,
+      "sanskritLabel": "वग्ग 9",
+      "title": "Vagga 9",
+      "subtitle": "DHP116-128",
+      "versesCount": 13,
+      "file": "ch-09.json"
+    },
+    {
+      "number": 10,
+      "sanskritLabel": "वग्ग 10",
+      "title": "Vagga 10",
+      "subtitle": "DHP129-145",
+      "versesCount": 17,
+      "file": "ch-10.json"
+    },
+    {
+      "number": 11,
+      "sanskritLabel": "वग्ग 11",
+      "title": "Vagga 11",
+      "subtitle": "DHP146-156",
+      "versesCount": 11,
+      "file": "ch-11.json"
+    },
+    {
+      "number": 12,
+      "sanskritLabel": "वग्ग 12",
+      "title": "Vagga 12",
+      "subtitle": "DHP157-166",
+      "versesCount": 10,
+      "file": "ch-12.json"
+    },
+    {
+      "number": 13,
+      "sanskritLabel": "वग्ग 13",
+      "title": "Vagga 13",
+      "subtitle": "DHP167-178",
+      "versesCount": 12,
+      "file": "ch-13.json"
+    },
+    {
+      "number": 14,
+      "sanskritLabel": "वग्ग 14",
+      "title": "Vagga 14",
+      "subtitle": "DHP179-196",
+      "versesCount": 18,
+      "file": "ch-14.json"
+    },
+    {
+      "number": 15,
+      "sanskritLabel": "वग्ग 15",
+      "title": "Vagga 15",
+      "subtitle": "DHP197-208",
+      "versesCount": 12,
+      "file": "ch-15.json"
+    },
+    {
+      "number": 16,
+      "sanskritLabel": "वग्ग 16",
+      "title": "Vagga 16",
+      "subtitle": "DHP209-220",
+      "versesCount": 12,
+      "file": "ch-16.json"
+    },
+    {
+      "number": 17,
+      "sanskritLabel": "वग्ग 17",
+      "title": "Vagga 17",
+      "subtitle": "DHP221-234",
+      "versesCount": 14,
+      "file": "ch-17.json"
+    },
+    {
+      "number": 18,
+      "sanskritLabel": "वग्ग 18",
+      "title": "Vagga 18",
+      "subtitle": "DHP235-255",
+      "versesCount": 21,
+      "file": "ch-18.json"
+    },
+    {
+      "number": 19,
+      "sanskritLabel": "वग्ग 19",
+      "title": "Vagga 19",
+      "subtitle": "DHP256-272",
+      "versesCount": 17,
+      "file": "ch-19.json"
+    },
+    {
+      "number": 20,
+      "sanskritLabel": "वग्ग 20",
+      "title": "Vagga 20",
+      "subtitle": "DHP273-289",
+      "versesCount": 17,
+      "file": "ch-20.json"
+    },
+    {
+      "number": 21,
+      "sanskritLabel": "वग्ग 21",
+      "title": "Vagga 21",
+      "subtitle": "DHP290-305",
+      "versesCount": 16,
+      "file": "ch-21.json"
+    },
+    {
+      "number": 22,
+      "sanskritLabel": "वग्ग 22",
+      "title": "Vagga 22",
+      "subtitle": "DHP306-319",
+      "versesCount": 14,
+      "file": "ch-22.json"
+    },
+    {
+      "number": 23,
+      "sanskritLabel": "वग्ग 23",
+      "title": "Vagga 23",
+      "subtitle": "DHP320-333",
+      "versesCount": 14,
+      "file": "ch-23.json"
+    },
+    {
+      "number": 24,
+      "sanskritLabel": "वग्ग 24",
+      "title": "Vagga 24",
+      "subtitle": "DHP334-359",
+      "versesCount": 26,
+      "file": "ch-24.json"
+    },
+    {
+      "number": 25,
+      "sanskritLabel": "वग्ग 25",
+      "title": "Vagga 25",
+      "subtitle": "DHP360-382",
+      "versesCount": 23,
+      "file": "ch-25.json"
+    },
+    {
+      "number": 26,
+      "sanskritLabel": "वग्ग 26",
+      "title": "Vagga 26",
+      "subtitle": "DHP383-423",
+      "versesCount": 41,
+      "file": "ch-26.json"
+    }
+  ]
+}

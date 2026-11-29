@@ -1,0 +1,56 @@
+{
+  "id": "sri-shiva-aarati",
+  "slug": "sri-shiva-aarati",
+  "title": "Sri Shiva Aarati",
+  "sanskritTitle": "श्री शिव आरती",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "सर्वेशं परमेशं श्रीपार्वतीशं वन्देऽहं विश्वेशं श्रीपन्नगेशम् ।\nश्रीसाम्बं शम्भुं शिवं त्रैलोक्यपूज्यं वन्देऽहं त्रैनेत्रं श्रीकण्ठमीशम् ॥ 1॥",
+      "translit": "Sarveśaṁ parameśaṁ śrīpārvatīśaṁ vande’haṁ viśveśaṁ śrīpannageśam |\nŚrīsāmbaṁ śambhuṁ śivaṁ trailokyapūjyaṁ vande’haṁ trainetraṁ śrīkaṇṭhamīśam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "भस्माम्बरधरमीशं सुरपारिजातं बिल्वार्चितपदयुगलं सोमं सोमेशम् ।\nजगदालयपरिशोभितदेवं परमात्मं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 2॥",
+      "translit": "Bhasmāmbaradharamīśaṁ surapārijātaṁ bilvārcitapadayugalaṁ somaṁ someśam |\nJagadālayapariśobhitadevaṁ paramātmaṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कैलासप्रियवासं करुणाकरमीशं कात्यायनीविलसितप्रियवामभागम् ।\nप्रणवार्चितमात्मार्चितं संसेवितरूपं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 3॥",
+      "translit": "Kailāsapriyavāsaṁ karuṇākaramīśaṁ kātyāyanīvilasitapriyavāmabhāgam |\nPraṇavārcitamātmārcitaṁ saṁsevitarūpaṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "मन्मथनिजमददहनं दाक्षायनीशं निर्गुणगुणसम्भरितं कैवल्यपुरुषम् ।\nभक्तानुग्रहविग्रहमानन्दजैकं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 4॥",
+      "translit": "Manmathanijamadadahanaṁ dākṣāyanīśaṁ nirguṇaguṇasambharitaṁ kaivalyapuruṣam |\nBhaktānugrahavigrahamānandajaikaṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "सुरगङ्गासम्प्लावितपावननिजशिखरं समभूषितशशिबिम्बं जटाधरं देवम् ।\nनिरतोज्ज्वलदावानलनयनफालभागं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 5॥",
+      "translit": "Suragaṅgāsamplāvitapāvananijaśikharaṁ samabhūṣitaśaśibimbaṁ jaṭādharaṁ devam |\nNiratojjvaladāvānalanayanaphālabhāgaṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "शशिसूर्यनेत्रद्वयमाराध्यपुरुषं सुरकिन्नरपन्नगमयमीशं सङ्काशम् ।\nशरवणभवसम्पूजितनिजपादपद्मं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 6॥",
+      "translit": "Śaśisūryanetradvayamārādhyapuruṣaṁ surakinnarapannagamayamīśaṁ saṅkāśam |\nŚaravaṇabhavasampūjitanijapādapadmaṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "श्रीशैलपुरवासं ईशं मल्लीशं श्रीकालहस्तीशं स्वर्णमुखीवासम् ।\nकाञ्चीपुरमीशं श्रीकामाक्षीतेजं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 7॥",
+      "translit": "Śrīśailapuravāsaṁ īśaṁ mallīśaṁ śrīkālahastīśaṁ svarṇamukhīvāsam |\nKāñcīpuramīśaṁ śrīkāmākṣītejaṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "त्रिपुरान्तकमीशं अरुणाचलेशं दक्षिणामूर्तिं गुरुं लोकपूज्यम् ।\nचिदम्बरपुरवासं पञ्चलिङ्गमूर्तिं वन्देऽहं शिवशङ्करमीशं देवेशम् ॥ 8॥",
+      "translit": "Tripurāntakamīśaṁ aruṇācaleśaṁ dakṣiṇāmūrtiṁ guruṁ lokapūjyam |\nCidambarapuravāsaṁ pañcaliṅgamūrtiṁ vande’haṁ śivaśaṅkaramīśaṁ deveśam || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "ज्योतिर्मयशुभलिङ्गं सङ्ख्यात्रयनाट्यं त्रयीवेद्यमाद्यं पञ्चाननमीशम् ।\nवेदाद्भुतगात्रं वेदार्णवजनितं वेदाग्रं विश्वाग्रं श्रीविश्वनाथम् ॥ 9॥",
+      "translit": "Jyotirmayaśubhaliṅgaṁ saṅkhyātrayanāṭyaṁ trayīvedyamādyaṁ pañcānanamīśam |\nVedādbhutagātraṁ vedārṇavajanitaṁ vedāgraṁ viśvāgraṁ śrīviśvanātham || 9 ||"
+    }
+  ]
+}

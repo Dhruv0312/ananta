@@ -1,0 +1,234 @@
+{
+  "slug": "dhammapada",
+  "number": 10,
+  "sanskritLabel": "वग्ग 10",
+  "subtitle": "DHP129-145",
+  "title": "Vagga 10",
+  "slokaRange": "17 Verses",
+  "audioUrl": "https://archive.org/download/dhammapada_2105_librivox/dhammapada_10_unknown.mp3",
+  "audioDurationSec": 277,
+  "audioLabel": "English Audiobook",
+  "verses": [
+    {
+      "n": 129,
+      "devanagari": [],
+      "iast": [
+        "Khuddakanikāya",
+        "Dhammapada",
+        "Daṇḍavagga",
+        "Chabbaggiyabhikkhuvatthu",
+        "Sabbe tasanti daṇḍassa,",
+        "sabbe bhāyanti maccuno;",
+        "Attānaṁ upamaṁ katvā,",
+        "na haneyya na ghātaye."
+      ],
+      "translation": "Minor Collection Sayings of the Dhamma 129–145 10. The Rod All tremble at the rod, all fear death. Treating others like oneself, neither kill nor incite to kill.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 130,
+      "devanagari": [],
+      "iast": [
+        "Chabbaggiyavatthu",
+        "Sabbe tasanti daṇḍassa,",
+        "sabbesaṁ jīvitaṁ piyaṁ;",
+        "Attānaṁ upamaṁ katvā,",
+        "na haneyya na ghātaye."
+      ],
+      "translation": "All tremble at the rod, all love life. Treating others like oneself, neither kill nor incite to kill.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 131,
+      "devanagari": [],
+      "iast": [
+        "Sambahulakumārakavatthu",
+        "Sukhakāmāni bhūtāni,",
+        "yo daṇḍena vihiṁsati;",
+        "Attano sukhamesāno,",
+        "pecca so na labhate sukhaṁ."
+      ],
+      "translation": "Creatures love happiness, so if you harm them with a stick in search of your own happiness, after death you won’t find happiness.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 132,
+      "devanagari": [],
+      "iast": [
+        "Sukhakāmāni bhūtāni,",
+        "yo daṇḍena na hiṁsati;",
+        "Attano sukhamesāno,",
+        "pecca so labhate sukhaṁ."
+      ],
+      "translation": "Creatures love happiness, so if you don’t harm them with a stick in search of your own happiness, after death you will find happiness.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 133,
+      "devanagari": [],
+      "iast": [
+        "Koṇḍadhānattheravatthu",
+        "Māvoca pharusaṁ kañci,",
+        "vuttā paṭivadeyyu taṁ;",
+        "Dukkhā hi sārambhakathā,",
+        "paṭidaṇḍā phuseyyu taṁ."
+      ],
+      "translation": "Don’t speak harshly, they may speak harshly back. For aggressive speech is painful, and the rod may spring back on you.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 134,
+      "devanagari": [],
+      "iast": [
+        "Sace neresi attānaṁ,",
+        "kaṁso upahato yathā;",
+        "Esa pattosi nibbānaṁ,",
+        "sārambho te na vijjati."
+      ],
+      "translation": "If you still yourself like a broken gong, you reach extinguishment and know no conflict.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 135,
+      "devanagari": [],
+      "iast": [
+        "Uposathikaitthīnaṁvatthu",
+        "Yathā daṇḍena gopālo,",
+        "gāvo pājeti gocaraṁ;",
+        "Evaṁ jarā ca maccu ca,",
+        "āyuṁ pājenti pāṇinaṁ."
+      ],
+      "translation": "As a cowherd drives the cows to pasture with the rod, so too old age and death drive life from living beings.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 136,
+      "devanagari": [],
+      "iast": [
+        "Ajagarapetavatthu",
+        "Atha pāpāni kammāni,",
+        "karaṁ bālo na bujjhati;",
+        "Sehi kammehi dummedho,",
+        "aggidaḍḍhova tappati."
+      ],
+      "translation": "The fool does not understand the evil that they do. But because of those deeds, that simpleton is tormented as if burnt by fire.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 137,
+      "devanagari": [],
+      "iast": [
+        "Mahāmoggallānattheravatthu",
+        "Yo daṇḍena adaṇḍesu,",
+        "appaduṭṭhesu dussati;",
+        "Dasannamaññataraṁ ṭhānaṁ,",
+        "khippameva nigacchati."
+      ],
+      "translation": "One who violently attacks the peaceful and the innocent swiftly falls to one of ten bad states:",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 138,
+      "devanagari": [],
+      "iast": [
+        "Vedanaṁ pharusaṁ jāniṁ,",
+        "sarīrassa va bhedanaṁ;",
+        "Garukaṁ vāpi ābādhaṁ,",
+        "cittakkhepaṁ va pāpuṇe."
+      ],
+      "translation": "harsh pain; loss; the breakup of the body; serious illness; mental distress;",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 139,
+      "devanagari": [],
+      "iast": [
+        "Rājato vā upasaggaṁ,",
+        "Abbhakkhānaṁ va dāruṇaṁ;",
+        "Parikkhayaṁ va ñātīnaṁ,",
+        "Bhogānaṁ va pabhaṅguraṁ."
+      ],
+      "translation": "hazards from rulers; vicious slander; loss of kin; destruction of wealth;",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 140,
+      "devanagari": [],
+      "iast": [
+        "Atha vāssa agārāni,",
+        "aggi ḍahati pāvako;",
+        "Kāyassa bhedā duppañño,",
+        "nirayaṁ sopapajjati."
+      ],
+      "translation": "or else their home is consumed by fire. When their body breaks up, that witless person is reborn in hell.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 141,
+      "devanagari": [],
+      "iast": [
+        "Bahubhaṇḍikabhikkhuvatthu",
+        "Na naggacariyā na jaṭā na paṅkā,",
+        "Nānāsakā thaṇḍilasāyikā vā;",
+        "Rajojallaṁ ukkuṭikappadhānaṁ,",
+        "Sodhenti maccaṁ avitiṇṇakaṅkhaṁ."
+      ],
+      "translation": "Not nudity, nor matted hair, nor mud, nor fasting, nor lying on bare ground, nor wearing dust and dirt, or squatting on the heels, will cleanse a mortal not free of doubt.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 142,
+      "devanagari": [],
+      "iast": [
+        "Santatimahāmattavatthu",
+        "Alaṅkato cepi samaṁ careyya,",
+        "Santo danto niyato brahmacārī;",
+        "Sabbesu bhūtesu nidhāya daṇḍaṁ,",
+        "So brāhmaṇo so samaṇo sa bhikkhu."
+      ],
+      "translation": "Dressed up they may be, but if they live well— peaceful, tamed, committed to the spiritual path, having laid aside violence toward all creatures— they are a brahmin, an ascetic, a mendicant.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 143,
+      "devanagari": [],
+      "iast": [
+        "Pilotikatissattheravatthu",
+        "Hirīnisedho puriso,",
+        "koci lokasmi vijjati;",
+        "Yo niddaṁ apabodheti,",
+        "asso bhadro kasāmiva."
+      ],
+      "translation": "Can a person constrained by conscience be found in the world? Who shies away from blame, like a fine horse from the whip?",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 144,
+      "devanagari": [],
+      "iast": [
+        "Asso yathā bhadro kasāniviṭṭho,",
+        "Ātāpino saṁvegino bhavātha;",
+        "Saddhāya sīlena ca vīriyena ca,",
+        "Samādhinā dhammavinicchayena ca;",
+        "Sampannavijjācaraṇā patissatā,",
+        "Jahissatha dukkhamidaṁ anappakaṁ."
+      ],
+      "translation": "Like a fine horse under the whip, be keen and full of urgency. With faith, ethics, and energy, immersion, and investigation of principles, accomplished in knowledge and conduct, mindful, give up this vast suffering.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 145,
+      "devanagari": [],
+      "iast": [
+        "Sukhasāmaṇeravatthu",
+        "Udakañhi nayanti nettikā,",
+        "Usukārā namayanti tejanaṁ;",
+        "Dāruṁ namayanti tacchakā,",
+        "Attānaṁ damayanti subbatā.",
+        "Daṇḍavaggo dasamo."
+      ],
+      "translation": "While irrigators guide water, fletchers bend arrows straight, and carpenters bend timber straight, those true to their vows tame themselves.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    }
+  ]
+}

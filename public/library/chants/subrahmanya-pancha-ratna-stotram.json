@@ -1,0 +1,41 @@
+{
+  "id": "subrahmanya-pancha-ratna-stotram",
+  "slug": "subrahmanya-pancha-ratna-stotram",
+  "title": "Subrahmanya Pancha Ratna Stotram",
+  "sanskritTitle": "सुब्रह्मण्य पञ्च रत्न स्तोत्रम्",
+  "deity": "Lord Subrahmanya",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "षडाननं चन्दनलेपिताङ्गं महोरसं दिव्यमयूरवाहनम् ।\nरुद्रस्य सूनुं सुरलोकनाथं ब्रह्मण्यदेवं शरणं प्रपद्ये ॥ 1 ॥",
+      "translit": "Ṣaḍānanaṁ candanalepitāṅgaṁ mahorasaṁ divyamayūravāhanam |\nRudrasya sūnuṁ suralokanāthaṁ brahmaṇyadevaṁ śaraṇaṁ prapadye || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "जाज्वल्यमानं सुरवृन्दवन्द्यं कुमार धारातट मन्दिरस्थम् ।\nकन्दर्परूपं कमनीयगात्रं ब्रह्मण्यदेवं शरणं प्रपद्ये ॥ 2 ॥",
+      "translit": "Jājvalyamānaṁ suravṛndavandyaṁ kumāra dhārātaṭa mandirastham |\nKandarparūpaṁ kamanīyagātraṁ brahmaṇyadevaṁ śaraṇaṁ prapadye || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "द्विषड्भुजं द्वादशदिव्यनेत्रं त्रयीतनुं शूलमसी [शूलमसिं] दधानम् ।\nशेषावतारं कमनीयरूपं ब्रह्मण्यदेवं शरणं प्रपद्ये ॥ 3 ॥",
+      "translit": "Dviṣaḍbhujaṁ dvādaśadivyanetraṁ trayītanuṁ śūlamasī [śūlamasiṁ] dadhānam |\nŚeṣāvatāraṁ kamanīyarūpaṁ brahmaṇyadevaṁ śaraṇaṁ prapadye || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सुरारिघोराहवशोभमानं सुरोत्तमं शक्तिधरं कुमारम् ।\nसुधार शक्त्यायुध शोभिहस्तं ब्रह्मण्यदेवं शरणं प्रपद्ये ॥ 4 ॥",
+      "translit": "Surārighorāhavaśobhamānaṁ surottamaṁ śaktidharaṁ kumāram |\nSudhāra śaktyāyudha śobhihastaṁ brahmaṇyadevaṁ śaraṇaṁ prapadye || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "इष्टार्थसिद्धिप्रदमीशपुत्रं इष्टान्नदं [मिष्टान्नदं] भूसुरकामधेनुम् ।\nगङ्गोद्भवं सर्वजनानुकूलं ब्रह्मण्यदेवं शरणं प्रपद्ये ॥ 5 ॥",
+      "translit": "Iṣṭārthasiddhipradamīśaputraṁ iṣṭānnadaṁ [miṣṭānnadaṁ] bhūsurakāmadhenum |\nGaṅgodbhavaṁ sarvajanānukūlaṁ brahmaṇyadevaṁ śaraṇaṁ prapadye || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "यः श्लोकपञ्चमिदं [श्लोकपञ्चकमिदं] पठतीह भक्त्या\nब्रह्मण्यदेव विनिवेशित मानसः सन् ।\nप्राप्नोति भोगमखिलं भुवि यद्यदिष्टम्\nअन्ते स गच्छति मुदा गुहसाम्यमेव ॥",
+      "translit": "Yaḥ ślokapañcamidaṁ [ślokapañcakamidaṁ] paṭhatīha bhaktyā\nBrahmaṇyadeva viniveśita mānasaḥ san |\nPrāpnoti bhogamakhilaṁ bhuvi yadyadiṣṭam\nAnte sa gacchati mudā guhasāmyameva ||"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "sri-datta-bavani",
+  "slug": "sri-datta-bavani",
+  "title": "Sri Datta Bavani",
+  "sanskritTitle": "श्री दत्त बावनी",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "[श्री रङ्ग अवधूत स्वामि विरचित श्री दत्तभवानी]",
+      "translit": "[śrī raṅga avadhūta svāmi viracita śrī dattabhavānī]"
+    },
+    {
+      "label": "Passage 2",
+      "text": "जय योगीश्वर दत्त दयाल ।\nतु ज एक जगमां प्रतिपाल ॥ 1॥",
+      "translit": "Jaya yogīśvara datta dayāla |\nTu ja eka jagamāṁ pratipāla || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अत्र्यनसूया करी निमित्त ।\nप्रगट्यो जगकारण निश्चित ॥ 2॥",
+      "translit": "Atryanasūyā karī nimitta |\nPragaṭyo jagakāraṇa niścita || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ब्रह्माऽहरिहरनो अवतार ।\nशरणागतनो तारणहार  ॥ 3॥",
+      "translit": "Brahmā’hariharano avatāra |\nŚaraṇāgatano tāraṇahāra || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अन्तर्यामि सतचितसुख ।\nबहार सद्गुरु द्विभुज सुमुख् ॥ 4॥",
+      "translit": "Antaryāmi satacitasukha |\nBahāra sadguru dvibhuja sumukh || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "झोली अन्नपुर्णा करमाह्य ।\nशान्ति कमन्डल कर सोहाय ॥ 5॥",
+      "translit": "Jholī annapurṇā karamāhya |\nŚānti kamanḍala kara sohāya || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "क्याय चतुर्भुज षडभुज सार ।\nअनन्तबाहु तु निर्धार ॥ 6॥",
+      "translit": "Kyāya caturbhuja ṣaḍabhuja sāra |\nAnantabāhu tu nirdhāra || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "आव्यो शरणे बाल अजाण ।\nउठ दिगम्बर चाल्या प्राण ॥ 7॥",
+      "translit": "Āvyo śaraṇe bāla ajāṇa |\nUṭha digambara cālyā prāṇa || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "सुणी अर्जुण केरो साद ।\nरिझ्यो पुर्वे तु साक्शात ॥ 8॥",
+      "translit": "Suṇī arjuṇa kero sāda |\nRijhyo purve tu sākśāta || 8 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "दिधी रिद्धि सिद्धि अपार ।\nअन्ते मुक्ति महापद सार ॥ 9॥",
+      "translit": "Didhī riddhi siddhi apāra |\nAnte mukti mahāpada sāra || 9 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "किधो आजे केम विलम्ब ।\nतुजविन मुजने ना आलम्ब ॥ 10॥",
+      "translit": "Kidho āje kema vilamba |\nTujavina mujane nā ālamba || 10 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "विष्णुशर्म द्विज तार्यो एम ।\nजम्यो श्राद्ध्मां देखि प्रेम ॥ 11॥",
+      "translit": "Viṣṇuśarma dvija tāryo ema |\nJamyo śrāddhmāṁ dekhi prema || 11 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "जम्भदैत्यथी त्रास्या देव ।\nकिधि म्हेर ते त्यां ततखेव ॥ 12॥",
+      "translit": "Jambhadaityathī trāsyā deva |\nKidhi mhera te tyāṁ tatakheva || 12 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "विस्तारी माया दितिसुत ।\nइन्द्र करे हणाब्यो तुर्त ॥ 13॥",
+      "translit": "Vistārī māyā ditisuta |\nIndra kare haṇābyo turta || 13 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "एवी लीला क इ क इ सर्व ।\nकिधी वर्णवे को ते शर्व ॥ 14॥",
+      "translit": "Evī līlā ka i ka i sarva |\nKidhī varṇave ko te śarva || 14 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "दोड्यो आयु सुतने काम ।\nकिधो एने ते निष्काम ॥ 15॥",
+      "translit": "Doḍyo āyu sutane kāma |\nKidho ene te niṣkāma || 15 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "बोध्या यदुने परशुराम ।\nसाध्यदेव प्रह्लाद अकाम ॥ 16॥",
+      "translit": "Bodhyā yadune paraśurāma |\nSādhyadeva prahlāda akāma || 16 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "एवी तारी कृपा अगाध ।\nकेम सुने ना मारो साद ॥ 17॥",
+      "translit": "Evī tārī kṛpā agādha |\nKema sune nā māro sāda || 17 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "दोड अन्त ना देख अनन्त ।\nमा कर अधवच शिशुनो अन्त ॥ 18॥",
+      "translit": "Doḍa anta nā dekha ananta |\nMā kara adhavaca śiśuno anta || 18 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "जोइ द्विज स्त्री केरो स्नेह ।\nथयो पुत्र तु निसन्देह ॥ 19॥",
+      "translit": "Joi dvija strī kero sneha |\nThayo putra tu nisandeha || 19 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "स्मर्तृगामि कलिकाल कृपाल ।\nतार्यो धोबि छेक गमार ॥ 20॥",
+      "translit": "Smartṛgāmi kalikāla kṛpāla |\nTāryo dhobi cheka gamāra || 20 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "पेट पिडथी तार्यो विप्र ।\nब्राह्मण शेठ उगार्यो क्षिप्र ॥ 21॥",
+      "translit": "Peṭa piḍathī tāryo vipra |\nBrāhmaṇa śeṭha ugāryo kṣipra || 21 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "करे केम ना मारो व्हार ।\nजो आणि गम एकज वार ॥ 22॥",
+      "translit": "Kare kema nā māro vhāra |\nJo āṇi gama ekaja vāra || 22 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "शुष्क काष्ठणे आंण्या पत्र ।\nथयो केम उदासिन अत्र ॥ 23॥",
+      "translit": "Śuṣka kāṣṭhaṇe āṁṇyā patra |\nThayo kema udāsina atra || 23 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "जर्जर वन्ध्या केरां स्वप्न ।\nकर्या सफल ते सुतना कृत्स्ण ॥ 24॥",
+      "translit": "Jarjara vandhyā kerāṁ svapna |\nKaryā saphala te sutanā kṛtsṇa || 24 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "करि दुर ब्राह्मणनो कोढ ।\nकिधा पुरण एना कोड ॥ 25॥",
+      "translit": "Kari dura brāhmaṇano koḍha |\nKidhā puraṇa enā koḍa || 25 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "वन्ध्या भैंस दुझवी देव ।\nहर्यु दारिद्र्य ते ततखेव ॥ 26॥",
+      "translit": "Vandhyā bhaiṁsa dujhavī deva |\nHaryu dāridrya te tatakheva || 26 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "झालर खायि रिझयो एम ।\nदिधो सुवर्ण घट सप्रेम ॥ 27॥",
+      "translit": "Jhālara khāyi rijhayo ema |\nDidho suvarṇa ghaṭa saprema || 27 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "ब्राह्मण स्त्रिणो मृत भरतार ।\nकिधो सञ्जीवन ते निर्धार ॥ 28॥",
+      "translit": "Brāhmaṇa striṇo mṛta bharatāra |\nKidho sañjīvana te nirdhāra || 28 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "पिशाच पिडा किधी दूर ।\nविप्रपुत्र उठाड्यो शुर ॥ 29॥",
+      "translit": "Piśāca piḍā kidhī dūra |\nVipraputra uṭhāḍyo śura || 29 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "हरि विप्र मज अन्त्यज हाथ ।\nरक्षो भक्ति त्रिविक्रम तात ॥ 30॥",
+      "translit": "Hari vipra maja antyaja hātha |\nRakṣo bhakti trivikrama tāta || 30 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "निमेष मात्रे तन्तुक एक ।\nपहोच्याडो श्री शैल देख ॥ 31॥",
+      "translit": "Nimeṣa mātre tantuka eka |\nPahocyāḍo śrī śaila dekha || 31 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "एकि साथे आठ स्वरूप ।\nधरि देव बहुरूप अरूप ॥ 32॥",
+      "translit": "Eki sāthe āṭha svarūpa |\nDhari deva bahurūpa arūpa || 32 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "सन्तोष्या निज भक्त सुजात ।\nआपि परचाओ साक्षात ॥ 33॥",
+      "translit": "Santoṣyā nija bhakta sujāta |\nĀpi paracāo sākṣāta || 33 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "यवनराजनि टाली पीड ।\nजातपातनि तने न चीड ॥ 34॥",
+      "translit": "Yavanarājani ṭālī pīḍa |\nJātapātani tane na cīḍa || 34 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "रामकृष्णरुपे ते एम ।\nकिधि लिलाओ की तेम ॥ 35॥",
+      "translit": "Rāmakṛṣṇarupe te ema |\nKidhi lilāo kī tema || 35 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "तार्या पत्थर गणिका व्याध ।\nपशुपङ्खिपण तुजने साध ॥ 36॥",
+      "translit": "Tāryā patthara gaṇikā vyādha |\nPaśupaṅkhipaṇa tujane sādha || 36 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "अधम ओधारण तारु नाम ।\nगात सरे न शा शा काम ॥ 37॥",
+      "translit": "Adhama odhāraṇa tāru nāma |\nGāta sare na śā śā kāma || 37 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "आधि व्याधि उपाधि सर्व ।\nटले स्मरणमात्रथी शर्व ॥ 38॥",
+      "translit": "Ādhi vyādhi upādhi sarva |\nṬale smaraṇamātrathī śarva || 38 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "मुठ चोट ना लागे जाण ।\nपामे नर स्मरणे निर्वाण ॥ 39॥",
+      "translit": "Muṭha coṭa nā lāge jāṇa |\nPāme nara smaraṇe nirvāṇa || 39 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "डाकण शाकण भेंसासुर ।\nभुत पिशाचो जन्द असुर ॥ 40॥",
+      "translit": "Ḍākaṇa śākaṇa bheṁsāsura |\nBhuta piśāco janda asura || 40 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "नासे मुठी दीने तुर्त ।\nदत्त धुन साम्भालता मुर्त ॥ 41॥",
+      "translit": "Nāse muṭhī dīne turta |\nDatta dhuna sāmbhālatā murta || 41 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "करी धूप गाये जे एम ।\nदत्तबावनि आ सप्रेम ॥ 42॥",
+      "translit": "Karī dhūpa gāye je ema |\nDattabāvani ā saprema || 42 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "सुधरे तेणा बन्ने लोक ।\nरहे न तेने क्यांये शोक ॥ 43॥",
+      "translit": "Sudhare teṇā banne loka |\nRahe na tene kyāṁye śoka || 43 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "दासि सिद्धि तेनि थाय ।\nदुःख दारिद्र्य तेना जाय ॥ 44॥",
+      "translit": "Dāsi siddhi teni thāya |\nDuḥkha dāridrya tenā jāya || 44 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "बावन गुरुवारे नित नेम ।\nकरे पाठ बावन सप्रेम ॥ 45॥",
+      "translit": "Bāvana guruvāre nita nema |\nKare pāṭha bāvana saprema || 45 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "यथावकाशे नित्य नियम ।\nतेणे कधि ना दण्डे यम ॥ 46॥",
+      "translit": "Yathāvakāśe nitya niyama |\nTeṇe kadhi nā daṇḍe yama || 46 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "अनेक रुपे एज अभङ्ग ।\nभजता नडे न माया रङ्ग ॥ 47॥",
+      "translit": "Aneka rupe eja abhaṅga |\nBhajatā naḍe na māyā raṅga || 47 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "सहस्र नामे नामि एक ।\nदत्त दिगम्बर असङ्ग छेक ॥ 48॥",
+      "translit": "Sahasra nāme nāmi eka |\nDatta digambara asaṅga cheka || 48 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "वन्दु तुजने वारंवार ।\nवेद श्वास तारा निर्धार ॥ 49॥",
+      "translit": "Vandu tujane vāraṁvāra |\nVeda śvāsa tārā nirdhāra || 49 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "थाके वर्णवतां ज्यां शेष ।\nकोण राङ्क हुं बहुकृत वेष ॥ 50॥",
+      "translit": "Thāke varṇavatāṁ jyāṁ śeṣa |\nKoṇa rāṅka huṁ bahukṛta veṣa || 50 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "अनुभव तृप्तिनो उद्गार ।\nसुणि हंशे ते खाशे मार ॥ 51॥",
+      "translit": "Anubhava tṛptino udgāra |\nSuṇi haṁśe te khāśe māra || 51 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "तपसि तत्त्वमसि ए देव ।\nबोलो जय जय श्री गुरुदेव ॥ 52॥",
+      "translit": "Tapasi tattvamasi e deva |\nBolo jaya jaya śrī gurudeva || 52 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "॥ अवधूत चिन्तन श्री गुरुदेव दत्त ॥",
+      "translit": "|| avadhūta cintana śrī gurudeva datta ||"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "sri-ramashtakam-rama-ashtakam",
+  "slug": "sri-ramashtakam-rama-ashtakam",
+  "title": "Sri Ramashtakam (Rama Ashtakam)",
+  "sanskritTitle": "श्री रामाष्टकं (राम अष्टकं)",
+  "deity": "Lord Rama",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "भजे विशेषसुन्दरं समस्तपापखण्डनम् ।\nस्वभक्तचित्तरञ्जनं सदैव राममद्वयम् ॥ 1 ॥",
+      "translit": "Bhaje viśeṣasundaraṁ samastapāpakhaṇḍanam |\nSvabhaktacittarañjanaṁ sadaiva rāmamadvayam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "जटाकलापशोभितं समस्तपापनाशकम् ।\nस्वभक्तभीतिभञ्जनं भजे ह राममद्वयम् ॥ 2 ॥",
+      "translit": "Jaṭākalāpaśobhitaṁ samastapāpanāśakam |\nSvabhaktabhītibhañjanaṁ bhaje ha rāmamadvayam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "निजस्वरूपबोधकं कृपाकरं भवाऽपहम् ।\nसमं शिवं निरञ्जनं भजे ह राममद्वयम् ॥ 3 ॥",
+      "translit": "Nijasvarūpabodhakaṁ kṛpākaraṁ bhavā’paham |\nSamaṁ śivaṁ nirañjanaṁ bhaje ha rāmamadvayam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सदा प्रपञ्चकल्पितं ह्यनामरूपवास्तवम् ।\nनिराकृतिं निरामयं भजे ह राममद्वयम् ॥ 4 ॥",
+      "translit": "Sadā prapañcakalpitaṁ hyanāmarūpavāstavam |\nNirākṛtiṁ nirāmayaṁ bhaje ha rāmamadvayam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "निष्प्रपञ्च निर्विकल्प निर्मलं निरामयम् ।\nचिदेकरूपसन्ततं भजे ह राममद्वयम् ॥ 5 ॥",
+      "translit": "Niṣprapañca nirvikalpa nirmalaṁ nirāmayam |\nCidekarūpasantataṁ bhaje ha rāmamadvayam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "भवाब्धिपोतरूपकं ह्यशेषदेहकल्पितम् ।\nगुणाकरं कृपाकरं भजे ह राममद्वयम् ॥ 6 ॥",
+      "translit": "Bhavābdhipotarūpakaṁ hyaśeṣadehakalpitam |\nGuṇākaraṁ kṛpākaraṁ bhaje ha rāmamadvayam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "महासुवाक्यबोधकैर्विराजमानवाक्पदैः ।\nपरं च ब्रह्म व्यापकं भजे ह राममद्वयम् ॥ 7 ॥",
+      "translit": "Mahāsuvākyabodhakairvirājamānavākpadaiḥ |\nParaṁ ca brahma vyāpakaṁ bhaje ha rāmamadvayam || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "शिवप्रदं सुखप्रदं भवच्छिदं भ्रमापहम् ।\nविराजमानदैशिकं भजे ह राममद्वयम् ॥ 8 ॥",
+      "translit": "Śivapradaṁ sukhapradaṁ bhavacchidaṁ bhramāpaham |\nVirājamānadaiśikaṁ bhaje ha rāmamadvayam || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "रामाष्टकं पठति यः सुखदं सुपुण्यं\nव्यासेन भाषितमिदं शृणुते मनुष्यः ।\nविद्यां श्रियं विपुलसौख्यमनन्तकीर्तिं\nसम्प्राप्य देहविलये लभते च मोक्षम् ॥ 9 ॥",
+      "translit": "Rāmāṣṭakaṁ paṭhati yaḥ sukhadaṁ supuṇyaṁ\nVyāsena bhāṣitamidaṁ śṛṇute manuṣyaḥ |\nVidyāṁ śriyaṁ vipulasaukhyamanantakīrtiṁ\nSamprāpya dehavilaye labhate ca mokṣam || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "इति श्रीव्यास प्रोक्त श्रीरामाष्टकम् ।",
+      "translit": "Iti śrīvyāsa prokta śrīrāmāṣṭakam |"
+    }
+  ]
+}

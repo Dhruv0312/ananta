@@ -1,0 +1,86 @@
+{
+  "id": "kena-upanishad-part-1",
+  "slug": "kena-upanishad-part-1",
+  "title": "Kena Upanishad - Part 1",
+  "sanskritTitle": "केन उपनिषद् - प्रथमः खण्डः",
+  "deity": "Vedic / Universal",
+  "tradition": "Upanishad",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "॥ अथ केनोपनिषत् ॥",
+      "translit": "|| atha kenopaniṣat ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ॐ स॒ह ना॑ववतु । स॒ह नौ॑ भुनक्तु । स॒ह वी॒र्य॑-ङ्करवावहै । ते॒ज॒स्विना॒वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ।",
+      "translit": "Oṁ saha nāvavatu | saha nau bhunaktu | saha vīrya-ṅkaravāvahai | tejasvināvadhītamastu mā vidviṣāvahai᳚ |"
+    },
+    {
+      "label": "Passage 3",
+      "text": "ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ॐ आप्यायन्तु ममाङ्गानि वाक्प्राणश्चक्षु-श्श्रोत्रमथो बलमिन्द्रियाणि च सर्वाणि । सर्व-म्ब्रह्मौपनिषद-म्मा-ऽह-म्ब्रह्म निराकुर्या-म्मा मा ब्रह्म निराकरोदनिराकरणमस्त्वनिराकरण-म्मे-ऽस्तु । तदात्मनि निरते य उपनिषत्सु धर्मास्ते मयि सन्तु ते मयि सन्तु ।",
+      "translit": "Oṁ āpyāyantu mamāṅgāni vākprāṇaścakṣu-śśrotramatho balamindriyāṇi ca sarvāṇi | sarva-mbrahmaupaniṣada-mmā-’ha-mbrahma nirākuryā-mmā mā brahma nirākarodanirākaraṇamastvanirākaraṇa-mme-’stu | tadātmani nirate ya upaniṣatsu dharmāste mayi santu te mayi santu |"
+    },
+    {
+      "label": "Passage 5",
+      "text": "ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "केनेषित-म्पतति प्रेषित-म्मनः\nकेन प्राणः प्रथमः प्रैति युक्तः ।\nकेनेषितां-वाँचमिमां-वँदन्ति\nचक्षु-श्श्रोत्र-ङ्क उ देवो युनक्ति ॥ 1 ॥",
+      "translit": "Keneṣita-mpatati preṣita-mmanaḥ\nKena prāṇaḥ prathamaḥ praiti yuktaḥ |\nKeneṣitāṁ-vām̐camimāṁ-vam̐danti\nCakṣu-śśrotra-ṅka u devo yunakti || 1 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "श्रोत्रस्य श्रोत्र-म्मनसो मनो यद्\nवाचो ह वाचं स उ प्राणस्य प्राणः ।\nचक्षुषश्चक्षुरतिमुच्य धीराः\nप्रेत्यास्माल्लोकादमृता भवन्ति ॥ 2 ॥",
+      "translit": "Śrotrasya śrotra-mmanaso mano yad\nVāco ha vācaṁ sa u prāṇasya prāṇaḥ |\nCakṣuṣaścakṣuratimucya dhīrāḥ\nPretyāsmāllokādamṛtā bhavanti || 2 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "न तत्र चक्षुर्गच्छति न वागच्छति नो मनः ।\nन विद्मो न विजानीमो यथैतदनुशिष्यात् ॥ 3 ॥",
+      "translit": "Na tatra cakṣurgacchati na vāgacchati no manaḥ |\nNa vidmo na vijānīmo yathaitadanuśiṣyāt || 3 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "अन्यदेव तद्विदितादथो अविदितादधि ।\nइति शुश्रुम पूर्वेषां-येँ नस्तद्व्याचचक्षिरे ॥ 4 ॥",
+      "translit": "Anyadeva tadviditādatho aviditādadhi |\nIti śuśruma pūrveṣāṁ-yem̐ nastadvyācacakṣire || 4 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "यद्वाचा-ऽनभ्युदितं-येँन वागभ्युद्यते ।\nतदेव ब्रह्म त्वं-विँद्धि नेदं-यँदिदमुपासते ॥ 5 ॥",
+      "translit": "Yadvācā-’nabhyuditaṁ-yem̐na vāgabhyudyate |\nTadeva brahma tvaṁ-vim̐ddhi nedaṁ-yam̐didamupāsate || 5 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "यन्मनसा न मनुते येनाहुर्मनो मतम् ।\nतदेव ब्रह्म त्वं-विँद्धि नेदं-यँदिदमुपासते ॥ 6 ॥",
+      "translit": "Yanmanasā na manute yenāhurmano matam |\nTadeva brahma tvaṁ-vim̐ddhi nedaṁ-yam̐didamupāsate || 6 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "यच्चक्षुषा न पश्यति येन चक्षूंषि पश्यति ।\nतदेव ब्रह्म त्वं-विँद्धि नेदं-यँदिदमुपासते ॥ 7 ॥",
+      "translit": "Yaccakṣuṣā na paśyati yena cakṣūṁṣi paśyati |\nTadeva brahma tvaṁ-vim̐ddhi nedaṁ-yam̐didamupāsate || 7 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "यच्छ्रोत्रेण न शृणोति येन श्रोत्रमिदं श्रुतम् ।\nतदेव ब्रह्म त्वं-विँद्धि नेदं-यँदिदमुपासते ॥ 8 ॥",
+      "translit": "Yacchrotreṇa na śṛṇoti yena śrotramidaṁ śrutam |\nTadeva brahma tvaṁ-vim̐ddhi nedaṁ-yam̐didamupāsate || 8 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "यत्प्राणेन न प्राणिति येन प्राणः प्रणीयते ।\nतदेव ब्रह्म त्वं-विँद्धि नेदं-यँदिदमुपासते ॥ 9 ॥",
+      "translit": "Yatprāṇena na prāṇiti yena prāṇaḥ praṇīyate |\nTadeva brahma tvaṁ-vim̐ddhi nedaṁ-yam̐didamupāsate || 9 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "॥ इति केनोपनिषदि प्रथमः खण्डः ॥",
+      "translit": "|| iti kenopaniṣadi prathamaḥ khaṇḍaḥ ||"
+    }
+  ]
+}

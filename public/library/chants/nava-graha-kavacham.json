@@ -1,0 +1,66 @@
+{
+  "id": "nava-graha-kavacham",
+  "slug": "nava-graha-kavacham",
+  "title": "Nava Graha Kavacham",
+  "sanskritTitle": "नवग्रह कवचम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "शिरो मे पातु मार्ताण्डो कपालं रोहिणीपतिः ।\nमुखमङ्गारकः पातु कण्ठश्च शशिनन्दनः ॥ 1 ॥",
+      "translit": "Śiro me pātu mārtāṇḍo kapālaṁ rohiṇīpatiḥ |\nMukhamaṅgārakaḥ pātu kaṇṭhaśca śaśinandanaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "बुद्धिं जीवः सदा पातु हृदयं भृगुनन्दनः ।\nजठरं च शनिः पातु जिह्वां मे दितिनन्दनः ॥ 2 ॥",
+      "translit": "Buddhiṁ jīvaḥ sadā pātu hṛdayaṁ bhṛgunandanaḥ |\nJaṭharaṁ ca śaniḥ pātu jihvāṁ me ditinandanaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "पादौ केतुः सदा पातु वाराः सर्वाङ्गमेव च ।\nतिथयोऽष्टौ दिशः पान्तु नक्षत्राणि वपुः सदा ॥ 3 ॥",
+      "translit": "Pādau ketuḥ sadā pātu vārāḥ sarvāṅgameva ca |\nTithayo’ṣṭau diśaḥ pāntu nakṣatrāṇi vapuḥ sadā || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "अंसौ राशिः सदा पातु योगाश्च स्थैर्यमेव च ।\nगुह्यं लिङ्गं सदा पान्तु सर्वे ग्रहाः शुभप्रदाः ॥ 4 ॥",
+      "translit": "Aṁsau rāśiḥ sadā pātu yogāśca sthairyameva ca |\nGuhyaṁ liṅgaṁ sadā pāntu sarve grahāḥ śubhapradāḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अणिमादीनि सर्वाणि लभते यः पठेद् धृवम् ।\nएतां रक्षां पठेद् यस्तु भक्त्या स प्रयतः सुधीः ॥ 5 ॥",
+      "translit": "Aṇimādīni sarvāṇi labhate yaḥ paṭhed dhṛvam |\nEtāṁ rakṣāṁ paṭhed yastu bhaktyā sa prayataḥ sudhīḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "स चिरायुः सुखी पुत्री रणे च विजयी भवेत् ।\nअपुत्रो लभते पुत्रं धनार्थी धनमाप्नुयात् ॥ 6 ॥",
+      "translit": "Sa cirāyuḥ sukhī putrī raṇe ca vijayī bhavet |\nAputro labhate putraṁ dhanārthī dhanamāpnuyāt || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "दारार्थी लभते भार्यां सुरूपां सुमनोहराम् ।\nरोगी रोगात्प्रमुच्येत बद्धो मुच्येत बन्धनात् ॥ 7 ॥",
+      "translit": "Dārārthī labhate bhāryāṁ surūpāṁ sumanoharām |\nRogī rogātpramucyeta baddho mucyeta bandhanāt || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "जले स्थले चान्तरिक्षे कारागारे विशेषतः ।\nयः करे धारयेन्नित्यं भयं तस्य न विद्यते ॥ 8 ॥",
+      "translit": "Jale sthale cāntarikṣe kārāgāre viśeṣataḥ |\nYaḥ kare dhārayennityaṁ bhayaṁ tasya na vidyate || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "ब्रह्महत्या सुरापानं स्तेयं गुर्वङ्गनागमः ।\nसर्वपापैः प्रमुच्येत कवचस्य च धारणात् ॥ 9 ॥",
+      "translit": "Brahmahatyā surāpānaṁ steyaṁ gurvaṅganāgamaḥ |\nSarvapāpaiḥ pramucyeta kavacasya ca dhāraṇāt || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "नारी वामभुजे धृत्वा सुखैश्वर्यसमन्विता ।\nकाकवन्ध्या जन्मवन्ध्या मृतवत्सा च या भवेत् ।\nबह्वपत्या जीववत्सा कवचस्य प्रसादतः ॥ 10 ॥",
+      "translit": "Nārī vāmabhuje dhṛtvā sukhaiśvaryasamanvitā |\nKākavandhyā janmavandhyā mṛtavatsā ca yā bhavet |\nBahvapatyā jīvavatsā kavacasya prasādataḥ || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "इति ग्रहयामले उत्तरखण्डे नवग्रह कवचं समाप्तम् ।",
+      "translit": "Iti grahayāmale uttarakhaṇḍe navagraha kavacaṁ samāptam |"
+    }
+  ]
+}

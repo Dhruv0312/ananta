@@ -1,0 +1,71 @@
+{
+  "id": "sri-sita-rama-stotram",
+  "slug": "sri-sita-rama-stotram",
+  "title": "Sri Sita Rama Stotram",
+  "sanskritTitle": "श्री सीताराम स्तोत्रम्",
+  "deity": "Lord Rama",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अयोध्यापुरनेतारं मिथिलापुरनायिकाम् ।\nराघवाणामलङ्कारं वैदेहानामलङ्क्रियाम् ॥ 1 ॥",
+      "translit": "Ayodhyāpuranetāraṁ mithilāpuranāyikām |\nRāghavāṇāmalaṅkāraṁ vaidehānāmalaṅkriyām || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "रघूणां कुलदीपं च निमीनां कुलदीपिकाम् ।\nसूर्यवंशसमुद्भूतं सोमवंशसमुद्भवाम् ॥ 2 ॥",
+      "translit": "Raghūṇāṁ kuladīpaṁ ca nimīnāṁ kuladīpikām |\nSūryavaṁśasamudbhūtaṁ somavaṁśasamudbhavām || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "पुत्रं दशरथस्याद्यं पुत्रीं जनकभूपतेः ।\nवशिष्ठानुमताचारं शतानन्दमतानुगाम् ॥ 3 ॥",
+      "translit": "Putraṁ daśarathasyādyaṁ putrīṁ janakabhūpateḥ |\nVaśiṣṭhānumatācāraṁ śatānandamatānugām || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "कौसल्यागर्भसम्भूतं वेदिगर्भोदितां स्वयम् ।\nपुण्डरीकविशालाक्षं स्फुरदिन्दीवरेक्षणाम् ॥ 4 ॥",
+      "translit": "Kausalyāgarbhasambhūtaṁ vedigarbhoditāṁ svayam |\nPuṇḍarīkaviśālākṣaṁ sphuradindīvarekṣaṇām || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "चन्द्रकान्ताननाम्भोजं चन्द्रबिम्बोपमाननाम् ।\nमत्तमातङ्गगमनं मत्तहंसवधूगताम् ॥ 5 ॥",
+      "translit": "Candrakāntānanāmbhojaṁ candrabimbopamānanām |\nMattamātaṅgagamanaṁ mattahaṁsavadhūgatām || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "चन्दनार्द्रभुजामध्यं कुङ्कुमार्द्रकुचस्थलीम् ।\nचापालङ्कृतहस्ताब्जं पद्मालङ्कृतपाणिकाम् ॥ 6 ॥",
+      "translit": "Candanārdrabhujāmadhyaṁ kuṅkumārdrakucasthalīm |\nCāpālaṅkṛtahastābjaṁ padmālaṅkṛtapāṇikām || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "शरणागतगोप्तारं प्रणिपादप्रसादिकाम् ।\nकालमेघनिभं रामं कार्तस्वरसमप्रभाम् ॥ 7 ॥",
+      "translit": "Śaraṇāgatagoptāraṁ praṇipādaprasādikām |\nKālameghanibhaṁ rāmaṁ kārtasvarasamaprabhām || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "दिव्यसिंहासनासीनं दिव्यस्रग्वस्त्रभूषणाम् ।\nअनुक्षणं कटाक्षाभ्यां अन्योन्येक्षणकाङ्क्षिणौ ॥ 8 ॥",
+      "translit": "Divyasiṁhāsanāsīnaṁ divyasragvastrabhūṣaṇām |\nAnukṣaṇaṁ kaṭākṣābhyāṁ anyonyekṣaṇakāṅkṣiṇau || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "अन्योन्यसदृशाकारौ त्रैलोक्यगृहदम्पती।\nइमौ युवां प्रणम्याहं भजाम्यद्य कृतार्थताम् ॥ 9 ॥",
+      "translit": "Anyonyasadṛśākārau trailokyagṛhadampatī |\nImau yuvāṁ praṇamyāhaṁ bhajāmyadya kṛtārthatām || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "अनेन स्तौति यः स्तुत्यं रामं सीतां च भक्तितः ।\nतस्य तौ तनुतां पुण्याः सम्पदः सकलार्थदाः ॥ 10 ॥",
+      "translit": "Anena stauti yaḥ stutyaṁ rāmaṁ sītāṁ ca bhaktitaḥ |\nTasya tau tanutāṁ puṇyāḥ sampadaḥ sakalārthadāḥ || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "एवं श्रीरामचन्द्रस्य जानक्याश्च विशेषतः ।\nकृतं हनूमता पुण्यं स्तोत्रं सद्यो विमुक्तिदम् ।\nयः पठेत्प्रातरुत्थाय सर्वान् कामानवाप्नुयात् ॥ 11 ॥",
+      "translit": "Evaṁ śrīrāmacandrasya jānakyāśca viśeṣataḥ |\nKṛtaṁ hanūmatā puṇyaṁ stotraṁ sadyo vimuktidam |\nYaḥ paṭhetprātarutthāya sarvān kāmānavāpnuyāt || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "इति हनूमत्कृत-सीताराम स्तोत्रं सम्पूर्णम् ॥",
+      "translit": "Iti hanūmatkṛta-sītārāma stotraṁ sampūrṇam ||"
+    }
+  ]
+}

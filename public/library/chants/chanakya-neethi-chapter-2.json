@@ -1,0 +1,111 @@
+{
+  "id": "chanakya-neethi-chapter-2",
+  "slug": "chanakya-neethi-chapter-2",
+  "title": "Chanakya Neethi - Chapter 2",
+  "sanskritTitle": "चाणक्य नीति - द्वितीयोऽध्यायः",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अनृतं साहसं माया मूर्खत्वमतिलोभिता ।\nअशौचत्वं निर्दयत्वं स्त्रीणां दोषाः स्वभावजाः  ॥ 01 ॥",
+      "translit": "Anṛtaṁ sāhasaṁ māyā mūrkhatvamatilobhitā |\nAśaucatvaṁ nirdayatvaṁ strīṇāṁ doṣāḥ svabhāvajāḥ || 01 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "भोज्यं भोजनशक्तिश्च रतिशक्तिर्वराङ्गना ।\nविभवो दानशक्तिश्च नाल्पस्य तपसः फलम्  ॥ 02 ॥",
+      "translit": "Bhojyaṁ bhojanaśaktiśca ratiśaktirvarāṅganā |\nVibhavo dānaśaktiśca nālpasya tapasaḥ phalam || 02 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "यस्य पुत्रो वशीभूतो भार्या छन्दानुगामिनी ।\nविभवे यश्च सन्तुष्टस्तस्य स्वर्ग इहैव हि  ॥ 03 ॥",
+      "translit": "Yasya putro vaśībhūto bhāryā chandānugāminī |\nVibhave yaśca santuṣṭastasya svarga ihaiva hi || 03 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ते पुत्रा ये पितुर्भक्ताः स पिता यस्तु पोषकः ।\nतन्मित्रं यत्र विश्वासः सा भार्या यत्र निर्वृतिः  ॥ 04 ॥",
+      "translit": "Te putrā ye piturbhaktāḥ sa pitā yastu poṣakaḥ |\nTanmitraṁ yatra viśvāsaḥ sā bhāryā yatra nirvṛtiḥ || 04 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "परोक्षे कार्यहन्तारं प्रत्यक्षे प्रियवादिनम् ।\nवर्जयेत्तादृशं मित्रं विषकुम्भं पयोमुखम्  ॥ 05 ॥",
+      "translit": "Parokṣe kāryahantāraṁ pratyakṣe priyavādinam |\nVarjayettādṛśaṁ mitraṁ viṣakumbhaṁ payomukham || 05 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "न विश्वसेत्कुमित्रे च मित्रे चापि न विश्वसेत् ।\nकदाचित्कुपितं मित्रं सर्वं गुह्यं प्रकाशयेत्  ॥ 06 ॥",
+      "translit": "Na viśvasetkumitre ca mitre cāpi na viśvaset |\nKadācitkupitaṁ mitraṁ sarvaṁ guhyaṁ prakāśayet || 06 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "मनसा चिन्तितं कार्यं वाचा नैव प्रकाशयेत् ।\nमन्त्रेण रक्षयेद्गूढं कार्ये चापि नियोजयेत्  ॥ 07 ॥",
+      "translit": "Manasā cintitaṁ kāryaṁ vācā naiva prakāśayet |\nMantreṇa rakṣayedgūḍhaṁ kārye cāpi niyojayet || 07 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "कष्टं च खलु मूर्खत्वं कष्टं च खलु यौवनम् ।\nकष्टात्कष्टतरं चैव परगेहनिवासनम्  ॥ 08 ॥",
+      "translit": "Kaṣṭaṁ ca khalu mūrkhatvaṁ kaṣṭaṁ ca khalu yauvanam |\nKaṣṭātkaṣṭataraṁ caiva paragehanivāsanam || 08 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "शैले शैले च माणिक्यं मौक्तिकं न गजे गजे ।\nसाधवो न हि सर्वत्र चन्दनं न वने वने  ॥ 09 ॥",
+      "translit": "Śaile śaile ca māṇikyaṁ mauktikaṁ na gaje gaje |\nSādhavo na hi sarvatra candanaṁ na vane vane || 09 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "पुत्राश्च विविधैः शीलैर्नियोज्याः सततं बुधैः ।\nनीतिज्ञाः शीलसम्पन्ना भवन्ति कुलपूजिताः  ॥ 10 ॥",
+      "translit": "Putrāśca vividhaiḥ śīlairniyojyāḥ satataṁ budhaiḥ |\nNītijñāḥ śīlasampannā bhavanti kulapūjitāḥ || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "माता शत्रुः पिता वैरी  याभ्यां बाला न पाठिताः ।\nसभामध्ये न शोभन्ते हंसमध्ये बको यथा  ॥ 11 ॥",
+      "translit": "Mātā śatruḥ pitā vairī yābhyāṁ bālā na pāṭhitāḥ |\nSabhāmadhye na śobhante haṁsamadhye bako yathā || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "लालनाद्बहवो दोषास्ताडने बहवो गुणाः ।\nतस्मात्पुत्रं च शिष्यं च ताडयेन्न तु लालयेत्  ॥ 12 ॥",
+      "translit": "Lālanādbahavo doṣāstāḍane bahavo guṇāḥ |\nTasmātputraṁ ca śiṣyaṁ ca tāḍayenna tu lālayet || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "श्लोकेन वा तदर्धेन तदर्धार्धाक्षरेण वा ।\nअबन्ध्यं दिवसं कुर्याद्दानाध्ययनकर्मभिः  ॥ 13 ॥",
+      "translit": "Ślokena vā tadardhena tadardhārdhākṣareṇa vā |\nAbandhyaṁ divasaṁ kuryāddānādhyayanakarmabhiḥ || 13 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "कान्तावियोगः स्वजनापमानं\nऋणस्य शेषं कुनृपस्य सेवा ।\nदारिद्र्यभावाद्विमुखं च मित्रं\nविनाग्निना पञ्च दहन्ति कायम्  ॥ 14 ॥",
+      "translit": "Kāntāviyogaḥ svajanāpamānaṁ\nṚṇasya śeṣaṁ kunṛpasya sevā |\nDāridryabhāvādvimukhaṁ ca mitraṁ\nVināgninā pañca dahanti kāyam || 14 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "नदीतीरे च ये वृक्षाः परगेहेषु कामिनी ।\nमन्त्रहीनाश्च राजानः शीघ्रं नश्यन्त्यसंशयम्  ॥ 15 ॥",
+      "translit": "Nadītīre ca ye vṛkṣāḥ parageheṣu kāminī |\nMantrahīnāśca rājānaḥ śīghraṁ naśyantyasaṁśayam || 15 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "बलं विद्या च विप्राणां राज्ञां सैन्यं बलं तथा ।\nबलं वित्तं च वैश्यानां शूद्राणां पारिचर्यकम्  ॥ 16 ॥",
+      "translit": "Balaṁ vidyā ca viprāṇāṁ rājñāṁ sainyaṁ balaṁ tathā |\nBalaṁ vittaṁ ca vaiśyānāṁ śūdrāṇāṁ pāricaryakam || 16 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "निर्धनं पुरुषं वेश्या प्रजा भग्नं नृपं त्यजेत् ।\nखगा वीतफलं वृक्षं भुक्त्वा चाभ्यागतो गृहम्  ॥ 17 ॥",
+      "translit": "Nirdhanaṁ puruṣaṁ veśyā prajā bhagnaṁ nṛpaṁ tyajet |\nKhagā vītaphalaṁ vṛkṣaṁ bhuktvā cābhyāgato gṛham || 17 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "गृहीत्वा दक्षिणां विप्रास्त्यजन्ति यजमानकम् ।\nप्राप्तविद्या गुरुं शिष्या दग्धारण्यं मृगास्तथा  ॥ 18 ॥",
+      "translit": "Gṛhītvā dakṣiṇāṁ viprāstyajanti yajamānakam |\nPrāptavidyā guruṁ śiṣyā dagdhāraṇyaṁ mṛgāstathā || 18 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "दुराचारी दुरादृष्टिर्दुरावासी च दुर्जनः ।\nयन्मैत्री क्रियते पुम्भिर्नरः शीघ्रं विनश्यति  ॥ 19 ॥",
+      "translit": "Durācārī durādṛṣṭirdurāvāsī ca durjanaḥ |\nYanmaitrī kriyate pumbhirnaraḥ śīghraṁ vinaśyati || 19 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "समाने शोभते प्रीतिः राज्ञि सेवा च शोभते ।\nवाणिज्यं व्यवहारेषु दिव्या स्त्री शोभते गृहे  ॥ 20 ॥",
+      "translit": "Samāne śobhate prītiḥ rājñi sevā ca śobhate |\nVāṇijyaṁ vyavahāreṣu divyā strī śobhate gṛhe || 20 ||"
+    }
+  ]
+}

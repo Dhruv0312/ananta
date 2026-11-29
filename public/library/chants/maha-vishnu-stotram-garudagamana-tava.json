@@ -1,0 +1,46 @@
+{
+  "id": "maha-vishnu-stotram-garudagamana-tava",
+  "slug": "maha-vishnu-stotram-garudagamana-tava",
+  "title": "Maha Vishnu Stotram - Garudagamana Tava",
+  "sanskritTitle": "महा विष्णु स्तोत्रम् - गरुडगमन तव",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "गरुडगमन तव चरणकमलमिह मनसि लसतु मम नित्यम्\nमनसि लसतु मम नित्यम् ।\nमम तापमपाकुरु देव, मम पापमपाकुरु देव ॥ ध्रु.॥",
+      "translit": "Garuḍagamana tava caraṇakamalamiha manasi lasatu mama nityam\nManasi lasatu mama nityam |\nMama tāpamapākuru deva, mama pāpamapākuru deva || dhru. ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "जलजनयन विधिनमुचिहरणमुख विबुधविनुत-पदपद्म\nमम तापमपाकुरु देव, मम पापमपाकुरु देव ॥ 1॥",
+      "translit": "Jalajanayana vidhinamuciharaṇamukha vibudhavinuta-padapadma\nMama tāpamapākuru deva, mama pāpamapākuru deva || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "भुजगशयन भव मदनजनक मम जननमरण-भयहारिन्\nमम तापमपाकुरु देव, मम पापमपाकुरु देव ॥ 2॥",
+      "translit": "Bhujagaśayana bhava madanajanaka mama jananamaraṇa-bhayahārin\nMama tāpamapākuru deva, mama pāpamapākuru deva || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "शङ्खचक्रधर दुष्टदैत्यहर सर्वलोक-शरण\nमम तापमपाकुरु देव, मम पापमपाकुरु देव ॥ 3॥",
+      "translit": "Śaṅkhacakradhara duṣṭadaityahara sarvaloka-śaraṇa\nMama tāpamapākuru deva, mama pāpamapākuru deva || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अगणित-गुणगण अशरणशरणद विदलित-सुररिपुजाल\nमम तापमपाकुरु देव, मम पापमपाकुरु देव ॥ 4॥",
+      "translit": "Agaṇita-guṇagaṇa aśaraṇaśaraṇada vidalita-suraripujāla\nMama tāpamapākuru deva, mama pāpamapākuru deva || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "भक्तवर्यमिह भूरिकरुणया पाहि भारतीतीर्थम्\nमम तापमपाकुरु देव, मम पापमपाकुरु देव ॥ 5॥",
+      "translit": "Bhaktavaryamiha bhūrikaruṇayā pāhi bhāratītīrtham\nMama tāpamapākuru deva, mama pāpamapākuru deva || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "इति जगद्गुरु शृङ्गेरी पीठाधिपति भारतीतीर्थस्वामिना विरचितं महाविष्णुस्तोत्रं सम्पूर्णम् ।",
+      "translit": "Iti jagadguru śṛṅgerī pīṭhādhipati bhāratītīrthasvāminā viracitaṁ mahāviṣṇustotraṁ sampūrṇam |"
+    }
+  ]
+}

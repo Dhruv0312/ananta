@@ -1,0 +1,741 @@
+{
+  "id": "vemana-satakam-telugu",
+  "slug": "vemana-satakam-telugu",
+  "title": "Vemana Satakam (Telugu)",
+  "sanskritTitle": "वेमन शतकम् (तॆलुगु)",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "तलपुलोन गलुगु दा दैवमे प्रॊद्दु\nतलचि चूडनतकु तत्वमगुनु\nवूऱकुण्ड नेर्वुनुत्तम योगिरा\nविश्वदाभिराम विनुर वेम!  ॥ 1 ॥",
+      "translit": "Talapulona galugu dā daivame praॊddu\nTalaci cūḍanataku tatvamagunu\nVūrakuṇḍa nervunuttama yogirā\nViśvadābhirāma vinura vema! || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "तन विरक्ति यनॆडि दासि चेतनु जिक्कि\nमिगिलि वॆडलवेक मिणुकुचुन्न\nनरुडि केडमुक्ति वरलॆडि चॆप्पडी\nविश्वदाभिराम विनुर वेम!  ॥ 2 ॥",
+      "translit": "Tana virakti yanaॆḍi dāsi cetanu jikki\nMigili vaॆḍalaveka miṇukucunna\nNaruḍi keḍamukti varalaॆḍi caॆppaḍī\nViśvadābhirāma vinura vema! || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "तनदु मनसुचेत दर्किञ्चि ज्योतिष\nमॆन्त चेसे ननुचु नॆञ्चि चूचु,\nतन यदृष्टमन्त दैव मॆऱुङ्गडा?\nविश्वदाभिराम विनुर वेम!  ॥ 3 ॥",
+      "translit": "Tanadu manasuceta darkiñci jyotiṣa\nMaॆnta cese nanucu naॆñci cūcu,\nTana yadṛṣṭamanta daiva maॆruṅgaḍā?\nViśvadābhirāma vinura vema! || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "टीक व्रासिनट्लेनेकुलु पॆद्दलु\nलोकमन्दु जॆप्पि मञ्चु\nकाकुलट्टि जनुल कानरी मर्ममु\nविश्वदाभिराम विनुर वेम!  ॥ 4 ॥",
+      "translit": "Ṭīka vrāsinaṭlenekulu paॆddalu\nLokamandu jaॆppi mañcu\nKākulaṭṭi janula kānarī marmamu\nViśvadābhirāma vinura vema! || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "ज्ञानमॆन्न गुरुवु ज्ञानहैन्यमु बुद्धि\nरॆण्टिनन्दु रिम्मरेचुनपुडु\nरिम्म तॆलिपॆनेनि रॆण्डॊक रूपुरा\nविश्वदाभिराम विनुर वेम!  ॥ 5 ॥",
+      "translit": "Jñānamaॆnna guruvu jñānahainyamu buddhi\nRaॆṇṭinandu rimmarecunapuḍu\nRimma taॆlipaॆneni raॆṇḍaॊka rūpurā\nViśvadābhirāma vinura vema! || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "जाणलमनि यन्द्रु चपलात्मुलगुवारु\nतॆलिविलेक तम्मुतॆलियलेरु\nकष्टमैन यडवि गासीलुचुन्नारु\nविश्वदाभिराम विनुर वेम!  ॥ 6 ॥",
+      "translit": "Jāṇalamani yandru capalātmulaguvāru\nTaॆlivileka tammutaॆliyaleru\nKaṣṭamaina yaḍavi gāsīlucunnāru\nViśvadābhirāma vinura vema! || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "जनन मरणमुलन स्वप्न सुषुप्तुलु\nजगमुलन्दु नॆण्ड जगमुलुण्डु\nनरुडु जगमुनण्ट नडुबाटु कादॊको\nविश्वदाभिराम विनुर वेम!  ॥ 7 ॥",
+      "translit": "Janana maraṇamulana svapna suṣuptulu\nJagamulandu naॆṇḍa jagamuluṇḍu\nNaruḍu jagamunaṇṭa naḍubāṭu kādaॊko\nViśvadābhirāma vinura vema! || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "छायननॊसगुचॆट्लु साधुवु बोधट्टु\nलडगि दरिनिजेरि पडयवच्चु\nनट्टुनिट्टु दाटनदि पोवुनिदि राम\nविश्वदाभिराम विनुर वेम!  ॥ 8 ॥",
+      "translit": "Chāyananaॊsagucaॆṭlu sādhuvu bodhaṭṭu\nLaḍagi darinijeri paḍayavaccu\nNaṭṭuniṭṭu dāṭanadi povunidi rāma\nViśvadābhirāma vinura vema! || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "नरुडॆयैन लेक नारायणुण्डैन\nतत्त्वबद्धुडैन दरणि नरय\nमरणमुन्नदनुचु मदिनि नम्मगवलॆ\nविश्वदाभिराम विनुर वेम!  ॥ 9 ॥",
+      "translit": "Naruḍaॆyaina leka nārāyaṇuṇḍaina\nTattvabaddhuḍaina daraṇi naraya\nMaraṇamunnadanucu madini nammagavalaॆ\nViśvadābhirāma vinura vema! || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "द्वारम्बन्धमुनकु दलुपुलु गडियलु\nवलॆनॆ नोटिकॊप्पुगल नियतुलु\nधर्ममॆरिगि पलुक धन्युण्डौ भुविलोन\nविश्वदाभिराम विनुर वेम!  ॥ 10 ॥",
+      "translit": "Dvārambandhamunaku dalupulu gaḍiyalu\nValaॆnaॆ noṭikaॊppugala niyatulu\nDharmamaॆrigi paluka dhanyuṇḍau bhuvilona\nViśvadābhirāma vinura vema! || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "ब्रह्मघटमु मेनु प्राणम्बु तगगालि\nमित्रचन्द्र शिखुलु नेत्रचयमु\nमऱियु ब्रह्ममनग महिमीद लेदया\nविश्वदाभिराम विनुर वेम!  ॥ 11 ॥",
+      "translit": "Brahmaghaṭamu menu prāṇambu tagagāli\nMitracandra śikhulu netracayamu\nMariyu brahmamanaga mahimīda ledayā\nViśvadābhirāma vinura vema! || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "योगिननुचु गॊन्त योगमुगूर्चक\nजगमुनॆल्लबट्ट चम्पि तिनुचु\nधनमु कॊऱकु वाडु तगवाडुचुण्डिन\nयोगिकाडु वाडॆ योगु वेम!  ॥ 12 ॥",
+      "translit": "Yoginanucu gaॊnta yogamugūrcaka\nJagamunaॆllabaṭṭa campi tinucu\nDhanamu kaॊraku vāḍu tagavāḍucuṇḍina\nYogikāḍu vāḍaॆ yogu vema! || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "अर्ध यङ्कणमुन काधारमैनट्टि\nयॊण्टिमेड गुञ्जु नॊनरनिल्पॆ\nनिण्टिकॊक मगण्डॆ यिल्लाण्ड्रुनेद्गुरु\nविश्वदाभिराम विनुर वेम!  ॥ 13 ॥",
+      "translit": "Ardha yaṅkaṇamuna kādhāramainaṭṭi\nYaॊṇṭimeḍa guñju naॊnaranilpaॆ\nNiṇṭikaॊka magaṇḍaॆ yillāṇḍrunedguru\nViśvadābhirāma vinura vema! || 13 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "अन्नदानमुनकु नधिक सम्पदगल्गि\nयमरलोक पूज्युडगुनु मीऱु\nअन्नमगुनु ब्रह्ममदि कनलेरया\nविश्वदाभिराम विनुर वेम!  ॥ 14 ॥",
+      "translit": "Annadānamunaku nadhika sampadagalgi\nYamaraloka pūjyuḍagunu mīru\nAnnamagunu brahmamadi kanalerayā\nViśvadābhirāma vinura vema! || 14 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "बॊन्दि यॆवरि सॊम्मु पोषिम्पबलुमारु\nप्राण मॆवरि सॊम्मु भक्तिसेय,\nधनमदॆवरिसॊम्मु धर्ममॆ तन सॊम्मु\nविश्वदाभिराम विनुर वेम!  ॥ 15 ॥",
+      "translit": "Baॊndi yaॆvari saॊmmu poṣimpabalumāru\nPrāṇa maॆvari saॊmmu bhaktiseya,\nDhanamadaॆvarisaॊmmu dharmamaॆ tana saॊmmu\nViśvadābhirāma vinura vema! || 15 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "पण्डुवलन बुट्टॆ बरग प्रपञ्चमु\nपण्डुवलन बुट्टॆ परमु निहमु\nपण्डु मेलॆऱिङ्गॆ ब्रह्लादुडिललोन\nविश्वदाभिराम विनुर वेम!  ॥ 16 ॥",
+      "translit": "Paṇḍuvalana buṭṭaॆ baraga prapañcamu\nPaṇḍuvalana buṭṭaॆ paramu nihamu\nPaṇḍu melaॆriṅgaॆ brahlāduḍilalona\nViśvadābhirāma vinura vema! || 16 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "तपमुवेल? यरय धात्रिजनुलकॆल्ल\nनॊनर शिवुनि जूड नुपम गलदु\nमनसु चदरनीक महिलोन जूडरा\nविश्वदाभिराम विनुर वेम!  ॥ 17 ॥",
+      "translit": "Tapamuvela? yaraya dhātrijanulakaॆlla\nNaॊnara śivuni jūḍa nupama galadu\nManasu cadaranīka mahilona jūḍarā\nViśvadābhirāma vinura vema! || 17 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "तनगुणमु तनकु नुण्डग\nनॆनयङ्गा नोरुनि गुणमु नॆञ्चुनु मदिलो\nदन गुणमु तॆलिय कन्युनि\nबनिगॊनि दूषिञ्चुवाडु व्यर्थुडु वेम!  ॥ 18 ॥",
+      "translit": "Tanaguṇamu tanaku nuṇḍaga\nNaॆnayaṅgā noruni guṇamu naॆñcunu madilo\nDana guṇamu taॆliya kanyuni\nBanigaॊni dūṣiñcuvāḍu vyarthuḍu vema! || 18 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "जालिनॊन्दरादु जवदाटि कनरादु\nअदि मूलमैन आत्ममऱुगु\nपोरिचेरि पॊन्दि पूर्णमु नन्दुरा\nविश्वदाभिराम विनुर वेम!  ॥ 19 ॥",
+      "translit": "Jālinaॊndarādu javadāṭi kanarādu\nAdi mūlamaina ātmamarugu\nPoriceri paॊndi pūrṇamu nandurā\nViśvadābhirāma vinura vema! || 19 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "जाति, मतमु विडिचि चनि योगिकामेलु\nजातितो नॆयुन्न नीतिवलदॆ\nमतमुबट्टि जाति मानकुण्ट कॊऱन्त\nविश्वदाभिराम विनुर वेम!  ॥ 20 ॥",
+      "translit": "Jāti, matamu viḍici cani yogikāmelu\nJātito naॆyunna nītivaladaॆ\nMatamubaṭṭi jāti mānakuṇṭa kaॊranta\nViśvadābhirāma vinura vema! || 20 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "नीवनिननु नेननिननु\nभावम्मुन नॆऱुकयॊक्क पद्धतियगुना\nभावम्बु दॆलिसि मदिनि\nर्भावमुगा निन्नु गनुट परमगु वेम!  ॥ 21 ॥",
+      "translit": "Nīvaninanu nenaninanu\nBhāvammuna naॆrukayaॊkka paddhatiyagunā\nBhāvambu daॆlisi madini\nRbhāvamugā ninnu ganuṭa paramagu vema! || 21 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "नील्ल मुनुगनेल? निधुल मॆट्टगनेल\nमॊनसि वेल्पुलकुनु म्रॊक्कनेल\nकपट कल्मषमुलु कडुपुलो नुण्डगा\nविश्वदाभिराम विनुर वेम!  ॥ 22 ॥",
+      "translit": "Nīlla munuganela? nidhula maॆṭṭaganela\nMaॊnasi velpulakunu mraॊkkanela\nKapaṭa kalmaṣamulu kaḍupulo nuṇḍagā\nViśvadābhirāma vinura vema! || 22 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "पञ्च मुखमुलन्दु बञ्चाक्षरि जनिञ्चॆ\nपञ्च वर्णमुलनु प्रबलॆ जगमु\nपञ्चमुखुनि मीरु प्रस्तुति चेयुण्डी\nविश्वदाभिराम विनुर वेम!  ॥ 23 ॥",
+      "translit": "Pañca mukhamulandu bañcākṣari janiñcaॆ\nPañca varṇamulanu prabalaॆ jagamu\nPañcamukhuni mīru prastuti ceyuṇḍī\nViśvadābhirāma vinura vema! || 23 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "नेयि वॆन्न काचि नीडने युञ्चिन\nबेरि गट्टिपडुनु पॆरुगुरीति\nपोरिपोरि मदिनि पोनीक पट्टुमु\nविश्वदाभिराम विनुर वेम!  ॥ 24 ॥",
+      "translit": "Neyi vaॆnna kāci nīḍane yuñcina\nBeri gaṭṭipaḍunu paॆrugurīti\nPoripori madini ponīka paṭṭumu\nViśvadābhirāma vinura vema! || 24 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "मण्टिकुण्डवण्टि माय शरीरम्बु\nचच्चुनॆन्नडैन, चावदात्म\nघटमुलॆन्नियैन गगनमॊक्कटेगदा,\nविश्वदाभिराम विनुर वेम!  ॥ 25 ॥",
+      "translit": "Maṇṭikuṇḍavaṇṭi māya śarīrambu\nCaccunaॆnnaḍaina, cāvadātma\nGhaṭamulaॆnniyaina gaganamaॊkkaṭegadā,\nViśvadābhirāma vinura vema! || 25 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "मण्ट लोहमन्दु म्राकुल शिललन्दु\nपटमुलन्दु गोडप्रतिमलन्दु\nतन्नुदॆलियु कॊऱकुदगुलदा परमात्म\nविश्वदाभिराम विनुर वेम!  ॥ 26 ॥",
+      "translit": "Maṇṭa lohamandu mrākula śilalandu\nPaṭamulandu goḍapratimalandu\nTannudaॆliyu kaॊrakudaguladā paramātma\nViśvadābhirāma vinura vema! || 26 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "निमिषमैननु मदि निल्चि निर्मलमुग\nलिङ्ग जीवावेशुलनु गाञ्चि भङ्गपडक\nपूज मदियन्दु जेरुट पूर्णपदवि\nपरमु गोरिन निदिचेय बागु वेम!  ॥ 27 ॥",
+      "translit": "Nimiṣamainanu madi nilci nirmalamuga\nLiṅga jīvāveśulanu gāñci bhaṅgapaḍaka\nPūja madiyandu jeruṭa pūrṇapadavi\nParamu gorina nidiceya bāgu vema! || 27 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "धूमादुल नावृतमै\nव्योमम्बुनकॆगनि कलियु नुपमुलु तनलो\nश्रीमिञ्चु शिवुनि जेरुनु\nगामादुल गलियडतडु घनमुग वेम!  ॥ 28 ॥",
+      "translit": "Dhūmādula nāvṛtamai\nVyomambunakaॆgani kaliyu nupamulu tanalo\nŚrīmiñcu śivuni jerunu\nGāmādula galiyaḍataḍu ghanamuga vema! || 28 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "पगलुडुग नासलुडुगुनु\nवगपुडुगं गोर्कॆलुडुगु वडि जन्मम्बुल्\nतगुलुडुगु भोगमुडिगिन\nत्रिगुणम्बुनु नडुग मुक्ति तॆरुवगु वेम!  ॥ 29 ॥",
+      "translit": "Pagaluḍuga nāsaluḍugunu\nVagapuḍugaṁ gorkaॆluḍugu vaḍi janmambul\nTaguluḍugu bhogamuḍigina\nTriguṇambunu naḍuga mukti taॆruvagu vema! || 29 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "पाल नीटि कलत परमहंस मॆऱुगुनु\nनीरु पालु नॆट्लु नेर्चुनॆमलि\nलज्ञुडैन हीनुडल शिवु नॆऱुगुना?\nविश्वदाभिराम विनुर वेम!  ॥ 30 ॥",
+      "translit": "Pāla nīṭi kalata paramahaṁsa maॆrugunu\nNīru pālu naॆṭlu nercunaॆmali\nLajñuḍaina hīnuḍala śivu naॆrugunā?\nViśvadābhirāma vinura vema! || 30 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "पुट्टु पुट्टलेदे पुडमिनि जनुलॆल्ल\nपुट्टि गिट्टलेदॆ पूर्वुलॆवरु\nपुट्टि गिट्टुटॆल्ल वट्टि भ्रान्तुलु सुमी,\nविश्वदाभिराम विनुर वेम!  ॥ 31 ॥",
+      "translit": "Puṭṭu puṭṭalede puḍamini janulaॆlla\nPuṭṭi giṭṭaledaॆ pūrvulaॆvaru\nPuṭṭi giṭṭuṭaॆlla vaṭṭi bhrāntulu sumī,\nViśvadābhirāma vinura vema! || 31 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "परुल वित्तमन्दु भ्रान्ति वासिनयट्टि\nपुरुषुडवनिलोन पुण्यमूर्ति\nपरुल वित्तमरय पापसञ्चितमगु\nविश्वदाभिराम विनुर वेम!  ॥ 32 ॥",
+      "translit": "Parula vittamandu bhrānti vāsinayaṭṭi\nPuruṣuḍavanilona puṇyamūrti\nParula vittamaraya pāpasañcitamagu\nViśvadābhirāma vinura vema! || 32 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "परधनम्बुलकुनु प्राणमुलिच्चुनु\nसत्यमन्तलेक जारडगुनु\nद्विजुलमञ्चु निन्त्रुतेजमिञ्चुकलेदु\nविश्वदाभिराम विनुर वेम!  ॥ 33 ॥",
+      "translit": "Paradhanambulakunu prāṇamuliccunu\nSatyamantaleka jāraḍagunu\nDvijulamañcu nintrutejamiñcukaledu\nViśvadābhirāma vinura vema! || 33 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "नोरु पलकवच्चु नुडि व्रायगरादु\nव्रातकन्न साक्षि वलवदन्न\nपरगलेनि व्रात भङ्ग पाटुन्दॆच्चु\nविश्वदाभिराम विनुर वेम!  ॥ 34 ॥",
+      "translit": "Noru palakavaccu nuḍi vrāyagarādu\nVrātakanna sākṣi valavadanna\nParagaleni vrāta bhaṅga pāṭundaॆccu\nViśvadābhirāma vinura vema! || 34 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "निजमाकल्ल रॆण्डु नीलकण्ठुडॆऱुङ्गु\nनिजमुलाडकुन्न नीतिदप्पु\nनिजमुलाडुनपुडु नी रूपमनवच्चु\nविश्वदाभिराम विनुर वेम!  ॥ 35 ॥",
+      "translit": "Nijamākalla raॆṇḍu nīlakaṇṭhuḍaॆruṅgu\nNijamulāḍakunna nītidappu\nNijamulāḍunapuḍu nī rūpamanavaccu\nViśvadābhirāma vinura vema! || 35 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "दशगलारिनॆल्ल दम बन्धुवु लटण्ड्रु\nदशयलेमि नॆन्त्रु तक्कुवगनु\nदशयन गम धन दशमॊक्कटे दश\nविश्वदाभिराम विनुर वेम!  ॥ 36 ॥",
+      "translit": "Daśagalārinaॆlla dama bandhuvu laṭaṇḍru\nDaśayalemi naॆntru takkuvaganu\nDaśayana gama dhana daśamaॊkkaṭe daśa\nViśvadābhirāma vinura vema! || 36 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "तामसिञ्चि चेयदग दॆट्टि कार्यम्बु\nवेगिरिम्प नदियु विषमगुनु\nपच्चिकायदॆच्चि पडवेय फलमौने\nविश्वदाभिराम विनुर वेम!  ॥ 37 ॥",
+      "translit": "Tāmasiñci ceyadaga daॆṭṭi kāryambu\nVegirimpa nadiyu viṣamagunu\nPaccikāyadaॆcci paḍaveya phalamaune\nViśvadābhirāma vinura vema! || 37 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "तल्लिबिड्डलकुनु तगवु पुट्टिञ्चॆडि\nधनमु सुखमु गूर्चुननि गडिन्त्रु\nकानि यॆल्लयॆडल घन दुःखन्​दमदि\nविश्वदाभिराम विनुर वेम!  ॥ 38 ॥",
+      "translit": "Tallibiḍḍalakunu tagavu puṭṭiñcaॆḍi\nDhanamu sukhamu gūrcunani gaḍintru\nKāni yaॆllayaॆḍala ghana duḥkhandamadi\nViśvadābhirāma vinura vema! || 38 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "तल्लिदण्ड्रुलॆन्नदगु तॊलि गुरुवुलु\nपार्वतीभवु लिलबरमगुरुलु\nकूलिवाण्ड्र जगति गुरुलन द्रोहमु\nविश्वदाभिराम विनुर वेम!  ॥ 39 ॥",
+      "translit": "Tallidaṇḍrulaॆnnadagu taॊli guruvulu\nPārvatībhavu lilabaramagurulu\nKūlivāṇḍra jagati gurulana drohamu\nViśvadābhirāma vinura vema! || 39 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "तामसिञ्चि चेयदग दॆट्टि कार्यम्बु\nवेगिरिम्प नदियु विषमगुनु\nपच्चिकायदॆच्चि पडवेय फलमौने\nविश्वदाभिराम विनुर वेम!  ॥ 40 ॥",
+      "translit": "Tāmasiñci ceyadaga daॆṭṭi kāryambu\nVegirimpa nadiyu viṣamagunu\nPaccikāyadaॆcci paḍaveya phalamaune\nViśvadābhirāma vinura vema! || 40 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "पुट्टु पुट्टलेदे पुडमिनि जनुलॆल्ल\nपुट्टि गिट्टलेदॆ पूर्वुलॆवरु\nपुट्टि गिट्टुटॆल्ल वट्टि भ्रान्तुलु सुमी,\nविश्वदाभिराम विनुर वेम!  ॥ 41 ॥",
+      "translit": "Puṭṭu puṭṭalede puḍamini janulaॆlla\nPuṭṭi giṭṭaledaॆ pūrvulaॆvaru\nPuṭṭi giṭṭuṭaॆlla vaṭṭi bhrāntulu sumī,\nViśvadābhirāma vinura vema! || 41 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "पॆट्टिपोयलेनि वट्टि देबॆलु भूमि\nबुट्टिरेमि वारु गिट्टरेमि\nपुट्टलोनि चॆदलु पुट्टदा गिट्टदा!\nविश्वदाभिराम विनुर वेम!  ॥ 42 ॥",
+      "translit": "Paॆṭṭipoyaleni vaṭṭi debaॆlu bhūmi\nBuṭṭiremi vāru giṭṭaremi\nPuṭṭaloni caॆdalu puṭṭadā giṭṭadā!\nViśvadābhirāma vinura vema! || 42 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "लोकमन्दुबुट्टि लोकमन्दॆ पॆरिगि\nलोक विभवमोर्वलेक जनुडु\nलोकमन्दु जनिकि लोबडि चॆडिपोवुनु\nविश्वदाभिराम विनुर वेम!  ॥ 43 ॥",
+      "translit": "Lokamandubuṭṭi lokamandaॆ paॆrigi\nLoka vibhavamorvaleka januḍu\nLokamandu janiki lobaḍi caॆḍipovunu\nViśvadābhirāma vinura vema! || 43 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "मदि गलिगिन पूज मदनारि मॆच्चुनु\nमनसु निल्सिनन्त महितुडगुनु\nमनसुलेनि पूज मट्टि समानमु\nविश्वदाभिराम विनुर वेम!  ॥ 44 ॥",
+      "translit": "Madi galigina pūja madanāri maॆccunu\nManasu nilsinanta mahituḍagunu\nManasuleni pūja maṭṭi samānamu\nViśvadābhirāma vinura vema! || 44 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "तामुनु जनुलेमनु कॊन\nबूनुदुरो दानि सरसि पॊन्दिन जडनी,\nरानि पधम्बुन नडिचिन\nदाननॆ धर्मात्मुडण्ड्रु तन्निट वेम!  ॥ 45 ॥",
+      "translit": "Tāmunu janulemanu kaॊna\nBūnuduro dāni sarasi paॊndina jaḍanī,\nRāni padhambuna naḍicina\nDānanaॆ dharmātmuḍaṇḍru tanniṭa vema! || 45 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "मदमु वलन गलुगु माटलु मऱिपल्कि\nम्रुच्चु सद्दुलनॊगि मोसपुच्चि\nकासुराबॆनगॆडु कष्ठुण्डु गुरुडौने?\nविश्वदाभिराम विनुर वेम!  ॥ 46 ॥",
+      "translit": "Madamu valana galugu māṭalu maripalki\nMruccu saddulanaॊgi mosapucci\nKāsurābaॆnagaॆḍu kaṣṭhuṇḍu guruḍaune?\nViśvadābhirāma vinura vema! || 46 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "मनसे माया मृगमौ\nमननेमिटि पैकिगानी मणिपोनीका\nमनसुन मनसुनु जम्पिन\nमनन्दे मुक्तिगलदु महिलो वेम!  ॥ 47 ॥",
+      "translit": "Manase māyā mṛgamau\nMananemiṭi paikigānī maṇiponīkā\nManasuna manasunu jampina\nManande muktigaladu mahilo vema! || 47 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "मन्त्रमॊकटि चॆप्पि मऱि देवतार्चन\nचेसि तमकुगरुणचॆन्दिनदनि\nवेदपठन चेसि वॆर्रुलै पोदुरु,\nविश्वदाभिराम विनुर वेम!  ॥ 48 ॥",
+      "translit": "Mantramaॊkaṭi caॆppi mari devatārcana\nCesi tamakugaruṇacaॆndinadani\nVedapaṭhana cesi vaॆrrulai poduru,\nViśvadābhirāma vinura vema! || 48 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "मठमुलोनियोगि मायलन्नियुगोसि\nघटमुलोन नुन्न घनुनिदॆलिसि\nमाट माटकुगुरु मरुवक तॆलुपुरा,\nविश्वदाभिराम विनुर वेम!  ॥ 49 ॥",
+      "translit": "Maṭhamuloniyogi māyalanniyugosi\nGhaṭamulona nunna ghanunidaॆlisi\nMāṭa māṭakuguru maruvaka taॆlupurā,\nViśvadābhirāma vinura vema! || 49 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "तिरिगि वच्चुवेल मरलिपोयॆडि वेल\nवॆण्ट देरु धनमु वण्टबोरु\nतॊनॆटकु जनुनॊ धनमॆन्दु बोवुनो\nविश्वदाभिराम विनुर वेम!  ॥ 50 ॥",
+      "translit": "Tirigi vaccuvela maralipoyaॆḍi vela\nVaॆṇṭa deru dhanamu vaṇṭaboru\nTaॊnaॆṭaku janunaॊ dhanamaॆndu bovuno\nViśvadābhirāma vinura vema! || 50 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "आशयनॆडु दानि गोसिवेयगालेक\nमॊहबुद्दि वलन मुनुगुवारु\nकाशिवासुलैन गनबोरु मोक्षमु\nविश्वदाभिराम विनुर वेम!  ॥ 51 ॥",
+      "translit": "Āśayanaॆḍu dāni gosiveyagāleka\nMaॊhabuddi valana munuguvāru\nKāśivāsulaina ganaboru mokṣamu\nViśvadābhirāma vinura vema! || 51 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "चित्तमनेडि वेरे शिथिलमैनप्पुडे\nप्रकृति यनॆडि चॆट्टु पडुनु पिदप\nगोर्कुलनॆडि पॆद्दकॊम्मलॆण्डुनु गदा\nविश्वदाभिराम विनुर वेम!  ॥ 52 ॥",
+      "translit": "Cittamaneḍi vere śithilamainappuḍe\nPrakṛti yanaॆḍi caॆṭṭu paḍunu pidapa\nGorkulanaॆḍi paॆddakaॊmmalaॆṇḍunu gadā\nViśvadābhirāma vinura vema! || 52 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "भोगम्बुल काशिम्पक\nरागद्वेषम्बु रङ्गुडदमलो\nवेगमॆ मोक्ष पदम्बुनु\nरागनु नातण्डु योगिरायुडु वेम!  ॥ 53 ॥",
+      "translit": "Bhogambula kāśimpaka\nRāgadveṣambu raṅguḍadamalo\nVegamaॆ mokṣa padambunu\nRāganu nātaṇḍu yogirāyuḍu vema! || 53 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "चनुवारॆल्लनु जनुलं\nजनिपोयिन वारि पुण्य सत्कथलॆल्लन्\nविनवलॆ गनवलॆ मनवलॆ\nननि मषुलकु दॆलुसगूड दन्त्यमु वेम!  ॥ 54 ॥",
+      "translit": "Canuvāraॆllanu janulaṁ\nJanipoyina vāri puṇya satkathalaॆllan\nVinavalaॆ ganavalaॆ manavalaॆ\nNani maṣulaku daॆlusagūḍa dantyamu vema! || 54 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "आशयनॆडि त्राल्ल नखिल जनम्बुलु\nकट्टुपडुचु मुक्तिगानरैरि\nज्ञानखड्गमुननु खण्डिम्प रादॊको\nविश्वदाभिराम विनुर वेम!  ॥ 55 ॥",
+      "translit": "Āśayanaॆḍi trālla nakhila janambulu\nKaṭṭupaḍucu muktigānarairi\nJñānakhaḍgamunanu khaṇḍimpa rādaॊko\nViśvadābhirāma vinura vema! || 55 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "अतिथि राक चूचि यदलिञ्चि पडवैचि\nकठिन चितुलगुचु गानलेरु\nकर्ममुनकु मुन्दु धर्ममु गानरो\nविश्वदाभिराम विनुर वेम!  ॥ 56 ॥",
+      "translit": "Atithi rāka cūci yadaliñci paḍavaici\nKaṭhina citulagucu gānaleru\nKarmamunaku mundu dharmamu gānaro\nViśvadābhirāma vinura vema! || 56 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "तनु वलचिन दावलचुनु तनु\nवलवक युन्ननॆनडु तावलव डिलन्\nतनदु पटाटोपम्बुलु तन\nमायलु पनिकिरावु धरलोन वेम!  ॥ 57 ॥",
+      "translit": "Tanu valacina dāvalacunu tanu\nValavaka yunnanaॆnaḍu tāvalava ḍilan\nTanadu paṭāṭopambulu tana\nMāyalu panikirāvu dharalona vema! || 57 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "माटलाड वच्चु मनसु निल्वगलेदु\nतॆलुपवच्चु दन्नु तॆलियलेदु\nसुरियबट्टवच्चु शूरुडु कालेडु\nविश्वदाभिराम विनुर वेम!  ॥ 58 ॥",
+      "translit": "Māṭalāḍa vaccu manasu nilvagaledu\nTaॆlupavaccu dannu taॆliyaledu\nSuriyabaṭṭavaccu śūruḍu kāleḍu\nViśvadābhirāma vinura vema! || 58 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "तनकेनाडु सुभिक्षमु\nतनकेनाडुनु भगम्बु तनरवयुनं\nचुनु तन दशकै यॆल्लॆड\nमनसन्दुन जिवुकुचुण्डु महिलो वेम!  ॥ 59 ॥",
+      "translit": "Tanakenāḍu subhikṣamu\nTanakenāḍunu bhagambu tanaravayunaṁ\nCunu tana daśakai yaॆllaॆḍa\nManasanduna jivukucuṇḍu mahilo vema! || 59 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "ऎण्डिन मा नॊकटडविनि\nमण्डिन नन्दग्नि पुट्टि यूड्चुनु चॆट्लन्\nदण्डिगल वंशमॆल्लनु\nचण्डालुण्डॊकडु पुट्टि चदुपुनु वेम!  ॥ 60 ॥",
+      "translit": "ऎṇḍina mā naॊkaṭaḍavini\nMaṇḍina nandagni puṭṭi yūḍcunu caॆṭlan\nDaṇḍigala vaṁśamaॆllanu\nCaṇḍāluṇḍaॊkaḍu puṭṭi cadupunu vema! || 60 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "निजमु तॆलिसियुन्न सुजिनुडानिजमुनॆ\nपलुकवलयुगानि परुलकॊरकु\nचावकूड दिङ्क नोपदव्यं पल्क\nविश्वदाभिराम विनुर वेम!  ॥ 61 ॥",
+      "translit": "Nijamu taॆlisiyunna sujinuḍānijamunaॆ\nPalukavalayugāni parulakaॊraku\nCāvakūḍa diṅka nopadavyaṁ palka\nViśvadābhirāma vinura vema! || 61 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "तामुनु जनुलेमनु कॊन\nबूनुदुरो दानि सरसि पॊन्दिन जडनी,\nरानि पधम्बुन नडिचिन\nदाननॆ धर्मात्मुडण्ड्रु तन्निट वेम!  ॥ 62 ॥",
+      "translit": "Tāmunu janulemanu kaॊna\nBūnuduro dāni sarasi paॊndina jaḍanī,\nRāni padhambuna naḍicina\nDānanaॆ dharmātmuḍaṇḍru tanniṭa vema! || 62 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "विनियु विनकयुण्डु कनियु गनक युण्डु\nतलचि तलपकुण्डु तानु योगि\nमनुजवरुलचेत मणिपूज गॊनुचुण्डु\nविश्वदाभिराम विनुर वेम!  ॥ 63 ॥",
+      "translit": "Viniyu vinakayuṇḍu kaniyu ganaka yuṇḍu\nTalaci talapakuṇḍu tānu yogi\nManujavarulaceta maṇipūja gaॊnucuṇḍu\nViśvadābhirāma vinura vema! || 63 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "वॆन्न चेतबट्टि विवरम्बु तॆलियक\nघृतमु कोरुनट्टि यतनि भण्डि\nतानु दैवमय्यु दैवम्बु दलचुनु\nविश्वदाभिराम विनुर वेम!  ॥ 64 ॥",
+      "translit": "Vaॆnna cetabaṭṭi vivarambu taॆliyaka\nGhṛtamu korunaṭṭi yatani bhaṇḍi\nTānu daivamayyu daivambu dalacunu\nViśvadābhirāma vinura vema! || 64 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "रूपुवङ्क पेरु रूढिगा निलुचुनु\nपेरुवङ्क क्रियलु पॆनगुचुण्डु\nनाशमौनु तुदकु नामरूप क्रियल्\nविश्वदाभिराम विनुर वेम!  ॥ 65 ॥",
+      "translit": "Rūpuvaṅka peru rūḍhigā nilucunu\nPeruvaṅka kriyalu paॆnagucuṇḍu\nNāśamaunu tudaku nāmarūpa kriyal\nViśvadābhirāma vinura vema! || 65 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "लोभमोहमुलनु प्राभवमुलु तप्पु\nतलचिन पनुलॆल्ल तप्पि चनुनु\nतानॊकटि दलचिन दैवमॊण्डगुचुण्डु\nविश्वदाभिराम विनुर वेम!  ॥ 66 ॥",
+      "translit": "Lobhamohamulanu prābhavamulu tappu\nTalacina panulaॆlla tappi canunu\nTānaॊkaṭi dalacina daivamaॊṇḍagucuṇḍu\nViśvadābhirāma vinura vema! || 66 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "शान्तमे जनुलनु जयमुनॊन्दिञ्चुनु\nशान्तमुननॆ गुरुवु जाड तॆलियु\nशान्त भाव महिम जर्चिम्पलेमया\nविश्वदाभिराम विनुर वेम!  ॥ 67 ॥",
+      "translit": "Śāntame janulanu jayamunaॊndiñcunu\nŚāntamunanaॆ guruvu jāḍa taॆliyu\nŚānta bhāva mahima jarcimpalemayā\nViśvadābhirāma vinura vema! || 67 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "वेषधारिनॆपुडु विश्वसिम्पगरादु\nवेषदोषमुलॊक विधयॆ यगुनु\nरट्टुकादॆ मुनुपु रावणु वेषम्बु\nविश्वदाभिराम विनुर वेम!  ॥ 68 ॥",
+      "translit": "Veṣadhārinaॆpuḍu viśvasimpagarādu\nVeṣadoṣamulaॊka vidhayaॆ yagunu\nRaṭṭukādaॆ munupu rāvaṇu veṣambu\nViśvadābhirāma vinura vema! || 68 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "इङ्गलम्बु तोड निल सल्पुतोडनु\nपरुनि यालितोड पतितुतोड\nसरसमाडुटॆल्ल चावुकु मूलमु\nविश्वदाभिराम विनुर वेम!  ॥ 69 ॥",
+      "translit": "Iṅgalambu toḍa nila salputoḍanu\nParuni yālitoḍa patitutoḍa\nSarasamāḍuṭaॆlla cāvuku mūlamu\nViśvadābhirāma vinura vema! || 69 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "ऐकमत्यमॊक्क टावश्यकं बॆप्डु\nदानि बलिमि नॆन्तयैन गूडु\nगड्डि वॆण्ट बॆट्टि कट्टरा येनुङ्गु\nविश्वदाभिराम विनुर वेम!  ॥ 70 ॥",
+      "translit": "Aikamatyamaॊkka ṭāvaśyakaṁ baॆpḍu\nDāni balimi naॆntayaina gūḍu\nGaḍḍi vaॆṇṭa baॆṭṭi kaṭṭarā yenuṅgu\nViśvadābhirāma vinura vema! || 70 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "तामसिञ्चि चेयदगदॆट्टि कार्यम्बु\nवेगिरिम्प नदियु विषमगुनु\nपच्चिकायदॆच्चि पडवेय फलमौना?\nविश्वदाभिराम विनुर वेम!  ॥ 71 ॥",
+      "translit": "Tāmasiñci ceyadagadaॆṭṭi kāryambu\nVegirimpa nadiyu viṣamagunu\nPaccikāyadaॆcci paḍaveya phalamaunā?\nViśvadābhirāma vinura vema! || 71 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "तल्ली बिड्डलकु तगवु पुट्टिञ्चॆडि\nधनमु सुखमु गूर्चुननि गडिन्त्रु\nकानीयॆल्ल यॆडल घन दुःखकरमदि\nविश्वदाभिराम विनुर वेम!  ॥ 72 ॥",
+      "translit": "Tallī biḍḍalaku tagavu puṭṭiñcaॆḍi\nDhanamu sukhamu gūrcunani gaḍintru\nKānīyaॆlla yaॆḍala ghana duḥkhakaramadi\nViśvadābhirāma vinura vema! || 72 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "दॊङ्गमाटलाड दॊरुकुनॆ मोक्षमु\nचेतगानि पलुकु चेटुदॆच्चु\nगुरुवुपद्दु कादु गुनहैन्य मदियगु\nविश्वदाभिराम विनुर वेम!  ॥ 73 ॥",
+      "translit": "Daॊṅgamāṭalāḍa daॊrukunaॆ mokṣamu\nCetagāni paluku ceṭudaॆccu\nGuruvupaddu kādu gunahainya madiyagu\nViśvadābhirāma vinura vema! || 73 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "नलुगुरु कल चोटनु दा\nदल चूपुचु मॆलगुचुण्डि धन्यात गनगा\nदलचॆडि यातडु निच्चलु\nगल माटले पलुकुचुण्डगा दगु वेम!  ॥ 74 ॥",
+      "translit": "Naluguru kala coṭanu dā\nDala cūpucu maॆlagucuṇḍi dhanyāta ganagā\nDalacaॆḍi yātaḍu niccalu\nGala māṭale palukucuṇḍagā dagu vema! || 74 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "नडुचुनिच्चु नतनि बत्तॆमिच्चिन वानि\nकडुपु चल्लजेसि घनत विडुचु\nनडुप नेर नेर नतडु नालि मुच्चेगदा\nविश्वदाभिराम विनुर वेम!  ॥ 75 ॥",
+      "translit": "Naḍucuniccu natani battaॆmiccina vāni\nKaḍupu callajesi ghanata viḍucu\nNaḍupa nera nera nataḍu nāli muccegadā\nViśvadābhirāma vinura vema! || 75 ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "पदुगुराडुमाट पाडियै धरजॆल्लु\nनॊक्कडाडुमाट यॆक्कदॆन्दु\nवूरकुण्डु वानि कूरॆल्ल नोपदु\nविश्वदाभिराम विनुर वेम!  ॥ 76 ॥",
+      "translit": "Padugurāḍumāṭa pāḍiyai dharajaॆllu\nNaॊkkaḍāḍumāṭa yaॆkkadaॆndu\nVūrakuṇḍu vāni kūraॆlla nopadu\nViśvadābhirāma vinura vema! || 76 ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "पतक मन्दु नॊप्पु पलु रत्नमुल पॆम्पु\nबङ्गरन्दु कूर्प बरुवु गनुनु\nगानि यितर लोहमैन हीनमु गादॆ\nविश्वदाभिराम विनुर वेम!  ॥ 77 ॥",
+      "translit": "Pataka mandu naॊppu palu ratnamula paॆmpu\nBaṅgarandu kūrpa baruvu ganunu\nGāni yitara lohamaina hīnamu gādaॆ\nViśvadābhirāma vinura vema! || 77 ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "जन्नमुलनु मरियु जन्नियल ननेक\nमुल नॊनर्चियुन्न फलमुकान\nराक युण्डु नीति लेकुन्न मात्रान\nविश्वदाभिराम विनुर वेम!  ॥ 78 ॥",
+      "translit": "Jannamulanu mariyu janniyala naneka\nMula naॊnarciyunna phalamukāna\nRāka yuṇḍu nīti lekunna mātrāna\nViśvadābhirāma vinura vema! || 78 ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "तप्पु पलुकु पलिकि तातोट चेसिन\nकूडियुन लक्ष्मी क्रुङ्गिपोवु\nनोटिकुण्ड नील्लु नॊनरगा निलुचुना\nविश्वदाभिराम विनुर वेम!  ॥ 79 ॥",
+      "translit": "Tappu paluku paliki tātoṭa cesina\nKūḍiyuna lakṣmī kruṅgipovu\nNoṭikuṇḍa nīllu naॊnaragā nilucunā\nViśvadābhirāma vinura vema! || 79 ||"
+    },
+    {
+      "label": "Passage 80",
+      "text": "भूमि नादि यनिन भूमि फक्कुन नव्वु\nदान हीनुँ जूचि धनमु नव्वु\nकदन भीतुँ जूचि कालुँडु नव्वुनु\nविश्वदाभिराम विनुर वेम!  ॥ 80 ॥",
+      "translit": "Bhūmi nādi yanina bhūmi phakkuna navvu\nDāna hīnum̐ jūci dhanamu navvu\nKadana bhītum̐ jūci kālum̐ḍu navvunu\nViśvadābhirāma vinura vema! || 80 ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "नीति ज्योतिलेक निर्मलम्बगु नेदि\nऎट्लु कलगुबर मदॆन्तयैन\nधनमु गलिगियुन्न दैवम्बु गलुगदु\nविश्वदाभिराम विनुर वेम!  ॥ 81 ॥",
+      "translit": "Nīti jyotileka nirmalambagu nedi\nऎṭlu kalagubara madaॆntayaina\nDhanamu galigiyunna daivambu galugadu\nViśvadābhirāma vinura vema! || 81 ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "पगयुडगु गोपमुडिगिन\nपगयुडुगन्​ कोर्कॆलुडुगु बरजन्मम्पुं\nदगुलुडुगु भेदमुडिगिन\nत्रिगुणमु लुडुगङ्ग मुक्ति स्थिरमगु वेम!  ॥ 82 ॥",
+      "translit": "Pagayuḍagu gopamuḍigina\nPagayuḍugan korkaॆluḍugu barajanmampuṁ\nDaguluḍugu bhedamuḍigina\nTriguṇamu luḍugaṅga mukti sthiramagu vema! || 82 ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "पप्पुलेनि कूडु परुलकोसह्यमे\nयुप्पुलेनि वाडॆ यधिक बलुडु\nमुप्पुलेनि वाडु मॊदटि सुज्जानिरा\nविश्वदाभिराम विनुर वेम!  ॥ 83 ॥",
+      "translit": "Pappuleni kūḍu parulakosahyame\nYuppuleni vāḍaॆ yadhika baluḍu\nMuppuleni vāḍu maॊdaṭi sujjānirā\nViśvadābhirāma vinura vema! || 83 ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "निक्कमैन मञ्चि नीलमॊक्कटि चालु\nतलुकु बॆलुकु रालु तट्टॆडेल\nचदुव पद्यमरय जालदा यॊक्कटि\nविश्वदाभिराम विनुर वेम!  ॥ 84 ॥",
+      "translit": "Nikkamaina mañci nīlamaॊkkaṭi cālu\nTaluku baॆluku rālu taṭṭaॆḍela\nCaduva padyamaraya jāladā yaॊkkaṭi\nViśvadābhirāma vinura vema! || 84 ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "परुल दत्तमॊप्पि पालनचेसिन\nनिल स्वदत्तमुनकु विनु मडियगु\nनवनि परुल दत्त महपरिम्पग रादु\nविश्वधाबिराम विनुर वेम!  ॥ 85 ॥",
+      "translit": "Parula dattamaॊppi pālanacesina\nNila svadattamunaku vinu maḍiyagu\nNavani parula datta mahaparimpaga rādu\nViśvadhābirāma vinura vema! || 85 ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "निजमुलाडु वानि निन्दिञ्चु जगमॆल्ल\nनिजमु बल्करादु नीचुलकड\nनिज महात्मुगूड निजमाडवलयुरा\nविश्वदाभिराम विनुर वेम!  ॥ 86 ॥",
+      "translit": "Nijamulāḍu vāni nindiñcu jagamaॆlla\nNijamu balkarādu nīculakaḍa\nNija mahātmugūḍa nijamāḍavalayurā\nViśvadābhirāma vinura vema! || 86 ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "पदुगुराडुमाट पाडियै धरजॆल्लु\nनॊक्कडाडुमाट यॆक्कदॆन्दु\nवूरकुण्डु वानि कूरॆल्ल नोपदु\nविश्वदाभिराम विनुर वेम!  ॥ 87 ॥",
+      "translit": "Padugurāḍumāṭa pāḍiyai dharajaॆllu\nNaॊkkaḍāḍumāṭa yaॆkkadaॆndu\nVūrakuṇḍu vāni kūraॆlla nopadu\nViśvadābhirāma vinura vema! || 87 ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "परुल मेलु चूचि पलुगाकि वलॆ नॆप्पु\nवट्टि माटलाडु वाडधमुडु\nअट्टि वानि ब्रतुकु टदियेल मण्टिका\nविश्वधाबिराम विनुर वेम!  ॥ 88 ॥",
+      "translit": "Parula melu cūci palugāki valaॆ naॆppu\nVaṭṭi māṭalāḍu vāḍadhamuḍu\nAṭṭi vāni bratuku ṭadiyela maṇṭikā\nViśvadhābirāma vinura vema! || 88 ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "भयमन्तयु देहमुनकॆ\nभय मुडिगिन निश्चयम्बु परमात्मुनके\nलयमन्तयु जीवुनके\nजयमात्मकु ननुचु जगतिँ जाटुर वेम!   ॥ 89 ॥",
+      "translit": "Bhayamantayu dehamunakaॆ\nBhaya muḍigina niścayambu paramātmunake\nLayamantayu jīvunake\nJayamātmaku nanucu jagatim̐ jāṭura vema! || 89 ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "भूमि नादि यनिन भूमि फक्कुन नव्वु\nदान हीनुँ जूचि धनमु नव्वु\nकदन भीतुँ जूचि कालुँडु नव्वुनु\nविश्वदाभिराम विनुर वेम!  ॥ 90 ॥",
+      "translit": "Bhūmi nādi yanina bhūmi phakkuna navvu\nDāna hīnum̐ jūci dhanamu navvu\nKadana bhītum̐ jūci kālum̐ḍu navvunu\nViśvadābhirāma vinura vema! || 90 ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "माटजॆप्प विननि मनुजुडु मूर्खुडु\nमाट विन्न नरुडु मानुडगुनु\nमाट विनग जॆप्प मानुट कूडदु\nविश्वदाभिराम विनुर वेम!  ॥ 91 ॥",
+      "translit": "Māṭajaॆppa vinani manujuḍu mūrkhuḍu\nMāṭa vinna naruḍu mānuḍagunu\nMāṭa vinaga jaॆppa mānuṭa kūḍadu\nViśvadābhirāma vinura vema! || 91 ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "मनसु तॆलिसि यॊकनि माटकु ब्रतिचॆप्प\nसन्तसिञ्चु नतडु चालमॆच्चु\nमनसु दॆलियकुन्नडनियुचु ननुनेदो\nविश्वदाभिराम विनुर वेम!  ॥ 92 ॥",
+      "translit": "Manasu taॆlisi yaॊkani māṭaku braticaॆppa\nSantasiñcu nataḍu cālamaॆccu\nManasu daॆliyakunnaḍaniyucu nanunedo\nViśvadābhirāma vinura vema! || 92 ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "आलिमाटलु विनि अन्नदम्मुल रोसि\nवेरेपोवुवाडु वॆर्रिवाडु\nकुक्कतोक पट्टि गोदारीदिना?\nविश्वदाभिराम विनुर वेम!  ॥ 93 ॥",
+      "translit": "Ālimāṭalu vini annadammula rosi\nVerepovuvāḍu vaॆrrivāḍu\nKukkatoka paṭṭi godārīdinā?\nViśvadābhirāma vinura vema! || 93 ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "ज्ञानियैनवानि मानक पूजिञ्चु\nमनुजुडॆप्पुडु परमुननु मुदम्बु\nसुखमुनन्दुचुण्डुसूरुलु मॆच्चग\nविश्वदाभिराम विनुर वेम!  ॥ 94 ॥",
+      "translit": "Jñāniyainavāni mānaka pūjiñcu\nManujuḍaॆppuḍu paramunanu mudambu\nSukhamunanducuṇḍusūrulu maॆccaga\nViśvadābhirāma vinura vema! || 94 ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "हानि कलुगबोदु हरिमदि नॆञ्चॆडु\nवानि कब्दु परमु वसुधयन्दु\nपूनि निष्ठमीरि पॊदलक युण्डुमु\nविश्वराभिराम विनुर वेम!  ॥ 95 ॥",
+      "translit": "Hāni kalugabodu harimadi naॆñcaॆḍu\nVāni kabdu paramu vasudhayandu\nPūni niṣṭhamīri paॊdalaka yuṇḍumu\nViśvarābhirāma vinura vema! || 95 ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "अल्पुडॆप्पुडु पलुकु नाडम्बरमुगानु\nसज्जनुण्डु पलुकु चल्लगानु\nकञ्चु मोगिनट्लु कनकम्बु मोगुना\nविश्वदाभिराम विनुर वेम!  ॥ 96 ॥",
+      "translit": "Alpuḍaॆppuḍu paluku nāḍambaramugānu\nSajjanuṇḍu paluku callagānu\nKañcu moginaṭlu kanakambu mogunā\nViśvadābhirāma vinura vema! || 96 ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "न्यायशास्त्र मरय नन्यायमुन दिञ्चु\nधर्मशास्त्र मॊसगु रुग्मतम्बु\nज्योतिषमु जनमुल नीतुल दप्पिञ्चु\nविश्वदाभिराम विनुर वेम!  ॥ 97 ॥",
+      "translit": "Nyāyaśāstra maraya nanyāyamuna diñcu\nDharmaśāstra maॊsagu rugmatambu\nJyotiṣamu janamula nītula dappiñcu\nViśvadābhirāma vinura vema! || 97 ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "देवुडनग वेरे देशमुन्दुन्नाडॆ\nदेहितोड नॆपुडु देहमन्दॆ\nवाहनमुलनॆक्कि पडिदोलुचुन्नाडु\nविश्वदाभिराम विनुर वेम!  ॥ 98 ॥",
+      "translit": "Devuḍanaga vere deśamundunnāḍaॆ\nDehitoḍa naॆpuḍu dehamandaॆ\nVāhanamulanaॆkki paḍidolucunnāḍu\nViśvadābhirāma vinura vema! || 98 ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "भूमिलोन बुट्टु भूसारमॆल्लनु\nतनुवुलोन बुट्टु तत्त्वमॆल्ल\nश्रमलोन बुट्टु सर्वम्बु तानौनु\nविश्वदाभिराम विनुर वेम!  ॥ 99 ॥",
+      "translit": "Bhūmilona buṭṭu bhūsāramaॆllanu\nTanuvulona buṭṭu tattvamaॆlla\nŚramalona buṭṭu sarvambu tānaunu\nViśvadābhirāma vinura vema! || 99 ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "व्रातकण्टॆ हॆच्चु परमीदु दैवम्बु\nचेतकण्टॆ हॆच्चु व्रात लेदु\nव्रात कजुडु कर्त चेतकु दाकर्त\nविश्वदाभिराम विनुर वेम!  ॥ 100 ॥",
+      "translit": "Vrātakaṇṭaॆ haॆccu paramīdu daivambu\nCetakaṇṭaॆ haॆccu vrāta ledu\nVrāta kajuḍu karta cetaku dākarta\nViśvadābhirāma vinura vema! || 100 ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "चिप्पलोनबड्ड चिनुकु मुत्यम्बय्यॆ\nनीट बड्ड चिनुकु नीट गलिसॆ\nब्राप्ति गलुगु चोट फलमेल तप्पुरा\nविश्वदाभिराम विनुर वेम!  ॥ 101 ॥",
+      "translit": "Cippalonabaḍḍa cinuku mutyambayyaॆ\nNīṭa baḍḍa cinuku nīṭa galisaॆ\nBrāpti galugu coṭa phalamela tappurā\nViśvadābhirāma vinura vema! || 101 ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "इण्टि इण्टिलोननीश्वरुडुण्डग\nनण्टि चूडलेक यडवुलन्दु\nनुण्ट मेटञ्चुनुन्दुरा जोगुलै\nविश्वदाभिराम विनुर वेम!  ॥ 102 ॥",
+      "translit": "Iṇṭi iṇṭilonanīśvaruḍuṇḍaga\nNaṇṭi cūḍaleka yaḍavulandu\nNuṇṭa meṭañcunundurā jogulai\nViśvadābhirāma vinura vema! || 102 ||"
+    },
+    {
+      "label": "Passage 103",
+      "text": "चित्तशुद्धि कलिगिचेसिन पुण्यम्बु\nकॊञ्चॆमैन नदियु कॊदवगादु\nवित्तनम्बु मर्रि वृक्षम्बुनकु नॆन्तो\nविश्वदाभिराम विनुर वेम!  ॥ 103 ॥",
+      "translit": "Cittaśuddhi kaligicesina puṇyambu\nKaॊñcaॆmaina nadiyu kaॊdavagādu\nVittanambu marri vṛkṣambunaku naॆnto\nViśvadābhirāma vinura vema! || 103 ||"
+    },
+    {
+      "label": "Passage 104",
+      "text": "अग्निबाना मेसि यम्बुधि निङ्किञ्चु\nरामुडवलि केग राक, निलिचि\nचॆट्लु गिरुलु तॆच्चि सेतुवु गट्टडा\nविश्वदाभिराम विनुर वेम!  ॥ 104 ॥",
+      "translit": "Agnibānā mesi yambudhi niṅkiñcu\nRāmuḍavali kega rāka, nilici\nCaॆṭlu girulu taॆcci setuvu gaṭṭaḍā\nViśvadābhirāma vinura vema! || 104 ||"
+    },
+    {
+      "label": "Passage 105",
+      "text": "ऐदु वेल्लु बलिमि हस्तम्बु पनिचेयु\nनं दॊकण्डु विड्ड पॊन्दु चॆडुनु\nस्वीयुडॊकडु विडिन जॆडुकदा पनिबल्मि\nविश्वदाभिराम विनुर वेम!  ॥ 105 ॥",
+      "translit": "Aidu vellu balimi hastambu paniceyu\nNaṁ daॊkaṇḍu viḍḍa paॊndu caॆḍunu\nSvīyuḍaॊkaḍu viḍina jaॆḍukadā panibalmi\nViśvadābhirāma vinura vema! || 105 ||"
+    },
+    {
+      "label": "Passage 106",
+      "text": "आत्मबुद्धि वलन नखिलम्ब तानय्यॆ\nजीवबुद्धि वलन जीवुडय्यॆ\nमोहबुद्धिलयमु मुन्दर गनुगॊनु\nविश्वदाभिराम विनुर वेम!  ॥ 106 ॥",
+      "translit": "Ātmabuddhi valana nakhilamba tānayyaॆ\nJīvabuddhi valana jīvuḍayyaॆ\nMohabuddhilayamu mundara ganugaॊnu\nViśvadābhirāma vinura vema! || 106 ||"
+    },
+    {
+      "label": "Passage 107",
+      "text": "गुणमुलोगलवानि कुलमॆञ्चगानेल\nगुणमु कलिगॆनेनि कोटिसेयु\nगणमुलेक युन्न गुड्डिगव्वयुलेदु\nविश्वदाभिराम विनुर वेम!  ॥ 107 ॥",
+      "translit": "Guṇamulogalavāni kulamaॆñcagānela\nGuṇamu kaligaॆneni koṭiseyu\nGaṇamuleka yunna guḍḍigavvayuledu\nViśvadābhirāma vinura vema! || 107 ||"
+    },
+    {
+      "label": "Passage 108",
+      "text": "तल्लितण्ड्रुलन्दु दयलेनि पुत्रुण्डु\nपुट्टनेमि? वाडु गिट्टनेमि?\nपुट्टलोनि चॆदलु पुट्टदा गिट्टदा\nविश्वदाभिराम विनुर वेम!  ॥ 108 ॥",
+      "translit": "Tallitaṇḍrulandu dayaleni putruṇḍu\nPuṭṭanemi? vāḍu giṭṭanemi?\nPuṭṭaloni caॆdalu puṭṭadā giṭṭadā\nViśvadābhirāma vinura vema! || 108 ||"
+    },
+    {
+      "label": "Passage 109",
+      "text": "कोपमुन घनत कॊञ्चॆमैपोवुनु\nकोपमुननु गुणमु कॊरतपडुनु\nकोपमणचनेनि कोरिकलीडेरु\nविश्वदाभिराम विनुर वेम!  ॥ 109 ॥",
+      "translit": "Kopamuna ghanata kaॊñcaॆmaipovunu\nKopamunanu guṇamu kaॊratapaḍunu\nKopamaṇacaneni korikalīḍeru\nViśvadābhirāma vinura vema! || 109 ||"
+    },
+    {
+      "label": "Passage 110",
+      "text": "ऎलुगु तोलु तॆच्चि एडादि युतिकिना\nनलुपु नलुपेकानि तॆलुपुकादु\nकॊय्यबॊम्म तॆच्चि कॊट्टिते गुणियोनॆ\nविश्वदाभिराम विनुर वेम!  ॥ 110 ॥",
+      "translit": "ऎlugu tolu taॆcci eḍādi yutikinā\nNalupu nalupekāni taॆlupukādu\nKaॊyyabaॊmma taॆcci kaॊṭṭite guṇiyonaॆ\nViśvadābhirāma vinura vema! || 110 ||"
+    },
+    {
+      "label": "Passage 111",
+      "text": "अल्पबुद्धिवानिकधिकारमिच्चिन\nदॊड्डवारिनॆल्ल तॊलगगॊट्टु\nचॆप्पुदिनॆडु कुक्क चॆरकु तीपॆरुगुना\nविश्वदाभिराम विनुर वेम!  ॥ 111 ॥",
+      "translit": "Alpabuddhivānikadhikāramiccina\nDaॊḍḍavārinaॆlla taॊlagagaॊṭṭu\nCaॆppudinaॆḍu kukka caॆraku tīpaॆrugunā\nViśvadābhirāma vinura vema! || 111 ||"
+    },
+    {
+      "label": "Passage 112",
+      "text": "पट्टुपट्टरादु पट्टिविडुवरादु\nपट्टॆनेनि बिगिय पट्टवलयु\nपट्टुविडुटकन्ना पडिचच्चुटेमेलु\nविश्वदाभिराम विनुर वेम!  ॥ 112 ॥",
+      "translit": "Paṭṭupaṭṭarādu paṭṭiviḍuvarādu\nPaṭṭaॆneni bigiya paṭṭavalayu\nPaṭṭuviḍuṭakannā paḍicaccuṭemelu\nViśvadābhirāma vinura vema! || 112 ||"
+    },
+    {
+      "label": "Passage 113",
+      "text": "तुम्मचॆट्टु मुण्ड्ल तोडनेपुट्टुनु\nवित्तुलॊननुण्डु वॆडलुनट्लु\nमूर्खुनकुनु बुद्धि मुन्दुगा बुट्टनु\nविश्वदाभिराम विनुर वेम!  ॥ 113 ॥",
+      "translit": "Tummacaॆṭṭu muṇḍla toḍanepuṭṭunu\nVittulaॊnanuṇḍu vaॆḍalunaṭlu\nMūrkhunakunu buddhi mundugā buṭṭanu\nViśvadābhirāma vinura vema! || 113 ||"
+    },
+    {
+      "label": "Passage 114",
+      "text": "कपटि वेषमूनि कडगण्ड्लु पडनेल\nविपिन भूमि तिरिगि विसुगनेल\nयुपमुतोने मुक्ति उन्नदि चूडरा\nविश्वदाभि राम विनुर वेम  ॥ 114 ॥",
+      "translit": "Kapaṭi veṣamūni kaḍagaṇḍlu paḍanela\nVipina bhūmi tirigi visuganela\nYupamutone mukti unnadi cūḍarā\nViśvadābhi rāma vinura vema || 114 ||"
+    },
+    {
+      "label": "Passage 115",
+      "text": "अनुवुगानि चोट अधिकुलमनरादु\nकॊञ्चॆमुन्दुटॆल्ल कॊदुवकादु\nकॊण्ड यद्दमन्दु कॊञ्चमै उण्डदा\nविश्वदाभिराम विनुर वेम!  ॥ 115 ॥",
+      "translit": "Anuvugāni coṭa adhikulamanarādu\nKaॊñcaॆmunduṭaॆlla kaॊduvakādu\nKaॊṇḍa yaddamandu kaॊñcamai uṇḍadā\nViśvadābhirāma vinura vema! || 115 ||"
+    },
+    {
+      "label": "Passage 116",
+      "text": "मनसुलोनुन्न मर्ममन्त ऎरिगि\nस्थिरमु चेसि आत्म तेटपरिचि\nघटमु निल्पवलयु, घनतलिङ्केटिकि\nविश्वदाभि रामविनुर वेम!  ॥ 116 ॥",
+      "translit": "Manasulonunna marmamanta ऎrigi\nSthiramu cesi ātma teṭaparici\nGhaṭamu nilpavalayu, ghanataliṅkeṭiki\nViśvadābhi rāmavinura vema! || 116 ||"
+    },
+    {
+      "label": "Passage 117",
+      "text": "कदलनीयकुण्ड गट्टिगा लिङ्गम्बु\nकट्टिवेयनेमि घनत कलुगु\nभावमन्दु शिवुनि भाविञ्चि कानरा\nविश्वदाभिराम विनुर वेम!  ॥ 117 ॥",
+      "translit": "Kadalanīyakuṇḍa gaṭṭigā liṅgambu\nKaṭṭiveyanemi ghanata kalugu\nBhāvamandu śivuni bhāviñci kānarā\nViśvadābhirāma vinura vema! || 117 ||"
+    },
+    {
+      "label": "Passage 118",
+      "text": "मेक जङ्कबॆट्टिमॆलगुचु मन्दलो\nब्रमनि तिरुगु गॊल्ल पगिदिगानु\nदेवुनॆरुगक परदवेतल दलचु\nविश्वदाभिराम विनुर वेम!  ॥ 118 ॥",
+      "translit": "Meka jaṅkabaॆṭṭimaॆlagucu mandalo\nBramani tirugu gaॊlla pagidigānu\nDevunaॆrugaka paradavetala dalacu\nViśvadābhirāma vinura vema! || 118 ||"
+    },
+    {
+      "label": "Passage 119",
+      "text": "तन कुल गोत्रमु लाकृति\nतन सम्पद कलिमि बलिमि तनकेलनया?\nतन वॆण्टरावु निजमिदि\nतन सत्यमे तोडुवच्चु तनतो\nविश्वदाभिराम विनुर वेम!  ॥ 119 ॥",
+      "translit": "Tana kula gotramu lākṛti\nTana sampada kalimi balimi tanakelanayā?\nTana vaॆṇṭarāvu nijamidi\nTana satyame toḍuvaccu tanato\nViśvadābhirāma vinura vema! || 119 ||"
+    },
+    {
+      "label": "Passage 120",
+      "text": "कलिमिगल्गनेमि करुण लेकुण्डिन\nकलिमि तगुनॆ दुष्टकर्मुलकुनु\nतेनॆगूर्पनीग तॆरुवुन बोवदा\nविश्वदाभिराम विनुर वेम!  ॥ 120 ॥",
+      "translit": "Kalimigalganemi karuṇa lekuṇḍina\nKalimi tagunaॆ duṣṭakarmulakunu\nTenaॆgūrpanīga taॆruvuna bovadā\nViśvadābhirāma vinura vema! || 120 ||"
+    },
+    {
+      "label": "Passage 121",
+      "text": "ऎण्डिन मानॊकटडविनि\nमण्डिन नन्दग्नि पुट्टि यूड्चुनु चॆट्लन्\nदण्डिगल वंशमॆल्लनु\nचण्डालुण्डॊकडु पुट्टि चदुवुनु वेम!  ॥ 121 ॥",
+      "translit": "ऎṇḍina mānaॊkaṭaḍavini\nMaṇḍina nandagni puṭṭi yūḍcunu caॆṭlan\nDaṇḍigala vaṁśamaॆllanu\nCaṇḍāluṇḍaॊkaḍu puṭṭi caduvunu vema! || 121 ||"
+    },
+    {
+      "label": "Passage 122",
+      "text": "कनुलु पोवुवाडु काल्लु पोयिनवाडु\nउभयुलरयुगूडि युण्डिनट्लु\nपेद पेद गूडि पॆनगॊनि युण्डुनु\nविश्वदाभिरामा विनुर वेम!  ॥ 122 ॥",
+      "translit": "Kanulu povuvāḍu kāllu poyinavāḍu\nUbhayularayugūḍi yuṇḍinaṭlu\nPeda peda gūḍi paॆnagaॊni yuṇḍunu\nViśvadābhirāmā vinura vema! || 122 ||"
+    },
+    {
+      "label": "Passage 123",
+      "text": "माटलाडु गल्गु मर्ममुलॆरिगिन\nपिन्नपॆद्दतनमु लॆन्नवलदु\nपिन्नचेति दिव्वॆ पॆद्दगा वॆलगदा?\nविश्वधाभिराम विनुर वेम!  ॥ 123 ॥",
+      "translit": "Māṭalāḍu galgu marmamulaॆrigina\nPinnapaॆddatanamu laॆnnavaladu\nPinnaceti divvaॆ paॆddagā vaॆlagadā?\nViśvadhābhirāma vinura vema! || 123 ||"
+    },
+    {
+      "label": "Passage 124",
+      "text": "कॊण्डमुच्चु पॆण्ड्लिकि कोति पेरण्टालु\nमॊण्डि वानि हितुडु बण्डवाडु\nदुण्डगीडुनकुनु कॊण्डॆडु दलवायि\nविश्वदाभिरामा विनुर वेम!  ॥ 124 ॥",
+      "translit": "Kaॊṇḍamuccu paॆṇḍliki koti peraṇṭālu\nMaॊṇḍi vāni hituḍu baṇḍavāḍu\nDuṇḍagīḍunakunu kaॊṇḍaॆḍu dalavāyi\nViśvadābhirāmā vinura vema! || 124 ||"
+    },
+    {
+      "label": "Passage 125",
+      "text": "झुषमु नीरु वॆडल जच्चुटे सिद्धमु\nनीटनुण्डनेनि निक्किपडुनु\nअण्डतॊलुगु नॆडल नन्दर पनि अट्ले\nविश्वदाभि राम विनुर वेम!  ॥ 125 ॥",
+      "translit": "Jhuṣamu nīru vaॆḍala jaccuṭe siddhamu\nNīṭanuṇḍaneni nikkipaḍunu\nAṇḍataॊlugu naॆḍala nandara pani aṭle\nViśvadābhi rāma vinura vema! || 125 ||"
+    },
+    {
+      "label": "Passage 126",
+      "text": "तल्लियेड्व विनक तनयालु वगचिन\nजालिपडॆडु वाडु जडुडु सुम्मि\nतारतम्य मॆरुगनेरनि पशुवदि\nविश्वदाभिराम विनुर वेम!  ॥ 126 ॥",
+      "translit": "Talliyeḍva vinaka tanayālu vagacina\nJālipaḍaॆḍu vāḍu jaḍuḍu summi\nTāratamya maॆruganerani paśuvadi\nViśvadābhirāma vinura vema! || 126 ||"
+    },
+    {
+      "label": "Passage 127",
+      "text": "परुलमेलु चूसि पलुकाकि वलॆ\nवट्टिमाटलाडु वाडु अधमुडु\nअट्टिवानि बतुकुटदि एल मण्टिका?\nविश्वदाभिराम विनुर वेम!  ॥ 127 ॥",
+      "translit": "Parulamelu cūsi palukāki valaॆ\nVaṭṭimāṭalāḍu vāḍu adhamuḍu\nAṭṭivāni batukuṭadi ela maṇṭikā?\nViśvadābhirāma vinura vema! || 127 ||"
+    },
+    {
+      "label": "Passage 128",
+      "text": "गङ्गि गोवुपालु गरिटडैननु चालु\nकडवॆडैननु नेमि खरमुपालु\nभक्तिकल्गुकूडु पट्टॆडैननु चालु\nविश्वदाभिराम विनुर वेम!  ॥ 128 ॥",
+      "translit": "Gaṅgi govupālu gariṭaḍainanu cālu\nKaḍavaॆḍainanu nemi kharamupālu\nBhaktikalgukūḍu paṭṭaॆḍainanu cālu\nViśvadābhirāma vinura vema! || 128 ||"
+    },
+    {
+      "label": "Passage 129",
+      "text": "चिक्कियुन्नवेल सिंहम्बुनैननु\nबक्क कुक्कयैना बाधसेयु\nबलिमिलेनि वेल पन्तमुलु चॆल्लवु\nविश्वदाभिराम विनुर वेम!  ॥ 129 ॥",
+      "translit": "Cikkiyunnavela siṁhambunainanu\nBakka kukkayainā bādhaseyu\nBalimileni vela pantamulu caॆllavu\nViśvadābhirāma vinura vema! || 129 ||"
+    },
+    {
+      "label": "Passage 130",
+      "text": "पनसतॊनलकन्न पञ्चदारलकन्न\nजुण्टितेनॆकन्न जुन्नुकन्न\nचॆऱुकु रसमुकन्न चॆलुल माटलॆ तीपि\nविश्वदाभिराम विनुर वेम!  ॥ 130 ॥",
+      "translit": "Panasataॊnalakanna pañcadāralakanna\nJuṇṭitenaॆkanna junnukanna\nCaॆruku rasamukanna caॆlula māṭalaॆ tīpi\nViśvadābhirāma vinura vema! || 130 ||"
+    },
+    {
+      "label": "Passage 131",
+      "text": "निण्डुनदुलु पारु निलचि गम्भीरमै\nवॆऱ्रिवागु पाऱु वेगबॊर्लि\nअल्पुडाडुरीति नधिकुण्डु नाडुना\nविश्वदाभिराम विनुर वेम!  ॥ 131 ॥",
+      "translit": "Niṇḍunadulu pāru nilaci gambhīramai\nVaॆrrivāgu pāru vegabaॊrli\nAlpuḍāḍurīti nadhikuṇḍu nāḍunā\nViśvadābhirāma vinura vema! || 131 ||"
+    },
+    {
+      "label": "Passage 132",
+      "text": "उप्पुलेनिकूर यॊप्पदु रुचुलकु\nपप्पुलेनि तिण्डि फलमुलेदु\nअप्पुलेनिवाडॆ यधिक सम्पन्नुडु\nविश्वदाभिराम विनुर वेम!  ॥ 132 ॥",
+      "translit": "Uppulenikūra yaॊppadu ruculaku\nPappuleni tiṇḍi phalamuledu\nAppulenivāḍaॆ yadhika sampannuḍu\nViśvadābhirāma vinura vema! || 132 ||"
+    },
+    {
+      "label": "Passage 133",
+      "text": "पसुल वन्नॆ वेरु पालॆल्ल ऒक्कटि\nपुष्पजाति वेरु पूज ऒकटि\nदर्शनम्बुलारु दैवम्बु ऒक्कटि\nविश्वदाभिराम विनुर वेम!  ॥ 133 ॥",
+      "translit": "Pasula vannaॆ veru pālaॆlla ऒkkaṭi\nPuṣpajāti veru pūja ऒkaṭi\nDarśanambulāru daivambu ऒkkaṭi\nViśvadābhirāma vinura vema! || 133 ||"
+    },
+    {
+      "label": "Passage 134",
+      "text": "चम्पदगिन शतृवु तनचेत\nचिक्कॆनेनि कीडु चेयरादु\nपॊसग मेलु चेसि पॊम्मनुटे मेलु\nविश्वदाभिराम विनुर वेम!  ॥ 134 ॥",
+      "translit": "Campadagina śatṛvu tanaceta\nCikkaॆneni kīḍu ceyarādu\nPaॊsaga melu cesi paॊmmanuṭe melu\nViśvadābhirāma vinura vema! || 134 ||"
+    },
+    {
+      "label": "Passage 135",
+      "text": "आपदगल वेल अरसि बन्धुवु जूडु\nभयमु वेल जूडु बण्टुतनमु\nपेदवेल जूडु पॆण्ड्लामु गुणमु\nविश्वदाभिराम विनुर वेम!  ॥ 135 ॥",
+      "translit": "Āpadagala vela arasi bandhuvu jūḍu\nBhayamu vela jūḍu baṇṭutanamu\nPedavela jūḍu paॆṇḍlāmu guṇamu\nViśvadābhirāma vinura vema! || 135 ||"
+    },
+    {
+      "label": "Passage 136",
+      "text": "उप्पु कप्पुरम्बु ऒक्क पोलिकनुण्डु\nचूड चूड रुचुल जाड वेरु\nपुरुषुलन्दु पुण्य पुरुषुलु वेरय\nविश्वदाभिराम विनुर वेम!  ॥ 136 ॥",
+      "translit": "Uppu kappurambu ऒkka polikanuṇḍu\nCūḍa cūḍa rucula jāḍa veru\nPuruṣulandu puṇya puruṣulu veraya\nViśvadābhirāma vinura vema! || 136 ||"
+    },
+    {
+      "label": "Passage 137",
+      "text": "आत्म शुद्दि लेनि याचारमदियेल\nभाण्डशुद्दि लेनि पाक मेल\nचित्तशुद्दिलेनि शिवपूजलेलरा\nविश्वदाभिराम विनुर वेम!  ॥ 137 ॥",
+      "translit": "Ātma śuddi leni yācāramadiyela\nBhāṇḍaśuddi leni pāka mela\nCittaśuddileni śivapūjalelarā\nViśvadābhirāma vinura vema! || 137 ||"
+    },
+    {
+      "label": "Passage 138",
+      "text": "यिनुमु विरगनेनि यिनुमूरु मुम्मारु\nकाचियॆतकवच्चु ग्रममु गानु\nमनसु विरिगॆनेनि मरि चेर्चरादया\nविश्वदाभिराम विनुर वेम!  ॥ 138 ॥",
+      "translit": "Yinumu viraganeni yinumūru mummāru\nKāciyaॆtakavaccu gramamu gānu\nManasu virigaॆneni mari cercarādayā\nViśvadābhirāma vinura vema! || 138 ||"
+    },
+    {
+      "label": "Passage 139",
+      "text": "कुण्ड कुम्भमन्न कॊण्ड पर्वतमन्न\nनुप्पु लवणमन्न नॊकटि कादॆ\nभाष लिट्टॆ वेरु परतत्वमॊकटॆ\nविश्वदाभिराम विनुर वेम!  ॥ 139 ॥",
+      "translit": "Kuṇḍa kumbhamanna kaॊṇḍa parvatamanna\nNuppu lavaṇamanna naॊkaṭi kādaॆ\nBhāṣa liṭṭaॆ veru paratatvamaॊkaṭaॆ\nViśvadābhirāma vinura vema! || 139 ||"
+    },
+    {
+      "label": "Passage 140",
+      "text": "अनग ननग राग मतिश यिल्लुचुनुण्डु\nदिनग दिनग वेमु तिय्यनुण्डु\nसाधनमुन पनुलु समकूरु धरलोन\nविश्वदाभिराम विनुर वेम!  ॥ 140 ॥",
+      "translit": "Anaga nanaga rāga matiśa yillucunuṇḍu\nDinaga dinaga vemu tiyyanuṇḍu\nSādhanamuna panulu samakūru dharalona\nViśvadābhirāma vinura vema! || 140 ||"
+    },
+    {
+      "label": "Passage 141",
+      "text": "चॆप्पुलोनि रायि चॆविलोनि जोरीग\nकण्टिलोनि नलुसु कालि मुल्लु\nइण्टिलोनि पोरु निन्तिन्त गादया\nविश्वदाभिराम विनुर वेम!  ॥ 141 ॥",
+      "translit": "Caॆppuloni rāyi caॆviloni jorīga\nKaṇṭiloni nalusu kāli mullu\nIṇṭiloni poru nintinta gādayā\nViśvadābhirāma vinura vema! || 141 ||"
+    },
+    {
+      "label": "Passage 142",
+      "text": "तप्पु लॆन्नुवारु तण्डोप तण्डम्बु\nलुर्वि जनुलकॆल्ल नुण्डु तप्पु\nतप्पु लॆन्नुवारु तम तप्पुलॆरुगरु\nविश्वदाभिराम विनुर वेम!  ॥ 142 ॥",
+      "translit": "Tappu laॆnnuvāru taṇḍopa taṇḍambu\nLurvi janulakaॆlla nuṇḍu tappu\nTappu laॆnnuvāru tama tappulaॆrugaru\nViśvadābhirāma vinura vema! || 142 ||"
+    },
+    {
+      "label": "Passage 143",
+      "text": "मिरप गिञ्ज चूड मीद नल्लगनुण्डु\nकॊरिकि जूडलोन जुरुकुमनुनु\nसज्जनु लगु वारि सार मिट्लुण्डु\nविश्वदाभिराम विनुर वेम!  ॥ 143 ॥",
+      "translit": "Mirapa giñja cūḍa mīda nallaganuṇḍu\nKaॊriki jūḍalona jurukumanunu\nSajjanu lagu vāri sāra miṭluṇḍu\nViśvadābhirāma vinura vema! || 143 ||"
+    },
+    {
+      "label": "Passage 144",
+      "text": "मेडिपण्डु चूड मेलिमै युण्डुनु\nपॊट्टविच्चि चूड पुरुगुलुण्डु\nपिरिकिवानि मदिनि बिङ्कमीलागुरा\nविश्वदाभिराम विनुर वेम!  ॥ 144 ॥",
+      "translit": "Meḍipaṇḍu cūḍa melimai yuṇḍunu\nPaॊṭṭavicci cūḍa puruguluṇḍu\nPirikivāni madini biṅkamīlāgurā\nViśvadābhirāma vinura vema! || 144 ||"
+    },
+    {
+      "label": "Passage 145",
+      "text": "वेरु पुरुगु चेरि वृक्षम्बु जॆरुचुनु\nचीडपुरुगु चेरि चॆट्टु जॆरचु\nकुत्सितुण्डु चेरि गुणवन्तु जॆरचुरा\nविश्वदाभिराम विनुर वेम!  ॥ 145 ॥",
+      "translit": "Veru purugu ceri vṛkṣambu jaॆrucunu\nCīḍapurugu ceri caॆṭṭu jaॆracu\nKutsituṇḍu ceri guṇavantu jaॆracurā\nViśvadābhirāma vinura vema! || 145 ||"
+    },
+    {
+      "label": "Passage 146",
+      "text": "वेषभाष लॆरिगि काषयवस्त्रमुल्\nगट्टगानॆ मुक्ति गलुगबोदु\nतललु बोडुलृन तलपुलु बोडुला\nविश्वदाभिराम विनुर वेम!  ॥ 146 ॥",
+      "translit": "Veṣabhāṣa laॆrigi kāṣayavastramul\nGaṭṭagānaॆ mukti galugabodu\nTalalu boḍulṛna talapulu boḍulā\nViśvadābhirāma vinura vema! || 146 ||"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "2",
+  "slug": "gayatri-mantra",
+  "title": "Gayatri Mantra",
+  "deity": "Savitr",
+  "tradition": "Vedic",
+  "sourceBadge": "Rigveda 3.62.10",
+  "stanzas": [
+    {
+      "label": "Mūla Mantra",
+      "text": "ॐ भूर्भुवः स्वः तत्सवितुर्वरेण्यं भर्गो देवस्य धीमहि धियो यो नः प्रचोदयात्॥",
+      "translit": "Om Bhur Bhuvah Svah Tat-Savitur Varenyam Bhargo Devasya Dheemahi Dhiyo Yo Nah Prachodayat ||",
+      "meaning": "We contemplate the effulgent spiritual radiance of the Divine Sun, source of earth, subtler realms, and sky; may That supreme light awaken and illumine our intellect."
+    }
+  ]
+}

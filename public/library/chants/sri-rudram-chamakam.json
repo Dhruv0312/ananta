@@ -1,0 +1,68 @@
+{
+  "id": "sri-rudram-chamakam",
+  "slug": "sri-rudram-chamakam",
+  "title": "Sri Rudram Chamakam",
+  "sanskritTitle": "श्री रुद्रं - चमकप्रश्नः",
+  "sourceBadge": "Stotra Ratnavali",
+  "tradition": "Vedic",
+  "deity": "Lord Shiva",
+  "stanzaCount": 13,
+  "duration": "6 min",
+  "durationSec": 360,
+  "freqHz": 136.1,
+  "hasMeaning": false,
+  "previewSanskrit": "ॐ अग्ना॑विष्णू स॒जोष॑से॒माव॑र्धन्तु वा॒-ङ्गिरः॑ ।\nद्यु॒म्नैर्वाजे॑भि॒राग॑तम् ।",
+  "previewTranslit": "Oṁ agnāviṣṇū sajoṣasemāvardhantu vā-ṅgiraḥ |\nDyumnairvājebhirāgatam |",
+  "previewMeaning": "Complete Devanagari and Roman IAST edition from Vaidika Vignanam (13 passages).",
+  "shardUrl": "/library/chants/sri-rudram-chamakam.json",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "अधरं मधुरं वदनं मधुरं नयनं मधुरं हसितं मधुरम् ।\nहृदयं मधुरं गमनं मधुरं मधुराधिपतेरखिलं मधुरम् ॥१॥",
+      "translit": "Adharaṁ madhuraṁ vadanaṁ madhuraṁ nayanaṁ madhuraṁ hasitaṁ madhuram |\nHṛdayaṁ madhuraṁ gamanaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 1 ||",
+      "meaning": "Everything about lord of sweetness (Sri Krishna) is sweet and adorable,\nhis lips are sweet, his face is sweet, his eyes are sweet, his smile is sweet,\nhis heart is sweet, his walking is sweet. ||1||"
+    },
+    {
+      "label": "Verse 2",
+      "text": "वचनं मधुरं चरितं मधुरं वसनं मधुरं वलितं मधुरम् ।\nचलितं मधुरं भ्रमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥२॥",
+      "translit": "Vacanaṁ madhuraṁ caritaṁ madhuraṁ vasanaṁ madhuraṁ valitaṁ madhuram |\nCalitaṁ madhuraṁ bhramitaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 2 ||",
+      "meaning": "His talking is sweet, his nature is sweet, his clothes are sweet,\nhis crooked posture (Tribhanga) is adorable, his walking is adorable,\nhis wandering is adorable. Everything about\nlord of sweetness (Sri Krishna) is sweet and adorable, ||2||"
+    },
+    {
+      "label": "Verse 3",
+      "text": "वेणुर्मधुरो रेणुर्मधुरः पाणिर्मधुरः पादौ मधुरौ ।\nनृत्यं मधुरं सख्यं मधुरं मधुराधिपतेरखिलं मधुरम् ॥३॥",
+      "translit": "Veṇurmadhuro reṇurmadhuraḥ pāṇirmadhuraḥ pādau madhurau |\nNṛtyaṁ madhuraṁ sakhyaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 3 ||",
+      "meaning": "His flute is sweet, dust on his feet are sweet, his hands are sweet,\nhis feet are sweet, his dancing is sweet, his friendship is sweet. Everything about\nlord of sweetness (Sri Krishna) is sweet and adorable,||3||"
+    },
+    {
+      "label": "Verse 4",
+      "text": "गीतं मधुरं पीतं मधुरं भुक्तं मधुरं सुप्तं मधुरम् ।\nरूपं मधुरं तिलकं मधुरं मधुराधिपतेरखिलं मधुरम् ॥४॥",
+      "translit": "Gītaṁ madhuraṁ pītaṁ madhuraṁ bhuktaṁ madhuraṁ suptaṁ madhuram |\nRūpaṁ madhuraṁ tilakaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 4 ||",
+      "meaning": "His singing is sweet, his drinking is sweet, his eating is sweet,\nhis sleeping is sweet, his form is sweet, his mark on forehead is sweet. Everything about\nlord of sweetness (Sri Krishna) is sweet and adorable,||4||"
+    },
+    {
+      "label": "Verse 5",
+      "text": "करणं मधुरं तरणं मधुरं हरणं मधुरं रमणं मधुरम् ।\nवमितं मधुरं शमितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥५॥",
+      "translit": "Karaṇaṁ madhuraṁ taraṇaṁ madhuraṁ haraṇaṁ madhuraṁ ramaṇaṁ madhuram |\nVamitaṁ madhuraṁ śamitaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 5 ||",
+      "meaning": "His works are sweet, his swimming is sweet, his stealing is sweet,\nhis love play is sweet, he becoming excited is sweet, his relaxation is sweet. Everything about\nlord of sweetness (Sri Krishna) is sweet and adorable. ||5||"
+    },
+    {
+      "label": "Verse 6",
+      "text": "गुञ्जा मधुरा माला मधुरा यमुना मधुरा वीची मधुरा ।\nसलिलं मधुरं कमलं मधुरं मधुराधिपतेरखिलं मधुरम् ॥६॥",
+      "translit": "Guñjā madhurā mālā madhurā yamunā madhurā vīcī madhurā |\nSalilaṁ madhuraṁ kamalaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 6 ||",
+      "meaning": "His humming is sweet, his garland is sweet,\nhis river yamuna is sweet, his waves of river yamuna are sweet,\nyour water of yamuna is sweet, his lotus is sweet,\nEverything about lord of sweetness (Sri Krishna) is sweet and adorable. ||6||"
+    },
+    {
+      "label": "Verse 7",
+      "text": "गोपी मधुरा लीला मधुरा युक्तं मधुरं मुक्तं मधुरम् ।\nदृष्टं मधुरं शिष्टं मधुरं मधुराधिपतेरखिलं मधुरम् ॥७॥",
+      "translit": "Gopī madhurā līlā madhurā yuktaṁ madhuraṁ muktaṁ madhuram |\nDṛṣṭaṁ madhuraṁ śiṣṭaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 7 ||",
+      "meaning": "His gopis are sweet, his divine play is sweet, your union is sweet,\nyour separation is sweet, his glance is sweet, your disciplined actions are sweet,\nEverything about lord of sweetness (Sri Krishna) is sweet and adorable ||7||"
+    },
+    {
+      "label": "Verse 8",
+      "text": "गोपा मधुरा गावो मधुरा यष्टिर्मधुरा सृष्टिर्मधुरा ।\nदलितं मधुरं फलितं मधुरं मधुराधिपतेरखिलं मधुरम् ॥८॥",
+      "translit": "Gopā madhurā gāvo madhurā yaṣṭirmadhurā sṛṣṭirmadhurā |\nDalitaṁ madhuraṁ phalitaṁ madhuraṁ madhurādhipaterakhilaṁ madhuram || 8 ||",
+      "meaning": "His cowherd boys are sweet. his cows are sweet, his stick is sweet,\nyour creation is sweet, your act of killing demons are sweet\nand it's result is also sweet. Everything about\nlord of sweetness (Sri Krishna) is sweet and adorable ||8||"
+    }
+  ]
+}

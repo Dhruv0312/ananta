@@ -1,0 +1,71 @@
+{
+  "id": "yama-ashtakam",
+  "slug": "yama-ashtakam",
+  "title": "Yama Ashtakam",
+  "sanskritTitle": "यम अष्टकम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "सावित्र्युवाच ।\nतपसा धर्ममाराध्य पुष्करे भास्करः पुरा ।\nधर्मं सूर्यःसुतं प्राप धर्मराजं नमाम्यहम् ॥ 1 ॥",
+      "translit": "Sāvitryuvāca |\nTapasā dharmamārādhya puṣkare bhāskaraḥ purā |\nDharmaṁ sūryaḥsutaṁ prāpa dharmarājaṁ namāmyaham || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "समता सर्वभूतेषु यस्य सर्वस्य साक्षिणः ।\nअतो यन्नाम शमनमिति तं प्रणमाम्यहम् ॥ 2 ॥",
+      "translit": "Samatā sarvabhūteṣu yasya sarvasya sākṣiṇaḥ |\nAto yannāma śamanamiti taṁ praṇamāmyaham || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "येनान्तश्च कृतो विश्वे सर्वेषां जीविनां परम् ।\nकामानुरूपं कालेन तं कृतान्तं नमाम्यहम् ॥ 3 ॥",
+      "translit": "Yenāntaśca kṛto viśve sarveṣāṁ jīvināṁ param |\nKāmānurūpaṁ kālena taṁ kṛtāntaṁ namāmyaham || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "बिभर्ति दण्डं दण्डाय पापिनां शुद्धिहेतवे ।\nनमामि तं दण्डधरं यः शास्ता सर्वजीविनाम् ॥ 4 ॥",
+      "translit": "Bibharti daṇḍaṁ daṇḍāya pāpināṁ śuddhihetave |\nNamāmi taṁ daṇḍadharaṁ yaḥ śāstā sarvajīvinām || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "विश्वं च कलयत्येव यः सर्वेषु च सन्ततम् ।\nअतीव दुर्निवार्यं च तं कालं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Viśvaṁ ca kalayatyeva yaḥ sarveṣu ca santatam |\nAtīva durnivāryaṁ ca taṁ kālaṁ praṇamāmyaham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "तपस्वी ब्रह्मनिष्ठो यः संयमी सञ्जितेन्द्रियः ।\nजीवानां कर्मफलदस्तं यमं प्रणमाम्यहम् ॥ 6 ॥",
+      "translit": "Tapasvī brahmaniṣṭho yaḥ saṁyamī sañjitendriyaḥ |\nJīvānāṁ karmaphaladastaṁ yamaṁ praṇamāmyaham || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "स्वात्मारामश्च सर्वज्ञो मित्रं पुण्यकृतां भवेत् ।\nपापिनां क्लेशदो यस्तं पुण्यमित्रं नमाम्यहम् ॥ 7 ॥",
+      "translit": "Svātmārāmaśca sarvajño mitraṁ puṇyakṛtāṁ bhavet |\nPāpināṁ kleśado yastaṁ puṇyamitraṁ namāmyaham || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "यज्जन्म ब्रह्मणोंऽशेन ज्वलन्तं ब्रह्मतेजसा ।\nयो ध्यायति परं ब्रह्म तमीशं प्रणमाम्यहम् ॥ 8 ॥",
+      "translit": "Yajjanma brahmaṇoṁ’śena jvalantaṁ brahmatejasā |\nYo dhyāyati paraṁ brahma tamīśaṁ praṇamāmyaham || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इत्युक्त्वा सा च सावित्री प्रणनाम यमं मुने ।\nयमस्तां शक्तिभजनं कर्मपाकमुवाच ह ॥ 9 ॥",
+      "translit": "Ityuktvā sā ca sāvitrī praṇanāma yamaṁ mune |\nYamastāṁ śaktibhajanaṁ karmapākamuvāca ha || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "इदं यमष्टकं नित्यं प्रातरुत्थाय यः पठेत् ।\nयमात्तस्य भयं नास्ति सर्वपापात्प्रमुच्यते ॥ 10 ॥",
+      "translit": "Idaṁ yamaṣṭakaṁ nityaṁ prātarutthāya yaḥ paṭhet |\nYamāttasya bhayaṁ nāsti sarvapāpātpramucyate || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "महापापी यदि पठेन्नित्यं भक्तिसमन्वितः ।\nयमः करोति संशुद्धं कायव्यूहेन निश्चितम् ॥ 11 ॥",
+      "translit": "Mahāpāpī yadi paṭhennityaṁ bhaktisamanvitaḥ |\nYamaḥ karoti saṁśuddhaṁ kāyavyūhena niścitam || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "इति श्रीमद्देवीभागवते महापुराणे नवमस्कन्धे एकत्रिंशोऽध्यायः ।",
+      "translit": "Iti śrīmaddevībhāgavate mahāpurāṇe navamaskandhe ekatriṁśo’dhyāyaḥ |"
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "id": "hanuman-bajrang-baan",
+  "slug": "hanuman-bajrang-baan",
+  "title": "Bajrang Baan",
+  "sanskritTitle": "श्री बजरंग बाण",
+  "deity": "Hanuman",
+  "tradition": "Bhajan",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "section": "Opening Doha",
+      "label": "Opening Doha",
+      "text": "निश्चय प्रेम प्रतीति तॆ, बिनय करै सनमान ।\n\nतेहि के कारज सकल सुभ, सिद्ध करै हनुमान  ॥",
+      "translit": "Niścaya prema pratīti taॆ, binaya karai sanamāna |\n\nTehi ke kāraja sakala subha, siddha karai hanumāna ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 1",
+      "text": "जय हनुमन्त सन्त हितकारी । सुन लीजै प्रभु अरज हमारी ॥\n\nजन के काज बिलम्ब न कीजै । आतुर दौरि महा सुख दीजै ॥",
+      "translit": "Jaya hanumanta santa hitakārī | suna lījai prabhu araja hamārī ||\n\nJana ke kāja bilamba na kījai | ātura dauri mahā sukha dījai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 2",
+      "text": "जैसे कूदि सिन्धु महिपारा । सुरसा बदन पैठि बिस्तारा ॥\n\nआगे जाय लङ्किनी रोका । मारेहु लात गी सुरलोका ॥",
+      "translit": "Jaise kūdi sindhu mahipārā | surasā badana paiṭhi bistārā ||\n\nĀge jāya laṅkinī rokā | mārehu lāta gī suralokā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 3",
+      "text": "जाय बिभीषन को सुख दीन्हा । सीता निरखि परमपद लीन्हा ॥\n\nबाग उजारि सिन्धु महं बोरा । अति आतुर जमकातर तोरा ॥",
+      "translit": "Jāya bibhīṣana ko sukha dīnhā | sītā nirakhi paramapada līnhā ||\n\nBāga ujāri sindhu mahaṁ borā | ati ātura jamakātara torā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 4",
+      "text": "अक्षय कुमार मारि संहारा । लूम लपेटि लङ्क को जारा ॥\n\nलाह समान लङ्क जरि गी । जय जय धुनि सुरपुर नभ भी ॥",
+      "translit": "Akṣaya kumāra māri saṁhārā | lūma lapeṭi laṅka ko jārā ||\n\nLāha samāna laṅka jari gī | jaya jaya dhuni surapura nabha bhī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 5",
+      "text": "अब बिलम्ब केहि कारन स्वामी । कृपा करहु उर अन्तरयामी ॥\n\nजय जय लखन प्रान के दाता । आतुर ह्वै दुख करहु निपाता ॥",
+      "translit": "Aba bilamba kehi kārana svāmī | kṛpā karahu ura antarayāmī ||\n\nJaya jaya lakhana prāna ke dātā | ātura hvai dukha karahu nipātā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 6",
+      "text": "जै हनुमान जयति बल-सागर । सुर-समूह-समरथ भट-नागर ॥\n\nॐ हनु हनु हनु हनुमन्त हठीले । बैरिहि मारु बज्र की कीले ॥",
+      "translit": "Jai hanumāna jayati bala-sāgara | sura-samūha-samaratha bhaṭa-nāgara ||\n\nOṁ hanu hanu hanu hanumanta haṭhīle | bairihi māru bajra kī kīle ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 7",
+      "text": "ॐ ह्नीं ह्नीं ह्नीं हनुमन्त कपीसा । ॐ हुं हुं हुं हनु अरि उर सीसा ॥\n\nजय अञ्जनि कुमार बलवन्ता । शङ्करसुवन बीर हनुमन्ता ॥",
+      "translit": "Oṁ hnīṁ hnīṁ hnīṁ hanumanta kapīsā | oṁ huṁ huṁ huṁ hanu ari ura sīsā ||\n\nJaya añjani kumāra balavantā | śaṅkarasuvana bīra hanumantā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 8",
+      "text": "बदन कराल काल-कुल-घालक । राम सहाय सदा प्रतिपालक ॥\n\nभूत, प्रेत, पिसाच निसाचर । अगिन बेताल काल मारी मर ॥",
+      "translit": "Badana karāla kāla-kula-ghālaka | rāma sahāya sadā pratipālaka ||\n\nBhūta, preta, pisāca nisācara | agina betāla kāla mārī mara ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 9",
+      "text": "इन्हें मारु, तोहि सपथ राम की । राखु नाथ मरजाद नाम की ॥\n\nसत्य होहु हरि सपथ पाइ कै । राम दूत धरु मारु धाइ कै ॥",
+      "translit": "Inheṁ māru, tohi sapatha rāma kī | rākhu nātha marajāda nāma kī ||\n\nSatya hohu hari sapatha pāi kai | rāma dūta dharu māru dhāi kai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 10",
+      "text": "जय जय जय हनुमन्त अगाधा । दुख पावत जन केहि अपराधा ॥\n\nपूजा जप तप नेम अचारा । नहिं जानत कछु दास तुम्हारा ॥",
+      "translit": "Jaya jaya jaya hanumanta agādhā | dukha pāvata jana kehi aparādhā ||\n\nPūjā japa tapa nema acārā | nahiṁ jānata kachu dāsa tumhārā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 11",
+      "text": "बन उपबन मग गिरि गृह माहीम् । तुम्हरे बल हौं डरपत नाहीम् ॥\n\nजनकसुता हरि दास कहावौ । ताकी सपथ बिलम्ब न लावौ ॥",
+      "translit": "Bana upabana maga giri gṛha māhīm | tumhare bala hauṁ ḍarapata nāhīm ||\n\nJanakasutā hari dāsa kahāvau | tākī sapatha bilamba na lāvau ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 12",
+      "text": "जै जै जै धुनि होत अकासा । सुमिरत होय दुसह दुख नासा ॥\n\nचरन पकरि, कर जोरि मनावौम् । यहि औसर अब केहि गोहरावौम् ॥",
+      "translit": "Jai jai jai dhuni hota akāsā | sumirata hoya dusaha dukha nāsā ||\n\nCarana pakari, kara jori manāvaum | yahi ausara aba kehi goharāvaum ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 13",
+      "text": "उठु, उठु, चलु, तोहि राम दुहाई । पायं परौं, कर जोरि मनाई ॥\n\nॐ चं चं चं चं चपल चलन्ता । ॐ हनु हनु हनु हनु हनुमन्ता ॥",
+      "translit": "Uṭhu, uṭhu, calu, tohi rāma duhāī | pāyaṁ parauṁ, kara jori manāī ||\n\nOṁ caṁ caṁ caṁ caṁ capala calantā | oṁ hanu hanu hanu hanu hanumantā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 14",
+      "text": "ॐ हं हं हाङ्क देत कपि चञ्चल । ॐ सं सं सहमि पराने खल-दल ॥\n\nअपने जन को तुरत उबारौ । सुमिरत होय आनन्द हमारौ ॥",
+      "translit": "Oṁ haṁ haṁ hāṅka deta kapi cañcala | oṁ saṁ saṁ sahami parāne khala-dala ||\n\nApane jana ko turata ubārau | sumirata hoya ānanda hamārau ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 15",
+      "text": "यह बजरङ्ग-बाण जेहि मारै । ताहि कहौ फिरि कवन उबारै ॥\n\nपाठ करै बजरङ्ग-बाण की । हनुमत रक्षा करै प्रान की ॥",
+      "translit": "Yaha bajaraṅga-bāṇa jehi mārai | tāhi kahau phiri kavana ubārai ||\n\nPāṭha karai bajaraṅga-bāṇa kī | hanumata rakṣā karai prāna kī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 16",
+      "text": "यह बजरङ्ग बाण जो जापैम् । तासों भूत-प्रेत सब कापैम् ॥\n\nधूप देय जो जपै हमेसा । ताके तन नहिं रहै कलेसा ॥",
+      "translit": "Yaha bajaraṅga bāṇa jo jāpaim | tāsoṁ bhūta-preta saba kāpaim ||\n\nDhūpa deya jo japai hamesā | tāke tana nahiṁ rahai kalesā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 17",
+      "text": "उर प्रतीति दृढ़, सरन ह्वै, पाठ करै धरि ध्यान ।\n\nबाधा सब हर, करैं सब काम सफल हनुमान ॥",
+      "translit": "Ura pratīti dṛṛha, sarana hvai, pāṭha karai dhari dhyāna |\n\nBādhā saba hara, karaiṁ saba kāma saphala hanumāna ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 18",
+      "text": "Alternate Version 1:\n\nदोहा\n\nनिश्चय प्रेम प्रतीति ते, बिनय करैं सनमान ।\n\nतेहि के कारज सकल शुभ, सिद्ध करैं हनुमान ॥",
+      "translit": "Alternate Version 1:\n\nDohā\n\nNiścaya prema pratīti te, binaya karaiṁ sanamāna |\n\nTehi ke kāraja sakala śubha, siddha karaiṁ hanumāna ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 19",
+      "text": "चौपाई -\n\nजय हनुमन्त सन्त हितकारी । सुन लीजै प्रभु अरज हमारी ॥",
+      "translit": "Caupāī -\n\nJaya hanumanta santa hitakārī | suna lījai prabhu araja hamārī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 20",
+      "text": "जन के काज बिलम्ब न कीजै । आतुर दौरि महा सुख दीजै ॥",
+      "translit": "Jana ke kāja bilamba na kījai | ātura dauri mahā sukha dījai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 21",
+      "text": "जैसे कूदि सिन्धु महिपारा । सुरसा बदन पैठि बिस्तारा ॥",
+      "translit": "Jaise kūdi sindhu mahipārā | surasā badana paiṭhi bistārā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 22",
+      "text": "आगे जाय लङ्किनी रोका । मारेहु लात गी सुरलोका ॥",
+      "translit": "Āge jāya laṅkinī rokā | mārehu lāta gī suralokā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 23",
+      "text": "जाय बिभीषन को सुख दीन्हा । सीता निरखि परमपद लीन्हा ॥",
+      "translit": "Jāya bibhīṣana ko sukha dīnhā | sītā nirakhi paramapada līnhā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 24",
+      "text": "बाग उजारि सिन्धु महँ बोरा । अति आतुर जमकातर तोरा ॥",
+      "translit": "Bāga ujāri sindhu maham̐ borā | ati ātura jamakātara torā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 25",
+      "text": "अक्षय कुमार मारि संहारा । लूम लपेटि लङ्क को जारा ॥",
+      "translit": "Akṣaya kumāra māri saṁhārā | lūma lapeṭi laṅka ko jārā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 26",
+      "text": "लाह समान लङ्क जरि गी । जय जय धुनि सुरपुर नभ भी ॥",
+      "translit": "Lāha samāna laṅka jari gī | jaya jaya dhuni surapura nabha bhī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 27",
+      "text": "अब बिलम्ब केहि कारन स्वामी । कृपा करहु उर अन्तरयामी ॥",
+      "translit": "Aba bilamba kehi kārana svāmī | kṛpā karahu ura antarayāmī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 28",
+      "text": "जय जय लखन प्रान के दाता । आतुर ह्वै दुख करहु निपाता ॥",
+      "translit": "Jaya jaya lakhana prāna ke dātā | ātura hvai dukha karahu nipātā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 29",
+      "text": "जै हनुमान जयति बलसागर । सुर समूह समरथ भटनागर ॥",
+      "translit": "Jai hanumāna jayati balasāgara | sura samūha samaratha bhaṭanāgara ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 30",
+      "text": "ॐ हनु हनु हनु हनुमन्त हठीले । बैरिहि मारू बज्र की कीले ॥",
+      "translit": "Oṁ hanu hanu hanu hanumanta haṭhīle | bairihi mārū bajra kī kīle ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 31",
+      "text": "गदा बज्र लै बैरिहिं मारो । महाराज प्रभु दास उबारो ॥",
+      "translit": "Gadā bajra lai bairihiṁ māro | mahārāja prabhu dāsa ubāro ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 32",
+      "text": "ओङ्कार हुङ्कार महाप्रभु धावो । बज्र गदा हनु विलम्ब न लावो ॥",
+      "translit": "Oṅkāra huṅkāra mahāprabhu dhāvo | bajra gadā hanu vilamba na lāvo ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 33",
+      "text": "ॐ ह्रीं ह्रीं ह्रीं हनुमन्त कपीशा । ॐ हुं हुं हुं हनु अरिउरसीशा ॥",
+      "translit": "Oṁ hrīṁ hrīṁ hrīṁ hanumanta kapīśā | oṁ huṁ huṁ huṁ hanu ariurasīśā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 34",
+      "text": "सत्य होहु हरि सपथ पाइ कै । राम दूत धरू मारू धाइ कै ॥",
+      "translit": "Satya hohu hari sapatha pāi kai | rāma dūta dharū mārū dhāi kai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 35",
+      "text": "जय जय जय हनुमन्त अगाधा । दुख पावत जन केहि अपराधा ॥",
+      "translit": "Jaya jaya jaya hanumanta agādhā | dukha pāvata jana kehi aparādhā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 36",
+      "text": "पूजा जप तप नेम अचारा । नहिं जानत हौं दास तुम्हारा ॥",
+      "translit": "Pūjā japa tapa nema acārā | nahiṁ jānata hauṁ dāsa tumhārā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 37",
+      "text": "बन उपबन मग गिरि गृह माहीम् । तुम्हरे बल हौं डरपत नाहीम् ॥",
+      "translit": "Bana upabana maga giri gṛha māhīm | tumhare bala hauṁ ḍarapata nāhīm ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 38",
+      "text": "जय अञ्जनि कुमार बलवन्ता । शङ्करसुवन बीर हनुमन्ता ॥",
+      "translit": "Jaya añjani kumāra balavantā | śaṅkarasuvana bīra hanumantā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 39",
+      "text": "बदन कराल काल-कुल-घालक । राम सहाय सदा प्रतिपालक ॥",
+      "translit": "Badana karāla kāla-kula-ghālaka | rāma sahāya sadā pratipālaka ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 40",
+      "text": "भूत, प्रेत, पिसाच निसाचर । अगिन बेताल काल मारी मर ॥",
+      "translit": "Bhūta, preta, pisāca nisācara | agina betāla kāla mārī mara ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 41",
+      "text": "इन्हें मारू, तोहि सपथ राम की । राखु नाथ मरजाद नाम की ॥",
+      "translit": "Inheṁ mārū, tohi sapatha rāma kī | rākhu nātha marajāda nāma kī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 42",
+      "text": "जनकसुता हरि दास कहावौ । ताकी सपथ बिलम्ब न लावौ ॥",
+      "translit": "Janakasutā hari dāsa kahāvau | tākī sapatha bilamba na lāvau ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 43",
+      "text": "जै जै जै धुनि होत अकासा । सुमिरत होय दुसह दुख नासा ॥",
+      "translit": "Jai jai jai dhuni hota akāsā | sumirata hoya dusaha dukha nāsā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 44",
+      "text": "चरन पकरि, कर जोरि मनावौम् । यहि औसर अब केहि गोहरावौम् ॥",
+      "translit": "Carana pakari, kara jori manāvaum | yahi ausara aba kehi goharāvaum ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 45",
+      "text": "उठु, उठु, चलु, तोहि राम दुहाई । पायँ परौं, कर जोरि मनाई ॥",
+      "translit": "Uṭhu, uṭhu, calu, tohi rāma duhāī | pāyam̐ parauṁ, kara jori manāī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 46",
+      "text": "ॐ चं चं चं चं चपल चलन्ता । ॐ हनु हनु हनु हनु हनुमन्ता ॥",
+      "translit": "Oṁ caṁ caṁ caṁ caṁ capala calantā | oṁ hanu hanu hanu hanu hanumantā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 47",
+      "text": "ॐ हं हं हाँक देत कपि चञ्चल । ॐ सं सं सहमि पराने खलदल ॥",
+      "translit": "Oṁ haṁ haṁ hām̐ka deta kapi cañcala | oṁ saṁ saṁ sahami parāne khaladala ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 48",
+      "text": "अपने जन को तुरत उबारौ । सुमिरत होय आनन्द हमारौ ॥",
+      "translit": "Apane jana ko turata ubārau | sumirata hoya ānanda hamārau ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 49",
+      "text": "Alternate Version 2:\n\nताते विनती करौं पुकारी । हरहु सकल दुःख विपति हमारी ॥",
+      "translit": "Alternate Version 2:\n\nTāte vinatī karauṁ pukārī | harahu sakala duḥkha vipati hamārī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 50",
+      "text": "ऐसौ बल प्रभाव प्रभु तोरा । कस न हरहु दुःख सङ्कट मोरा ॥",
+      "translit": "Aisau bala prabhāva prabhu torā | kasa na harahu duḥkha saṅkaṭa morā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 51",
+      "text": "हे बजरङ्ग, बाण सम धावौ । मेटि सकल दुःख दरस दिखावौ ॥",
+      "translit": "He bajaraṅga, bāṇa sama dhāvau | meṭi sakala duḥkha darasa dikhāvau ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 52",
+      "text": "हे कपिराज काज कब ऐहौ । अवसर चूकि अन्त पछतैहौ ॥",
+      "translit": "He kapirāja kāja kaba aihau | avasara cūki anta pachataihau ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 53",
+      "text": "जन की लाज जात ऐहि बारा । धावहु हे कपि पवन कुमारा ॥",
+      "translit": "Jana kī lāja jāta aihi bārā | dhāvahu he kapi pavana kumārā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 54",
+      "text": "जयति जयति जै जै हनुमाना । जयति जयति गुण ज्ञान निधाना ॥",
+      "translit": "Jayati jayati jai jai hanumānā | jayati jayati guṇa jñāna nidhānā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 55",
+      "text": "जयति जयति जै जै कपिराई । जयति जयति जै जै सुखदाई ॥",
+      "translit": "Jayati jayati jai jai kapirāī | jayati jayati jai jai sukhadāī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 56",
+      "text": "जयति जयति जै राम पियारे । जयति जयति जै सिया दुलारे ॥",
+      "translit": "Jayati jayati jai rāma piyāre | jayati jayati jai siyā dulāre ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 57",
+      "text": "जयति जयति मुद मङ्गलदाता । जयति जयति त्रिभुवन विख्याता ॥",
+      "translit": "Jayati jayati muda maṅgaladātā | jayati jayati tribhuvana vikhyātā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 58",
+      "text": "ऐहि प्रकार गावत गुण शेषा । पावत पार नहीं लवलेषा ॥",
+      "translit": "Aihi prakāra gāvata guṇa śeṣā | pāvata pāra nahīṁ lavaleṣā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 59",
+      "text": "राम रूप सर्वत्र समाना । देखत रहत सदा हर्षाना ॥",
+      "translit": "Rāma rūpa sarvatra samānā | dekhata rahata sadā harṣānā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 60",
+      "text": "विधि शारदा सहित दिनराती । गावत कपि के गुन बहु भान्ति ॥",
+      "translit": "Vidhi śāradā sahita dinarātī | gāvata kapi ke guna bahu bhānti ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 61",
+      "text": "तुम सम नहीं जगत बलवाना । करि विचार देखौं विधि नाना ॥",
+      "translit": "Tuma sama nahīṁ jagata balavānā | kari vicāra dekhauṁ vidhi nānā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 62",
+      "text": "यह जिय जानि शरण तब आई । ताते विनय करौं चित लाई ॥",
+      "translit": "Yaha jiya jāni śaraṇa taba āī | tāte vinaya karauṁ cita lāī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 63",
+      "text": "सुनि कपि आरत वचन हमारे । मेटहु सकल दुःख भ्रम भारे ॥",
+      "translit": "Suni kapi ārata vacana hamāre | meṭahu sakala duḥkha bhrama bhāre ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 64",
+      "text": "एहि प्रकार विनती कपि केरी । जो जन करैं लहै सुख ढेरी ॥",
+      "translit": "Ehi prakāra vinatī kapi kerī | jo jana karaiṁ lahai sukha ḍherī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 65",
+      "text": "याके पढ़त वीर हनुमाना । धावत बाण तुल्य बनवाना ॥",
+      "translit": "Yāke paṛhata vīra hanumānā | dhāvata bāṇa tulya banavānā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 66",
+      "text": "मेटत आए दुःख क्षण माहिम् । दै दर्शन रघुपति ढिग जाहीम् ॥",
+      "translit": "Meṭata āe duḥkha kṣaṇa māhim | dai darśana raghupati ḍhiga jāhīm ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 67",
+      "text": "पाठ करै बजरङ्ग बाण की । हनुमत रक्षा करै प्राण की ॥",
+      "translit": "Pāṭha karai bajaraṅga bāṇa kī | hanumata rakṣā karai prāṇa kī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 68",
+      "text": "डीठ, मूठ, टोनादिक नासै । परकृत यन्त्र मन्त्र नहीं त्रासे ॥",
+      "translit": "Ḍīṭha, mūṭha, ṭonādika nāsai | parakṛta yantra mantra nahīṁ trāse ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 69",
+      "text": "भैरवादि सुर करै मिताई । आयुस मानि करै सेवकाई ॥",
+      "translit": "Bhairavādi sura karai mitāī | āyusa māni karai sevakāī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 70",
+      "text": "प्रण कर पाठ करें मन लाई । अल्प-मृत्यु ग्रह दोष नसाई ॥",
+      "translit": "Praṇa kara pāṭha kareṁ mana lāī | alpa-mṛtyu graha doṣa nasāī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 71",
+      "text": "आवृत ग्यारह प्रतिदिन जापै । ताकी छांह काल नहिं चापै ॥",
+      "translit": "Āvṛta gyāraha pratidina jāpai | tākī chāṁha kāla nahiṁ cāpai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 72",
+      "text": "दै गूगुल की धूप हमेशा । करै पाठ तन मिटै कलेषा ॥",
+      "translit": "Dai gūgula kī dhūpa hameśā | karai pāṭha tana miṭai kaleṣā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 73",
+      "text": "यह बजरङ्ग बाण जेहि मारे । ताहि कहौ फिर कौन उबारे ॥",
+      "translit": "Yaha bajaraṅga bāṇa jehi māre | tāhi kahau phira kauna ubāre ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 74",
+      "text": "शत्रु समूह मिटै सब आपै । देखत ताहि सुरासुर काम्पै ॥",
+      "translit": "Śatru samūha miṭai saba āpai | dekhata tāhi surāsura kāmpai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 75",
+      "text": "तेज प्रताप बुद्धि अधिकाई । रहै सदा कपिराज सहाई ॥)",
+      "translit": "Teja pratāpa buddhi adhikāī | rahai sadā kapirāja sahāī ||)"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 76",
+      "text": "यह बजरङ्ग-बाण जेहि मारै । ताहि कहौ फिरि कवन उबारै ॥",
+      "translit": "Yaha bajaraṅga-bāṇa jehi mārai | tāhi kahau phiri kavana ubārai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 77",
+      "text": "पाठ करै बजरङ्ग-बाण की । हनुमत रक्षा करै प्रान की ॥",
+      "translit": "Pāṭha karai bajaraṅga-bāṇa kī | hanumata rakṣā karai prāna kī ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 78",
+      "text": "यह बजरङ्ग बाण जो जापैम् । तासों भूत-प्रेत सब कापंऐ ॥",
+      "translit": "Yaha bajaraṅga bāṇa jo jāpaim | tāsoṁ bhūta-preta saba kāpaṁai ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 79",
+      "text": "धूप देय जो जपै हमेसा । ताके तन नहिं रहै कलेसा ॥",
+      "translit": "Dhūpa deya jo japai hamesā | tāke tana nahiṁ rahai kalesā ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 80",
+      "text": "दोहाः -\n\nउर प्रतीति दृढ़, सरन ह्वै, पाठ करै धरि ध्यान ।\n\nबाधा सब हर, करैं सब काम सफल हनुमान ॥",
+      "translit": "Dohāḥ -\n\nUra pratīti dṛṛha, sarana hvai, pāṭha karai dhari dhyāna |\n\nBādhā saba hara, karaiṁ saba kāma saphala hanumāna ||"
+    },
+    {
+      "section": "Chaupais",
+      "label": "Chaupai 81",
+      "text": "(प्रेम प्रतीतिहि कपि भजै सदा धरैं उर ध्यान ।\n\nतेहि के कारज सकल शुभ सिद्ध करैं हनुमान ॥)",
+      "translit": "(prema pratītihi kapi bhajai sadā dharaiṁ ura dhyāna |\n\nTehi ke kāraja sakala śubha siddha karaiṁ hanumāna ||)"
+    },
+    {
+      "section": "Closing Doha",
+      "label": "Closing Doha",
+      "text": "इति श्रीगोसाईतुलसीदासजीकृत श्रीहनुमन्तबजरङ्गबाण समाप्त ।",
+      "translit": "Iti śrīgosāītulasīdāsajīkṛta śrīhanumantabajaraṅgabāṇa samāpta |"
+    }
+  ]
+}

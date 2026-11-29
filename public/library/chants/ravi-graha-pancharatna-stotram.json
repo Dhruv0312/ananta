@@ -1,0 +1,41 @@
+{
+  "id": "ravi-graha-pancharatna-stotram",
+  "slug": "ravi-graha-pancharatna-stotram",
+  "title": "Ravi Graha Pancharatna Stotram",
+  "sanskritTitle": "रवि ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "जपाकुसुम सङ्काशं काश्यपेयं महाद्युतिम् ।\nतमोरिं सर्वपापघ्नं प्रणतोस्मिदिवाकरम् ॥ 1 ॥",
+      "translit": "Japākusuma saṅkāśaṁ kāśyapeyaṁ mahādyutim |\nTamoriṁ sarvapāpaghnaṁ praṇatosmidivākaram || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सूर्यो अर्यमा भगस्त्वष्टा पूषार्कस्सरितारविः ।\nगभस्ति मानजः कालो मृत्युर्दाता प्रभाकरः ॥ 2 ॥",
+      "translit": "Sūryo aryamā bhagastvaṣṭā pūṣārkassaritāraviḥ |\nGabhasti mānajaḥ kālo mṛtyurdātā prabhākaraḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "भूताश्रयो भूतपतिः सर्वलोक नमस्कृतः ।\nस्रष्टा संवर्तको वह्निः सर्वस्यादिरलोलुपः ॥ 3 ॥",
+      "translit": "Bhūtāśrayo bhūtapatiḥ sarvaloka namaskṛtaḥ |\nSraṣṭā saṁvartako vahniḥ sarvasyādiralolupaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ब्रह्म स्वरूप उदये मध्याह्नेतु महेश्वरः ।\nअस्तकाले स्वयं विष्णुं त्रयीमूर्ती दिवाकरः ॥ 4 ॥",
+      "translit": "Brahma svarūpa udaye madhyāhnetu maheśvaraḥ |\nAstakāle svayaṁ viṣṇuṁ trayīmūrtī divākaraḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "सप्ताश्वरथमारूढं प्रचण्डं कश्यपात्मजम् ।\nश्वेतपद्मधरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Saptāśvarathamārūḍhaṁ pracaṇḍaṁ kaśyapātmajam |\nŚvetapadmadharaṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ॐ ग्रहराजाय विद्महे कालाधिपाय धीमहि तन्नो रविः प्रचोदयात् ॥",
+      "translit": "Oṁ graharājāya vidmahe kālādhipāya dhīmahi tanno raviḥ pracodayāt ||"
+    }
+  ]
+}

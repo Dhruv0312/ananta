@@ -1,0 +1,16 @@
+{
+  "id": "1",
+  "slug": "mahamrityunjaya-mantra",
+  "title": "Mahamrityunjaya Mantra",
+  "deity": "Lord Shiva",
+  "tradition": "Vedic",
+  "sourceBadge": "Rigveda 7.59.12",
+  "stanzas": [
+    {
+      "label": "Mūla Mantra",
+      "text": "ॐ त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम्। उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय माऽमृतात्॥",
+      "translit": "Om Tryambakam Yajamahe Sugandhim Pushti-Vardhanam | Urvarukamiva Bandhanan Mrityor Mukshiya Maamritat ||",
+      "meaning": "We meditate upon the Three-Eyed Reality who nourishes and permeates all beings like fragrance; may we be liberated from fear and mortality effortlessly, as a ripened fruit parts from the vine."
+    }
+  ]
+}

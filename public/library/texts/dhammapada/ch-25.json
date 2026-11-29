@@ -1,0 +1,310 @@
+{
+  "slug": "dhammapada",
+  "number": 25,
+  "sanskritLabel": "वग्ग 25",
+  "subtitle": "DHP360-382",
+  "title": "Vagga 25",
+  "slokaRange": "23 Verses",
+  "audioUrl": "https://archive.org/download/dhammapada_2105_librivox/dhammapada_25_unknown.mp3",
+  "audioDurationSec": 389,
+  "audioLabel": "English Audiobook",
+  "verses": [
+    {
+      "n": 360,
+      "devanagari": [],
+      "iast": [
+        "Khuddakanikāya",
+        "Dhammapada",
+        "Bhikkhuvagga",
+        "Pañcabhikkhuvatthu",
+        "Cakkhunā saṁvaro sādhu,",
+        "sādhu sotena saṁvaro;",
+        "Ghānena saṁvaro sādhu,",
+        "sādhu jivhāya saṁvaro."
+      ],
+      "translation": "Minor Collection Sayings of the Dhamma 360–382 25. Mendicants Restraint of the eye is good; good is restraint of the ear; restraint of the nose is good; good is restraint of the tongue.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 361,
+      "devanagari": [],
+      "iast": [
+        "Kāyena saṁvaro sādhu,",
+        "sādhu vācāya saṁvaro;",
+        "Manasā saṁvaro sādhu,",
+        "sādhu sabbattha saṁvaro;",
+        "Sabbattha saṁvuto bhikkhu,",
+        "sabbadukkhā pamuccati."
+      ],
+      "translation": "Restraint of the body is good; good is restraint of speech; restraint of mind is good; everywhere, restraint is good. The mendicant restrained everywhere is released from all suffering.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 362,
+      "devanagari": [],
+      "iast": [
+        "Haṁsaghātakabhikkhuvatthu",
+        "Hatthasaṁyato pādasaṁyato,",
+        "Vācāsaṁyato saṁyatuttamo;",
+        "Ajjhattarato samāhito,",
+        "Eko santusito tamāhu bhikkhuṁ."
+      ],
+      "translation": "One restrained in hand and foot, and in speech, the supreme restraint; happy inside, serene, solitary, content, I call a mendicant.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 363,
+      "devanagari": [],
+      "iast": [
+        "Kokālikavatthu",
+        "Yo mukhasaṁyato bhikkhu,",
+        "mantabhāṇī anuddhato;",
+        "Atthaṁ dhammañca dīpeti,",
+        "madhuraṁ tassa bhāsitaṁ."
+      ],
+      "translation": "When a mendicant of restrained mouth, thoughtful in counsel, not restless, explains the text and its meaning, their words are sweet.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 364,
+      "devanagari": [],
+      "iast": [
+        "Dhammārāmattheravatthu",
+        "Dhammārāmo dhammarato,",
+        "dhammaṁ anuvicintayaṁ;",
+        "Dhammaṁ anussaraṁ bhikkhu,",
+        "saddhammā na parihāyati."
+      ],
+      "translation": "Delighting in the teaching, enjoying the teaching, contemplating the teaching, a mendicant who recollects the teaching doesn’t fall away from the true teaching.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 365,
+      "devanagari": [],
+      "iast": [
+        "Vipakkhasevakabhikkhuvatthu",
+        "Salābhaṁ nātimaññeyya,",
+        "nāññesaṁ pihayaṁ care;",
+        "Aññesaṁ pihayaṁ bhikkhu,",
+        "samādhiṁ nādhigacchati."
+      ],
+      "translation": "A well-off mendicant ought not look down on others, nor should they be envious. A mendicant who envies others does not achieve immersion.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 366,
+      "devanagari": [],
+      "iast": [
+        "Appalābhopi ce bhikkhu,",
+        "salābhaṁ nātimaññati;",
+        "Taṁ ve devā pasaṁsanti,",
+        "suddhājīviṁ atanditaṁ."
+      ],
+      "translation": "If a mendicant is poor in offerings, the well-to-do ought not look down on them. For the gods indeed praise them, who are tireless and pure of livelihood.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 367,
+      "devanagari": [],
+      "iast": [
+        "Pañcaggadāyakabrāhmaṇavatthu",
+        "Sabbaso nāmarūpasmiṁ,",
+        "yassa natthi mamāyitaṁ;",
+        "Asatā ca na socati,",
+        "sa ve “bhikkhū”ti vuccati."
+      ],
+      "translation": "One who has no sense of ownership in the whole realm of name and form, who does not grieve for that which is not, is said to be a mendicant.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 368,
+      "devanagari": [],
+      "iast": [
+        "Sambahulabhikkhuvatthu",
+        "Mettāvihārī yo bhikkhu,",
+        "pasanno buddhasāsane;",
+        "Adhigacche padaṁ santaṁ,",
+        "saṅkhārūpasamaṁ sukhaṁ."
+      ],
+      "translation": "A mendicant who meditates on love, devoted to the Buddha’s teaching, would realize the peaceful state, the blissful stilling of conditions.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 369,
+      "devanagari": [],
+      "iast": [
+        "Siñca bhikkhu imaṁ nāvaṁ,",
+        "sittā te lahumessati;",
+        "Chetvā rāgañca dosañca,",
+        "tato nibbānamehisi."
+      ],
+      "translation": "Bail out this boat, mendicant! When bailed out it will float lightly. Having cut off desire and hate, you shall reach extinguishment.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 370,
+      "devanagari": [],
+      "iast": [
+        "Pañca chinde pañca jahe,",
+        "pañca cuttari bhāvaye;",
+        "Pañca saṅgātigo bhikkhu,",
+        "“oghatiṇṇo”ti vuccati."
+      ],
+      "translation": "Five to cut, five to drop, and five more to develop. When a mendicant slips five chains they’re said to have crossed the flood.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 371,
+      "devanagari": [],
+      "iast": [
+        "Jhāya bhikkhu mā pamādo,",
+        "Mā te kāmaguṇe ramessu cittaṁ;",
+        "Mā lohaguḷaṁ gilī pamatto,",
+        "Mā kandi “dukkhamidan”ti dayhamāno."
+      ],
+      "translation": "Practice absorption, don’t be negligent! Don’t let the mind delight in the senses! Don’t heedlessly swallow a hot iron ball! And when it burns, don’t cry, “Oh, the pain!”",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 372,
+      "devanagari": [],
+      "iast": [
+        "Natthi jhānaṁ apaññassa,",
+        "paññā natthi ajhāyato;",
+        "Yamhi jhānañca paññā ca,",
+        "sa ve nibbānasantike."
+      ],
+      "translation": "No absorption for one without wisdom, no wisdom for one without absorption. But one with absorption and wisdom— they have truly drawn near to extinguishment.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 373,
+      "devanagari": [],
+      "iast": [
+        "Suññāgāraṁ paviṭṭhassa,",
+        "santacittassa bhikkhuno;",
+        "Amānusī rati hoti,",
+        "sammā dhammaṁ vipassato."
+      ],
+      "translation": "A mendicant who enters an empty hut with mind at peace finds a superhuman delight as they rightly discern the Dhamma.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 374,
+      "devanagari": [],
+      "iast": [
+        "Yato yato sammasati,",
+        "khandhānaṁ udayabbayaṁ;",
+        "Labhatī pītipāmojjaṁ,",
+        "amataṁ taṁ vijānataṁ."
+      ],
+      "translation": "Whenever they are mindful of the rise and fall of the aggregates, they feel rapture and joy: that is freedom from death for one who knows.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 375,
+      "devanagari": [],
+      "iast": [
+        "Tatrāyamādi bhavati,",
+        "idha paññassa bhikkhuno;",
+        "Indriyagutti santuṭṭhi,",
+        "pātimokkhe ca saṁvaro."
+      ],
+      "translation": "This is the very start of the path for a wise mendicant here: guarding the senses, contentment, and restraint in the monastic code.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 376,
+      "devanagari": [],
+      "iast": [
+        "Mitte bhajassu kalyāṇe,",
+        "suddhājīve atandite;",
+        "Paṭisanthāravutyassa,",
+        "ācārakusalo siyā;",
+        "Tato pāmojjabahulo,",
+        "dukkhassantaṁ karissati."
+      ],
+      "translation": "Mix with spiritual friends, who are tireless and pure of livelihood. Share what you have with others, being skillful in your conduct. And when you’re full of joy, you’ll make an end to suffering.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 377,
+      "devanagari": [],
+      "iast": [
+        "Pañcasatabhikkhuvatthu",
+        "Vassikā viya pupphāni,",
+        "maddavāni pamuñcati;",
+        "Evaṁ rāgañca dosañca,",
+        "vippamuñcetha bhikkhavo."
+      ],
+      "translation": "As a jasmine sheds its withered flowers, O mendicants, shed greed and hate.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 378,
+      "devanagari": [],
+      "iast": [
+        "Santakāyattheravatthu",
+        "Santakāyo santavāco,",
+        "santavā susamāhito;",
+        "Vantalokāmiso bhikkhu,",
+        "“upasanto”ti vuccati."
+      ],
+      "translation": "Calm in body, calm in speech, peaceful and serene; a mendicant who’s spat out the world’s bait is said to be one at peace.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 379,
+      "devanagari": [],
+      "iast": [
+        "Naṅgalakulattheravatthu",
+        "Attanā codayattānaṁ,",
+        "paṭimaṁsetha attanā;",
+        "So attagutto satimā,",
+        "sukhaṁ bhikkhu vihāhisi."
+      ],
+      "translation": "Urge yourself on, reflect on yourself. A mendicant self-controlled and mindful will always dwell in happiness.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 380,
+      "devanagari": [],
+      "iast": [
+        "Attā hi attano nātho,",
+        "ko hi nātho paro siyā;",
+        "Attā hi attano gati,",
+        "tasmā saṁyamamattānaṁ;",
+        "Assaṁ bhadraṁva vāṇijo."
+      ],
+      "translation": "Self is indeed the lord of self, for who else would be one’s lord? Self is indeed the home of self, so restrain yourself, as a merchant his thoroughbred steed.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 381,
+      "devanagari": [],
+      "iast": [
+        "Vakkalittheravatthu",
+        "Pāmojjabahulo bhikkhu,",
+        "pasanno buddhasāsane;",
+        "Adhigacche padaṁ santaṁ,",
+        "saṅkhārūpasamaṁ sukhaṁ."
+      ],
+      "translation": "A monk full of joy trusting in the Buddha’s teaching, would realize the peaceful state, the blissful stilling of conditions.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 382,
+      "devanagari": [],
+      "iast": [
+        "Sumanasāmaṇeravatthu",
+        "Yo have daharo bhikkhu,",
+        "yuñjati buddhasāsane;",
+        "Somaṁ lokaṁ pabhāseti,",
+        "abbhā muttova candimā.",
+        "Bhikkhuvaggo pañcavīsatimo."
+      ],
+      "translation": "A young mendicant devoted to the Buddha’s teaching, shines upon this world, like the moon freed from clouds.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    }
+  ]
+}

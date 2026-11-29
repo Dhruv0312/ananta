@@ -1,0 +1,81 @@
+{
+  "id": "aditya-kavacham",
+  "slug": "aditya-kavacham",
+  "title": "Aditya Kavacham",
+  "sanskritTitle": "आदित्य कवचम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अस्य श्री आदित्यकवचस्तोत्रमहामन्त्रस्य अगस्त्यो भगवानृषिः अनुष्टुप्छन्दः आदित्यो देवता श्रीं बीजं णीं शक्तिः सूं कीलकं मम आदित्यप्रसादसिद्ध्यर्थे जपे विनियोगः ।",
+      "translit": "Asya śrī ādityakavacastotramahāmantrasya agastyo bhagavānṛṣiḥ anuṣṭupchandaḥ ādityo devatā śrīṁ bījaṁ ṇīṁ śaktiḥ sūṁ kīlakaṁ mama ādityaprasādasiddhyarthe jape viniyogaḥ |"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ध्यानं\nजपाकुसुमसङ्काशं द्विभुजं पद्महस्तकम्\nसिन्दूराम्बरमाल्यं च रक्तगन्धानुलेपनम् ।\nमाणिक्यरत्नखचित-सर्वाभरणभूषितम्\nसप्ताश्वरथवाहं तु मेरुं चैव प्रदक्षिणम् ॥",
+      "translit": "Dhyānaṁ\nJapākusumasaṅkāśaṁ dvibhujaṁ padmahastakam\nSindūrāmbaramālyaṁ ca raktagandhānulepanam |\nMāṇikyaratnakhacita-sarvābharaṇabhūṣitam\nSaptāśvarathavāhaṁ tu meruṁ caiva pradakṣiṇam ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "देवासुरवरैर्वन्द्यं घृणिभिः परिसेवितम् ।\nध्यायेत्पठेत्सुवर्णाभं सूर्यस्य कवचं मुदा ॥",
+      "translit": "Devāsuravarairvandyaṁ ghṛṇibhiḥ parisevitam |\nDhyāyetpaṭhetsuvarṇābhaṁ sūryasya kavacaṁ mudā ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "कवचं\nघृणिः पातु शिरोदेशे सूर्यः पातु ललाटकम् ।\nआदित्यो लोचने पातु श्रुती पातु दिवाकरः ॥",
+      "translit": "Kavacaṁ\nGhṛṇiḥ pātu śirodeśe sūryaḥ pātu lalāṭakam |\nĀdityo locane pātu śrutī pātu divākaraḥ ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "घ्राणं पातु सदा भानुः मुखं पातु सदारविः ।\nजिह्वां पातु जगन्नेत्रः कण्ठं पातु विभावसुः ॥",
+      "translit": "Ghrāṇaṁ pātu sadā bhānuḥ mukhaṁ pātu sadāraviḥ |\nJihvāṁ pātu jagannetraḥ kaṇṭhaṁ pātu vibhāvasuḥ ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "स्कन्धौ ग्रहपतिः पातु भुजौ पातु प्रभाकरः ।\nकरावब्जकरः पातु हृदयं पातु नभोमणिः ॥",
+      "translit": "Skandhau grahapatiḥ pātu bhujau pātu prabhākaraḥ |\nKarāvabjakaraḥ pātu hṛdayaṁ pātu nabhomaṇiḥ ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "द्वादशात्मा कटिं पातु सविता पातु सक्थिनी ।\nऊरू पातु सुरश्रेष्टो जानुनी पातु भास्करः ॥",
+      "translit": "Dvādaśātmā kaṭiṁ pātu savitā pātu sakthinī |\nŪrū pātu suraśreṣṭo jānunī pātu bhāskaraḥ ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "जङ्घे मे पातु मार्ताण्डो गुल्फौ पातु त्विषाम्पतिः ।\nपादौ दिनमणिः पातु पातु मित्रोऽखिलं वपुः ॥",
+      "translit": "Jaṅghe me pātu mārtāṇḍo gulphau pātu tviṣāmpatiḥ |\nPādau dinamaṇiḥ pātu pātu mitro’khilaṁ vapuḥ ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "आदित्यकवचं पुण्यमभेद्यं वज्रसन्निभम् ।\nसर्वरोगभयादिभ्यो मुच्यते नात्र संशयः ॥",
+      "translit": "Ādityakavacaṁ puṇyamabhedyaṁ vajrasannibham |\nSarvarogabhayādibhyo mucyate nātra saṁśayaḥ ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "संवत्सरमुपासित्वा साम्राज्यपदवीं लभेत् ।\nअशेषरोगशान्त्यर्थं ध्यायेदादित्यमण्डलम् ।",
+      "translit": "Saṁvatsaramupāsitvā sāmrājyapadavīṁ labhet |\nAśeṣarogaśāntyarthaṁ dhyāyedādityamaṇḍalam |"
+    },
+    {
+      "label": "Passage 11",
+      "text": "आदित्य मण्डल स्तुतिः –\nअनेकरत्नसंयुक्तं स्वर्णमाणिक्यभूषणम् ।\nकल्पवृक्षसमाकीर्णं कदम्बकुसुमप्रियम् ॥",
+      "translit": "Āditya maṇḍala stutiḥ –\nAnekaratnasaṁyuktaṁ svarṇamāṇikyabhūṣaṇam |\nKalpavṛkṣasamākīrṇaṁ kadambakusumapriyam ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "सिन्दूरवर्णाय सुमण्डलाय\nसुवर्णरत्नाभरणाय तुभ्यम् ।\nपद्मादिनेत्रे च सुपङ्कजाय\nब्रह्मेन्द्र-नारायण-शङ्कराय ॥",
+      "translit": "Sindūravarṇāya sumaṇḍalāya\nSuvarṇaratnābharaṇāya tubhyam |\nPadmādinetre ca supaṅkajāya\nBrahmendra-nārāyaṇa-śaṅkarāya ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "संरक्तचूर्णं ससुवर्णतोयं\nसकुङ्कुमाभं सकुशं सपुष्पम् ।\nप्रदत्तमादाय च हेमपात्रे\nप्रशस्तनादं भगवन् प्रसीद ॥",
+      "translit": "Saṁraktacūrṇaṁ sasuvarṇatoyaṁ\nSakuṅkumābhaṁ sakuśaṁ sapuṣpam |\nPradattamādāya ca hemapātre\nPraśastanādaṁ bhagavan prasīda ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "इति आदित्यकवचम् ।",
+      "translit": "Iti ādityakavacam |"
+    }
+  ]
+}

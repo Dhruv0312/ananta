@@ -1,0 +1,51 @@
+{
+  "id": "bala-mukundashtakam",
+  "slug": "bala-mukundashtakam",
+  "title": "Bala Mukundashtakam",
+  "sanskritTitle": "बाल मुकुन्दाष्टकम्",
+  "deity": "Lord Krishna",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "करारविन्देन पदारविन्दं मुखारविन्दे विनिवेशयन्तम् ।\nवटस्य पत्रस्य पुटे शयानं बालं मुकुन्दं मनसा स्मरामि ॥ 1 ॥",
+      "translit": "Karāravindena padāravindaṁ mukhāravinde viniveśayantam |\nVaṭasya patrasya puṭe śayānaṁ bālaṁ mukundaṁ manasā smarāmi || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "संहृत्य लोकान्वटपत्रमध्ये शयानमाद्यन्तविहीनरूपम् ।\nसर्वेश्वरं सर्वहितावतारं बालं मुकुन्दं मनसा स्मरामि ॥ 2 ॥",
+      "translit": "Saṁhṛtya lokānvaṭapatramadhye śayānamādyantavihīnarūpam |\nSarveśvaraṁ sarvahitāvatāraṁ bālaṁ mukundaṁ manasā smarāmi || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "इन्दीवरश्यामलकोमलाङ्गं इन्द्रादिदेवार्चितपादपद्मम् ।\nसन्तानकल्पद्रुममाश्रितानां बालं मुकुन्दं मनसा स्मरामि ॥ 3 ॥",
+      "translit": "Indīvaraśyāmalakomalāṅgaṁ indrādidevārcitapādapadmam |\nSantānakalpadrumamāśritānāṁ bālaṁ mukundaṁ manasā smarāmi || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "लम्बालकं लम्बितहारयष्टिं शृङ्गारलीलाङ्कितदन्तपङ्क्तिम् ।\nबिम्बाधरं चारुविशालनेत्रं बालं मुकुन्दं मनसा स्मरामि ॥ 4 ॥",
+      "translit": "Lambālakaṁ lambitahārayaṣṭiṁ śṛṅgāralīlāṅkitadantapaṅktim |\nBimbādharaṁ cāruviśālanetraṁ bālaṁ mukundaṁ manasā smarāmi || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "शिक्ये निधायाद्यपयोदधीनि बहिर्गतायां व्रजनायिकायाम् ।\nभुक्त्वा यथेष्टं कपटेन सुप्तं बालं मुकुन्दं मनसा स्मरामि ॥ 5 ॥",
+      "translit": "Śikye nidhāyādyapayodadhīni bahirgatāyāṁ vrajanāyikāyām |\nBhuktvā yatheṣṭaṁ kapaṭena suptaṁ bālaṁ mukundaṁ manasā smarāmi || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "कलिन्दजान्तस्थितकालियस्य फणाग्ररङ्गेनटनप्रियन्तम् ।\nतत्पुच्छहस्तं शरदिन्दुवक्त्रं बालं मुकुन्दं मनसा स्मरामि ॥ 6 ॥",
+      "translit": "Kalindajāntasthitakāliyasya phaṇāgraraṅgenaṭanapriyantam |\nTatpucchahastaṁ śaradinduvaktraṁ bālaṁ mukundaṁ manasā smarāmi || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "उलूखले बद्धमुदारशौर्यं उत्तुङ्गयुग्मार्जुन भङ्गलीलम् ।\nउत्फुल्लपद्मायत चारुनेत्रं बालं मुकुन्दं मनसा स्मरामि ॥ 7 ॥",
+      "translit": "Ulūkhale baddhamudāraśauryaṁ uttuṅgayugmārjuna bhaṅgalīlam |\nUtphullapadmāyata cārunetraṁ bālaṁ mukundaṁ manasā smarāmi || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "आलोक्य मातुर्मुखमादरेण स्तन्यं पिबन्तं सरसीरुहाक्षम् ।\nसच्चिन्मयं देवमनन्तरूपं बालं मुकुन्दं मनसा स्मरामि ॥ 8 ॥",
+      "translit": "Ālokya māturmukhamādareṇa stanyaṁ pibantaṁ sarasīruhākṣam |\nSaccinmayaṁ devamanantarūpaṁ bālaṁ mukundaṁ manasā smarāmi || 8 ||"
+    }
+  ]
+}

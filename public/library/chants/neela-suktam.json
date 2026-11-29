@@ -1,0 +1,26 @@
+{
+  "id": "neela-suktam",
+  "slug": "neela-suktam",
+  "title": "Neela Suktam",
+  "sanskritTitle": "नीला सूक्तम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ओ-ङ्गृ॒णा॒हि॒ ।\nघृ॒तव॑ती सवित॒राधि॑पत्यैः॒ पय॑स्वती॒रन्ति॒राशा॑नो अस्तु ।\nध्रु॒वा दि॒शां-विँष्णु॑प॒त्न्यघो॑रा॒-ऽस्येशा॑ना॒सह॑सो॒या म॒नोता᳚ ।",
+      "translit": "O-ṅgṛṇāhi |\nGhṛtavatī savitarādhipatyaiḥ payasvatīrantirāśāno astu |\nDhruvā diśāṁ-vim̐ṣṇupatnyaghorā-’syeśānāsahasoyā manotā᳚ |"
+    },
+    {
+      "label": "Passage 2",
+      "text": "बृह॒स्पति॑-र्मात॒रिश्वो॒त वा॒युस्स॑न्धुवा॒नावाता॑ अ॒भि नो॑ गृणन्तु ।\nवि॒ष्ट॒म्भो दि॒वोध॒रुणः॑ पृथि॒व्या अ॒स्येश्या॑ना॒ जग॑तो॒ विष्णु॑पत्नी ॥",
+      "translit": "Bṛhaspati-rmātariśvota vāyussandhuvānāvātā abhi no gṛṇantu |\nViṣṭambho divodharuṇaḥ pṛthivyā asyeśyānā jagato viṣṇupatnī ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ ||"
+    }
+  ]
+}

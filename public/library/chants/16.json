@@ -1,0 +1,200 @@
+{
+  "id": "16",
+  "slug": "aditya-hridayam",
+  "title": "Aditya Hridayam",
+  "deity": "Surya / Savitr",
+  "tradition": "Stotra",
+  "sourceBadge": "Valmiki Ramayana",
+  "stanzas": [
+    {
+      "text": "ततो युद्धपरिश्रान्तं समरे चिन्तया स्थितम्।\nरावणं चाग्रतो दृष्ट्वा युद्धाय समुपस्थितम्॥ १॥",
+      "translit": "Tato yuddhapariśrāntaṁ samare cintayā sthitam |\nRāvaṇaṁ cāgrato dṛṣṭvā yuddhāya samupasthitam || 1 ||",
+      "label": "Śloka 1",
+      "section": "I · Agastya’s Counsel (1–5)",
+      "meaning": "Beholding Sri Rama weary from battle and standing absorbed in deep thought as Ravana stood arrayed before him ready for combat—"
+    },
+    {
+      "text": "दैवतैश्च समागम्य द्रष्टुमभ्यागतो रणम्।\nउपागम्याब्रवीद्राममगस्त्यो भगवान् ऋषिः॥ २॥",
+      "translit": "Daivataiśca samāgamya draṣṭumabhyāgato raṇam |\nUpāgamyābravīdrāmamagastyo bhagavān ṛṣiḥ || 2 ||",
+      "label": "Śloka 2",
+      "section": "I · Agastya’s Counsel (1–5)",
+      "meaning": "The revered Sage Agastya, who had arrived with the celestials to witness the great conflict, approached Rama and spoke these timeless words:"
+    },
+    {
+      "text": "राम राम महाबाहो शृणु गुह्यं सनातनम्।\nयेन सर्वानरीन् वत्स समरे विजयिष्यसि॥ ३॥",
+      "translit": "Rāma rāma mahābāho śṛṇu guhyaṁ sanātanam |\nYena sarvānarīn vatsa samare vijayiṣyasi || 3 ||",
+      "label": "Śloka 3",
+      "section": "I · Agastya’s Counsel (1–5)",
+      "meaning": "“O Rama, mighty-armed Rama, listen to this eternal secret wisdom, through which, my beloved child, you shall conquer every adversary in battle."
+    },
+    {
+      "text": "आदित्यहृदयं पुण्यं सर्वशत्रुविनाशनम्।\nजयावहं जपेन्नित्यम् अक्षय्यं परमं शिवम्॥ ४॥",
+      "translit": "Ādityahṛdayaṁ puṇyaṁ sarvaśatruvināśanam |\nJayāvahaṁ japennityam akṣayyaṁ paramaṁ śivam || 4 ||",
+      "label": "Śloka 4",
+      "section": "I · Agastya’s Counsel (1–5)",
+      "meaning": "This sacred Aditya Hridayam—the Heart of the Sun—dissolves all foes, brings unfailing victory when chanted daily, and bestows imperishable supreme auspiciousness."
+    },
+    {
+      "text": "सर्वमङ्गलमाङ्गल्यं सर्वपापप्रणाशनम्।\nचिन्ताशोकप्रशमनम् आयुर्वर्धनमुत्तमम्॥ ५॥",
+      "translit": "Sarvamaṅgalamāṅgalyaṁ sarvapāpapraṇāśanam |\nCintāśokapraśamanam āyurvardhanamuttamam || 5 ||",
+      "label": "Śloka 5",
+      "section": "I · Agastya’s Counsel (1–5)"
+    },
+    {
+      "text": "रश्मिमंतं समुद्यन्तं देवासुरनमस्कृतम्।\nपूजयस्व विवस्वन्तं भास्करं भुवनेश्वरम्॥ ६॥",
+      "translit": "Raśmimaṁtaṁ samudyantaṁ devāsuranamaskṛtam |\nPūjayasva vivasvantaṁ bhāskaraṁ bhuvaneśvaram || 6 ||",
+      "label": "Śloka 6",
+      "section": "II · Hymn to the Cosmic Sun (6–24)",
+      "meaning": "Worship the rising Sun-Lord crowned with rays, honored by Devas and Asuras alike, illuminator of all worlds!"
+    },
+    {
+      "text": "सर्वदेवात्मको ह्येष तेजस्वी रश्मिभावनः।\nएष देवासुरगणाँल्लोकान् पाति गभस्तिभिः॥ ७॥",
+      "translit": "Sarvadevātmako hyeṣa tejasvī raśmibhāvanaḥ |\nEṣa devāsuragaṇām̐llokān pāti gabhastibhiḥ || 7 ||",
+      "label": "Śloka 7",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "एष ब्रह्मा च विष्णुश्च शिवः स्कन्दः प्रजापतिः।\nमहेन्द्रो धनदः कालो यमः सोमो ह्यपां पतिः॥ ८॥",
+      "translit": "Eṣa brahmā ca viṣṇuśca śivaḥ skandaḥ prajāpatiḥ |\nMahendro dhanadaḥ kālo yamaḥ somo hyapāṁ patiḥ || 8 ||",
+      "label": "Śloka 8",
+      "section": "II · Hymn to the Cosmic Sun (6–24)",
+      "meaning": "He is Brahma, Vishnu, Shiva, Skanda, Prajapati, Indra, Kubera, Time, Yama, Soma, and Varuna—the cosmic Life supporting all."
+    },
+    {
+      "text": "पितरो वसवः साध्या ह्यश्विनौ मरुतो मनुः।\nवायुर्वह्निः प्रजाप्राण ऋतुकर्ता प्रभाकरः॥ ९॥",
+      "translit": "Pitaro vasavaḥ sādhyā hyaśvinau maruto manuḥ |\nVāyurvahniḥ prajāprāṇa ṛtukartā prabhākaraḥ || 9 ||",
+      "label": "Śloka 9",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "आदित्यः सविता सूर्यः खगः पूषा गभस्तिमान्।\nसुवर्णसदृशो भानुर्हिरण्यरेता दिवाकरः॥ १०॥",
+      "translit": "Ādityaḥ savitā sūryaḥ khagaḥ pūṣā gabhastimān |\nSuvarṇasadṛśo bhānurhiraṇyaretā divākaraḥ || 10 ||",
+      "label": "Śloka 10",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "हरिदश्वः सहस्रार्चिः सप्तसप्तिर्मरीचिमान्।\nतिमिरोन्मथनः शम्भुस्त्वष्टा मार्ताण्ड अंशुमान्॥ ११॥",
+      "translit": "Haridaśvaḥ sahasrārciḥ saptasaptirmarīcimān |\nTimironmathanaḥ śambhustvaṣṭā mārtāṇḍa aṁśumān || 11 ||",
+      "label": "Śloka 11",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "हिरण्यगर्भः शिशिरस्तपनो भास्करो रविः।\nअग्निगर्भोऽदितेः पुत्रः शङ्खः शिशिरनाशनः॥ १२॥",
+      "translit": "Hiraṇyagarbhaḥ śiśirastapano bhāskaro raviḥ |\nAgnigarbho’diteḥ putraḥ śaṅkhaḥ śiśiranāśanaḥ || 12 ||",
+      "label": "Śloka 12",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "व्योमनाथस्तमोभेदी ऋग्यजुःसामपारगः।\nघनवृष्टिरपां मित्रो विन्ध्यवीथीप्लवङ्गमः॥ १३॥",
+      "translit": "Vyomanāthastamobhedī ṛgyajuḥsāmapāragaḥ |\nGhanavṛṣṭirapāṁ mitro vindhyavīthīplavaṅgamaḥ || 13 ||",
+      "label": "Śloka 13",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "आतपी मण्डली मृत्युः पिङ्गलः सर्वतापनः।\nकविर्विश्वो महातेजाः रक्तः सर्वभवोद्भवः॥ १४\nनक्षत्रग्रहताराणामधिपो विश्वभावनः।\nतेजसामपि तेजस्वी द्वादशात्मन् नमोऽस्तु ते॥ १५॥",
+      "translit": "Ātapī maṇḍalī mṛtyuḥ piṅgalaḥ sarvatāpanaḥ |\nKavirviśvo mahātejāḥ raktaḥ sarvabhavodbhavaḥ || 14\nNakṣatragrahatārāṇāmadhipo viśvabhāvanaḥ |\nTejasāmapi tejasvī dvādaśātman namo’stu te || 15 ||",
+      "label": "Śloka 14",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "नमः पूर्वाय गिरये पश्चिमायाद्रये नमः।\nज्योतिर्गणानां पतये दिनाधिपतये नमः॥ १६॥",
+      "translit": "Namaḥ pūrvāya giraye paścimāyādraye namaḥ |\nJyotirgaṇānāṁ pataye dinādhipataye namaḥ || 16 ||",
+      "label": "Śloka 15",
+      "section": "II · Hymn to the Cosmic Sun (6–24)",
+      "meaning": "Salutations to the Awakener of the lotus, fierce and swift, primeval Creator of the universe, radiant Hero piercing darkness and inspiring every witness!"
+    },
+    {
+      "text": "जयाय जयभद्राय हर्यश्वाय नमो नमः।\nनमो नमः सहस्रांशो आदित्याय नमो नमः॥ १७॥",
+      "translit": "Jayāya jayabhadrāya haryaśvāya namo namaḥ |\nNamo namaḥ sahasrāṁśo ādityāya namo namaḥ || 17 ||",
+      "label": "Śloka 16",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "नम उग्राय वीराय सारङ्गाय नमो नमः।\nनमः पद्मप्रबोधाय मार्ताण्डाय नमो नमः॥ १८॥",
+      "translit": "Nama ugrāya vīrāya sāraṅgāya namo namaḥ |\nNamaḥ padmaprabodhāya mārtāṇḍāya namo namaḥ || 18 ||",
+      "label": "Śloka 17",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "ब्रह्मेशानाच्युतेशाय सूर्यायादित्यवर्चसे।\nभास्वते सर्वभक्षाय रौद्राय वपुषे नमः॥ १९॥",
+      "translit": "Brahmeśānācyuteśāya sūryāyādityavarcase |\nBhāsvate sarvabhakṣāya raudrāya vapuṣe namaḥ || 19 ||",
+      "label": "Śloka 18",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "तमोघ्नाय हिमघ्नाय शत्रुघ्नायामितात्मने।\nकृतघ्नघ्नाय देवाय ज्योतिषां पतये नमः॥ २०॥",
+      "translit": "Tamoghnāya himaghnāya śatrughnāyāmitātmane |\nKṛtaghnaghnāya devāya jyotiṣāṁ pataye namaḥ || 20 ||",
+      "label": "Śloka 19",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "तप्तचामीकराभाय वह्नये विश्वकर्मणे।\nनमस्तमोऽभिनिघ्नाय रुचये लोकसाक्षिणे॥ २१॥",
+      "translit": "Taptacāmīkarābhāya vahnaye viśvakarmaṇe |\nNamastamo’bhinighnāya rucaye lokasākṣiṇe || 21 ||",
+      "label": "Śloka 20",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "नाशयत्येष वै भूतं तदेव सृजति प्रभुः।\nपायत्येष तपत्येष वर्षत्येष गभस्तिभिः॥ २२॥",
+      "translit": "Nāśayatyeṣa vai bhūtaṁ tadeva sṛjati prabhuḥ |\nPāyatyeṣa tapatyeṣa varṣatyeṣa gabhastibhiḥ || 22 ||",
+      "label": "Śloka 21",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "एष सुप्तेषु जागर्ति भूतेषु परिनिष्ठितः।\nएष एवाग्निहोत्रं च फलं चैवाग्निहोत्रिणाम्॥ २३॥",
+      "translit": "Eṣa supteṣu jāgarti bhūteṣu pariniṣṭhitaḥ |\nEṣa evāgnihotraṁ ca phalaṁ caivāgnihotriṇām || 23 ||",
+      "label": "Śloka 22",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "वेदाश्च क्रतवश्चैव क्रतूनां फलमेव च।\nयानि कृत्यानि लोकेषु सर्व एष रविः प्रभुः॥ २४॥",
+      "translit": "Vedāśca kratavaścaiva kratūnāṁ phalameva ca |\nYāni kṛtyāni lokeṣu sarva eṣa raviḥ prabhuḥ || 24 ||",
+      "label": "Śloka 23",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "फलश्रुतिः॥\nएनमापत्सु कृच्छ्रेषु कान्तारेषु भयेषु च।\nकीर्तयन् पुरुषः कश्चिन्नावसीदति राघव॥ २५॥",
+      "translit": "Phalaśrutiḥ ||\nEnamāpatsu kṛcchreṣu kāntāreṣu bhayeṣu ca |\nKīrtayan puruṣaḥ kaścinnāvasīdati rāghava || 25 ||",
+      "label": "Śloka 24",
+      "section": "II · Hymn to the Cosmic Sun (6–24)"
+    },
+    {
+      "text": "पूजयस्वैनमेकाग्रो देवदेवं जगत्पतिम्।\nएतत् त्रिगुणितं जप्त्वा युद्धेषु विजयिष्यसि॥ २६॥",
+      "translit": "Pūjayasvainamekāgro devadevaṁ jagatpatim |\nEtat triguṇitaṁ japtvā yuddheṣu vijayiṣyasi || 26 ||",
+      "label": "Śloka 25",
+      "section": "III · Benediction & Victory (25–30)",
+      "meaning": "Whoever holds this hymn in heart amid peril, sorrow, wilderness, or fear, O Kakutstha, never falters or loses courage."
+    },
+    {
+      "text": "अस्मिन् क्षणे महाबाहो रावणं त्वं वधिष्यसि।\nएवमुक्त्वा तदागस्त्यो जगाम च यथागतम्॥ २७॥",
+      "translit": "Asmin kṣaṇe mahābāho rāvaṇaṁ tvaṁ vadhiṣyasi |\nEvamuktvā tadāgastyo jagāma ca yathāgatam || 27 ||",
+      "label": "Śloka 26",
+      "section": "III · Benediction & Victory (25–30)",
+      "meaning": "Worship now with one-pointed devotion that God of Gods, Sovereign of the cosmos; reciting this thrice, you shall triumph swiftly in battle.”"
+    },
+    {
+      "text": "एतच्छ्रुत्वा महातेजा नष्टशोकोऽभवत्तदा।\nधारयामास सुप्रीतो राघवः प्रयतात्मवान्॥ २८॥",
+      "translit": "Etacchrutvā mahātejā naṣṭaśoko’bhavattadā |\nDhārayāmāsa suprīto rāghavaḥ prayatātmavān || 28 ||",
+      "label": "Śloka 27",
+      "section": "III · Benediction & Victory (25–30)"
+    },
+    {
+      "text": "आदित्यं प्रेक्ष्य जप्त्वा तु परं हर्षमवाप्तवान्।\nत्रिराचम्य शुचिर्भूत्वा धनुरादाय वीर्यवान्॥ २९॥",
+      "translit": "Ādityaṁ prekṣya japtvā tu paraṁ harṣamavāptavān |\nTrirācamya śucirbhūtvā dhanurādāya vīryavān || 29 ||",
+      "label": "Śloka 28",
+      "section": "III · Benediction & Victory (25–30)"
+    },
+    {
+      "text": "रावणं प्रेक्ष्य हृष्टात्मा युद्धाय समुपागमत्।\nसर्वयत्नेन महता वधे तस्य धृतोऽभवत्॥ ३०॥",
+      "translit": "Rāvaṇaṁ prekṣya hṛṣṭātmā yuddhāya samupāgamat |\nSarvayatnena mahatā vadhe tasya dhṛto’bhavat || 30 ||",
+      "label": "Śloka 29",
+      "section": "III · Benediction & Victory (25–30)"
+    },
+    {
+      "text": "अथ रविरवदन्निरीक्ष्य रामं मुदितमनाः परमं प्रहृष्यमाणः।\nनिशिचरपतिसंक्षयं विदित्वा सुरगणमध्यगतो वचस्त्वरेति॥ ३१॥",
+      "translit": "Atha raviravadannirīkṣya rāmaṁ muditamanāḥ paramaṁ prahṛṣyamāṇaḥ |\nNiśicarapatisaṁkṣayaṁ viditvā suragaṇamadhyagato vacastvareti || 31 ||",
+      "label": "Śloka 30",
+      "section": "III · Benediction & Victory (25–30)",
+      "meaning": "Gazing toward the Sun and filled with serene rapture, Rama grew utterly fearless; beholding him, Surya rejoiced amidst the celestials, blessing his imminent victory."
+    }
+  ]
+}

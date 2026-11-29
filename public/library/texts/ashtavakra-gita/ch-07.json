@@ -1,0 +1,101 @@
+{
+  "slug": "ashtavakra-gita",
+  "number": 7,
+  "sanskritLabel": "प्रकरण 7",
+  "subtitle": "Tranquil and Boundless Ocean of the Self",
+  "title": "Santa — Tranquil and Boundless Ocean of the Self",
+  "slokaRange": "Verses 1–5",
+  "summary": "Janaka says that the knower of the self is one who is firmly poised in the expansive or limitless experience and sees only one and therefore the world appearances create no impact either favourable or unfavourable in him; nor do they generate attraction or repulsion towards them.",
+  "audioUrl": "https://archive.org/download/ashtaavakra-gita/ASHTAAVAKRA%20GITA%201%20to%2017.mp3",
+  "audioDurationSec": 2362,
+  "chapterStartSec": 993.5,
+  "chapterEndSec": 1066,
+  "hindiAudioUrl": "https://archive.org/download/AshtavakraGitaHindiAudiobook/Adhyaay%2004%20to%2009.mp3",
+  "hindiAudioDurationSec": 648,
+  "hindiStartSec": 294.6,
+  "hindiEndSec": 395,
+  "hindiLabel": "Adhyaay 7",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "मय्यनंतमहांभोधौ",
+        "विश्वपोत इतस्ततः।",
+        "भ्रमति स्वांतवातेन न",
+        "ममास्त्यसहिष्णुता॥"
+      ],
+      "iast": [
+        "mayyanantamahaambhodhau",
+        "vishvapota itastatah.",
+        "bhramati svaantavaatena na",
+        "mamaastyasahishnutaa.."
+      ],
+      "translation": "Janaka said: In the infinite ocean of myself the world boat drifts here and there, moved by its own inner wind. I am not put out by that.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "मय्यनंतमहांभोधौ",
+        "जगद्वीचिः स्वभावतः।",
+        "उदेतु वास्तमायातु",
+        "न मे वृद्धिर्न च क्षतिः॥"
+      ],
+      "iast": [
+        "mayyanantamahaambhodhau",
+        "yagadveechih svabhaavatah.",
+        "udetu vaastamaayaatu",
+        "na me vriddhirna cha kshatih.."
+      ],
+      "translation": "Whether the world wave of its own nature rises or disappears in the infinite ocean of myself, I neither gain nor lose anything by that.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "मय्यनंतमहांभोधौ",
+        "विश्वं नाम विकल्पना।",
+        "अतिशांतो निराकार",
+        "एतदेवाहमास्थितः॥"
+      ],
+      "iast": [
+        "mayyanantamahaambhodhau",
+        "vishvam naama vikalpanaa.",
+        "atishaanto niraakaara",
+        "etadevaahamaasthitah.."
+      ],
+      "translation": "It is in the infinite ocean of myself that the mind-creation called the world takes place. I am supremely peaceful and formless, and I remain as such.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "नात्मा भावेषु नो भावस्-",
+        "तत्रानन्ते निरंजने।",
+        "इत्यसक्तोऽस्पृहः शान्त एतदेवाहमास्थितः॥"
+      ],
+      "iast": [
+        "naatmaa bhaaveshu no bhaavas-",
+        "tatraanante niranjane.",
+        "ityasakto'sprihah shaanta etadevaahamaasthitah.."
+      ],
+      "translation": "My true nature is not contained in objects, nor does any object exist in it, for it is infinite and spotless. So it is unattached, desireless and at peace, and I remain as such.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 5,
+      "devanagari": [
+        "अहो चिन्मात्रमेवाहं",
+        "इन्द्रजालोपमं जगत्।",
+        "अतो मम कथं कुत्र हेयोपादेयकल्पना॥"
+      ],
+      "iast": [
+        "aho chinmaatramevaaham",
+        "indrajaalopamam jagat.",
+        "ato mama katham kutra heyopaadeyakalpanaa.."
+      ],
+      "translation": "I am pure consciousness, and the world is like a magician’s show. How could I imagine there is anything there to take up or reject?",
+      "translator": "John Richards"
+    }
+  ]
+}

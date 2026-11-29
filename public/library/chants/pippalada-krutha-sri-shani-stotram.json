@@ -1,0 +1,31 @@
+{
+  "id": "pippalada-krutha-sri-shani-stotram",
+  "slug": "pippalada-krutha-sri-shani-stotram",
+  "title": "Pippalada Krutha Sri Shani Stotram",
+  "sanskritTitle": "पिप्पलाद कृत श्री षनि स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नमोऽस्तु कोणसंस्थाय पिङ्गलाय नमोऽस्तु ते । [क्रोध]\nनमस्ते बभ्रुरूपाय कृष्णाय च नमोऽस्तु ते ॥ 1 ॥",
+      "translit": "Namo’stu koṇasaṁsthāya piṅgalāya namo’stu te | [krodha]\nNamaste babhrurūpāya kṛṣṇāya ca namo’stu te || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "नमस्ते रौद्रदेहाय नमस्ते चान्तकाय च ।\nनमस्ते यमसञ्ज्ञाय नमस्ते सौरये विभो ॥ 2 ॥",
+      "translit": "Namaste raudradehāya namaste cāntakāya ca |\nNamaste yamasañjñāya namaste sauraye vibho || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "नमस्ते मन्दसञ्ज्ञाय शनैश्चर नमोऽस्तु ते ।\nप्रसादं कुरु देवेश दीनस्य प्रणतस्य च ॥ 3 ॥",
+      "translit": "Namaste mandasañjñāya śanaiścara namo’stu te |\nPrasādaṁ kuru deveśa dīnasya praṇatasya ca || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "इति पिप्पलाद कृत श्री शनि स्तोत्रम् ।",
+      "translit": "Iti pippalāda kṛta śrī śani stotram |"
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "12",
+  "slug": "bhaja-govindam",
+  "title": "Bhaja Govindam",
+  "deity": "Govinda / Krishna",
+  "tradition": "Bhajan",
+  "sourceBadge": "Adi Shankaracharya",
+  "stanzas": [
+    {
+      "text": "भजगोविन्दं भजगोविन्दं\nगोविन्दं भजमूढमते ।\nसंप्राप्ते सन्निहिते काले\nनहि नहि रक्षति डुकृञ्करणे ॥ १॥",
+      "translit": "Bhajagovindaṁ bhajagovindaṁ\nGovindaṁ bhajamūḍhamate |\nSaṁprāpte sannihite kāle\nNahi nahi rakṣati ḍukṛñkaraṇe || 1 ||",
+      "label": "Verse 1",
+      "section": "I · Dvādaśamañjarikā (1–12)",
+      "meaning": "Adore Govinda, adore Govinda, adore Govinda, O deluded mind! When the appointed hour of departure draws near, grammatical rules and dry scholarship will never save you."
+    },
+    {
+      "text": "मूढ जहीहि धनागमतृष्णां\nकुरु सद्बुद्धिं मनसि वितृष्णाम्।\nयल्लभसे निजकर्मोपात्तं\nवित्तं तेन विनोदय चित्तम् ॥ २॥",
+      "translit": "Mūḍha jahīhi dhanāgamatṛṣṇāṁ\nKuru sadbuddhiṁ manasi vitṛṣṇām |\nYallabhase nijakarmopāttaṁ\nVittaṁ tena vinodaya cittam || 2 ||",
+      "label": "Verse 2",
+      "section": "I · Dvādaśamañjarikā (1–12)",
+      "meaning": "Abandon the feverish thirst for hoarding wealth, O mind, and cultivate dispassionate clarity within; cherish contentment with whatever comes naturally through honest action."
+    },
+    {
+      "text": "नारीस्तनभर नाभीदेशं\nदृष्ट्वा मागामोहावेशम् ।\nएतन्मांसावसादि विकारं\nमनसि विचिन्तय वारं वारम् ॥ ३॥",
+      "translit": "Nārīstanabhara nābhīdeśaṁ\nDṛṣṭvā māgāmohāveśam |\nEtanmāṁsāvasādi vikāraṁ\nManasi vicintaya vāraṁ vāram || 3 ||",
+      "label": "Verse 3",
+      "section": "I · Dvādaśamañjarikā (1–12)"
+    },
+    {
+      "text": "नलिनीदलगत जलमतितरलं\nतद्वज्जीवितमतिशयचपलम् ।\nविद्धि व्याध्यभिमानग्रस्तं\nलोकं शोकहतं च समस्तम् ॥ ४॥",
+      "translit": "Nalinīdalagata jalamatitaralaṁ\nTadvajjīvitamatiśayacapalam |\nViddhi vyādhyabhimānagrastaṁ\nLokaṁ śokahataṁ ca samastam || 4 ||",
+      "label": "Verse 4",
+      "section": "I · Dvādaśamañjarikā (1–12)",
+      "meaning": "Unsteady as a droplet of water trembling upon a lotus leaf is fleeting life; know that the whole world remains caught in sorrow, ego, and restlessness."
+    },
+    {
+      "text": "यावद्वित्तोपार्जन सक्तः\nस्तावन्निज परिवारो रक्तः ।\nपश्चाज्जीवति जर्जर देहे\nवार्तां कोऽपि न पृच्छति गेहे ॥ ५॥",
+      "translit": "Yāvadvittopārjana saktaḥ\nStāvannija parivāro raktaḥ |\nPaścājjīvati jarjara dehe\nVārtāṁ ko’pi na pṛcchati gehe || 5 ||",
+      "label": "Verse 5",
+      "section": "I · Dvādaśamañjarikā (1–12)"
+    },
+    {
+      "text": "यावत्पवनो निवसति देहे\nतावत्पृच्छति कुशलं गेहे ।\nगतवति वायौ देहापाये\nभार्या बिभ्यति तस्मिन्काये ॥ ६॥",
+      "translit": "Yāvatpavano nivasati dehe\nTāvatpṛcchati kuśalaṁ gehe |\nGatavati vāyau dehāpāye\nBhāryā bibhyati tasminkāye || 6 ||",
+      "label": "Verse 6",
+      "section": "I · Dvādaśamañjarikā (1–12)"
+    },
+    {
+      "text": "बालस्तावत्क्रीडासक्तः\nतरुणस्तावत्तरुणीसक्तः ।\nवृद्धस्तावच्चिन्तासक्तः\nपरे ब्रह्मणि कोऽपि न सक्तः ॥ ७॥",
+      "translit": "Bālastāvatkrīḍāsaktaḥ\nTaruṇastāvattaruṇīsaktaḥ |\nVṛddhastāvaccintāsaktaḥ\nPare brahmaṇi ko’pi na saktaḥ || 7 ||",
+      "label": "Verse 7",
+      "section": "I · Dvādaśamañjarikā (1–12)",
+      "meaning": "In childhood absorbed in play, in youth enchanted by romance, in old age weighed down by anxiety—alas, almost no one pauses to commune with Supreme Brahman."
+    },
+    {
+      "text": "काते कान्ता कस्ते पुत्रः\nसंसारोऽयमतीव विचित्रः ।\nकस्य त्वं कः कुत आयातः\nतत्त्वं चिन्तय तदिह भ्रातः ॥ ८॥",
+      "translit": "Kāte kāntā kaste putraḥ\nSaṁsāro’yamatīva vicitraḥ |\nKasya tvaṁ kaḥ kuta āyātaḥ\nTattvaṁ cintaya tadiha bhrātaḥ || 8 ||",
+      "label": "Verse 8",
+      "section": "I · Dvādaśamañjarikā (1–12)",
+      "meaning": "Who is your spouse, who is your child? Wondrously transient is this worldly wheel! Whose are you, and whence have you come? Inquire deeply into that Truth here and now, O brother."
+    },
+    {
+      "text": "सत्सङ्गत्वे निस्स्ङ्गत्वं\nनिस्सङ्गत्वे निर्मोहत्वम् ।\nनिर्मोहत्वे निश्चलतत्त्वं\nनिश्चलतत्त्वे जीवन्मुक्तिः ॥ ९॥",
+      "translit": "Satsaṅgatve nissṅgatvaṁ\nNissaṅgatve nirmohatvam |\nNirmohatve niścalatattvaṁ\nNiścalatattve jīvanmuktiḥ || 9 ||",
+      "label": "Verse 9",
+      "section": "I · Dvādaśamañjarikā (1–12)"
+    },
+    {
+      "text": "वयसिगते कः कामविकारः\nशुष्के नीरे कः कासारः ।\nक्षीणेवित्ते कः परिवारः\nज्ञाते तत्त्वे कः संसारः ॥ १०॥",
+      "translit": "Vayasigate kaḥ kāmavikāraḥ\nŚuṣke nīre kaḥ kāsāraḥ |\nKṣīṇevitte kaḥ parivāraḥ\nJñāte tattve kaḥ saṁsāraḥ || 10 ||",
+      "label": "Verse 10",
+      "section": "I · Dvādaśamañjarikā (1–12)"
+    },
+    {
+      "text": "मा कुरु धन जन यौवन गर्वं\nहरति निमेषात्कालः सर्वम् ।\nमायामयमिदमखिलं हित्वा\nब्रह्मपदं त्वं प्रविश विदित्वा ॥ ११॥",
+      "translit": "Mā kuru dhana jana yauvana garvaṁ\nHarati nimeṣātkālaḥ sarvam |\nMāyāmayamidamakhilaṁ hitvā\nBrahmapadaṁ tvaṁ praviśa viditvā || 11 ||",
+      "label": "Verse 11",
+      "section": "I · Dvādaśamañjarikā (1–12)"
+    },
+    {
+      "text": "दिनयामिन्यौ सायं प्रातः\nशिशिरवसन्तौ पुनरायातः ।\nकालः क्रीडति गच्छत्यायुः\nतदपि न मुञ्चत्याशावायुः ॥ १२॥",
+      "translit": "Dinayāminyau sāyaṁ prātaḥ\nŚiśiravasantau punarāyātaḥ |\nKālaḥ krīḍati gacchatyāyuḥ\nTadapi na muñcatyāśāvāyuḥ || 12 ||",
+      "label": "Verse 12",
+      "section": "I · Dvādaśamañjarikā (1–12)",
+      "meaning": "Day and night, dusk and dawn, winter and spring return again and again; time plays on and life slips away, yet the wind of restless desire never subsides."
+    },
+    {
+      "text": "द्वादशमञ्जरिकाभिरशेषः\nकथितो वैयाकरणस्यैषः ।\nउपदेशो भूद्विद्यानिपुणैः\nश्रीमच्छन्करभगवच्छरणैः ॥ १२अ ॥",
+      "translit": "Dvādaśamañjarikābhiraśeṣaḥ\nKathito vaiyākaraṇasyaiṣaḥ |\nUpadeśo bhūdvidyānipuṇaiḥ\nŚrīmacchankarabhagavaccharaṇaiḥ || 12a ||",
+      "label": "Verse 13",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "काते कान्ता धन गतचिन्ता\nवातुल किं तव नास्ति नियन्ता ।\nत्रिजगति सज्जनसं गतिरैका\nभवति भवार्णवतरणे नौका ॥ १३॥",
+      "translit": "Kāte kāntā dhana gatacintā\nVātula kiṁ tava nāsti niyantā |\nTrijagati sajjanasaṁ gatiraikā\nBhavati bhavārṇavataraṇe naukā || 13 ||",
+      "label": "Verse 14",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "जटिलो मुण्डी लुञ्छितकेशः\nकाषायाम्बरबहुकृतवेषः ।\nपश्यन्नपि चन पश्यति मूढः\nउदरनिमित्तं बहुकृतवेषः ॥ १४॥",
+      "translit": "Jaṭilo muṇḍī luñchitakeśaḥ\nKāṣāyāmbarabahukṛtaveṣaḥ |\nPaśyannapi cana paśyati mūḍhaḥ\nUdaranimittaṁ bahukṛtaveṣaḥ || 14 ||",
+      "label": "Verse 15",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "अङ्गं गलितं पलितं मुण्डं\nदशनविहीनं जतं तुण्डम् ।\nवृद्धो याति गृहीत्वा दण्डं\nतदपि न मुञ्चत्याशापिण्डम् ॥ १५॥",
+      "translit": "Aṅgaṁ galitaṁ palitaṁ muṇḍaṁ\nDaśanavihīnaṁ jataṁ tuṇḍam |\nVṛddho yāti gṛhītvā daṇḍaṁ\nTadapi na muñcatyāśāpiṇḍam || 15 ||",
+      "label": "Verse 16",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "अग्रे वह्निः पृष्ठेभानुः\nरात्रौ चुबुकसमर्पितजानुः ।\nकरतलभिक्षस्तरुतलवासः\nतदपि न मुञ्चत्याशापाशः ॥ १६॥",
+      "translit": "Agre vahniḥ pṛṣṭhebhānuḥ\nRātrau cubukasamarpitajānuḥ |\nKaratalabhikṣastarutalavāsaḥ\nTadapi na muñcatyāśāpāśaḥ || 16 ||",
+      "label": "Verse 17",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "कुरुते गङ्गासागरगमनं\nव्रतपरिपालनमथवा दानम् ।\nज्ञानविहिनः सर्वमतेन\nमुक्तिं न भजति जन्मशतेन ॥ १७॥",
+      "translit": "Kurute gaṅgāsāgaragamanaṁ\nVrataparipālanamathavā dānam |\nJñānavihinaḥ sarvamatena\nMuktiṁ na bhajati janmaśatena || 17 ||",
+      "label": "Verse 18",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "सुर मंदिर तरु मूल निवासः\nशय्या भूतल मजिनं वासः ।\nसर्व परिग्रह भोग त्यागः\nकस्य सुखं न करोति विरागः ॥ १८॥",
+      "translit": "Sura maṁdira taru mūla nivāsaḥ\nŚayyā bhūtala majinaṁ vāsaḥ |\nSarva parigraha bhoga tyāgaḥ\nKasya sukhaṁ na karoti virāgaḥ || 18 ||",
+      "label": "Verse 19",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "योगरतो वाभोगरतोवा\nसङ्गरतो वा सङ्गवीहिनः ।\nयस्य ब्रह्मणि रमते चित्तं\nनन्दति नन्दति नन्दत्येव ॥ १९॥",
+      "translit": "Yogarato vābhogaratovā\nSaṅgarato vā saṅgavīhinaḥ |\nYasya brahmaṇi ramate cittaṁ\nNandati nandati nandatyeva || 19 ||",
+      "label": "Verse 20",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "भगवद् गीता किञ्चिदधीता\nगङ्गा जललव कणिकापीता ।\nसकृदपि येन मुरारि समर्चा\nक्रियते तस्य यमेन न चर्चा ॥ २०॥",
+      "translit": "Bhagavad gītā kiñcidadhītā\nGaṅgā jalalava kaṇikāpītā |\nSakṛdapi yena murāri samarcā\nKriyate tasya yamena na carcā || 20 ||",
+      "label": "Verse 21",
+      "section": "II · Caturdaśamañjarikā (13–26)",
+      "meaning": "Born again, dying again, and resting again in a mother’s womb—hard indeed to cross is this boundless ocean of samsara; save me through compassion, O Murari."
+    },
+    {
+      "text": "पुनरपि जननं पुनरपि मरणं\nपुनरपि जननी जठरे शयनम् ।\nइह संसारे बहुदुस्तारे\nकृपयाऽपारे पाहि मुरारे ॥ २१॥",
+      "translit": "Punarapi jananaṁ punarapi maraṇaṁ\nPunarapi jananī jaṭhare śayanam |\nIha saṁsāre bahudustāre\nKṛpayā’pāre pāhi murāre || 21 ||",
+      "label": "Verse 22",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "रथ्या चर्पट विरचित कन्थः\nपुण्यापुण्य विवर्जित पन्थः ।\nयोगी योगनियोजित चित्तो\nरमते बालोन्मत्तवदेव ॥ २२॥",
+      "translit": "Rathyā carpaṭa viracita kanthaḥ\nPuṇyāpuṇya vivarjita panthaḥ |\nYogī yoganiyojita citto\nRamate bālonmattavadeva || 22 ||",
+      "label": "Verse 23",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "कस्त्वं कोऽहं कुत आयातः\nका मे जननी को मे तातः ।\nइति परिभावय सर्वमसारम्\nविश्वं त्यक्त्वा स्वप्न विचारम् ॥ २३॥",
+      "translit": "Kastvaṁ ko’haṁ kuta āyātaḥ\nKā me jananī ko me tātaḥ |\nIti paribhāvaya sarvamasāram\nViśvaṁ tyaktvā svapna vicāram || 23 ||",
+      "label": "Verse 24",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "त्वयि मयि चान्यत्रैको विष्णुः\nव्यर्थं कुप्यसि मय्यसहिष्णुः ।\nभव समचित्तः सर्वत्र त्वं\nवाञ्छस्यचिराद्यदि विष्णुत्वम् ॥ २४॥",
+      "translit": "Tvayi mayi cānyatraiko viṣṇuḥ\nVyarthaṁ kupyasi mayyasahiṣṇuḥ |\nBhava samacittaḥ sarvatra tvaṁ\nVāñchasyacirādyadi viṣṇutvam || 24 ||",
+      "label": "Verse 25",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "शत्रौ मित्रे पुत्रे बन्धौ\nमा कुरु यत्नं विग्रहसन्धौ ।\nसर्वस्मिन्नपि पश्यात्मानं\nसर्वत्रोत्सृज भेदाज्ञानम् ॥ २५॥",
+      "translit": "Śatrau mitre putre bandhau\nMā kuru yatnaṁ vigrahasandhau |\nSarvasminnapi paśyātmānaṁ\nSarvatrotsṛja bhedājñānam || 25 ||",
+      "label": "Verse 26",
+      "section": "II · Caturdaśamañjarikā (13–26)"
+    },
+    {
+      "text": "कामं क्रोधं लोभं मोहं\nत्यक्त्वाऽत्मानं भावय कोऽहम् ।\nआत्मज्ञान विहीना मूढाः\nते पच्यन्ते नरकनिगूढाः ॥ २६॥",
+      "translit": "Kāmaṁ krodhaṁ lobhaṁ mohaṁ\nTyaktvā’tmānaṁ bhāvaya ko’ham |\nĀtmajñāna vihīnā mūḍhāḥ\nTe pacyante narakanigūḍhāḥ || 26 ||",
+      "label": "Verse 27",
+      "section": "III · Concluding Wisdom (27–33)",
+      "meaning": "Recite the Bhagavad Gita and Sahasranama, contemplate the form of the Lord of Lakshmi, guide the mind into the company of the wise, and share generously with those in need."
+    },
+    {
+      "text": "गेयं गीता नाम सहस्रं\nध्येयं श्रीपति रूपमजस्रम् ।\nनेयं सज्जन सङ्गे चित्तं\nदेयं दीनजनाय च वित्तम् ॥ २७॥",
+      "translit": "Geyaṁ gītā nāma sahasraṁ\nDhyeyaṁ śrīpati rūpamajasram |\nNeyaṁ sajjana saṅge cittaṁ\nDeyaṁ dīnajanāya ca vittam || 27 ||",
+      "label": "Verse 28",
+      "section": "III · Concluding Wisdom (27–33)"
+    },
+    {
+      "text": "सुखतः क्रियते रामाभोगः\nपश्चाद्धन्त शरीरे रोगः ।\nयद्यपि लोके मरणं शरणं\nतदपि न मुञ्चति पापाचरणम् ॥ २८॥",
+      "translit": "Sukhataḥ kriyate rāmābhogaḥ\nPaścāddhanta śarīre rogaḥ |\nYadyapi loke maraṇaṁ śaraṇaṁ\nTadapi na muñcati pāpācaraṇam || 28 ||",
+      "label": "Verse 29",
+      "section": "III · Concluding Wisdom (27–33)"
+    },
+    {
+      "text": "अर्थमनर्थं भावय नित्यं\nनास्तिततः सुखलेशः सत्यम् ।\nपुत्रादपि धन भाजां भीतिः\nसर्वत्रैषा विहिआ रीतिः ॥ २९॥",
+      "translit": "Arthamanarthaṁ bhāvaya nityaṁ\nNāstitataḥ sukhaleśaḥ satyam |\nPutrādapi dhana bhājāṁ bhītiḥ\nSarvatraiṣā vihiā rītiḥ || 29 ||",
+      "label": "Verse 30",
+      "section": "III · Concluding Wisdom (27–33)"
+    },
+    {
+      "text": "प्राणायामं प्रत्याहारं\nनित्यानित्य विवेकविचारम् ।\nजाप्यसमेत समाधिविधानं\nकुर्ववधानं महदवधानम् ॥ ३०॥",
+      "translit": "Prāṇāyāmaṁ pratyāhāraṁ\nNityānitya vivekavicāram |\nJāpyasameta samādhividhānaṁ\nKurvavadhānaṁ mahadavadhānam || 30 ||",
+      "label": "Verse 31",
+      "section": "III · Concluding Wisdom (27–33)",
+      "meaning": "Devoted whole-heartedly to the lotus feet of the Guru, become free swiftly from worldly bondage; through serene mastery of senses and mind, behold the Divine shining within your own heart."
+    },
+    {
+      "text": "गुरुचरणाम्बुज निर्भर भकतः\nसंसारादचिराद्भव मुक्तः ।\nसेन्द्रियमानस नियमादेवं\nद्रक्ष्यसि निज हृदयस्थं देवम् ॥ ३१॥",
+      "translit": "Gurucaraṇāmbuja nirbhara bhakataḥ\nSaṁsārādacirādbhava muktaḥ |\nSendriyamānasa niyamādevaṁ\nDrakṣyasi nija hṛdayasthaṁ devam || 31 ||",
+      "label": "Verse 32",
+      "section": "III · Concluding Wisdom (27–33)"
+    },
+    {
+      "text": "मूढः कश्चन वैयाकरणो\nडुकृञ्करणाध्ययन धुरिणः ।\nश्रीमच्छम्कर भगवच्छिष्यै\nबोधित आसिच्छोधितकरणः ॥ ३२॥",
+      "translit": "Mūḍhaḥ kaścana vaiyākaraṇo\nḌukṛñkaraṇādhyayana dhuriṇaḥ |\nŚrīmacchamkara bhagavacchiṣyai\nBodhita āsicchodhitakaraṇaḥ || 32 ||",
+      "label": "Verse 33",
+      "section": "III · Concluding Wisdom (27–33)"
+    },
+    {
+      "text": "भजगोविन्दं भजगोविन्दं\nगोविन्दं भजमूढमते ।\nनामस्मरणादन्यमुपायं\nनहि पश्यामो भवतरणे ॥ ३३॥",
+      "translit": "Bhajagovindaṁ bhajagovindaṁ\nGovindaṁ bhajamūḍhamate |\nNāmasmaraṇādanyamupāyaṁ\nNahi paśyāmo bhavataraṇe || 33 ||",
+      "label": "Verse 34",
+      "section": "III · Concluding Wisdom (27–33)"
+    }
+  ]
+}

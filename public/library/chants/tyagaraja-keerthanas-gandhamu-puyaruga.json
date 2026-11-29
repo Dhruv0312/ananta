@@ -1,0 +1,46 @@
+{
+  "id": "tyagaraja-keerthanas-gandhamu-puyaruga",
+  "slug": "tyagaraja-keerthanas-gandhamu-puyaruga",
+  "title": "Tyagaraja Keerthanas Gandhamu Puyaruga",
+  "sanskritTitle": "त्यागराज कीर्तन गन्धमु पूयरुगा",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: पुन्नागवरालि\nतालं: आदि",
+      "translit": "Rāgaṁ: punnāgavarāli\nTālaṁ: ādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पल्लवि:\nगन्धमु पुय्यरुगा पन्नीरु\nगन्धमु पुय्यरुगा",
+      "translit": "Pallavi:\nGandhamu puyyarugā pannīru\nGandhamu puyyarugā"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनु पल्लवि:\nअन्दमयिन यदुनन्दनुपै\nकुन्दरदन लिरवॊन्दग परिमल ॥गन्धमु॥",
+      "translit": "Anu pallavi:\nAndamayina yadunandanupai\nKundaradana liravaॊndaga parimala ||gandhamu ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "तिलकमु दिद्दरुगा कस्तूरि तिलकमु दिद्दरुगा\nकलकलमनु मुखकलगनि सॊक्कुचु\nबलुकुल नमृतमु लॊलिकॆडु स्वामिकि ॥गन्धमु॥",
+      "translit": "Tilakamu diddarugā kastūri tilakamu diddarugā\nKalakalamanu mukhakalagani saॊkkucu\nBalukula namṛtamu laॊlikaॆḍu svāmiki ||gandhamu ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "चेलमु गट्टरुगा बङ्गारु चेलमु गट्टरुगा\nमालिमितो गोपालबालुलतो\nनाल मेपिन विशालनयनुनिकि ॥गन्धमु॥",
+      "translit": "Celamu gaṭṭarugā baṅgāru celamu gaṭṭarugā\nMālimito gopālabālulato\nNāla mepina viśālanayanuniki ||gandhamu ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "हारतुलॆत्तरुगा मुत्याल हारतुलॆत्तरुगा\nनारीमणुलकु वारमु यौवन\nवारक यॊसगॆडु वारिजाक्षुनिकि ॥गन्धमु॥",
+      "translit": "Hāratulaॆttarugā mutyāla hāratulaॆttarugā\nNārīmaṇulaku vāramu yauvana\nVāraka yaॊsagaॆḍu vārijākṣuniki ||gandhamu ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पूजलु सेयरुगा मनसार पूजलु सेयरुगा\nजाजुलु मरि विरजाजुलु दवनमु\nराजित त्यागराज नुतुनिकि ॥गन्धमु॥",
+      "translit": "Pūjalu seyarugā manasāra pūjalu seyarugā\nJājulu mari virajājulu davanamu\nRājita tyāgarāja nutuniki ||gandhamu ||"
+    }
+  ]
+}

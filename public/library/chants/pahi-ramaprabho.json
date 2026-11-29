@@ -1,0 +1,631 @@
+{
+  "id": "pahi-ramaprabho",
+  "slug": "pahi-ramaprabho",
+  "title": "Pahi Ramaprabho",
+  "sanskritTitle": "पाहि रामप्रभो",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागम्: मध्यमावति\nतालम्: झम्प",
+      "translit": "Rāgam: madhyamāvati\nTālam: jhampa"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पाहिरामप्रभो पाहिरामप्रभो\nपाहिभद्राद्रि वैदेहिरामप्रभो ॥ पाहिरामप्रभो ॥",
+      "translit": "Pāhirāmaprabho pāhirāmaprabho\nPāhibhadrādri vaidehirāmaprabho || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "श्रीमन्महागुणस्तोमाभिराम मी\nनामकीर्तनलु वर्णिन्तु रामप्रभो ॥ 1 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīmanmahāguṇastomābhirāma mī\nNāmakīrtanalu varṇintu rāmaprabho || 1 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सुन्दराकार हृन्मन्दिरोद्धार सी\nतेन्दिरा संयुतानन्द रामप्रभो ॥ 2 ॥ पाहिरामप्रभो ॥",
+      "translit": "Sundarākāra hṛnmandiroddhāra sī\nTendirā saṁyutānanda rāmaprabho || 2 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "इन्दिरा हृदयारविन्दादिरूढ\nसुन्दाराकार आनन्द रामप्रभो ॥ 3 ॥ पाहिरामप्रभो ॥",
+      "translit": "Indirā hṛdayāravindādirūḍha\nSundārākāra ānanda rāmaprabho || 3 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ऎन्दुनेजूड मीसुन्दराननमु\nकन्दुनो कन्नुलिम्पॊन्द रामप्रभो ॥ 4 ॥ पाहिरामप्रभो ॥",
+      "translit": "ऎndunejūḍa mīsundarānanamu\nKanduno kannulimpaॊnda rāmaprabho || 4 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पुण्यचारित्रलावण्य कारुण्य गां\nभीर्य दाक्षिण्य श्रीरामचन्द्रप्रभो ॥ 5 ॥ पाहिरामप्रभो ॥",
+      "translit": "Puṇyacāritralāvaṇya kāruṇya gāṁ\nBhīrya dākṣiṇya śrīrāmacandraprabho || 5 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "कन्दर्पजनक नायन्दु रञ्जिल सदा\nनन्दुडवै पूजलन्दु रामप्रभो ॥ 6 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kandarpajanaka nāyandu rañjila sadā\nNanduḍavai pūjalandu rāmaprabho || 6 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "इम्पुगा जॆवुलकु न्विन्दुगा नीकथल्‌\nकन्दुगा मिम्मु सॊम्पॊन्द रामप्रभो ॥ 7 ॥ पाहिरामप्रभो ॥",
+      "translit": "Impugā jaॆvulaku nvindugā nīkathal\nKandugā mimmu saॊmpaॊnda rāmaprabho || 7 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "वन्दनमुचेसि मुनुलन्दरु घनुलैरि\nविन्दवैनट्टि गोविन्द रामप्रभो ॥ 8 ॥ पाहिरामप्रभो ॥",
+      "translit": "Vandanamucesi munulandaru ghanulairi\nVindavainaṭṭi govinda rāmaprabho || 8 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "बृन्दारकादि सद्बृन्दार्चितावतार\nविन्द मुनि सन्दर्शितानन्द रामप्रभो ॥ 9 ॥ पाहिरामप्रभो ॥",
+      "translit": "Bṛndārakādi sadbṛndārcitāvatāra\nVinda muni sandarśitānanda rāmaprabho || 9 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "तल्लिविनीवॆ मातण्ड्रिविनीवॆ मा\nधातवुनीवॆ माभ्रात रामप्रभो ॥ 10 ॥ पाहिरामप्रभो ॥",
+      "translit": "Tallivinīvaॆ mātaṇḍrivinīvaॆ mā\nDhātavunīvaॆ mābhrāta rāmaprabho || 10 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "पल्लवाधरलैन गॊल्लभामलगूडि\nयुल्लमलरङ्ग रञ्जिल्लु रामप्रभो ॥ 11 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pallavādharalaina gaॊllabhāmalagūḍi\nYullamalaraṅga rañjillu rāmaprabho || 11 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "मल्लरङ्गम्बुनन्दॆल्ल मल्लुलजीरि\nयल्ल कंसुनि जम्पु मल्ल रामप्रभो ॥ 12 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mallaraṅgambunandaॆlla mallulajīri\nYalla kaṁsuni jampu malla rāmaprabho || 12 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "कॊल्ललुग नीमाय वॆल्लिविरियग जेय\nसल्लापमुन क्रीडसल्पु रामप्रभो ॥ 13 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kaॊllaluga nīmāya vaॆlliviriyaga jeya\nSallāpamuna krīḍasalpu rāmaprabho || 13 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "तम्मुडुनु नीवु पार्श्वम्मुलञ्जेरि वि\nल्लम्मुलॆक्कॆडि निल्चुटिम्मु रामप्रभो ॥ 14 ॥ पाहिरामप्रभो ॥",
+      "translit": "Tammuḍunu nīvu pārśvammulañjeri vi\nLlammulaॆkkaॆḍi nilcuṭimmu rāmaprabho || 14 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "क्रम्मुकॊनिशात्रवुलु हुम्मनुचुवच्चॆदरु\nइम्मैनबाणमुलिम्मु रामप्रभो ॥ 15 ॥ पाहिरामप्रभो ॥",
+      "translit": "Krammukaॊniśātravulu hummanucuvaccaॆdaru\nImmainabāṇamulimmu rāmaprabho || 15 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "रम्मु नाकभयम्मु निम्मु नीपादमुल्‌\nनम्मिनानय्य श्रीरामचन्द्रप्रभो ॥ 16 ॥ पाहिरामप्रभो ॥",
+      "translit": "Rammu nākabhayammu nimmu nīpādamul\nNamminānayya śrīrāmacandraprabho || 16 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "कण्टि मी शङ्खम्मु कण्टि मी चक्रमु\nकण्टि मी पादमुल्गण्टि रामप्रभो ॥ 17 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kaṇṭi mī śaṅkhammu kaṇṭi mī cakramu\nKaṇṭi mī pādamulgaṇṭi rāmaprabho || 17 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "विण्टि महिम वॆन्नण्टि तम्मुडु नीवु\nजण्टरावय्य नावॆण्ट रामप्रभो ॥ 18 ॥ पाहिरामप्रभो ॥",
+      "translit": "Viṇṭi mahima vaॆnnaṇṭi tammuḍu nīvu\nJaṇṭarāvayya nāvaॆṇṭa rāmaprabho || 18 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "मेमु नीवारमैनामु रक्षिम्पुम\nन्नामु जागेल श्रीरामचन्द्रप्रभो ॥ 19 ॥ पाहिरामप्रभो ॥",
+      "translit": "Memu nīvāramaināmu rakṣimpuma\nNnāmu jāgela śrīrāmacandraprabho || 19 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "नामनोवीधिनि प्रेमतोनुण्डु मी\nभूमिजासहित जय रामचन्द्रप्रभो ॥ 20 ॥ पाहिरामप्रभो ॥",
+      "translit": "Nāmanovīdhini prematonuṇḍu mī\nBhūmijāsahita jaya rāmacandraprabho || 20 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "मी महत्त्वम्मु विन मनमन्दु प्रेम\nवेमरुन्‌ बुट्टु श्रीरामचन्द्रप्रभो ॥ 21 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mī mahattvammu vina manamandu prema\nVemarun buṭṭu śrīrāmacandraprabho || 21 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "श्यामसुन्दर कोमलं जानकीमनः\nकामुकं त्वं भजे रामचन्द्रप्रभो ॥ 22 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śyāmasundara komalaṁ jānakīmanaḥ\nKāmukaṁ tvaṁ bhaje rāmacandraprabho || 22 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "कामितार्थमुलिच्चु नी महत्वमु विन्न\nना मॊरालिञ्चु नास्वामि रामप्रभो ॥ 23 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kāmitārthamuliccu nī mahatvamu vinna\nNā maॊrāliñcu nāsvāmi rāmaprabho || 23 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "कामितप्रभुडवै प्रेमतो रक्षिञ्चु\nस्वामि साकेतपुरि रामचन्द्रप्रभो ॥ 24 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kāmitaprabhuḍavai premato rakṣiñcu\nSvāmi sāketapuri rāmacandraprabho || 24 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "अन्न रावन्न नीकन्न नामीद नॆन\nरुन्न वारेरि नायन्न रामप्रभो ॥ 25 ॥ पाहिरामप्रभो ॥",
+      "translit": "Anna rāvanna nīkanna nāmīda naॆna\nRunna vāreri nāyanna rāmaprabho || 25 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "निन्नॆगाकनु मरे यन्युलगानन्‌\nगन्नतण्ड्रिविग मायन्न रामप्रभो ॥ 26 ॥ पाहिरामप्रभो ॥",
+      "translit": "Ninnaॆgākanu mare yanyulagānan\nGannataṇḍriviga māyanna rāmaprabho || 26 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "वॆन्नदॊङ्गिलि तिन्न चिन्नकृष्णम्म नि\nन्नॆन्नगा वशमॆ रावन्न रामप्रभो ॥ 27 ॥ पाहिरामप्रभो ॥",
+      "translit": "Vaॆnnadaॊṅgili tinna cinnakṛṣṇamma ni\nNnaॆnnagā vaśamaॆ rāvanna rāmaprabho || 27 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "ऎन्नॆन्नो जन्ममुल नॆत्तजालनु इक\nनिन्नॆ नॆम्मदिनि वर्णिन्तु रामप्रभो ॥ 28 ॥ पाहिरामप्रभो ॥",
+      "translit": "ऎnnaॆnno janmamula naॆttajālanu ika\nNinnaॆ naॆmmadini varṇintu rāmaprabho || 28 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "ऎन्निविधमुलनैन निन्नॆ नम्मिन वानि\nमन्निञ्चि दयचेयुमन्न रामप्रभो ॥ 29 ॥ पाहिरामप्रभो ॥",
+      "translit": "ऎnnividhamulanaina ninnaॆ nammina vāni\nManniñci dayaceyumanna rāmaprabho || 29 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "पन्नगाधिपशायि भावनातीत आ\nपन्न नामनवि विनवन्न रामप्रभो ॥ 30 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pannagādhipaśāyi bhāvanātīta ā\nPanna nāmanavi vinavanna rāmaprabho || 30 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "मेटिवाक्यम्बु मीसाटिदैवम्बु मु\nम्माटिकिनि भुविलेदु मेटि रामप्रभो ॥ 31 ॥ पाहिरामप्रभो ॥",
+      "translit": "Meṭivākyambu mīsāṭidaivambu mu\nMmāṭikini bhuviledu meṭi rāmaprabho || 31 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "पाडुदुनु मिम्मु गॊनियाडुदुनु मोदमुन\nवेडुचुन्नानु गापाडु रामप्रभो ॥ 32 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pāḍudunu mimmu gaॊniyāḍudunu modamuna\nVeḍucunnānu gāpāḍu rāmaprabho || 32 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "वेडुकोगानॆ नीजोडुकाडुनु नीवु\nकूडि रारय्य नातोड रामप्रभो ॥ 33 ॥ पाहिरामप्रभो ॥",
+      "translit": "Veḍukogānaॆ nījoḍukāḍunu nīvu\nKūḍi rārayya nātoḍa rāmaprabho || 33 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "नेडु नाकोर्कॆ लीडेरगाजेसि का\nपाडरा करिनेलु जाड रामप्रभो ॥ 34 ॥ पाहिरामप्रभो ॥",
+      "translit": "Neḍu nākorkaॆ līḍeragājesi kā\nPāḍarā karinelu jāḍa rāmaprabho || 34 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "मूडुमूर्तुल कात्ममूलमै चॆन्नॊन्दु\nवाडवनि श्रुतुलु निन्नाडु रामप्रभो ॥ 35 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mūḍumūrtula kātmamūlamai caॆnnaॊndu\nVāḍavani śrutulu ninnāḍu rāmaprabho || 35 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "चूडु मीभक्तुलनु गूडु मीरिपुल गो\nराडु मीवल्ल गोविन्द रामप्रभो ॥ 36 ॥ पाहिरामप्रभो ॥",
+      "translit": "Cūḍu mībhaktulanu gūḍu mīripula go\nRāḍu mīvalla govinda rāmaprabho || 36 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "पुण्डरीकाक्ष मार्ताण्डवंशोद्भवा\nखण्डलस्तुत्य कोदण्ड रामप्रभो ॥ 37 ॥ पाहिरामप्रभो ॥",
+      "translit": "Puṇḍarīkākṣa mārtāṇḍavaṁśodbhavā\nKhaṇḍalastutya kodaṇḍa rāmaprabho || 37 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "कुण्डलिशयन भूमण्डलोद्धरण पा\nषण्डजनहरण कोदण्डरामप्रभो ॥ 38 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kuṇḍaliśayana bhūmaṇḍaloddharaṇa pā\nṢaṇḍajanaharaṇa kodaṇḍarāmaprabho || 38 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "निण्डुदयतोड नायण्ड बायकनु नी\nवुण्डि गापाडु कोदण्डरामप्रभो ॥ 39 ॥ पाहिरामप्रभो ॥",
+      "translit": "Niṇḍudayatoḍa nāyaṇḍa bāyakanu nī\nVuṇḍi gāpāḍu kodaṇḍarāmaprabho || 39 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "जातकौतूहलं चक्षुकृत्यारमां\nपूतसीतापते दात रामप्रभो ॥ 40 ॥ पाहिरामप्रभो ॥",
+      "translit": "Jātakautūhalaṁ cakṣukṛtyāramāṁ\nPūtasītāpate dāta rāmaprabho || 40 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "पातकुललो मॊदटि पातकुड नावण्टि\nपातकुनि कावुटे ख्याति रामप्रभो ॥ 41 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pātakulalo maॊdaṭi pātakuḍa nāvaṇṭi\nPātakuni kāvuṭe khyāti rāmaprabho || 41 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "भूतनाथुनि विल्लु ख्यातिगा खण्डिञ्चि\nसीतगैकॊन्न विख्यात रामप्रभो ॥ 42 ॥ पाहिरामप्रभो ॥",
+      "translit": "Bhūtanāthuni villu khyātigā khaṇḍiñci\nSītagaikaॊnna vikhyāta rāmaprabho || 42 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "पूतनाकल्मषोद्धूत पॆ\\न्‌शत्रु सं\nहारि श्रीसीतासमेत रामप्रभो ॥ 43 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pūtanākalmaṣoddhūta paॆ\\nśatru saṁ\nHāri śrīsītāsameta rāmaprabho || 43 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "जातिनीतुलुलेक भूतलम्बुन दिरुगु\nघातकुल बरिमार्चु नेत रामप्रभो ॥ 44 ॥ पाहिरामप्रभो ॥",
+      "translit": "Jātinītululeka bhūtalambuna dirugu\nGhātakula barimārcu neta rāmaprabho || 44 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "ऎप्पुडुनु गण्टिकि रॆप्पवलॆ गाचि न\nन्नॊप्पुगागावु मायप्प रामप्रभो ॥ 45 ॥ पाहिरामप्रभो ॥",
+      "translit": "ऎppuḍunu gaṇṭiki raॆppavalaॆ gāci na\nNnaॊppugāgāvu māyappa rāmaprabho || 45 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "एदया नीदया योदयाम्भोनिधी\nयादिलेदय्य नामीद रामप्रभो ॥ 46 ॥ पाहिरामप्रभो ॥",
+      "translit": "Edayā nīdayā yodayāmbhonidhī\nYādiledayya nāmīda rāmaprabho || 46 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "घोरराक्षस गर्वहार विश्वम्भरो\nद्धार गुणसान्द्रविस्तार रामप्रभो ॥ 47 ॥ पाहिरामप्रभो ॥",
+      "translit": "Ghorarākṣasa garvahāra viśvambharo\nDdhāra guṇasāndravistāra rāmaprabho || 47 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "मोदमुन नीवु नन्नादुकोवय्य गो\nदावरी तीर भद्राद्रि रामप्रभो ॥ 48 ॥ पाहिरामप्रभो ॥",
+      "translit": "Modamuna nīvu nannādukovayya go\nDāvarī tīra bhadrādri rāmaprabho || 48 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "नीदु बाणम्बुलनु नादुशत्रुलबट्टि\nबाधिम्पकुन्नावदेमि रामप्रभो ॥ 49 ॥ पाहिरामप्रभो ॥",
+      "translit": "Nīdu bāṇambulanu nāduśatrulabaṭṭi\nBādhimpakunnāvademi rāmaprabho || 49 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "आदिमध्यान्त बहिरान्तरात्मुडवनुचु\nवादिन्तुने जगन्नाथ रामप्रभो ॥ 50 ॥ पाहिरामप्रभो ॥",
+      "translit": "Ādimadhyānta bahirāntarātmuḍavanucu\nVādintune jagannātha rāmaprabho || 50 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "चालदेमि पदाब्जमुलसाटि यीपदु\nनाल्गुलोकम्बुल गूडि रामप्रभो ॥ 51 ॥ पाहिरामप्रभो ॥",
+      "translit": "Cālademi padābjamulasāṭi yīpadu\nNālgulokambula gūḍi rāmaprabho || 51 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "एल यीलागु जागेल जेसॆदवु म\nम्मेलुकोवय्य मापालि रामप्रभो ॥ 52 ॥ पाहिरामप्रभो ॥",
+      "translit": "Ela yīlāgu jāgela jesaॆdavu ma\nMmelukovayya māpāli rāmaprabho || 52 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "पालुवॆन्नलु म्रुच्चिलिन्तिवनि यशोद\nरोटगट्टिन मायचालु रामप्रभो ॥ 53 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pāluvaॆnnalu mruccilintivani yaśoda\nRoṭagaṭṭina māyacālu rāmaprabho || 53 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "कॊल्ललुग व्रेपल्लॆ पल्लवाधरुलतो\nनल्लबिल्लिगनु रञ्जिल्ल रामप्रभो ॥ 54 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kaॊllaluga vrepallaॆ pallavādharulato\nNallabilliganu rañjilla rāmaprabho || 54 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "वालि नॊक्कम्मुनन्‌ गूलवेसिन शौर्य\nशालियौ निनुदलतु जाल रामप्रभो ॥ 55 ॥ पाहिरामप्रभो ॥",
+      "translit": "Vāli naॊkkammunan gūlavesina śaurya\nŚāliyau ninudalatu jāla rāmaprabho || 55 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "सालभञ्जिकल निर्मूलम्बु चेयगा\nजालितिवि गोपालबाल रामप्रभो ॥ 56 ॥ पाहिरामप्रभो ॥",
+      "translit": "Sālabhañjikala nirmūlambu ceyagā\nJālitivi gopālabāla rāmaprabho || 56 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "तालवृक्षमु लॊक्ककोल धरगूलगा\nलीलनेसिन बाहुशालि रामप्रभो ॥ 57 ॥ पाहिरामप्रभो ॥",
+      "translit": "Tālavṛkṣamu laॊkkakola dharagūlagā\nLīlanesina bāhuśāli rāmaprabho || 57 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "(शिलयैन यहल्य श्रीपादमुलु\nसोक नॆलतयै मिमु मदितलचॆ ॥ 58 ॥ पाहिरामप्रभो ॥)",
+      "translit": "(śilayaina yahalya śrīpādamulu\nSoka naॆlatayai mimu maditalacaॆ || 58 || pāhirāmaprabho ||)"
+    },
+    {
+      "label": "Passage 61",
+      "text": "विनवय्य मनवि गैकॊनवय्य तप्पुलन्‌\nगनकय्य सम्मतिन्गॊनुचु रामप्रभो ॥ 59 ॥ पाहिरामप्रभो ॥",
+      "translit": "Vinavayya manavi gaikaॊnavayya tappulan\nGanakayya sammatingaॊnucu rāmaprabho || 59 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "दानधर्मम्बुलुन्‌ दपजपम्बुलु नीदु\nनामकीर्तनकु सरिरावु रामप्रभो ॥ 60 ॥ पाहिरामप्रभो ॥",
+      "translit": "Dānadharmambulun dapajapambulu nīdu\nNāmakīrtanaku sarirāvu rāmaprabho || 60 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "मानावमानमुलु महिनि नीवै युण्ड\nमाकेल मदिनि ईचिन्त रामप्रभो ॥ 61 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mānāvamānamulu mahini nīvai yuṇḍa\nMākela madini īcinta rāmaprabho || 61 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "ज्ञानयोगाभ्यासमन्दु नुण्डॆडिवारि\nकानन्दमयुडवैनावु रामप्रभो ॥ 62 ॥ पाहिरामप्रभो ॥",
+      "translit": "Jñānayogābhyāsamandu nuṇḍaॆḍivāri\nKānandamayuḍavaināvu rāmaprabho || 62 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "भानुवंशमुनन्दु मानवाधिपुडवै\nदानवुल बरिमार्चिनावु रामप्रभो ॥ 63 ॥ पाहिरामप्रभो ॥",
+      "translit": "Bhānuvaṁśamunandu mānavādhipuḍavai\nDānavula barimārcināvu rāmaprabho || 63 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "अणुरेणु परिपूर्णुडौ हृदयवास ना\nमनवि विनु देवकीतनय रामप्रभो ॥ 64 ॥ पाहिरामप्रभो ॥",
+      "translit": "Aṇureṇu paripūrṇuḍau hṛdayavāsa nā\nManavi vinu devakītanaya rāmaprabho || 64 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "मान्यमै आश्रितवदान्यमै सुजन स\nन्मान्यमै वॆलुगु मूर्धन्य रामप्रभो ॥ 65 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mānyamai āśritavadānyamai sujana sa\nNmānyamai vaॆlugu mūrdhanya rāmaprabho || 65 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "नित्यमै सत्यमै निर्मलम्बै महिनि\nदिव्यवंशोत्तंसमैन रामप्रभो ॥ 66 ॥ पाहिरामप्रभो ॥",
+      "translit": "Nityamai satyamai nirmalambai mahini\nDivyavaṁśottaṁsamaina rāmaprabho || 66 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "सेव्यमै मीपदद्भाव्यमै सज्जन\nश्राव्यमै युण्डुनो दिव्य रामप्रभो ॥ 67 ॥ पाहिरामप्रभो ॥",
+      "translit": "Sevyamai mīpadadbhāvyamai sajjana\nŚrāvyamai yuṇḍuno divya rāmaprabho || 67 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "गट्टिगा नीवुन\\न्‌ पट्टुगा विहितमौ\nनट्टुगा मम्मु चेपट्टु रामप्रभो ॥ 68 ॥ पाहिरामप्रभो ॥",
+      "translit": "Gaṭṭigā nīvuna\\n paṭṭugā vihitamau\nNaṭṭugā mammu cepaṭṭu rāmaprabho || 68 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "दिट्टयगु ताटकिनिगॊट्टि वेगमॆ गाधि\nपट्टि यागमु गाचिनट्टि रामप्रभो ॥ 69 ॥ पाहिरामप्रभो ॥",
+      "translit": "Diṭṭayagu tāṭakinigaॊṭṭi vegamaॆ gādhi\nPaṭṭi yāgamu gācinaṭṭi rāmaprabho || 69 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "चुट्टुकॊनि कालिङ्गु डट्टहासमुचेय\nपट्टुकॊनि तलनॆक्किनट्टि रामप्रभो ॥ 70 ॥ पाहिरामप्रभो ॥",
+      "translit": "Cuṭṭukaॊni kāliṅgu ḍaṭṭahāsamuceya\nPaṭṭukaॊni talanaॆkkinaṭṭi rāmaprabho || 70 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "सन्ततमु नन्नु रक्षिन्तुवनि नम्मि मि\nम्मॆन्तुरा जानकीकान्त रामप्रभो ॥ 71 ॥ पाहिरामप्रभो ॥",
+      "translit": "Santatamu nannu rakṣintuvani nammi mi\nMmaॆnturā jānakīkānta rāmaprabho || 71 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "पन्तमुन मी पादचिन्तनमु चेय ना\nवन्तलन्नियु मानुटॆन्त रामप्रभो ॥ 72 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pantamuna mī pādacintanamu ceya nā\nVantalanniyu mānuṭaॆnta rāmaprabho || 72 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "विन्तगादय्य नेनिन्तनाडिनदि ना\nपन्तमुन मिम्मु भाविन्तु रामप्रभो ॥ 73 ॥ पाहिरामप्रभो ॥",
+      "translit": "Vintagādayya nenintanāḍinadi nā\nPantamuna mimmu bhāvintu rāmaprabho || 73 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "शान्तमूर्तिनि रमाकान्तुडवनि चाल\nसन्तसम्बुन निन्नु नॆन्तु रामप्रभो ॥ 74 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śāntamūrtini ramākāntuḍavani cāla\nSantasambuna ninnu naॆntu rāmaprabho || 74 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "अक्षयम्बैन नीकुक्षिलो लोकमुल\nरक्षिञ्चितिवि लक्ष्मीवक्ष रामप्रभो ॥ 75 ॥ पाहिरामप्रभो ॥",
+      "translit": "Akṣayambaina nīkukṣilo lokamula\nRakṣiñcitivi lakṣmīvakṣa rāmaprabho || 75 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "दन्तिवत्सल भक्तचिन्तामणी विश्व\nमन्तयुनु नीवु रक्षिञ्चु रामप्रभो ॥ 76 ॥ पाहिरामप्रभो ॥",
+      "translit": "Dantivatsala bhaktacintāmaṇī viśva\nMantayunu nīvu rakṣiñcu rāmaprabho || 76 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "पक्षिवाहन शत्रुनिक्षेपणा नन्नु\nरक्षिञ्चु मोक्षप्रदात रामप्रभो ॥ 77 ॥ पाहिरामप्रभो ॥",
+      "translit": "Pakṣivāhana śatrunikṣepaṇā nannu\nRakṣiñcu mokṣapradāta rāmaprabho || 77 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 80",
+      "text": "रक्षिञ्चि सज्जनुल वीक्षिञ्चि दुर्जनुल\nराक्षसुल शिक्षिञ्चिनावु रामप्रभो ॥ 78 ॥ पाहिरामप्रभो ॥",
+      "translit": "Rakṣiñci sajjanula vīkṣiñci durjanula\nRākṣasula śikṣiñcināvu rāmaprabho || 78 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "रक्षकुडवै जगद्रक्षणमुचेयगा\nराक्षसुल शिक्षिञ्चिनावु रामप्रभो ॥ 79 ॥ पाहिरामप्रभो ॥",
+      "translit": "Rakṣakuḍavai jagadrakṣaṇamuceyagā\nRākṣasula śikṣiñcināvu rāmaprabho || 79 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "लक्ष्मीकटाक्ष वीक्षणधार वृष्टि मा\nकक्षयम्बुग कटाक्षिञ्चु रामप्रभो ॥ 80 ॥ पाहिरामप्रभो ॥",
+      "translit": "Lakṣmīkaṭākṣa vīkṣaṇadhāra vṛṣṭi mā\nKakṣayambuga kaṭākṣiñcu rāmaprabho || 80 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "रावया अभयम्बु लीवया नास्वामी\nनीवया गति देवराय रामप्रभो ॥ 81 ॥ पाहिरामप्रभो ॥",
+      "translit": "Rāvayā abhayambu līvayā nāsvāmī\nNīvayā gati devarāya rāmaprabho || 81 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "कावु कावुमटञ्चु काकासुरुडुराग\nकाचि रक्षिञ्चिनावय्य रामप्रभो ॥ 82 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kāvu kāvumaṭañcu kākāsuruḍurāga\nKāci rakṣiñcināvayya rāmaprabho || 82 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "देवदेवोत्तमा देवेन्द्रसन्नुता\nकाववेनन्नु श्रीरामचन्द्रप्रभो ॥ 83 ॥ पाहिरामप्रभो ॥",
+      "translit": "Devadevottamā devendrasannutā\nKāvavenannu śrīrāmacandraprabho || 83 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "भावजजनक ना बाधलन्नियुमान्पि\nये विधम्बुनैन नेलु रामप्रभो ॥ 84 ॥ पाहिरामप्रभो ॥",
+      "translit": "Bhāvajajanaka nā bādhalanniyumānpi\nYe vidhambunaina nelu rāmaprabho || 84 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "श्रीवैष्णवुलपालि चिन्तामणिवि चाल\nसेवगैकॊनि करुणचेयु रामप्रभो ॥ 85 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīvaiṣṇavulapāli cintāmaṇivi cāla\nSevagaikaॊni karuṇaceyu rāmaprabho || 85 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "भावमुन मिमुभक्ति सेविञ्चु जनुलकु\nकैवल्यमॊसगु श्रीरामचन्द्रप्रभो ॥ 86 ॥ पाहिरामप्रभो ॥",
+      "translit": "Bhāvamuna mimubhakti seviñcu janulaku\nKaivalyamaॊsagu śrīrāmacandraprabho || 86 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "गोपालुरनु गूडि यावुलनु मेपि\nआपदोद्धारकुडवैन रामप्रभो ॥ 87 ॥ पाहिरामप्रभो ॥",
+      "translit": "Gopāluranu gūḍi yāvulanu mepi\nĀpadoddhārakuḍavaina rāmaprabho || 87 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "नापालि श्रीराम भूपालका ननु\nकापाडराव गोपाल रामप्रभो ॥ 88 ॥ पाहिरामप्रभो ॥",
+      "translit": "Nāpāli śrīrāma bhūpālakā nanu\nKāpāḍarāva gopāla rāmaprabho || 88 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "सारमौशौर्य विस्तारमौ सुन्दरा\nकारसद्भक्तमन्दार रामप्रभो ॥ 89 ॥ पाहिरामप्रभो ॥",
+      "translit": "Sāramauśaurya vistāramau sundarā\nKārasadbhaktamandāra rāmaprabho || 89 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "शरणागतत्राण बिरुदाङ्कितम्बैन\nवरमु नाकॊसगु येमरक रामप्रभो ॥ 90 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śaraṇāgatatrāṇa birudāṅkitambaina\nVaramu nākaॊsagu yemaraka rāmaprabho || 90 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "श्रीराम रामेति श्रेष्ठमन्त्रमु सारॆ\nसारॆकुनु विन्तगा जदुव रामप्रभो ॥ 91 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīrāma rāmeti śreṣṭhamantramu sāraॆ\nSāraॆkunu vintagā jaduva rāmaprabho || 91 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "श्रीराम नीनाम चिन्तनामृतपान\nसारमे नादुमदि गोरु रामप्रभो ॥ 92 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīrāma nīnāma cintanāmṛtapāna\nSārame nādumadi goru rāmaprabho || 92 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "चेरि मीपाद पद्माराधनमु चेय\nकोरिनानय्य श्रीरामचन्द्रप्रभो ॥ 93 ॥ पाहिरामप्रभो ॥",
+      "translit": "Ceri mīpāda padmārādhanamu ceya\nKorinānayya śrīrāmacandraprabho || 93 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "घोरराक्षसगर्वहारि विश्वम्भरा\nभूरिगुणसान्द्र विस्तार रामप्रभो ॥ 94 ॥ पाहिरामप्रभो ॥",
+      "translit": "Ghorarākṣasagarvahāri viśvambharā\nBhūriguṇasāndra vistāra rāmaprabho || 94 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "मारीचमायानिवार शरसन्धान\nधारुणीतनया विहार रामप्रभो ॥ 95 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mārīcamāyānivāra śarasandhāna\nDhāruṇītanayā vihāra rāmaprabho || 95 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "परवासुदेव यक्षयपात्र मॊसगि न\nन्नरसि पोषिम्पगदवय्य रामप्रभो ॥ 96 ॥ पाहिरामप्रभो ॥",
+      "translit": "Paravāsudeva yakṣayapātra maॊsagi na\nNnarasi poṣimpagadavayya rāmaprabho || 96 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "परधनम्बुनु परस्त्रील नपेक्षिञ्चु\nनरुकब्बुने मोक्षमरय रामप्रभो ॥ 97 ॥ पाहिरामप्रभो ॥",
+      "translit": "Paradhanambunu parastrīla napekṣiñcu\nNarukabbune mokṣamaraya rāmaprabho || 97 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "कामादिदुर्गुण स्तोमम्बुलडग मी\nनामामृतमॆ दिक्कु रामचन्द्रप्रभो ॥ 98 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kāmādidurguṇa stomambulaḍaga mī\nNāmāmṛtamaॆ dikku rāmacandraprabho || 98 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "दुष्टुलगु दानवुल नष्टम्बुगा जेयगा\nबुट्टितिवि कौसल्य पट्टि रामप्रभो ॥ 99 ॥ पाहिरामप्रभो ॥",
+      "translit": "Duṣṭulagu dānavula naṣṭambugā jeyagā\nBuṭṭitivi kausalya paṭṭi rāmaprabho || 99 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "कष्टपडलेनय्य पट्टाभिराम ना\nकिष्टसम्पदलिच्चि येलु रामप्रभो ॥ 100 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kaṣṭapaḍalenayya paṭṭābhirāma nā\nKiṣṭasampadalicci yelu rāmaprabho || 100 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 103",
+      "text": "केशवायनिन भवपाशमुलॊलगु स\nर्वेशकोटि शशिप्रकाश रामप्रभो ॥ 101 ॥ पाहिरामप्रभो ॥",
+      "translit": "Keśavāyanina bhavapāśamulaॊlagu sa\nRveśakoṭi śaśiprakāśa rāmaprabho || 101 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 104",
+      "text": "नारायणा नीदु नामामृतं बॆपुडु\nपारायणमु चेतु नेनु रामप्रभो ॥ 102 ॥ पाहिरामप्रभो ॥",
+      "translit": "Nārāyaṇā nīdu nāmāmṛtaṁ baॆpuḍu\nPārāyaṇamu cetu nenu rāmaprabho || 102 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 105",
+      "text": "माधवायनियु सम्मोदमुन निनुगॊल्चु\nसाधुसज्जनदयाम्भोधि रामप्रभो ॥ 103 ॥ पाहिरामप्रभो ॥",
+      "translit": "Mādhavāyaniyu sammodamuna ninugaॊlcu\nSādhusajjanadayāmbhodhi rāmaprabho || 103 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 106",
+      "text": "गोविन्द गोविन्द गोपालकृष्णयनि\nगोपकुलु गॊनियाडु गोपरामप्रभो ॥ 104 ॥ पाहिरामप्रभो ॥",
+      "translit": "Govinda govinda gopālakṛṣṇayani\nGopakulu gaॊniyāḍu goparāmaprabho || 104 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 107",
+      "text": "विष्णुना सर्ववर्धिष्णुना तत्त्व भू\nयिष्णुना निर्मितं कृष्ण रामप्रभो ॥ 105 ॥ पाहिरामप्रभो ॥",
+      "translit": "Viṣṇunā sarvavardhiṣṇunā tattva bhū\nYiṣṇunā nirmitaṁ kṛṣṇa rāmaprabho || 105 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 108",
+      "text": "श्रीधरा श्रीकरा श्रीनारसिंह गं\nगाधर स्तोत्र यानन्द रामप्रभो ॥ 106 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīdharā śrīkarā śrīnārasiṁha gaṁ\nGādhara stotra yānanda rāmaprabho || 106 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 109",
+      "text": "मत्स्यमै जलधिलो जॊच्चि सोमकुद्रुञ्चि\nतॆच्चि वेदमु लजुनकिस्ति रामप्रभो ॥ 107 ॥ पाहिरामप्रभो ॥",
+      "translit": "Matsyamai jaladhilo jaॊcci somakudruñci\nTaॆcci vedamu lajunakisti rāmaprabho || 107 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 110",
+      "text": "कूर्मरूपमु नॊन्दि कॊण्डमूपुनदाल्चि\nकूर्मितो नमृतम्बुगूर्चि रामप्रभो ॥ 108 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kūrmarūpamu naॊndi kaॊṇḍamūpunadālci\nKūrmito namṛtambugūrci rāmaprabho || 108 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 111",
+      "text": "वराहरूपमुन वसुधगॊम्मुननॆत्ति\nसुरल रक्षिञ्चु दाशरथि रामप्रभो ॥ 109 ॥ पाहिरामप्रभो ॥",
+      "translit": "Varāharūpamuna vasudhagaॊmmunanaॆtti\nSurala rakṣiñcu dāśarathi rāmaprabho || 109 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 112",
+      "text": "शरणन्न प्रह्लादु गरुणिञ्चि रक्षिम्प\nनरसिंहमूर्तिवैनट्टि रामप्रभो ॥ 110 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śaraṇanna prahlādu garuṇiñci rakṣimpa\nNarasiṁhamūrtivainaṭṭi rāmaprabho || 110 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 113",
+      "text": "वामनत्वमुन भूदानमडिगियु बलिनि\nभूमिक्रिन्दनडञ्चि पॊल्चु रामप्रभो ॥ 111 ॥ पाहिरामप्रभो ॥",
+      "translit": "Vāmanatvamuna bhūdānamaḍigiyu balini\nBhūmikrindanaḍañci paॊlcu rāmaprabho || 111 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 114",
+      "text": "परशुरामुडनङ्ग नरपालकुलनॆल्ल\nनरसिपॊरिकॊन्न दाशरथि रामप्रभो ॥ 112 ॥ पाहिरामप्रभो ॥",
+      "translit": "Paraśurāmuḍanaṅga narapālakulanaॆlla\nNarasipaॊrikaॊnna dāśarathi rāmaprabho || 112 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 115",
+      "text": "श्रीराममूर्तिवै यारावणुनि तलल्‌\nधारुणिन्‌ पडगूर्चिनावु रामप्रभो ॥ 113 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīrāmamūrtivai yārāvaṇuni talal\nDhāruṇin paḍagūrcināvu rāmaprabho || 113 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 116",
+      "text": "हलधरुडवै धरास्थलिपालकुलनॆल्ल\nबॊरिपुच्चि वॆलुगुमापालि रामप्रभो ॥ 114 ॥ पाहिरामप्रभो ॥",
+      "translit": "Haladharuḍavai dharāsthalipālakulanaॆlla\nBaॊripucci vaॆlugumāpāli rāmaprabho || 114 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 117",
+      "text": "सिद्धसन्नुत मनोबद्धुण्डवै नीवु\nबौद्धुण्डवैति प्रबुद्ध रामप्रभो ॥ 115 ॥ पाहिरामप्रभो ॥",
+      "translit": "Siddhasannuta manobaddhuṇḍavai nīvu\nBauddhuṇḍavaiti prabuddha rāmaprabho || 115 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 118",
+      "text": "कलिकिरूपमुदाल्चि कलियुगम्बुन नीवु\nवॆलसितिवि भद्राद्रिनिलय रामप्रभो ॥ 116 ॥ पाहिरामप्रभो ॥",
+      "translit": "Kalikirūpamudālci kaliyugambuna nīvu\nVaॆlasitivi bhadrādrinilaya rāmaprabho || 116 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 119",
+      "text": "अव्ययुडवैन नीयवतारमुल जूचि\nदिव्युलैनारु मुनुलय्य रामप्रभो ॥ 117 ॥ पाहिरामप्रभो ॥",
+      "translit": "Avyayuḍavaina nīyavatāramula jūci\nDivyulaināru munulayya rāmaprabho || 117 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 120",
+      "text": "श्रीरामनाममे वेलस्मरियिन्तु\nस्वामि दयचेयु सम्पदनु रामप्रभो ॥ 118 ॥ पाहिरामप्रभो ॥",
+      "translit": "Śrīrāmanāmame velasmariyintu\nSvāmi dayaceyu sampadanu rāmaprabho || 118 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 121",
+      "text": "अप्प शेषशयन यॆप्पुडु निनु मरुव\nनॊप्पुगा ब्रोवु वरदप्प रामप्रभो ॥ 119 ॥ पाहिरामप्रभो ॥",
+      "translit": "Appa śeṣaśayana yaॆppuḍu ninu maruva\nNaॊppugā brovu varadappa rāmaprabho || 119 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 122",
+      "text": "तॆप्परम्बुलुदीर्चि यिप्पुडेमरक नन्‌\nद्रिप्पु बॆट्टक चेपट्टु रामप्रभो ॥ 120 ॥ पाहिरामप्रभो ॥",
+      "translit": "Taॆpparambuludīrci yippuḍemaraka nan\nDrippu baॆṭṭaka cepaṭṭu rāmaprabho || 120 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 123",
+      "text": "पट्टाभिराम नीपादपद्माश्रयुल\nपालिम्पुमा भद्रशैलि रामप्रभो ॥ 121 ॥ पाहिरामप्रभो ॥",
+      "translit": "Paṭṭābhirāma nīpādapadmāśrayula\nPālimpumā bhadraśaili rāmaprabho || 121 || pāhirāmaprabho ||"
+    },
+    {
+      "label": "Passage 124",
+      "text": "पट्टाभिराम निनु प्रभुडवनि नम्मितिनि\nकष्टपॆट्टकनु चेपट्टु रामप्रभो ॥ 122 ॥ पाहिरामप्रभो ॥",
+      "translit": "Paṭṭābhirāma ninu prabhuḍavani nammitini\nKaṣṭapaॆṭṭakanu cepaṭṭu rāmaprabho || 122 || pāhirāmaprabho ||"
+    }
+  ]
+}

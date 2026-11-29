@@ -1,0 +1,179 @@
+{
+  "slug": "ashtavakra-gita",
+  "title": "Ashtavakra Gita",
+  "subtitle": "The radical dialogue of non-duality between Sage Ashtavakra and King Janaka.",
+  "symbol": "अ",
+  "tradition": "vedanta",
+  "traditionLabel": "Vedanta",
+  "chaptersCount": 20,
+  "versesCount": "298",
+  "readingTime": "45m",
+  "source": "dhrmaorg/ashtavakra_gita (John Richards)",
+  "recension": "298 Verses · 20 Prakaranas",
+  "discourseTitle": "Ashtavakra Contemplation",
+  "discourseSpeaker": "432Hz Tanpura Drone",
+  "discourseDurationSec": 900,
+  "baseFreqHz": 136.1,
+  "chapters": [
+    {
+      "number": 1,
+      "sanskritLabel": "प्रकरण 1",
+      "title": "Saksi — Vision of the Self as the All-pervading Witness",
+      "subtitle": "Vision of the Self as the All-pervading Witness",
+      "versesCount": 20,
+      "file": "ch-01.json"
+    },
+    {
+      "number": 2,
+      "sanskritLabel": "प्रकरण 2",
+      "title": "Ascaryam — Marvel of the Infinite Self Beyond Nature",
+      "subtitle": "Marvel of the Infinite Self Beyond Nature",
+      "versesCount": 25,
+      "file": "ch-02.json"
+    },
+    {
+      "number": 3,
+      "sanskritLabel": "प्रकरण 3",
+      "title": "Atmadvaita — Self in All and All in the Self",
+      "subtitle": "Self in All and All in the Self",
+      "versesCount": 14,
+      "file": "ch-03.json"
+    },
+    {
+      "number": 4,
+      "sanskritLabel": "प्रकरण 4",
+      "title": "Sarvamatma — Knower and the Non-knower of the Self",
+      "subtitle": "Knower and the Non-knower of the Self",
+      "versesCount": 6,
+      "file": "ch-04.json"
+    },
+    {
+      "number": 5,
+      "sanskritLabel": "प्रकरण 5",
+      "title": "Laya — Stages of Dissolution of Consciousness",
+      "subtitle": "Stages of Dissolution of Consciousness",
+      "versesCount": 4,
+      "file": "ch-05.json"
+    },
+    {
+      "number": 6,
+      "sanskritLabel": "प्रकरण 6",
+      "title": "Prakrteh Parah — Irrelevance of Dissolution of Consciousness",
+      "subtitle": "Irrelevance of Dissolution of Consciousness",
+      "versesCount": 4,
+      "file": "ch-06.json"
+    },
+    {
+      "number": 7,
+      "sanskritLabel": "प्रकरण 7",
+      "title": "Santa — Tranquil and Boundless Ocean of the Self",
+      "subtitle": "Tranquil and Boundless Ocean of the Self",
+      "versesCount": 5,
+      "file": "ch-07.json"
+    },
+    {
+      "number": 8,
+      "sanskritLabel": "प्रकरण 8",
+      "title": "Moksa — Bondage and Freedom",
+      "subtitle": "Bondage and Freedom",
+      "versesCount": 4,
+      "file": "ch-08.json"
+    },
+    {
+      "number": 9,
+      "sanskritLabel": "प्रकरण 9",
+      "title": "Nirveda — Indifference",
+      "subtitle": "Indifference",
+      "versesCount": 8,
+      "file": "ch-09.json"
+    },
+    {
+      "number": 10,
+      "sanskritLabel": "प्रकरण 10",
+      "title": "Vairagya — Dispassion",
+      "subtitle": "Dispassion",
+      "versesCount": 8,
+      "file": "ch-10.json"
+    },
+    {
+      "number": 11,
+      "sanskritLabel": "प्रकरण 11",
+      "title": "Cidrupa — Self as Pure and Radiant Intelligence",
+      "subtitle": "Self as Pure and Radiant Intelligence",
+      "versesCount": 8,
+      "file": "ch-11.json"
+    },
+    {
+      "number": 12,
+      "sanskritLabel": "प्रकरण 12",
+      "title": "Svabhava — Ascent of Contemplation",
+      "subtitle": "Ascent of Contemplation",
+      "versesCount": 8,
+      "file": "ch-12.json"
+    },
+    {
+      "number": 13,
+      "sanskritLabel": "प्रकरण 13",
+      "title": "Yathasukham — Transcendent Bliss",
+      "subtitle": "Transcendent Bliss",
+      "versesCount": 7,
+      "file": "ch-13.json"
+    },
+    {
+      "number": 14,
+      "sanskritLabel": "प्रकरण 14",
+      "title": "Isvara — Natural Dissolution of the Mind",
+      "subtitle": "Natural Dissolution of the Mind",
+      "versesCount": 4,
+      "file": "ch-14.json"
+    },
+    {
+      "number": 15,
+      "sanskritLabel": "प्रकरण 15",
+      "title": "Tattvam — Unborn Self or Brahman",
+      "subtitle": "Unborn Self or Brahman",
+      "versesCount": 20,
+      "file": "ch-15.json"
+    },
+    {
+      "number": 16,
+      "sanskritLabel": "प्रकरण 16",
+      "title": "Svasthya — Self-Abidance through Obliteration of the World",
+      "subtitle": "Self-Abidance through Obliteration of the World",
+      "versesCount": 11,
+      "file": "ch-16.json"
+    },
+    {
+      "number": 17,
+      "sanskritLabel": "प्रकरण 17",
+      "title": "Kaivalya — Absolute Aloneness of the Self",
+      "subtitle": "Absolute Aloneness of the Self",
+      "versesCount": 20,
+      "file": "ch-17.json"
+    },
+    {
+      "number": 18,
+      "sanskritLabel": "प्रकरण 18",
+      "title": "Jivanmukti — Way and Goal of Natural Samadhi",
+      "subtitle": "Way and Goal of Natural Samadhi",
+      "versesCount": 100,
+      "file": "ch-18.json"
+    },
+    {
+      "number": 19,
+      "sanskritLabel": "प्रकरण 19",
+      "title": "Svamahima — Majesty of the Self",
+      "subtitle": "Majesty of the Self",
+      "versesCount": 8,
+      "file": "ch-19.json"
+    },
+    {
+      "number": 20,
+      "sanskritLabel": "प्रकरण 20",
+      "title": "Akincanabhava — Transcendence of the Self",
+      "subtitle": "Transcendence of the Self",
+      "versesCount": 14,
+      "file": "ch-20.json"
+    }
+  ]
+}

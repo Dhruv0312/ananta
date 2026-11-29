@@ -1,0 +1,61 @@
+{
+  "id": "sri-ganapathi-mangalashtakam",
+  "slug": "sri-ganapathi-mangalashtakam",
+  "title": "Sri Ganapathi Mangalashtakam",
+  "sanskritTitle": "श्री गणपति मङ्गलाष्टकम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "गजाननाय गाङ्गेयसहजाय सदात्मने ।\nगौरीप्रियतनूजाय गणेशायास्तु मङ्गलम् ॥ 1 ॥",
+      "translit": "Gajānanāya gāṅgeyasahajāya sadātmane |\nGaurīpriyatanūjāya gaṇeśāyāstu maṅgalam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "नागयज्ञोपवीताय नतविघ्नविनाशिने ।\nनन्द्यादिगणनाथाय नायकायास्तु मङ्गलम् ॥ 2 ॥",
+      "translit": "Nāgayajñopavītāya natavighnavināśine |\nNandyādigaṇanāthāya nāyakāyāstu maṅgalam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "इभवक्त्राय चेन्द्रादिवन्दिताय चिदात्मने ।\nईशानप्रेमपात्राय चेष्टदायास्तु मङ्गलम् ॥ 3 ॥",
+      "translit": "Ibhavaktrāya cendrādivanditāya cidātmane |\nĪśānapremapātrāya ceṣṭadāyāstu maṅgalam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सुमुखाय सुशुण्डाग्रोक्षिप्तामृतघटाय च ।\nसुरबृन्दनिषेव्याय सुखदायास्तु मङ्गलम् ॥ 4 ॥",
+      "translit": "Sumukhāya suśuṇḍāgrokṣiptāmṛtaghaṭāya ca |\nSurabṛndaniṣevyāya sukhadāyāstu maṅgalam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "चतुर्भुजाय चन्द्रार्धविलसन्मस्तकाय च ।\nचरणावनतानर्थ तारणायास्तु मङ्गलम् ॥ 5 ॥",
+      "translit": "Caturbhujāya candrārdhavilasanmastakāya ca |\nCaraṇāvanatānartha tāraṇāyāstu maṅgalam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "वक्रतुण्डाय वटवे वन्द्याय वरदाय च ।\nविरूपाक्षसुतायास्तु विघ्ननाशाय मङ्गलम् ॥ 6 ॥",
+      "translit": "Vakratuṇḍāya vaṭave vandyāya varadāya ca |\nVirūpākṣasutāyāstu vighnanāśāya maṅgalam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "प्रमोदामोदरूपाय सिद्धिविज्ञानरूपिणे ।\nप्रकृष्टपापनाशाय फलदायास्तु मङ्गलम् ॥ 7 ॥",
+      "translit": "Pramodāmodarūpāya siddhivijñānarūpiṇe |\nPrakṛṣṭapāpanāśāya phaladāyāstu maṅgalam || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "मङ्गलं गणनाथाय मङ्गलं हरसूनवे ।\nमङ्गलं विघ्नराजाय विघ्नहर्त्रेस्तु मङ्गलम् ॥ 8 ॥",
+      "translit": "Maṅgalaṁ gaṇanāthāya maṅgalaṁ harasūnave |\nMaṅgalaṁ vighnarājāya vighnahartrestu maṅgalam || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "श्लोकाष्टकमिदं पुण्यं मङ्गलप्रदमादरात् ।\nपठितव्यं प्रयत्नेन सर्वविघ्ननिवृत्तये ॥ 9 ॥",
+      "translit": "Ślokāṣṭakamidaṁ puṇyaṁ maṅgalapradamādarāt |\nPaṭhitavyaṁ prayatnena sarvavighnanivṛttaye || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "इति श्री गणपति मङ्गलाष्टकम् ।",
+      "translit": "Iti śrī gaṇapati maṅgalāṣṭakam |"
+    }
+  ]
+}

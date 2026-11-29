@@ -1,0 +1,46 @@
+{
+  "id": "takkuvemi-manaku",
+  "slug": "takkuvemi-manaku",
+  "title": "Takkuvemi Manaku",
+  "sanskritTitle": "तक्कुवेमि मनकू",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "तक्कुवेमि मनकू रामुं-डॊक्कडुण्डु वरकू",
+      "translit": "Takkuvemi manakū rāmuṁ-ḍaॊkkaḍuṇḍu varakū"
+    },
+    {
+      "label": "Passage 2",
+      "text": "प्रक्कतोडुगा भगवन्तुडु\nमन चक्रधारियै चॆन्तनॆ उण्डगा ॥ 1 ॥ तक्कुवेमि मनकू ॥",
+      "translit": "Prakkatoḍugā bhagavantuḍu\nMana cakradhāriyai caॆntanaॆ uṇḍagā || 1 || takkuvemi manakū ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "म्रुच्चुसोमकुनि मुनु जम्पिन आ\nमत्समूर्ति मनपक्षमुनुण्डगा ॥ 2 ॥ तक्कुवेमि मनकू ॥",
+      "translit": "Mruccusomakuni munu jampina ā\nMatsamūrti manapakṣamunuṇḍagā || 2 || takkuvemi manakū ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "भूमिस्वर्गमुलु पॊन्दुग गॊलचिन\nवामनुण्डु मनवाडै युण्डग ॥ 3 ॥ तक्कुवेमि मनकू ॥",
+      "translit": "Bhūmisvargamulu paॊnduga gaॊlacina\nVāmanuṇḍu manavāḍai yuṇḍaga || 3 || takkuvemi manakū ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "दशग्रीवुमुनि दण्डिञ्चिन आ\nधशरध रामुनि दय मनकुण्डग ॥ 4 ॥ तक्कुवेमि मनकू ॥",
+      "translit": "Daśagrīvumuni daṇḍiñcina ā\nDhaśaradha rāmuni daya manakuṇḍaga || 4 || takkuvemi manakū ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "दुष्टकंसुनी दुञ्चिनट्टि श्री\nकृष्णुडु मनपै गृपतो नुण्डग ॥ 5 ॥ तक्कुवेमि मनकू ॥",
+      "translit": "Duṣṭakaṁsunī duñcinaṭṭi śrī\nKṛṣṇuḍu manapai gṛpato nuṇḍaga || 5 || takkuvemi manakū ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "रामदासुनि गाचॆडि श्री\nमन्नारायणि नॆरनम्मियुण्डग ॥ 6 ॥ तक्कुवेमि मनकू ॥",
+      "translit": "Rāmadāsuni gācaॆḍi śrī\nMannārāyaṇi naॆranammiyuṇḍaga || 6 || takkuvemi manakū ||"
+    }
+  ]
+}

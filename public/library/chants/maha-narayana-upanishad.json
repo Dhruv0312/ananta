@@ -1,0 +1,576 @@
+{
+  "id": "maha-narayana-upanishad",
+  "slug": "maha-narayana-upanishad",
+  "title": "Maha Narayana Upanishad",
+  "sanskritTitle": "महानारायण उपनिषद्",
+  "deity": "Maha Vishnu",
+  "tradition": "Upanishad",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "तैत्तिरीय अरण्यक - चतुर्थः प्रश्नः",
+      "translit": "Taittirīya araṇyaka - caturthaḥ praśnaḥ"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ॐ स॒ह ना॑ ववतु । स॒ह नौ॑ भुनक्तु ।\nस॒ह वी॒र्य॑-ङ्करवावहै । ते॒ज॒स्विना॒ वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥\nॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ saha nā vavatu | saha nau bhunaktu |\nSaha vīrya-ṅkaravāvahai | tejasvinā vadhītamastu mā vidviṣāvahai᳚ ||\nOṁ śānti-śśānti-śśāntiḥ ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अम्भस्यपारे (4.1)\nअम्भ॑स्य पा॒रे भुव॑नस्य॒ मद्ध्ये॒ नाक॑स्य पृ॒ष्ठे म॑ह॒तो मही॑यान् ।\nशु॒क्रेण॒ ज्योतीग्ं॑षि समनु॒प्रवि॑ष्टः प्र॒जाप॑तिश्चरति॒ गर्भे॑ अ॒न्तः ।\nयस्मि॑न्नि॒दग्ं सञ्च॒ विचैति॒ सर्वं॒-यँस्मि॑-न्दे॒वा अधि॒ विश्वे॑ निषे॒दुः ।\nतदे॒व भू॒त-न्तदु॒ भव्य॑मा इ॒द-न्तद॒क्षरे॑ पर॒मे व्यो॑मन्न् ।\nयेना॑ वृ॒त-ङ्खञ्च॒ दिव॑-म्म॒हीञ्च॒ येना॑दि॒त्य-स्तप॑ति॒ तेज॑सा॒ भ्राज॑सा च ।\nयम॒न्त-स्स॑मु॒द्रे क॒वयो॒ वय॑न्ति॒ यद॒क्षरे॑ पर॒मे प्र॒जाः ।\nयतः॑ प्रसू॒ता ज॒गतः॑ प्रसूती॒ तोये॑न जी॒वान् व्यच॑सर्ज॒ (व्यस॑सर्ज॒) भूम्या᳚म् ।\nयदोष॑धीभिः पु॒रुषा᳚-न्प॒शूग्​श्च॒ विवे॑श भू॒तानि॑ चराच॒राणि॑ ।\nअतः॑ पर॒-न्नान्य॒-दणी॑यसहि॒ परा᳚-त्परं॒-यँ-न्मह॑तो म॒हान्त᳚म् ।\nयदे॑क-म॒व्यक्त॒-मन॑न्तरूपं॒-विँश्व॑-म्पुरा॒ण-न्तम॑सः॒ पर॑स्तात् ॥ 1.5 (तै. अर. 6.1.1)",
+      "translit": "Ambhasyapāre (4.1)\nAmbhasya pāre bhuvanasya maddhye nākasya pṛṣṭhe mahato mahīyān |\nŚukreṇa jyotīgṁṣi samanupraviṣṭaḥ prajāpatiścarati garbhe antaḥ |\nYasminnidagṁ sañca vicaiti sarvaṁ-yam̐smi-ndevā adhi viśve niṣeduḥ |\nTadeva bhūta-ntadu bhavyamā ida-ntadakṣare parame vyomann |\nYenā vṛta-ṅkhañca diva-mmahīñca yenāditya-stapati tejasā bhrājasā ca |\nYamanta-ssamudre kavayo vayanti yadakṣare parame prajāḥ |\nYataḥ prasūtā jagataḥ prasūtī toyena jīvān vyacasarja (vyasasarja) bhūmyā᳚m |\nYadoṣadhībhiḥ puruṣā᳚-npaśūgśca viveśa bhūtāni carācarāṇi |\nAtaḥ para-nnānya-daṇīyasahi parā᳚-tparaṁ-yam̐-nmahato mahānta᳚m |\nYadeka-mavyakta-manantarūpaṁ-vim̐śva-mpurāṇa-ntamasaḥ parastāt || 1.5 (tai. ara. 6.1.1)"
+    },
+    {
+      "label": "Passage 4",
+      "text": "तदे॒वर्त-न्तदु॑ स॒त्यमा॑हु॒-स्तदे॒व ब्रह्म॑ पर॒म-ङ्क॑वी॒नाम् ।\nइ॒ष्टा॒पू॒र्त-म्ब॑हु॒धा जा॒त-ञ्जाय॑मानं-विँ॒श्व-म्बि॑भर्ति॒ भुव॑नस्य॒ नाभिः॑ ।\nतदे॒वाग्नि-स्तद्वा॒यु-स्तथ्सूर्य॒स्तदु॑ च॒न्द्रमाः᳚ ।\nतदे॒व शु॒क्रम॒मृत॒-न्तद्ब्रह्म॒ तदाप॒-स्स प्र॒जाप॑तिः ।\nसर्वे॑ निमे॒षा ज॒ज्ञिरे॑ वि॒द्युतः॒ पुरु॑षा॒दधि॑ ।\nक॒ला मु॑हू॒र्ताः काष्ठा᳚श्चाहो-रा॒त्राश्च॑ सर्व॒शः ।\nअ॒र्ध॒मा॒सा मासा॑ ऋ॒तवः॑ सं​वँथ्स॒रश्च॑ कल्पन्ताम् ।\nस आपः॑ प्रदु॒घे उ॒भे इ॒मे अ॒न्तरि॑क्ष॒-मथो॒ सुवः॑ ।\nनैन॑-मू॒र्ध्व-न्न ति॒र्य-ञ्च॒ न मद्ध्ये॒ परि॑जग्रभत् ।\nन तस्ये॑शे॒ कश्च॒न तस्य॑ नाम म॒हद्यशः॑ ॥ 1.10 (तै. अर. 6.1.2)",
+      "translit": "Tadevarta-ntadu satyamāhu-stadeva brahma parama-ṅkavīnām |\nIṣṭāpūrta-mbahudhā jāta-ñjāyamānaṁ-vim̐śva-mbibharti bhuvanasya nābhiḥ |\nTadevāgni-stadvāyu-stathsūryastadu candramāḥ᳚ |\nTadeva śukramamṛta-ntadbrahma tadāpa-ssa prajāpatiḥ |\nSarve nimeṣā jajñire vidyutaḥ puruṣādadhi |\nKalā muhūrtāḥ kāṣṭhā᳚ścāho-rātrāśca sarvaśaḥ |\nArdhamāsā māsā ṛtavaḥ saṁvam̐thsaraśca kalpantām |\nSa āpaḥ pradughe ubhe ime antarikṣa-matho suvaḥ |\nNaina-mūrdhva-nna tirya-ñca na maddhye parijagrabhat |\nNa tasyeśe kaścana tasya nāma mahadyaśaḥ || 1.10 (tai. ara. 6.1.2)"
+    },
+    {
+      "label": "Passage 5",
+      "text": "न स॒दृंशे॑ तिष्ठति॒ रूप॑मस्य॒ न चक्षु॑षा पश्यति॒ कश्च॒नैन᳚म् ।\nहृ॒दा म॑नी॒षा मन॑सा॒-ऽभि क्लृ॑प्तो॒ य ए॑नं-विँ॒दु-रमृ॑ता॒स्ते भ॑वन्ति ।\nअ॒द्भ्य-स्सम्भू॑तो हिरण्यग॒र्भ इत्य॒ष्टौ ।\nए॒ष हि दे॒वः प्र॒दिशो-ऽनु॒ सर्वाः॒ पूर्वो॑ हि जा॒त-स्स उ॒ गर्भे॑ अ॒न्तः ।\nस वि॒जाय॑मान-स्सजनि॒ष्यमा॑णः प्र॒त्यं-मुखा᳚ स्तिष्ठति वि॒श्वतो॑मुखः ।\nवि॒श्वत॑श्च-क्षुरु॒त वि॒श्वतो॑ मुखो वि॒श्वतो॑ हस्त उ॒त वि॒श्वत॑स्पात् ।\nस-म्बा॒हुभ्या॒-न्नम॑ति॒ स-म्पत॑त्रै॒-र्द्यावा॑ पृथि॒वी ज॒नय॑-न्दे॒व एकः॑ ।\nवे॒नस्त-त्पश्य॒न्. विश्वा॒ भुव॑नानि वि॒द्वान्. यत्र॒ विश्व॒-म्भव॒त्येक॑-नीलम् ।\nयस्मि॑न्नि॒दग्ं सञ्च॒ विचैक॒ग्ं॒ स ओतः॒ प्रोत॑श्च वि॒भुः प्र॒जासु॑ ।\nप्रतद्वो॑चे अ॒मृत॒न्नु वि॒द्वा-न्ग॑न्ध॒र्वो नाम॒ निहि॑त॒-ङ्गुहा॑सु ॥ 1.15 (तै. अर. 6.1.3)",
+      "translit": "Na sadṛṁśe tiṣṭhati rūpamasya na cakṣuṣā paśyati kaścanaina᳚m |\nHṛdā manīṣā manasā-’bhi klṛpto ya enaṁ-vim̐du-ramṛtāste bhavanti |\nAdbhya-ssambhūto hiraṇyagarbha ityaṣṭau |\nEṣa hi devaḥ pradiśo-’nu sarvāḥ pūrvo hi jāta-ssa u garbhe antaḥ |\nSa vijāyamāna-ssajaniṣyamāṇaḥ pratyaṁ-mukhā᳚ stiṣṭhati viśvatomukhaḥ |\nViśvataśca-kṣuruta viśvato mukho viśvato hasta uta viśvataspāt |\nSa-mbāhubhyā-nnamati sa-mpatatrai-rdyāvā pṛthivī janaya-ndeva ekaḥ |\nVenasta-tpaśyan. viśvā bhuvanāni vidvān. yatra viśva-mbhavatyeka-nīlam |\nYasminnidagṁ sañca vicaikagṁ sa otaḥ protaśca vibhuḥ prajāsu |\nPratadvoce amṛtannu vidvā-ngandharvo nāma nihita-ṅguhāsu || 1.15 (tai. ara. 6.1.3)"
+    },
+    {
+      "label": "Passage 6",
+      "text": "त्रीणि॑ प॒दा निहि॑ता॒ गुहा॑सु॒ यस्तद्वेद॑ सवि॒तुः पि॒ता-ऽस॑त् ।\nस नो॒ बन्धु॑-र्जनि॒ता स वि॑धा॒ता धामा॑नि॒ वेद॒ भुव॑नानि॒ विश्वा᳚ ।\nयत्र॑ दे॒वा अ॒मृत॑मान-शा॒नास्तृ॒तीये॒ धामा᳚न्य॒-भ्यैर॑यन्त ।\nपरि॒ द्यावा॑पृथि॒वी य॑न्ति स॒द्यः परि॑ लो॒का-न्परि॒ दिशः॒ परि॒ सुवः॑ ।\nऋ॒तस्य॒ तन्तुं॑-विँततं-विँ॒चृत्य॒ तद॑पश्य॒-त्तद॑भव-त्प्र॒जासु॑ ।\nप॒रीत्य॑ लो॒का-न्प॒रीत्य॑ भू॒तानि॑ प॒रीत्य॒ सर्वाः᳚ प्र॒दिशो॒ दिश॑श्च ।\nप्र॒जाप॑तिः प्रथम॒जा ऋ॒तस्या॒त्मना॒-ऽऽत्मान॑-म॒भि-सम्ब॑भूव ।\nसद॑स॒स्पति॒-मद्भु॑त-म्प्रि॒यमिन्द्र॑स्य॒ काम्य᳚म् ।\nसनि॑-म्मे॒धा म॑यासिषम् ।\nउद्दी᳚प्यस्व जातवेदो ऽप॒घ्नन्निर्-ऋ॑ति॒-म्मम॑ ॥ 1.19  (तै. अर. 6.1.4)",
+      "translit": "Trīṇi padā nihitā guhāsu yastadveda savituḥ pitā-’sat |\nSa no bandhu-rjanitā sa vidhātā dhāmāni veda bhuvanāni viśvā᳚ |\nYatra devā amṛtamāna-śānāstṛtīye dhāmā᳚nya-bhyairayanta |\nPari dyāvāpṛthivī yanti sadyaḥ pari lokā-npari diśaḥ pari suvaḥ |\nṚtasya tantuṁ-vim̐tataṁ-vim̐cṛtya tadapaśya-ttadabhava-tprajāsu |\nParītya lokā-nparītya bhūtāni parītya sarvāḥ᳚ pradiśo diśaśca |\nPrajāpatiḥ prathamajā ṛtasyātmanā-’’tmāna-mabhi-sambabhūva |\nSadasaspati-madbhuta-mpriyamindrasya kāmya᳚m |\nSani-mmedhā mayāsiṣam |\nUddī᳚pyasva jātavedo ’paghnannir-ṛti-mmama || 1.19 (tai. ara. 6.1.4)"
+    },
+    {
+      "label": "Passage 7",
+      "text": "प॒शूग्​श्च॒ मह्य॒माव॑ह॒ जीव॑नञ्च॒ दिशो॑ दिश ।\nमानो॑ हिग्ंसी ज्जातवेदो॒ गामश्व॒-म्पुरु॑ष॒-ञ्जग॑त् ।\nअबि॑भ्र॒दग्न॒ आग॑हि श्रि॒या मा॒ परि॑पातय ॥ 1.21 (तै. अर. 6.1.5)",
+      "translit": "Paśūgśca mahyamāvaha jīvanañca diśo diśa |\nMāno higṁsī jjātavedo gāmaśva-mpuruṣa-ñjagat |\nAbibhradagna āgahi śriyā mā paripātaya || 1.21 (tai. ara. 6.1.5)"
+    },
+    {
+      "label": "Passage 8",
+      "text": "गायत्री मन्त्राः (4.2)\nपुरु॑षस्य विद्म सहस्रा॒क्षस्य॑ महादे॒वस्य॑ धीमहि । तन्नो॑ रुद्रः प्रचो॒दया᳚त् ॥\nतत्पुरु॑षाय वि॒द्महे॑ महादे॒वाय॑ धीमहि । तन्नो॑ रुद्रः प्रचो॒दया᳚त् ॥\nतत्पुरु॑षाय वि॒द्महे॑ वक्रतु॒ण्डाय॑ धीमहि । तन्नो॑ दन्तिः प्रचो॒दया᳚त् ॥\nतत्पुरु॑षाय वि॒द्महे॑ चक्रतु॒ण्डाय॑ धीमहि । तन्नो॑ नन्दिः प्रचो॒दया᳚त् ॥\nतत्पुरु॑षाय वि॒द्महे॑ महासे॒नाय॑ धीमहि । तन्नः॑ षण्मुखः प्रचो॒दया᳚त् ॥\nतत्पुरु॑षाय वि॒द्महे॑ सुवर्णप॒क्षाय॑ धीमहि । तन्नो॑ गरुडः प्रचो॒दया᳚त् ॥\nवे॒दा॒त्म॒नाय॑ वि॒द्महे॑ हिरण्यग॒र्भाय॑ धीमहि । तन्नो᳚ ब्रह्म प्रचो॒दया᳚त् ॥\nना॒रा॒य॒णाय॑ वि॒द्महे॑ वासुदे॒वाय॑ धीमहि । तन्नो॑ विष्णुः प्रचो॒दया᳚त् ॥\nव॒ज्र॒न॒खाय॑ वि॒द्महे॑ तीक्ष्ण-द॒ग्ग्॒ष्ट्राय॑ धीमहि । तन्नो॑ नारसिग्ंहः प्रचो॒दया᳚त् ॥\nभा॒स्क॒राय॑ वि॒द्महे॑ महद्द्युतिक॒राय॑ धीमहि । तन्नो॑ आदित्यः प्रचो॒दया᳚त् ॥\nवै॒श्वा॒न॒राय॑ वि॒द्महे॑ लाली॒लाय॑ धीमहि । तन्नो॑ अग्निः प्रचो॒दया᳚त् ॥\nका॒त्या॒य॒नाय॑ वि॒द्महे॑ कन्यकु॒मारि॑ धीमहि । तन्नो॑ दुर्गिः प्रचो॒दया᳚त् ॥ 1.33 (तै. अर. 6.1.5-7)",
+      "translit": "Gāyatrī mantrāḥ (4.2)\nPuruṣasya vidma sahasrākṣasya mahādevasya dhīmahi | tanno rudraḥ pracodayā᳚t ||\nTatpuruṣāya vidmahe mahādevāya dhīmahi | tanno rudraḥ pracodayā᳚t ||\nTatpuruṣāya vidmahe vakratuṇḍāya dhīmahi | tanno dantiḥ pracodayā᳚t ||\nTatpuruṣāya vidmahe cakratuṇḍāya dhīmahi | tanno nandiḥ pracodayā᳚t ||\nTatpuruṣāya vidmahe mahāsenāya dhīmahi | tannaḥ ṣaṇmukhaḥ pracodayā᳚t ||\nTatpuruṣāya vidmahe suvarṇapakṣāya dhīmahi | tanno garuḍaḥ pracodayā᳚t ||\nVedātmanāya vidmahe hiraṇyagarbhāya dhīmahi | tanno᳚ brahma pracodayā᳚t ||\nNārāyaṇāya vidmahe vāsudevāya dhīmahi | tanno viṣṇuḥ pracodayā᳚t ||\nVajranakhāya vidmahe tīkṣṇa-daggṣṭrāya dhīmahi | tanno nārasigṁhaḥ pracodayā᳚t ||\nBhāskarāya vidmahe mahaddyutikarāya dhīmahi | tanno ādityaḥ pracodayā᳚t ||\nVaiśvānarāya vidmahe lālīlāya dhīmahi | tanno agniḥ pracodayā᳚t ||\nKātyāyanāya vidmahe kanyakumāri dhīmahi | tanno durgiḥ pracodayā᳚t || 1.33 (tai. ara. 6.1.5-7)"
+    },
+    {
+      "label": "Passage 9",
+      "text": "दूर्वा सूक्तं (4.3)\nस॒ह॒स्र॒पर॑मा दे॒वी॒ श॒तमू॑ला श॒ताङ्कु॑रा ।\nसर्वग्ं॑ हरतु॑ मे पा॒प॒-न्दू॒र्वा दुः॑स्वप्न॒ नाश॑नी ।\nकाण्डा᳚-त्काण्डा-त्प्र॒रोह॑न्ती॒ परु॑षः परुषः॒ परि॑ ।",
+      "translit": "Dūrvā sūktaṁ (4.3)\nSahasraparamā devī śatamūlā śatāṅkurā |\nSarvagṁ haratu me pāpa-ndūrvā duḥsvapna nāśanī |\nKāṇḍā᳚-tkāṇḍā-tprarohantī paruṣaḥ paruṣaḥ pari |"
+    },
+    {
+      "label": "Passage 10",
+      "text": "ए॒वा नो॑ दूर्वे॒ प्रत॑नु स॒हस्रे॑ण श॒तेन॑ च ।\nया श॒तेन॑ प्रत॒नोषि॑ स॒हस्रे॑ण वि॒रोह॑सि ।\nतस्या᳚स्ते देवीष्टके वि॒धेम॑ ह॒विषा॑ व॒यम् ।\nअश्व॑क्रा॒न्ते र॑थक्रा॒न्ते॒ वि॒ष्णुक्रा᳚न्ते व॒सुन्ध॑रा ।\nशिरसा॑ धार॑यिष्या॒मि॒ र॒क्ष॒स्व मा᳚-म्पदे॒ पदे ॥ 1.37 (तै. अर. 6.1.8)",
+      "translit": "Evā no dūrve pratanu sahasreṇa śatena ca |\nYā śatena pratanoṣi sahasreṇa virohasi |\nTasyā᳚ste devīṣṭake vidhema haviṣā vayam |\nAśvakrānte rathakrānte viṣṇukrā᳚nte vasundharā |\nŚirasā dhārayiṣyāmi rakṣasva mā᳚-mpade pade || 1.37 (tai. ara. 6.1.8)"
+    },
+    {
+      "label": "Passage 11",
+      "text": "मृत्तिका सूक्तम् (4.4)\nभूमि-र्धेनु-र्धरणी लो॑कधा॒रिणी ।\nउ॒धृता॑-ऽसि व॑राहे॒ण॒ कृ॒ष्णे॒न श॑त बा॒हुना ।\nमृ॒त्तिके॑ हन॑ मे पा॒पं॒-यँ॒न्म॒या दु॑ष्कृत॒-ङ्कृतम् ।\nमृ॒त्तिके᳚ ब्रह्म॑दत्ता॒-ऽसि॒ का॒श्यपे॑नाभि॒मन्त्रि॑ता ।\nमृ॒त्तिके॑ देहि॑ मे पु॒ष्टि॒-न्त्व॒यि स॑र्व-म्प्र॒तिष्ठि॑तम् ॥ 1.39",
+      "translit": "Mṛttikā sūktam (4.4)\nBhūmi-rdhenu-rdharaṇī lokadhāriṇī |\nUdhṛtā-’si varāheṇa kṛṣṇena śata bāhunā |\nMṛttike hana me pāpaṁ-yam̐nmayā duṣkṛta-ṅkṛtam |\nMṛttike᳚ brahmadattā-’si kāśyapenābhimantritā |\nMṛttike dehi me puṣṭi-ntvayi sarva-mpratiṣṭhitam || 1.39"
+    },
+    {
+      "label": "Passage 12",
+      "text": "मृ॒त्तिके᳚ प्रतिष्ठि॑ते स॒र्व॒-न्त॒न्मे नि॑र्णुद॒ मृत्ति॑के ।\nतया॑ ह॒तेन॑ पापे॒न॒ ग॒च्छा॒मि प॑रमा॒-ङ्गतिम् ॥ 1.40 (तै. अर. 6.1.9)",
+      "translit": "Mṛttike᳚ pratiṣṭhite sarva-ntanme nirṇuda mṛttike |\nTayā hatena pāpena gacchāmi paramā-ṅgatim || 1.40 (tai. ara. 6.1.9)"
+    },
+    {
+      "label": "Passage 13",
+      "text": "शत्रुजय मन्त्राः (4.5)\nयत॑ इन्द्र॒ भया॑महे॒ ततो॑ नो॒ अभ॑य-ङ्कृधि ।\nमघ॑वन् छ॒ग्धि तव॒ तन्न॑ ऊ॒तये॒ विद्विषो॒ विमृधो॑ जहि ।\nस्व॒स्ति॒दा वि॒शस्पति॑-र्वृत्र॒हा विमृधो॑ व॒शी ।\nवृषेन्द्रः॑ पु॒र ए॑तु न-स्स्वस्ति॒दा अ॑भयङ्क॒रः ।\nस्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वा-स्स्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः ।\nस्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमि-स्स्व॒स्ति नो॒ बृह॒स्पति॑-र्दधातु ।\nआपा᳚न्त-मन्युस्तृ॒पल॑प्रभर्मा॒ धुनि॒-श्शिमी॑वां॒-छरु॑माग्ं ऋजी॒षी ।\nसोमो॒ विश्वा᳚न्यत॒सा वना॑नि॒ नार्वागिन्द्र॑-म्प्रति॒माना॑नि देभुः ॥ 1.44",
+      "translit": "Śatrujaya mantrāḥ (4.5)\nYata indra bhayāmahe tato no abhaya-ṅkṛdhi |\nMaghavan chagdhi tava tanna ūtaye vidviṣo vimṛdho jahi |\nSvastidā viśaspati-rvṛtrahā vimṛdho vaśī |\nVṛṣendraḥ pura etu na-ssvastidā abhayaṅkaraḥ |\nSvasti na indro vṛddhaśravā-ssvasti naḥ pūṣā viśvavedāḥ |\nSvasti nastārkṣyo ariṣṭanemi-ssvasti no bṛhaspati-rdadhātu |\nĀpā᳚nta-manyustṛpalaprabharmā dhuni-śśimīvāṁ-charumāgṁ ṛjīṣī |\nSomo viśvā᳚nyatasā vanāni nārvāgindra-mpratimānāni debhuḥ || 1.44"
+    },
+    {
+      "label": "Passage 14",
+      "text": "ब्रह्म॑ जज्ञा॒न-म्प्र॑थ॒म-म्पु॒रस्ता॒-द्विसी॑म॒त-स्सु॒रुचो॑ वे॒न आ॑वः ।\nस बु॒ध्निया॑ उप॒मा अ॑स्य वि॒ष्ठा-स्स॒तश्च॒ योनि॒-मस॑तश्च॒ विवः॑ ।\nस्यो॒ना पृ॑थिवि॒ भवा॑ नृक्ष॒रा नि॒वेश॑नी । यच्छा॑ न॒-श्शर्म॑ स॒प्रथाः᳚ ।\nग॒न्ध॒द्वा॒रा-न्दु॑राध॒र्​षा॒-न्नि॒त्यपु॑ष्टा-ङ्करी॒षिणी᳚म् ।\nई॒श्वरीग्ं॑ सर्व॑भूता॒ना॒-न्तामि॒होप॑ह्वये॒ श्रियम् ।\nश्री᳚र्मे भ॒जतु । अलक्ष्मी᳚र्मे न॒श्यतु ।\nविष्णु॑मुखा॒ वै दे॒वा-श्छन्दो॑-भिरि॒मां​ल्लोँ॒का-न॑नपज॒य्य-म॒भ्य॑जयन्न् ।\nम॒हाग्ं इन्द्रो॒ वज्र॑बाहु-ष्षोड॒शी शर्म॑ यच्छतु ॥ 1.48 (तै. अर. 6.1.10)",
+      "translit": "Brahma jajñāna-mprathama-mpurastā-dvisīmata-ssuruco vena āvaḥ |\nSa budhniyā upamā asya viṣṭhā-ssataśca yoni-masataśca vivaḥ |\nSyonā pṛthivi bhavā nṛkṣarā niveśanī | yacchā na-śśarma saprathāḥ᳚ |\nGandhadvārā-ndurādharṣā-nnityapuṣṭā-ṅkarīṣiṇī᳚m |\nĪśvarīgṁ sarvabhūtānā-ntāmihopahvaye śriyam |\nŚrī᳚rme bhajatu | alakṣmī᳚rme naśyatu |\nViṣṇumukhā vai devā-śchando-bhirimāṁllom̐kā-nanapajayya-mabhyajayann |\nMahāgṁ indro vajrabāhu-ṣṣoḍaśī śarma yacchatu || 1.48 (tai. ara. 6.1.10)"
+    },
+    {
+      "label": "Passage 15",
+      "text": "स्व॒स्ति नो॑ म॒घवा॑ करोतु॒ हन्तु॑ पा॒प्मानं॒-योँ᳚-ऽस्मा-न्द्वेष्टि॑ ।\nसो॒मान॒ग्ग्॒ स्वर॑ण-ङ्कृणु॒हि ब्र॑ह्मणस्पते ।\nक॒क्षीव॑न्तं॒-यँ औ॑शि॒जम् ।\nशरी॑रं-यँज्ञशम॒ल-ङ्कुसी॑द॒-न्तस्मि᳚-न्थ्सीदतु॒ यो᳚-ऽस्मा-न्द्वेष्टि॑ ।\nचर॑ण-म्प॒वित्रं॒-विँत॑त-म्पुरा॒णं-येँन॑ पू॒त-स्तर॑ति दुष्कृ॒तानि॑ ।\nतेन॑ प॒वित्रे॑ण शु॒द्धेन॑ पू॒ता अति॑ पा॒प्मान॒-मरा॑ति-न्तरेम ।\nस॒जोषा॑ इन्द्र॒ सग॑णो म॒रुद्भि॒-स्सोम॑-म्पिब वृत्रहञ्छूर वि॒द्वान् ।\nज॒हि शत्रू॒ग्ं॒ रप॒ मृधो॑ नुद॒स्वाथाभ॑य-ङ्कृणुहि वि॒श्वतो॑ नः ।\nसु॒मि॒त्रा न॒ आप॒ ओष॑धय-स्सन्तु दुर्मि॒त्रास्तस्मै॑ भूयासु॒-र्या᳚-ऽस्मा-न्द्वेष्टि॒ यञ्च॑ व॒य-न्द्वि॒ष्मः । 1.53 (तै. अर. 6.1.11)",
+      "translit": "Svasti no maghavā karotu hantu pāpmānaṁ-yom̐᳚-’smā-ndveṣṭi |\nSomānagg svaraṇa-ṅkṛṇuhi brahmaṇaspate |\nKakṣīvantaṁ-yam̐ auśijam |\nŚarīraṁ-yam̐jñaśamala-ṅkusīda-ntasmi᳚-nthsīdatu yo᳚-’smā-ndveṣṭi |\nCaraṇa-mpavitraṁ-vim̐tata-mpurāṇaṁ-yem̐na pūta-starati duṣkṛtāni |\nTena pavitreṇa śuddhena pūtā ati pāpmāna-marāti-ntarema |\nSajoṣā indra sagaṇo marudbhi-ssoma-mpiba vṛtrahañchūra vidvān |\nJahi śatrūgṁ rapa mṛdho nudasvāthābhaya-ṅkṛṇuhi viśvato naḥ |\nSumitrā na āpa oṣadhaya-ssantu durmitrāstasmai bhūyāsu-ryā᳚-’smā-ndveṣṭi yañca vaya-ndviṣmaḥ | 1.53 (tai. ara. 6.1.11)"
+    },
+    {
+      "label": "Passage 16",
+      "text": "आपो॒ हिष्ठा म॑यो॒ भुव॒स्ता न॑ ऊ॒र्जे द॑धातन ।\nम॒हेरणा॑य॒ चक्ष॑से ।\nयो वः॑ शि॒वत॑मो॒ रस॒-स्तस्य॑ भाजयते॒ ह नः॑ ।\nउ॒श॒ती-रि॑व मा॒तरः॑ ।\nतस्मा॒ अर॑ङ्गमामवो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ ।\nआपो॑ ज॒नय॑था च नः ॥ 1.54 (तै. अर. 6.1.12)",
+      "translit": "Āpo hiṣṭhā mayo bhuvastā na ūrje dadhātana |\nMaheraṇāya cakṣase |\nYo vaḥ śivatamo rasa-stasya bhājayate ha naḥ |\nUśatī-riva mātaraḥ |\nTasmā araṅgamāmavo yasya kṣayāya jinvatha |\nĀpo janayathā ca naḥ || 1.54 (tai. ara. 6.1.12)"
+    },
+    {
+      "label": "Passage 17",
+      "text": "अघमर्​षण सूक्तम् (4.6)\nहिर॑ण्यशृङ्गं॒-वँरु॑ण॒-म्प्रप॑द्ये ती॒र्थ-म्मे॑ देहि॒ याचि॑तः ।\nय॒न्मया॑ भु॒क्त-म॒साधू॑ना-म्पा॒पेभ्य॑श्च प्र॒तिग्र॑हः ।\nयन्मे॒ मन॑सा वा॒चा॒ क॒र्म॒णा वा दु॑ष्कृत॒-ङ्कृतम् ।\nतन्न॒ इन्द्रो॒ वरु॑णो॒ बृह॒स्पतिः॑ सवि॒ता च॑ पुनन्तु॒ पुनः॑ पुनः ।\nनमो॒-ऽग्नये᳚-ऽफ्सु॒मते॒ नम॒ इन्द्रा॑य॒ नमो॒ वरु॑णाय॒ नमो वारुण्यै॑ नमो॒-ऽद्भ्यः ॥ 1.57",
+      "translit": "Aghamarṣaṇa sūktam (4.6)\nHiraṇyaśṛṅgaṁ-vam̐ruṇa-mprapadye tīrtha-mme dehi yācitaḥ |\nYanmayā bhukta-masādhūnā-mpāpebhyaśca pratigrahaḥ |\nYanme manasā vācā karmaṇā vā duṣkṛta-ṅkṛtam |\nTanna indro varuṇo bṛhaspatiḥ savitā ca punantu punaḥ punaḥ |\nNamo-’gnaye᳚-’phsumate nama indrāya namo varuṇāya namo vāruṇyai namo-’dbhyaḥ || 1.57"
+    },
+    {
+      "label": "Passage 18",
+      "text": "यद॒पा-ङ्क्रू॒रं-यँद॑मे॒द्ध्यं-यँद॑शा॒न्त-न्तदप॑गच्छतात् ।\nअ॒त्या॒श॒ना-द॑तीपा॒ना॒-द्य॒च्च उ॒ग्रा-त्प्र॑ति॒ग्रहा᳚त् ।\nतन्नो॒ वरु॑णो रा॒जा॒ पा॒णिना᳚ ह्यव॒मर्​श॑तु ।\nसो॑-ऽहम॑पा॒पो वि॒रजो॒ निर्मु॒क्तो मु॑क्तकि॒ल्बिषः ।\nनाक॑स्य पृ॒ष्ठमारु॑ह्य॒ गच्छे॒-द्ब्रह्म॑सलो॒कताम् ।\nयश्चा॒॑फ्सु वरु॑ण॒-स्स पु॒नात्व॑घमर्​ष॒णः ।\nइ॒म-म्मे॑ गङ्गे यमुने सरस्वति॒ शुतु॑द्रि॒ स्तोमग्ं॑ सचता॒ परु॒ष्णिया ।\nअ॒सि॒क्नि॒या म॑रुद्वृधे वि॒तस्त॒या-ऽऽर्जी॑कीये शृणु॒ह्या सु॒षोम॑या ।\nऋ॒तञ्च॑ स॒त्यञ्चा॒-भी᳚द्धा॒ त्तप॒सो-ऽद्ध्य॑जायत ।\nततो॒ रात्रि॑-रजायत॒ ततः॑ समु॒द्रो अ॑र्ण॒वः ॥ 1.63 (तै. अर. 6.1.13)",
+      "translit": "Yadapā-ṅkrūraṁ-yam̐dameddhyaṁ-yam̐daśānta-ntadapagacchatāt |\nAtyāśanā-datīpānā-dyacca ugrā-tpratigrahā᳚t |\nTanno varuṇo rājā pāṇinā᳚ hyavamarśatu |\nSo-’hamapāpo virajo nirmukto muktakilbiṣaḥ |\nNākasya pṛṣṭhamāruhya gacche-dbrahmasalokatām |\nYaścāphsu varuṇa-ssa punātvaghamarṣaṇaḥ |\nIma-mme gaṅge yamune sarasvati śutudri stomagṁ sacatā paruṣṇiyā |\nAsikniyā marudvṛdhe vitastayā-’’rjīkīye śṛṇuhyā suṣomayā |\nṚtañca satyañcā-bhī᳚ddhā ttapaso-’ddhyajāyata |\nTato rātri-rajāyata tataḥ samudro arṇavaḥ || 1.63 (tai. ara. 6.1.13)"
+    },
+    {
+      "label": "Passage 19",
+      "text": "स॒मु॒द्रा-द॑र्ण॒वा-दधि॑ सं​वँथ्स॒रो अ॑जायत ।\nअ॒हो॒रा॒त्राणि॑ वि॒दध॒-द्(मि॒दध॒द्) विश्व॑स्य मिष॒तो व॒शी ।\nऊ॒र्या॒च॒न्द्र॒मसौ॑ धा॒ता य॑था पू॒र्व म॑कल्पयत् ।\nदिव॑ञ्च पृथि॒वी-ञ्चा॒न्तरि॑क्ष॒ मथो॒ सुवः॑ ।\nय-त्पृ॑थि॒व्याग्ं रज॑स्स्व॒ मान्तरि॑क्षे वि॒रोद॑सी ।\nइ॒माग्​ स्तदा॒पो व॑रुणः पु॒नात्व॑घमर्​ष॒णः ।\nपु॒नन्तु॒ वस॑वः पु॒नातु॒ वरु॑णः पु॒नात्व॑घमर्​ष॒णः ।\nए॒ष भू॒तस्य॑ म॒द्ध्ये भुव॑नस्य गो॒प्ता ।\nए॒ष पु॒ण्यकृ॑तां-लोँ॒का॒ने॒ष मृ॒त्योर्-हि॑र॒ण्मय᳚म् ।\nद्यावा॑पृथि॒व्योर्-हि॑र॒ण्मय॒ग्ं॒ सग्ग्​श्रि॑त॒ग्ं॒ सुवः॑ । 1.66 (तै. अर. 6.1.14)",
+      "translit": "Samudrā-darṇavā-dadhi saṁvam̐thsaro ajāyata |\nAhorātrāṇi vidadha-d(midadhad) viśvasya miṣato vaśī |\nŪryācandramasau dhātā yathā pūrva makalpayat |\nDivañca pṛthivī-ñcāntarikṣa matho suvaḥ |\nYa-tpṛthivyāgṁ rajassva māntarikṣe virodasī |\nImāg stadāpo varuṇaḥ punātvaghamarṣaṇaḥ |\nPunantu vasavaḥ punātu varuṇaḥ punātvaghamarṣaṇaḥ |\nEṣa bhūtasya maddhye bhuvanasya goptā |\nEṣa puṇyakṛtāṁ-lom̐kāneṣa mṛtyor-hiraṇmaya᳚m |\nDyāvāpṛthivyor-hiraṇmayagṁ saggśritagṁ suvaḥ | 1.66 (tai. ara. 6.1.14)"
+    },
+    {
+      "label": "Passage 20",
+      "text": "स न॒-स्सुव॒-स्सग्ं शि॑शाधि ।\nआर्द्र॒-ञ्ज्वल॑ति॒ ज्योति॑-र॒हम॑स्मि ।\nज्योति॒-र्ज्वल॑ति॒ ब्रह्मा॒हम॑स्मि ।\nयो॑-ऽहम॑स्मि॒ ब्रह्मा॒हम॑स्मि ।\nअ॒हम॑स्मि॒ ब्रह्मा॒हम॑स्मि ।\nअ॒हमे॒वाह-म्मा-ञ्जु॑होमि॒ स्वाहा᳚ ।\nअ॒का॒र्य॒-का॒र्य॑व की॒र्णी स्ते॒नो भ्रू॑ण॒हा गु॑रुत॒ल्पगः ।\nवरु॑णो॒-ऽपाम॑घमर्​ष॒ण-स्तस्मा᳚-त्पा॒पा-त्प्रमु॑च्यते ।\nर॒जोभूमि॑स्त्व॒माग्ं रोद॑यस्व॒ प्रव॑दन्ति॒ धीराः᳚ ।\nआक्रा᳚न्-थ्समु॒द्रः प्र॑थ॒मे विध॑र्म-ञ्ज॒नय॑-न्प्र॒जा भुव॑नस्य॒ राजा᳚ ।\nवृषा॑ प॒वित्रे॒ अधि॒सानो॒ अव्ये॑ बृ॒ह-थ्सोमो॑ वावृधे सुवा॒न इन्दुः॑ ॥ 1.70",
+      "translit": "Sa na-ssuva-ssagṁ śiśādhi |\nĀrdra-ñjvalati jyoti-rahamasmi |\nJyoti-rjvalati brahmāhamasmi |\nYo-’hamasmi brahmāhamasmi |\nAhamasmi brahmāhamasmi |\nAhamevāha-mmā-ñjuhomi svāhā᳚ |\nAkārya-kāryava kīrṇī steno bhrūṇahā gurutalpagaḥ |\nVaruṇo-’pāmaghamarṣaṇa-stasmā᳚-tpāpā-tpramucyate |\nRajobhūmistvamāgṁ rodayasva pravadanti dhīrāḥ᳚ |\nĀkrā᳚n-thsamudraḥ prathame vidharma-ñjanaya-nprajā bhuvanasya rājā᳚ |\nVṛṣā pavitre adhisāno avye bṛha-thsomo vāvṛdhe suvāna induḥ || 1.70"
+    },
+    {
+      "label": "Passage 21",
+      "text": "(पुर॑स्ता॒--द्यशो॒ - गुहा॑सु॒ - मम॑ - चक्रतु॒ण्डाय॑ धीमहि - तीक्षद॒ग्ग्॒ष्ठ्राय॑ धीमहि॒ - परि॑ - प्र॒तिष्ठि॑तं - देभु--र् यच्छतु - दधातना॒- द्भ्यो᳚ - ऽर्ण॒वः - सुवो॒ - राजैक॑-ञ्च) (आ1)",
+      "translit": "(purastā--dyaśo - guhāsu - mama - cakratuṇḍāya dhīmahi - tīkṣadaggṣṭhrāya dhīmahi - pari - pratiṣṭhitaṁ - debhu--r yacchatu - dadhātanā- dbhyo᳚ - ’rṇavaḥ - suvo - rājaika-ñca) (ā1)"
+    },
+    {
+      "label": "Passage 22",
+      "text": "दुर्गा सूक्तम् (4.7)\nजा॒तवे॑दसे सुनवाम॒ सोम॑-मरातीय॒तो निद॑हाति॒ वेदः॑ ।\nस नः॑ पर्​ष॒दति॑ दु॒र्गाणि॒ विश्वा॑ ना॒वेव॒ सिन्धु॑-न्दुरि॒ता-ऽत्य॒ग्निः ।\nताम॒ग्निव॑र्णा॒-न्तप॑सा ज्वल॒न्तीं-वैँ॑रोच॒नी-ङ्क॑र्मफ॒लेषु॒ जुष्टा᳚म् ।\nदु॒र्गा-न्दे॒वीग्ं शर॑णम॒ह-म्प्रप॑द्ये सु॒तर॑सि तरसे॒ नमः॑ ।\nअग्ने॒ त्व-म्पा॑रया॒ नव्यो॑ अ॒स्मान्-थ्स्व॒स्ति-भि॒रति॑ दु॒र्गाणि॒ विश्वा᳚ ।\nपूश्च॑ पृ॒थ्वी ब॑हु॒ला न॑ उ॒र्वी भवा॑ तो॒काय॒ तन॑याय॒ शं​योँः ।\nविश्वा॑नि नो दु॒र्गहा॑ जातवेद॒-स्सिन्धु॒-न्न ना॒वा दु॑रि॒ता-ऽति॑पर्​षि ।\nअग्ने॑ अत्रि॒व-न्मन॑सा गृणा॒नो᳚-ऽस्माक॑-म्बोद्ध्यवि॒ता त॒नूना᳚म् ।\nपृ॒त॒ना॒जित॒ग्ं॒ सह॑मान-मु॒ग्रम॒ग्निग्ं हु॑वेम पर॒मा-थ्स॒धस्था᳚त् ।\nस नः॑ पर्​ष॒दति॑ दु॒र्गाणि॒ विश्वा॒ क्षाम॑द्दे॒वो अति॑ दुरि॒ता-ऽत्य॒ग्निः ।\nप्र॒त्नोषि॑-क॒मीड्यो॑ अद्ध्व॒रेषु॑ स॒नाच्च॒ होता॒ नव्य॑श्च॒ सथ्सि॑ ।\nस्वाञ्चा᳚ग्ने त॒नुव॑-म्पि॒प्रय॑स्वा॒स्मभ्य॑ञ्च॒ सौभ॑ग॒माय॑जस्व ।\nगोभि॒-र्जुष्ट॑म॒युजो॒ निषि॑क्त॒-न्तवे᳚न्द्र विष्णो॒-रनु॒सञ्च॑रेम ।\nनाक॑स्य पृ॒ष्ठम॒भि सं॒​वँसा॑नो॒ वैष्ण॑वीं-लोँ॒क इ॒ह मा॑दयन्ताम् ॥ 2.7 (दु॒रि॒ता-ऽत्य॒ग्निश्च॒त्वारि॑ च) (तै. अर. 6.2.1)\n[ ओ-ङ्का॒त्या॒य॒नाय॑ वि॒द्महे॑ कन्यकु॒मारि॑ धीमहि । तन्नो॑ दुर्गिः प्रचो॒दया᳚त् ॥ ]",
+      "translit": "Durgā sūktam (4.7)\nJātavedase sunavāma soma-marātīyato nidahāti vedaḥ |\nSa naḥ parṣadati durgāṇi viśvā nāveva sindhu-nduritā-’tyagniḥ |\nTāmagnivarṇā-ntapasā jvalantīṁ-vaim̐rocanī-ṅkarmaphaleṣu juṣṭā᳚m |\nDurgā-ndevīgṁ śaraṇamaha-mprapadye sutarasi tarase namaḥ |\nAgne tva-mpārayā navyo asmān-thsvasti-bhirati durgāṇi viśvā᳚ |\nPūśca pṛthvī bahulā na urvī bhavā tokāya tanayāya śaṁyom̐ḥ |\nViśvāni no durgahā jātaveda-ssindhu-nna nāvā duritā-’tiparṣi |\nAgne atriva-nmanasā gṛṇāno᳚-’smāka-mboddhyavitā tanūnā᳚m |\nPṛtanājitagṁ sahamāna-mugramagnigṁ huvema paramā-thsadhasthā᳚t |\nSa naḥ parṣadati durgāṇi viśvā kṣāmaddevo ati duritā-’tyagniḥ |\nPratnoṣi-kamīḍyo addhvareṣu sanācca hotā navyaśca sathsi |\nSvāñcā᳚gne tanuva-mpiprayasvāsmabhyañca saubhagamāyajasva |\nGobhi-rjuṣṭamayujo niṣikta-ntave᳚ndra viṣṇo-ranusañcarema |\nNākasya pṛṣṭhamabhi saṁvam̐sāno vaiṣṇavīṁ-lom̐ka iha mādayantām || 2.7 (duritā-’tyagniścatvāri ca) (tai. ara. 6.2.1)\n[ o-ṅkātyāyanāya vidmahe kanyakumāri dhīmahi | tanno durgiḥ pracodayā᳚t || ]"
+    },
+    {
+      "label": "Passage 23",
+      "text": "व्याहृति होम मन्त्राः (4.8)\nभू-रन्न॑-म॒ग्नये॑ पृथि॒व्यै स्वाहा॒, भुवो-ऽन्नं॑-वाँ॒यवे॒-ऽन्तरि॑क्षाय॒ स्वाहा॒, सुव॒रन्न॑-मादि॒त्याय॑ दि॒वे स्वाहा॒, भूर्भुव॒स्सुव॒-रन्न॑-ञ्च॒न्द्रम॑से दि॒ग्भ्य-स्स्वाहा॒, नमो॑ दे॒वेभ्यः॑ स्व॒धा पि॒तृभ्यो॒ भूर्भुव॒स्सुव॒-रन्न॒मोम् ॥ 3.1 (तै. अर. 6.3.1)",
+      "translit": "Vyāhṛti homa mantrāḥ (4.8)\nBhū-ranna-magnaye pṛthivyai svāhā, bhuvo-’nnaṁ-vām̐yave-’ntarikṣāya svāhā, suvaranna-mādityāya dive svāhā, bhūrbhuvassuva-ranna-ñcandramase digbhya-ssvāhā, namo devebhyaḥ svadhā pitṛbhyo bhūrbhuvassuva-rannamom || 3.1 (tai. ara. 6.3.1)"
+    },
+    {
+      "label": "Passage 24",
+      "text": "भू-र॒ग्नये॑ पृथि॒व्यै स्वाहा॒, भुवो॑ वा॒यवे॒-ऽन्तरि॑क्षाय॒ स्वाहा॒ ,\nसुव॑रादि॒त्याय॑ दि॒वे स्वाहा॒, भू-र्भुव॒स्सुव॑-श्च॒न्द्रम॑से दि॒ग्भ्य-स्स्वाहा॒,\nनमो॑ दे॒वेभ्यः॑ स्व॒धा पि॒तृभ्यो॒ भूर्भुव॒स्सुव॒-रग्न॒ ओम् ॥ 4.1",
+      "translit": "Bhū-ragnaye pṛthivyai svāhā, bhuvo vāyave-’ntarikṣāya svāhā ,\nSuvarādityāya dive svāhā, bhū-rbhuvassuva-ścandramase digbhya-ssvāhā,\nNamo devebhyaḥ svadhā pitṛbhyo bhūrbhuvassuva-ragna om || 4.1"
+    },
+    {
+      "label": "Passage 25",
+      "text": "भू-र॒ग्नये॑ च पृथि॒व्यै च॑ मह॒ते च॒ स्वाहा॒,\nभुवो॑ वा॒यवे॑ चा॒न्तरि॑क्षाय च मह॒ते च॒ स्वाहा॒,\nसुव॑रादि॒त्याय॑ च दि॒वे च॑ मह॒ते च॒ स्वाहा॒,\nभू-र्भुव॒स्सुव॑-श्च॒न्द्रम॑से च॒ नक्ष॑त्रेभ्यश्च दि॒ग्भ्यश्च॑ मह॒ते च॒ स्वाहा॒,\nनमो॑ दे॒वेभ्यः॑ स्व॒धा पि॒तृभ्यो॒ भूर्भुव॒स्सुव॒-र्मह॒रोम् ॥ 5.1 (तै. अर. 6.4.1)",
+      "translit": "Bhū-ragnaye ca pṛthivyai ca mahate ca svāhā,\nBhuvo vāyave cāntarikṣāya ca mahate ca svāhā,\nSuvarādityāya ca dive ca mahate ca svāhā,\nBhū-rbhuvassuva-ścandramase ca nakṣatrebhyaśca digbhyaśca mahate ca svāhā,\nNamo devebhyaḥ svadhā pitṛbhyo bhūrbhuvassuva-rmaharom || 5.1 (tai. ara. 6.4.1)"
+    },
+    {
+      "label": "Passage 26",
+      "text": "ज्ञानप्राप्त्यर्था होममन्त्राः (4.9)\nपाहि नो अग्न एन॑से स्वा॒हा ।\nपाहि नो विश्ववेद॑से स्वा॒हा ।\nयज्ञ-म्पाहि विभाव॑सो स्वा॒हा ।\nसर्व-म्पाहि शतक्र॑तो स्वा॒हा ॥ 6.1 (तै. अर. 6.7.1)",
+      "translit": "Jñānaprāptyarthā homamantrāḥ (4.9)\nPāhi no agna enase svāhā |\nPāhi no viśvavedase svāhā |\nYajña-mpāhi vibhāvaso svāhā |\nSarva-mpāhi śatakrato svāhā || 6.1 (tai. ara. 6.7.1)"
+    },
+    {
+      "label": "Passage 27",
+      "text": "पा॒हि नो॑ अग्न॒ एक॑या ।\nपा॒ह्यु॑त द्वि॒तीय॑या ।\nपा॒ह्यूर्ज॑-न्तृ॒तीय॑या ।\nपा॒हि गी॒र्भि-श्च॑त॒सृभि॑-र्वसो॒ स्वाहा᳚ ॥ 7.1 (तै. अर. 6.6.1)",
+      "translit": "Pāhi no agna ekayā |\nPāhyuta dvitīyayā |\nPāhyūrja-ntṛtīyayā |\nPāhi gīrbhi-ścatasṛbhi-rvaso svāhā᳚ || 7.1 (tai. ara. 6.6.1)"
+    },
+    {
+      "label": "Passage 28",
+      "text": "वेदाविस्मरणाय जपमन्त्राः (4.10)\nय-श्छन्द॑सा-मृष॒भो वि॒श्वरू॑प॒-श्छन्दो᳚भ्य॒-श्छन्दाग्॑स्या वि॒वेश॑ ।\nसचाग्ं शिक्यः पुरो वाचो॑पनि॒ष-दिन्द्रो᳚ ज्ये॒ष्ठ इ॑न्द्रि॒याय॒ ऋषि॑भ्यो॒ नमो॑ दे॒वेभ्यः॑ स्व॒धा पि॒तृभ्यो॒ भूर्भुव॒स्सुव॒-श्छन्द॒ ओम् ॥ 8.1 (तै. अर. 6.8.1)",
+      "translit": "Vedāvismaraṇāya japamantrāḥ (4.10)\nYa-śchandasā-mṛṣabho viśvarūpa-śchando᳚bhya-śchandāgsyā viveśa |\nSacāgṁ śikyaḥ puro vācopaniṣa-dindro᳚ jyeṣṭha indriyāya ṛṣibhyo namo devebhyaḥ svadhā pitṛbhyo bhūrbhuvassuva-śchanda om || 8.1 (tai. ara. 6.8.1)"
+    },
+    {
+      "label": "Passage 29",
+      "text": "नमो॒ ब्रह्म॑णे धा॒रण॑-म्मे अ॒स्त्व-नि॑राकरणं-धा॒रयि॑ता भूयास॒-ङ्कर्ण॑यो-श्श्रु॒त-म्माच्यो᳚ढ्व॒-म्ममा॒मुष्य॒ ओम् ॥ 9.1 (तै. अर. 6.9.1)",
+      "translit": "Namo brahmaṇe dhāraṇa-mme astva-nirākaraṇaṁ-dhārayitā bhūyāsa-ṅkarṇayo-śśruta-mmācyo᳚ḍhva-mmamāmuṣya om || 9.1 (tai. ara. 6.9.1)"
+    },
+    {
+      "label": "Passage 30",
+      "text": "तपः प्रशंसा (4.11)\nऋ॒त-न्तपः॑ स॒त्य-न्तपः॑ श्रु॒त-न्तपः॑ शा॒न्त-न्तपो॒ दम॒ स्तप॒-श्शम॒स्तपो॒ दान॒-न्तपो॒ यज्ञ॒-न्तपो॒ भूर्भुव॒स्सुव॒-र्ब्रह्मै॒-तदुपा᳚स्यै॒-तत्तपः॑ ॥ 10.1 (तै. अर. 6.10.1)",
+      "translit": "Tapaḥ praśaṁsā (4.11)\nṚta-ntapaḥ satya-ntapaḥ śruta-ntapaḥ śānta-ntapo dama stapa-śśamastapo dāna-ntapo yajña-ntapo bhūrbhuvassuva-rbrahmai-tadupā᳚syai-tattapaḥ || 10.1 (tai. ara. 6.10.1)"
+    },
+    {
+      "label": "Passage 31",
+      "text": "विहिताचरण प्रशंसा निषिद्धाचरण निन्दा च (4.12)\nयथा॑ वृ॒क्षस्य॑ स॒पुंष्पि॑तस्य दू॒रा-द्ग॒न्धो वा᳚त्ये॒व-म्पुण्य॑स्य क॒र्मणो॑ दू॒रा-द्ग॒न्धो वा॑ति॒ यथा॑-ऽसिधा॒रा-ङ्क॒र्ते-ऽव॑हिता-मव॒क्रामे॒ यद्युवे॒ युवे॒ हवा॑ वि॒ह्वयि॑ष्यामि क॒र्त-म्प॑तिष्या॒मीत्ये॒व-म॒मृता॑-दा॒त्मान॑-ञ्जु॒गुफ्से᳚त् ॥ 11.1 (तै. अर. 6.11.1)",
+      "translit": "Vihitācaraṇa praśaṁsā niṣiddhācaraṇa nindā ca (4.12)\nYathā vṛkṣasya sapuṁṣpitasya dūrā-dgandho vā᳚tyeva-mpuṇyasya karmaṇo dūrā-dgandho vāti yathā-’sidhārā-ṅkarte-’vahitā-mavakrāme yadyuve yuve havā vihvayiṣyāmi karta-mpatiṣyāmītyeva-mamṛtā-dātmāna-ñjuguphse᳚t || 11.1 (tai. ara. 6.11.1)"
+    },
+    {
+      "label": "Passage 32",
+      "text": "दहर विद्या (4.13)\nअ॒णो-रणी॑या-न्मह॒तो मही॑या-ना॒त्मा गुहा॑या॒-न्निहि॑तो-ऽस्य ज॒न्तोः ।\nतम॑क्रतु-म्पश्यति वीतशो॒को धा॒तुः प्र॒सादा᳚-न्महि॒मान॑मीशम् ।\nस॒प्त प्रा॒णाः प्र॒भव॑न्ति॒ तस्मा᳚-थ्स॒प्तार्चिषः॑ स॒मिधः॑ स॒प्त जि॒ह्वाः ।\nस॒प्त इ॒मे लो॒का येषु॒ चर॑न्ति प्रा॒णा गु॒हाश॑या॒-न्निहि॑ता-स्स॒प्त स॑प्त ।\nअतः॑ समु॒द्रा गि॒रय॑श्च॒ सर्वे॒-ऽस्मा-थ्स्यन्द॑न्ते॒ सिन्ध॑व॒-स्सर्व॑रूपाः ।\nअत॑श्च॒ विश्वा॒ ओष॑धयो॒ रसा᳚च्च॒ येनै॑ष भू॒त-स्ति॑ष्ठत्यन्तरा॒त्मा ।\nब्र॒ह्मा दे॒वाना᳚-म्पद॒वीः क॑वी॒ना-मृषि॒-र्विप्रा॑णा-म्महि॒षो मृ॒गाणा᳚म् ।\nश्ये॒नो गृध्रा॑णा॒ग्॒ स्वधि॑ति॒-र्वना॑ना॒ग्ं॒ सोमः॑ प॒वित्र॒ मत्ये॑ति॒ रेभन्न्॑ ।\nअ॒जा मेकां॒-लोँहि॑त-शुक्ल-कृ॒ष्णा-म्ब॒ह्वी-म्प्र॒जा-ञ्ज॒नय॑न्ती॒ग्ं॒ सरू॑पाम् ।\nअ॒जो ह्येको॑ जु॒षमा॑णो-ऽनु॒शेते॒ जहा᳚त्येना-म्भु॒क्त-भो॑गा॒मजो᳚-ऽन्यः ॥ 12.5 (तै. अर. 6.12.1)",
+      "translit": "Dahara vidyā (4.13)\nAṇo-raṇīyā-nmahato mahīyā-nātmā guhāyā-nnihito-’sya jantoḥ |\nTamakratu-mpaśyati vītaśoko dhātuḥ prasādā᳚-nmahimānamīśam |\nSapta prāṇāḥ prabhavanti tasmā᳚-thsaptārciṣaḥ samidhaḥ sapta jihvāḥ |\nSapta ime lokā yeṣu caranti prāṇā guhāśayā-nnihitā-ssapta sapta |\nAtaḥ samudrā girayaśca sarve-’smā-thsyandante sindhava-ssarvarūpāḥ |\nAtaśca viśvā oṣadhayo rasā᳚cca yenaiṣa bhūta-stiṣṭhatyantarātmā |\nBrahmā devānā᳚-mpadavīḥ kavīnā-mṛṣi-rviprāṇā-mmahiṣo mṛgāṇā᳚m |\nŚyeno gṛdhrāṇāg svadhiti-rvanānāgṁ somaḥ pavitra matyeti rebhann |\nAjā mekāṁ-lom̐hita-śukla-kṛṣṇā-mbahvī-mprajā-ñjanayantīgṁ sarūpām |\nAjo hyeko juṣamāṇo-’nuśete jahā᳚tyenā-mbhukta-bhogāmajo᳚-’nyaḥ || 12.5 (tai. ara. 6.12.1)"
+    },
+    {
+      "label": "Passage 33",
+      "text": "ह॒ग्ं॒स-श्शु॑चि॒ष-द्वसु॑-रन्तरिक्ष॒-सद्धोता॑ वेदि॒ष-दति॑थि-र्दुरोण॒सत् ।\nनृ॒ष-द्व॑र॒स-दृ॑त॒स-द्व्यो॑म॒स-द॒ब्जा गो॒जा ऋ॑त॒जा अ॑द्रि॒जा ऋ॒त-म्बृ॒हत् ।\nघृ॒त-म्मि॑मिक्षिरे घृ॒तम॑स्य॒ योनि॑-र्घृ॒ते श्रि॒तो घृ॒तमु॑वस्य॒ धाम॑ ।\nअ॒नु॒ष्व॒धमाव॑ह मा॒दय॑स्व॒ स्वाहा॑ कृतं-वृँषभ वक्षि ह॒व्यम् ।\nस॒मु॒द्रा दू॒र्मि-र्मधु॑मा॒ग्ं॒ उदा॑र-दुपा॒ग्ं॒शुना॒ सम॑मृत॒त्व मा॑नट् ।\nघृ॒तस्य॒ नाम॒ गुह्यं॒-यँदस्ति॑ जि॒ह्वा दे॒वाना॑-म॒मृत॑स्य॒ नाभिः॑ ।\nव॒य-न्नाम॒ प्रब्र॑वामा घृ॒तेना॒स्मिन्. य॒ज्ञे धा॑रयामा॒ नमो॑भिः ।\nउप॑ ब्र॒ह्मा शृ॑णवच्छ॒स्यमा॑न॒-ञ्चतुः॑ शृङ्गो ऽवमी-द्गौ॒र ए॒तत् ।\nच॒त्वारि॒ शृङ्गा॒ त्रयो॑ अस्य॒ पादा॒ द्वे शी॒र॒.षे स॒प्त हस्ता॑सो अ॒स्य ।\nत्रिधा॑ ब॒द्धो वृ॑ष॒भो रो॑रवीति म॒हो दे॒वो मर्त्या॒ग्ं॒ आवि॑वेश ॥ 12.10 (तै. अर. 6.12.2)",
+      "translit": "Hagṁsa-śśuciṣa-dvasu-rantarikṣa-saddhotā vediṣa-datithi-rduroṇasat |\nNṛṣa-dvarasa-dṛtasa-dvyomasa-dabjā gojā ṛtajā adrijā ṛta-mbṛhat |\nGhṛta-mmimikṣire ghṛtamasya yoni-rghṛte śrito ghṛtamuvasya dhāma |\nAnuṣvadhamāvaha mādayasva svāhā kṛtaṁ-vṛm̐ṣabha vakṣi havyam |\nSamudrā dūrmi-rmadhumāgṁ udāra-dupāgṁśunā samamṛtatva mānaṭ |\nGhṛtasya nāma guhyaṁ-yam̐dasti jihvā devānā-mamṛtasya nābhiḥ |\nVaya-nnāma prabravāmā ghṛtenāsmin. yajñe dhārayāmā namobhiḥ |\nUpa brahmā śṛṇavacchasyamāna-ñcatuḥ śṛṅgo ’vamī-dgaura etat |\nCatvāri śṛṅgā trayo asya pādā dve śīra.ṣe sapta hastāso asya |\nTridhā baddho vṛṣabho roravīti maho devo martyāgṁ āviveśa || 12.10 (tai. ara. 6.12.2)"
+    },
+    {
+      "label": "Passage 34",
+      "text": "त्रिधा॑ हि॒त-म्प॒णिभि॑-र्गु॒ह्यमा॑न॒-ङ्गवि॑-दे॒वासो॑ घृ॒तमन्व॑विन्दन्न् ।\nइन्द्र॒ एक॒ग्ं॒ सूर्य॒ एक॑-ञ्जजान वे॒ना देकग्ग्॑ स्व॒धया॒ निष्ट॑तक्षुः ।\nयो दे॒वाना᳚-म्प्रथ॒म-म्पु॒रस्ता॒-द्विश्वा॒धियो॑ रु॒द्रो म॒हर्​षिः॑ ।\nहि॒र॒ण्य॒ग॒र्भ-म्प॑श्यत॒ जाय॑मान॒ग्ं॒ सनो॑ दे॒व-श्शु॒भया॒ स्मृत्या॒ सं​युँ॑नक्तु ।\nयस्मा॒त्पर॒-न्नाप॑र॒ मस्ति॒ किञ्चि॒द्यस्मा॒-न्नाणी॑यो॒ न ज्यायो᳚-ऽस्ति॒ कश्चि॑त् ।\nवृ॒क्ष इ॑व स्तब्धो दि॒वि ति॑ष्ठ॒-त्येक॒स्तेने॒द-म्पू॒र्ण-म्पुरु॑षेण॒ सर्व᳚म् ॥ 12.13",
+      "translit": "Tridhā hita-mpaṇibhi-rguhyamāna-ṅgavi-devāso ghṛtamanvavindann |\nIndra ekagṁ sūrya eka-ñjajāna venā dekagg svadhayā niṣṭatakṣuḥ |\nYo devānā᳚-mprathama-mpurastā-dviśvādhiyo rudro maharṣiḥ |\nHiraṇyagarbha-mpaśyata jāyamānagṁ sano deva-śśubhayā smṛtyā saṁyum̐naktu |\nYasmātpara-nnāpara masti kiñcidyasmā-nnāṇīyo na jyāyo᳚-’sti kaścit |\nVṛkṣa iva stabdho divi tiṣṭha-tyekasteneda-mpūrṇa-mpuruṣeṇa sarva᳚m || 12.13"
+    },
+    {
+      "label": "Passage 35",
+      "text": "(सन्यास सूक्तम्)\nन कर्म॑णा न प्र॒जया॒ धने॑न॒ त्यागे॑नैके अमृत॒त्व-मा॑न॒शुः ।\nपरे॑ण॒ नाक॒-न्निहि॑त॒-ङ्गुहा॑यां-विँ॒भ्राज॑दे॒त-द्यत॑यो वि॒शन्ति॑ ॥\nवे॒दा॒न्त॒ वि॒ज्ञान॒-सुनि॑श्चिता॒र्था-स्सन्या॑स यो॒गाद्यत॑य-श्शुद्ध॒ सत्त्वाः᳚ ।\nते ब्र॑ह्मलो॒के तु॒ परा᳚न्तकाले॒ परा॑मृता॒-त्परि॑मुच्यन्ति॒ सर्वे᳚ ।\nद॒ह्रं॒-विँ॒पा॒प-म्प॒रमे᳚श्म भूतं॒-यँ-त्पु॑ण्डरी॒क-म्पु॒रम॑द्ध्य स॒ग्ग्॒स्थम् ।\nत॒त्रा॒पि॒ द॒ह्र-ङ्ग॒गनं॑-विँशोक॒-स्तस्मि॑न्. यद॒न्तस्त-दुपा॑सित॒व्यम् ॥\nयो वेदादौ स्व॑रः प्रो॒क्तो॒ वे॒दान्ते॑ च प्र॒तिष्ठि॑तः ।\nतस्य॑ प्र॒कृति॑-लीन॒स्य॒ यः॒ परः॑ स॒ म॒हेश्व॑रः ॥ 12.17 (तै. अर. 6.12.3)",
+      "translit": "(sanyāsa sūktam)\nNa karmaṇā na prajayā dhanena tyāgenaike amṛtatva-mānaśuḥ |\nPareṇa nāka-nnihita-ṅguhāyāṁ-vim̐bhrājadeta-dyatayo viśanti ||\nVedānta vijñāna-suniścitārthā-ssanyāsa yogādyataya-śśuddha sattvāḥ᳚ |\nTe brahmaloke tu parā᳚ntakāle parāmṛtā-tparimucyanti sarve᳚ |\nDahraṁ-vim̐pāpa-mparame᳚śma bhūtaṁ-yam̐-tpuṇḍarīka-mpuramaddhya saggstham |\nTatrāpi dahra-ṅgaganaṁ-vim̐śoka-stasmin. yadantasta-dupāsitavyam ||\nYo vedādau svaraḥ prokto vedānte ca pratiṣṭhitaḥ |\nTasya prakṛti-līnasya yaḥ paraḥ sa maheśvaraḥ || 12.17 (tai. ara. 6.12.3)"
+    },
+    {
+      "label": "Passage 36",
+      "text": "(अजो᳚-ऽन्य॒ - आवि॑वेश॒ - सर्वे॑ च॒त्वारि॑ च)",
+      "translit": "(ajo᳚-’nya - āviveśa - sarve catvāri ca)"
+    },
+    {
+      "label": "Passage 37",
+      "text": "नारायण सूक्तं (4.14)",
+      "translit": "Nārāyaṇa sūktaṁ (4.14)"
+    },
+    {
+      "label": "Passage 38",
+      "text": "स॒ह॒स्र॒शीर्​ष॑-न्दे॒वं॒-विँ॒श्वाक्षं॑-विँ॒श्व श॑-म्भुवम् ।\nविश्व॑-न्ना॒राय॑ण-न्दे॒व॒म॒क्षर॑-म्पर॒म-म्प॒दम् ।\nवि॒श्वतः॒ पर॑मान्नि॒त्यं॒-विँ॒श्व-न्ना॑राय॒णग्ं ह॑रिम् ।\nविश्व॑मे॒वेद-म्पुरु॑ष॒-स्त-द्विश्व॒मुप॑जीवति ।\nपतिं॒-विँश्व॑स्या॒त्मेश्व॑र॒ग्ं॒ शाश्व॑तग्ं शि॒वम॑च्युतम् ।\nना॒राय॒ण-म्म॑हाज्ञे॒यं॒-विँ॒श्वात्मा॑न-म्प॒राय॑णम् ।\nना॒राय॒ण प॑रो ज्यो॒ति॒रा॒त्मा ना॑रय॒णः प॑रः ।\nना॒राय॒ण प॑र-म्ब्र॒ह्म॒ त॒त्त्व-न्ना॑राय॒णः प॑रः ।\nना॒राय॒ण प॑रो ध्या॒ता॒ ध्या॒न-न्ना॑राय॒णः प॑रः ।\nयच्च॑ कि॒ञ्चिज्-ज॑ग-थ्स॒र्व॒-न्दृ॒श्यते᳚ श्रूय॒ते-ऽपि॑ वा । 13.4 (तै. अर. 6.13.1)",
+      "translit": "Sahasraśīrṣa-ndevaṁ-vim̐śvākṣaṁ-vim̐śva śa-mbhuvam |\nViśva-nnārāyaṇa-ndevamakṣara-mparama-mpadam |\nViśvataḥ paramānnityaṁ-vim̐śva-nnārāyaṇagṁ harim |\nViśvameveda-mpuruṣa-sta-dviśvamupajīvati |\nPatiṁ-vim̐śvasyātmeśvaragṁ śāśvatagṁ śivamacyutam |\nNārāyaṇa-mmahājñeyaṁ-vim̐śvātmāna-mparāyaṇam |\nNārāyaṇa paro jyotirātmā nārayaṇaḥ paraḥ |\nNārāyaṇa para-mbrahma tattva-nnārāyaṇaḥ paraḥ |\nNārāyaṇa paro dhyātā dhyāna-nnārāyaṇaḥ paraḥ |\nYacca kiñcij-jaga-thsarva-ndṛśyate᳚ śrūyate-’pi vā | 13.4 (tai. ara. 6.13.1)"
+    },
+    {
+      "label": "Passage 39",
+      "text": "अन्त॑-र्ब॒हिश्च॑ त-थ्स॒र्वं॒-व्याँ॒प्य ना॑राय॒ण-स्स्थि॑तः ।\nअन॑न्त॒ मव्य॑य-ङ्क॒विग्ं स॑मु॒द्रे-ऽन्तं॑-विँ॒श्व श॑भुं​वँम् ।\nप॒द्म॒को॒श-प्र॑तीका॒श॒ग्ं॒ हृ॒दय॑-ञ्चाप्य॒धोमु॑खम् ।\nअधो॑ नि॒ष्ट्या वि॑तस्त्या॒न्ते॒ ना॒भ्यामु॑परि॒ तिष्ठ॑ति ।\nज्वा॒ल॒मा॒ला कु॑ल-म्भा॒ती॒ वि॒श्वस्या॑यत॒न-म्म॑हत् ।\nसन्त॑तग्ं शि॒लाभि॑स्तु॒ लम्ब॑त्या कोश॒सन्नि॑भम् ।\nतस्यान्ते॑ सुषि॒रग्ं सू॒क्ष्म-न्तस्मि᳚न्-थ्स॒र्व-म्प्रति॑ष्ठितम् ।\nतस्य॒ मद्ध्ये॑ म॒हान॑ग्नि-र्वि॒श्वार्चि॑-र्वि॒श्वतो॑ मुखः ।\nसो-ऽग्र॑भु॒ग् विभ॑ज-न्ति॒ष्ठ॒-न्नाहा॑र-मज॒रः क॒विः ।\nति॒र्य॒गू॒र्ध्व म॑ध-श्शा॒यी॒ र॒श्मय॑स्तस्य॒ सन्त॑ता ।\nस॒न्ता॒पय॑ति स्व-न्दे॒हमापा॑दतल॒ मस्त॑कः ।\nतस्य॒ मद्ध्ये॒ वह्नि॑शिखा अ॒णीयो᳚र्ध्वा व्य॒वस्थि॑तः ।\nनी॒लतो॑ यद॑ मद्ध्य॒स्था॒-द्वि॒द्युल्ले॑खेव॒ भास्व॑रा ।\nनी॒वार॒ शूक॑वत्त॒न्वी॒ पी॒ता भा᳚स्वत्य॒णूप॑मा ।\nतस्या᳚-श्शिखा॒या म॑द्ध्ये प॒रमा᳚त्मा व्य॒वस्थि॑तः ।\nस ब्रह्म॒ स शिव॒-स्स हरि॒-स्सेन्द्र॒-स्सो-ऽक्ष॑रः पर॒म-स्स्व॒राट् ॥ 13.12 (तै. अर. 6.13.2)",
+      "translit": "Anta-rbahiśca ta-thsarvaṁ-vyām̐pya nārāyaṇa-ssthitaḥ |\nAnanta mavyaya-ṅkavigṁ samudre-’ntaṁ-vim̐śva śabhuṁvam̐m |\nPadmakośa-pratīkāśagṁ hṛdaya-ñcāpyadhomukham |\nAdho niṣṭyā vitastyānte nābhyāmupari tiṣṭhati |\nJvālamālā kula-mbhātī viśvasyāyatana-mmahat |\nSantatagṁ śilābhistu lambatyā kośasannibham |\nTasyānte suṣiragṁ sūkṣma-ntasmi᳚n-thsarva-mpratiṣṭhitam |\nTasya maddhye mahānagni-rviśvārci-rviśvato mukhaḥ |\nSo-’grabhug vibhaja-ntiṣṭha-nnāhāra-majaraḥ kaviḥ |\nTiryagūrdhva madha-śśāyī raśmayastasya santatā |\nSantāpayati sva-ndehamāpādatala mastakaḥ |\nTasya maddhye vahniśikhā aṇīyo᳚rdhvā vyavasthitaḥ |\nNīlato yada maddhyasthā-dvidyullekheva bhāsvarā |\nNīvāra śūkavattanvī pītā bhā᳚svatyaṇūpamā |\nTasyā᳚-śśikhāyā maddhye paramā᳚tmā vyavasthitaḥ |\nSa brahma sa śiva-ssa hari-ssendra-sso-’kṣaraḥ parama-ssvarāṭ || 13.12 (tai. ara. 6.13.2)"
+    },
+    {
+      "label": "Passage 40",
+      "text": "(अपि॑ वा॒ - सन्त॑ता॒ षट् च॑)",
+      "translit": "(api vā - santatā ṣaṭ ca)"
+    },
+    {
+      "label": "Passage 41",
+      "text": "आदित्य मण्डले परब्रह्मोपासनं (4.15)\nआ॒दि॒त्यो वा ए॒ष ए॒त-न्म॒ण्डल॒-न्तप॑ति॒ तत्र॒ ता ऋच॒स्तदृ॒चा म॑ण्डल॒ग्ं॒ स ऋ॒चां-लोँ॒को-ऽथ॒य ए॒ष ए॒तस्मि॑-न्म॒ण्डले॒-ऽर्​चि-र्दी॒प्यते॒ तानि॒ सामा॑नि॒ स सा॒म्नां-लोँ॒को-ऽथ॒ य ए॒ष ए॒तस्मि॑-न्म॒ण्डले॒-ऽर्चिषि॒ पुरु॑ष॒स्तानि॒ यजूग्ं॑षि॒ स यजु॑षा मण्डल॒ग्ं॒ स यजु॑षां-लोँ॒क-स्सैषा त्र॒य्येव॑ वि॒द्या त॑पति॒ य ए॒षो᳚-ऽन्त-रा॑दि॒त्ये हि॑र॒ण्मयः॒ पुरु॑षः ॥ 14.1 (तै. अर. 6.14.1)",
+      "translit": "Āditya maṇḍale parabrahmopāsanaṁ (4.15)\nĀdityo vā eṣa eta-nmaṇḍala-ntapati tatra tā ṛcastadṛcā maṇḍalagṁ sa ṛcāṁ-lom̐ko-’thaya eṣa etasmi-nmaṇḍale-’rci-rdīpyate tāni sāmāni sa sāmnāṁ-lom̐ko-’tha ya eṣa etasmi-nmaṇḍale-’rciṣi puruṣastāni yajūgṁṣi sa yajuṣā maṇḍalagṁ sa yajuṣāṁ-lom̐ka-ssaiṣā trayyeva vidyā tapati ya eṣo᳚-’nta-rāditye hiraṇmayaḥ puruṣaḥ || 14.1 (tai. ara. 6.14.1)"
+    },
+    {
+      "label": "Passage 42",
+      "text": "आदित्यपुरुषस्य सर्वात्मकत्व प्रदर्​शनं (4.16)\nआ॒दि॒त्यो वै तेज॒ ओजो॒ बलं॒-यँश॒-श्चक्षु॒-श्श्रोत्र॑मा॒त्मा मनो॑ म॒न्यु-र्मनु॑-र्मृ॒त्यु-स्स॒त्यो मि॒त्रो वा॒युरा॑का॒शः प्रा॒णो लो॑कपा॒लः कः कि-ङ्क-न्त-थ्स॒त्यमन्न॑-म॒मृता॑ जी॒वो विश्वः॑ कत॒म-स्स्व॑य॒भु-म्ब्रह्मै॒ तदमृ॑त ए॒ष पुरु॑ष ए॒ष भू॒ताना॒-मधि॑पति॒-र्ब्रह्म॑ण॒-स्सायु॑ज्यग्ं सलो॒कता॑-माप्नो-त्ये॒तासा॑मे॒व दे॒वता॑ना॒ग्ं॒ सायु॑ज्यग्ं सा॒र्​ष्टिताग्ं॑ समान लो॒कता॑-माप्नोति॒ य ए॒वं-वेँदे᳚त्युप॒निषत् ॥ 15.1 (तै. अर. 6.15.1)",
+      "translit": "Ādityapuruṣasya sarvātmakatva pradarśanaṁ (4.16)\nĀdityo vai teja ojo balaṁ-yam̐śa-ścakṣu-śśrotramātmā mano manyu-rmanu-rmṛtyu-ssatyo mitro vāyurākāśaḥ prāṇo lokapālaḥ kaḥ ki-ṅka-nta-thsatyamanna-mamṛtā jīvo viśvaḥ katama-ssvayabhu-mbrahmai tadamṛta eṣa puruṣa eṣa bhūtānā-madhipati-rbrahmaṇa-ssāyujyagṁ salokatā-māpno-tyetāsāmeva devatānāgṁ sāyujyagṁ sārṣṭitāgṁ samāna lokatā-māpnoti ya evaṁ-vem̐de᳚tyupaniṣat || 15.1 (tai. ara. 6.15.1)"
+    },
+    {
+      "label": "Passage 43",
+      "text": "शिवोपासन मन्त्राः (4.17)\nनिध॑नपतये॒ नमः । निध॑नपतान्तिकाय॒ नमः ।\nऊर्ध्वाय॒ नमः । ऊर्ध्वलिङ्गाय॒ नमः ।\nहिरण्याय॒ नमः । हिरण्यलिङ्गाय॒ नमः ।\nसुवर्णाय॒ नमः । सुवर्णलिङ्गाय॒ नमः ।\nदिव्याय॒ नमः । दिव्यलिङ्गाय॒ नमः । 16.1 (तै. अर. 6.16.1)",
+      "translit": "Śivopāsana mantrāḥ (4.17)\nNidhanapataye namaḥ | nidhanapatāntikāya namaḥ |\nŪrdhvāya namaḥ | ūrdhvaliṅgāya namaḥ |\nHiraṇyāya namaḥ | hiraṇyaliṅgāya namaḥ |\nSuvarṇāya namaḥ | suvarṇaliṅgāya namaḥ |\nDivyāya namaḥ | divyaliṅgāya namaḥ | 16.1 (tai. ara. 6.16.1)"
+    },
+    {
+      "label": "Passage 44",
+      "text": "भवाय॒ नमः । भवलिङ्गाय॒ नमः ।\nशर्वाय॒ नमः । शर्वलिङ्गाय॒ नमः ।\nशिवाय॒ नमः । शिवलिङ्गाय॒ नमः ।\nज्वलाय॒ नमः । ज्वललिङ्गाय॒ नमः ।\nआत्माय॒ नमः । आत्मलिङ्गाय॒ नमः ।\nपरमाय॒ नमः । परमलिङ्गाय॒ नमः ।\nएतथ्सोमस्य॑ सूर्य॒स्य॒ सर्वलिङ्गग्ग्॑ स्थाप॒य॒ति॒ पाणिमन्त्र॑-म्पवि॒त्रम् ॥ 16.1 (तै. अर. 6.16.2)",
+      "translit": "Bhavāya namaḥ | bhavaliṅgāya namaḥ |\nŚarvāya namaḥ | śarvaliṅgāya namaḥ |\nŚivāya namaḥ | śivaliṅgāya namaḥ |\nJvalāya namaḥ | jvalaliṅgāya namaḥ |\nĀtmāya namaḥ | ātmaliṅgāya namaḥ |\nParamāya namaḥ | paramaliṅgāya namaḥ |\nEtathsomasya sūryasya sarvaliṅgagg sthāpayati pāṇimantra-mpavitram || 16.1 (tai. ara. 6.16.2)"
+    },
+    {
+      "label": "Passage 45",
+      "text": "पश्चिमवक्त्र प्रतिपादक मन्त्रः (4.18)\nतै. अर. 6.17.1\nस॒द्योजा॒त-म्प्र॑पद्या॒मि॒ स॒द्योजा॒ताय॒ वै नमो॒ नमः॑ ।\nभ॒वे भ॑वे॒ नाति॑भवे भवस्व॒ माम् । भ॒वोद्भ॑वाय॒ नमः॑ ॥ 17.1",
+      "translit": "Paścimavaktra pratipādaka mantraḥ (4.18)\nTai. ara. 6.17.1\nSadyojāta-mprapadyāmi sadyojātāya vai namo namaḥ |\nBhave bhave nātibhave bhavasva mām | bhavodbhavāya namaḥ || 17.1"
+    },
+    {
+      "label": "Passage 46",
+      "text": "उत्तर वक्त्र प्रतिपादक मन्त्रः (4.19)\nवा॒म॒दे॒वाय॒ नमो᳚ ज्ये॒ष्ठाय॒ नमः॑ श्रे॒ष्ठाय॒ नमो॑ रु॒द्राय॒ नमः॒ काला॑य॒ नमः॒ कल॑विकरणाय॒ नमो॒ बल॑विकरणाय॒ नमो॒ बला॑य॒ नमो॒ बल॑प्रमथनाय॒ नम॒-स्सर्व॑भूतदमनाय॒ नमो॑ म॒नोन्म॑नाय॒ नमः॑ ॥ 18.1 (तै. अर. 6.18.1)",
+      "translit": "Uttara vaktra pratipādaka mantraḥ (4.19)\nVāmadevāya namo᳚ jyeṣṭhāya namaḥ śreṣṭhāya namo rudrāya namaḥ kālāya namaḥ kalavikaraṇāya namo balavikaraṇāya namo balāya namo balapramathanāya nama-ssarvabhūtadamanāya namo manonmanāya namaḥ || 18.1 (tai. ara. 6.18.1)"
+    },
+    {
+      "label": "Passage 47",
+      "text": "दक्षिण वक्त्र प्रतिपादक मन्त्रः (4.20)\nअ॒घोरे᳚भ्यो-ऽथ॒ घोरे᳚भ्यो॒ घोर॒घोर॑तरेभ्यः ।\nसर्वे᳚भ्य-स्सर्व॒ शर्वे᳚भ्यो॒ नम॑स्ते अस्तु रु॒द्ररू॑पेभ्यः ॥ 19.1 (तै. अर. 6.19.1)",
+      "translit": "Dakṣiṇa vaktra pratipādaka mantraḥ (4.20)\nAghore᳚bhyo-’tha ghore᳚bhyo ghoraghoratarebhyaḥ |\nSarve᳚bhya-ssarva śarve᳚bhyo namaste astu rudrarūpebhyaḥ || 19.1 (tai. ara. 6.19.1)"
+    },
+    {
+      "label": "Passage 48",
+      "text": "प्राग्वक्त्र प्रतिपादक मन्त्रः (4.21)\nतत्पुरु॑षाय वि॒द्महे॑ महादे॒वाय॑ धीमहि । तन्नो॑ रुद्रः प्रचो॒दया᳚त् ॥ 20.1 (तै. अर. 6.20.1)",
+      "translit": "Prāgvaktra pratipādaka mantraḥ (4.21)\nTatpuruṣāya vidmahe mahādevāya dhīmahi | tanno rudraḥ pracodayā᳚t || 20.1 (tai. ara. 6.20.1)"
+    },
+    {
+      "label": "Passage 49",
+      "text": "ऊर्ध्व वक्त्र प्रतिपादक मन्त्रः (4.22)\nईशान-स्सर्व॑विद्या॒ना॒- मीश्वर-स्सर्व॑भूता॒ना॒-म्ब्रह्माधि॑पति॒-र्ब्रह्म॒णो-ऽधि॑पति॒-र्ब्रह्मा॑ शि॒वो मे॑ अस्तु सदाशि॒वोम् ॥ 21.1 (तै. अर. 6.21.1)",
+      "translit": "Ūrdhva vaktra pratipādaka mantraḥ (4.22)\nĪśāna-ssarvavidyānā- mīśvara-ssarvabhūtānā-mbrahmādhipati-rbrahmaṇo-’dhipati-rbrahmā śivo me astu sadāśivom || 21.1 (tai. ara. 6.21.1)"
+    },
+    {
+      "label": "Passage 50",
+      "text": "नमस्कारार्थ मन्त्राः (4.23)\nनमो हिरण्यबाहवे हिरण्यवर्णाय हिरण्यरूपाय हिरण्यपतये ऽबिङ्कापतय उमापतये पशुपतये॑ नमो॒ नमः ॥ 22.1 (तै. अर. 6.22.1)",
+      "translit": "Namaskārārtha mantrāḥ (4.23)\nNamo hiraṇyabāhave hiraṇyavarṇāya hiraṇyarūpāya hiraṇyapataye ’biṅkāpataya umāpataye paśupataye namo namaḥ || 22.1 (tai. ara. 6.22.1)"
+    },
+    {
+      "label": "Passage 51",
+      "text": "ऋ॒तग्ं स॒त्य-म्प॑र-म्ब्र॒ह्म॒ पु॒रुष॑-ङ्कृष्ण॒पिङ्ग॑लम् ।\nऊ॒र्ध्वरे॑तं-विँ॑रूपा॒क्षं॒-विँ॒श्वरू॑पाय॒ वै नमो॒ नमः॑ ॥ 23.1 (तै. अर. 6.23.1)",
+      "translit": "Ṛtagṁ satya-mpara-mbrahma puruṣa-ṅkṛṣṇapiṅgalam |\nŪrdhvaretaṁ-vim̐rūpākṣaṁ-vim̐śvarūpāya vai namo namaḥ || 23.1 (tai. ara. 6.23.1)"
+    },
+    {
+      "label": "Passage 52",
+      "text": "सर्वो॒ वै रु॒द्रस्तस्मै॑ रु॒द्राय॒ नमो॑ अस्तु ।\nपुरु॑षो॒ वै रु॒द्र-स्सन्म॒हो नमो॒ नमः॑ ।\nविश्व॑-म्भू॒त-म्भुव॑न-ञ्चि॒त्र-म्ब॑हु॒धा जा॒त-ञ्जाय॑मान-ञ्च॒ यत् ।\nसर्वो॒ ह्ये॑ष रु॒द्रस्तस्मै॑ रु॒द्राय॒ नमो॑ अस्तु ॥ 24.1 (तै. अर. 6.24.1)",
+      "translit": "Sarvo vai rudrastasmai rudrāya namo astu |\nPuruṣo vai rudra-ssanmaho namo namaḥ |\nViśva-mbhūta-mbhuvana-ñcitra-mbahudhā jāta-ñjāyamāna-ñca yat |\nSarvo hyeṣa rudrastasmai rudrāya namo astu || 24.1 (tai. ara. 6.24.1)"
+    },
+    {
+      "label": "Passage 53",
+      "text": "कद्रु॒द्राय॒ प्रचे॑तसे मी॒ढुष्ट॑माय॒ तव्य॑से ।\nवो॒चेम॒ शन्त॑मग्ं हृ॒दे ॥\nसर्वो॒ह्ये॑ष रु॒द्रस्तस्मै॑ रु॒द्राय॒ नमो॑ अस्तु ॥ 25.1 (तै. अर. 6.25.1)",
+      "translit": "Kadrudrāya pracetase mīḍhuṣṭamāya tavyase |\nVocema śantamagṁ hṛde ||\nSarvohyeṣa rudrastasmai rudrāya namo astu || 25.1 (tai. ara. 6.25.1)"
+    },
+    {
+      "label": "Passage 54",
+      "text": "अग्निहोत्र हवण्याः उपयुक्तस्य वृक्ष विशेष-स्याभिधानम् (4.24-25)\nयस्य॒ वै क॑ङ्कत्यग्नि-होत्र॒हव॑णी भवति॒ प्रत्ये॒वा-स्याहु॑तय-स्तिष्ठ॒न्त्यथो॒ प्रति॑ष्ठित्यै ॥ 26.1 (तै. अर. 6.26.1)",
+      "translit": "Agnihotra havaṇyāḥ upayuktasya vṛkṣa viśeṣa-syābhidhānam (4.24-25)\nYasya vai kaṅkatyagni-hotrahavaṇī bhavati pratyevā-syāhutaya-stiṣṭhantyatho pratiṣṭhityai || 26.1 (tai. ara. 6.26.1)"
+    },
+    {
+      "label": "Passage 55",
+      "text": "भूदेवताक मन्त्रः (4.26)\nक्R॒णु॒ष्व पाज॒ इति॒ पञ्च॑ ।\nअदि॑ति-र्दे॒वा ग॑न्ध॒र्वा म॑नु॒ष्याः᳚ पि॒तरो-ऽसु॑रा॒-स्तेषाग्ं॑ सर्व भू॒ताना᳚-म्मा॒ता मे॒दिनी॑ मह॒ता म॒ही सा॑वि॒त्री गा॑य॒त्री जग॑त्यु॒र्वी पृ॒थ्वी ब॑हु॒ला विश्वा॑ भू॒ता क॑त॒मा काया सा स॒त्ये-त्य॒मृतेति॑ वसि॒ष्ठः ॥ 28.1 (तै. अर. 6.28.1)",
+      "translit": "Bhūdevatāka mantraḥ (4.26)\nKRṇuṣva pāja iti pañca |\nAditi-rdevā gandharvā manuṣyāḥ᳚ pitaro-’surā-steṣāgṁ sarva bhūtānā᳚-mmātā medinī mahatā mahī sāvitrī gāyatrī jagatyurvī pṛthvī bahulā viśvā bhūtā katamā kāyā sā satye-tyamṛteti vasiṣṭhaḥ || 28.1 (tai. ara. 6.28.1)"
+    },
+    {
+      "label": "Passage 56",
+      "text": "सर्वा देवता आपः (4.27)\nआपो॒ वा इ॒दग्ं सर्वं॒-विँश्वा॑ भू॒तान्यापः॑ प्रा॒णा वा आपः॑ प॒शव॒ आपो-ऽन्न॒मापो -ऽमृ॑त॒मापः॑ स॒म्राडापो॑ वि॒राडापः॑ स्व॒राडापः॒\nछन्दा॒ग्॒स्यापो॒ ज्योती॒ग्॒ष्यापो॒ यजू॒ग्॒ष्यापः॑ स॒त्यमाप॒-स्सर्वा॑ दे॒वता॒ आपो॒ भूर्भुव॒स्सुव॒राप॒ ओम् ॥ 29.1 (तै. अर. 6.29.1)",
+      "translit": "Sarvā devatā āpaḥ (4.27)\nĀpo vā idagṁ sarvaṁ-vim̐śvā bhūtānyāpaḥ prāṇā vā āpaḥ paśava āpo-’nnamāpo -’mṛtamāpaḥ samrāḍāpo virāḍāpaḥ svarāḍāpaḥ\nChandāgsyāpo jyotīgṣyāpo yajūgṣyāpaḥ satyamāpa-ssarvā devatā āpo bhūrbhuvassuvarāpa om || 29.1 (tai. ara. 6.29.1)"
+    },
+    {
+      "label": "Passage 57",
+      "text": "सन्ध्यावन्दन मन्त्राः (4.28)\nआपः॑ पुनन्तु पृथि॒वी-म्पृ॑थि॒वी पू॒ता पु॑नातु॒ माम् ।\nपु॒नन्तु॒ ब्रह्म॑ण॒स्पति॒-र्ब्रह्म॑ पू॒ता पु॑नातु॒ माम् ।\nयदुच्छि॑ष्ट॒-मभो᳚ज्यं॒-यँद्वा॑ दु॒श्चरि॑त॒-म्मम॑ ।\nसर्व॑-म्पुनन्तु॒ मामापो॑-ऽस॒ताञ्च॑ प्रति॒ग्रह॒ग्ग्॒ स्वाहा᳚ ॥ 30.2 (तै. अर. 6.30.1)",
+      "translit": "Sandhyāvandana mantrāḥ (4.28)\nĀpaḥ punantu pṛthivī-mpṛthivī pūtā punātu mām |\nPunantu brahmaṇaspati-rbrahma pūtā punātu mām |\nYaducchiṣṭa-mabho᳚jyaṁ-yam̐dvā duścarita-mmama |\nSarva-mpunantu māmāpo-’satāñca pratigrahagg svāhā᳚ || 30.2 (tai. ara. 6.30.1)"
+    },
+    {
+      "label": "Passage 58",
+      "text": "अग्निश्च मा मन्युश्च मन्युपतयश्च मन्यु॑कृते॒भ्यः ।\nपापेभ्यो॑ रक्ष॒न्ताम् । यदह्ना पाप॑मका॒र्॒षम् ।\nमनसा वाचा॑ हस्ता॒भ्याम् । पद्भ्या-मुदरे॑ण शि॒श्ना ।\nअह॒स्तद॑वलु॒पन्तु । यत्किञ्च॑ दुरि॒त-म्मयि॑ ।\nइदमह-माममृ॑त यो॒नौ । सत्ये ज्योतिषि जुहो॑मि स्वा॒हा ॥ 31.1 (तै. अर. 6.31.1)",
+      "translit": "Agniśca mā manyuśca manyupatayaśca manyukṛtebhyaḥ |\nPāpebhyo rakṣantām | yadahnā pāpamakārṣam |\nManasā vācā hastābhyām | padbhyā-mudareṇa śiśnā |\nAhastadavalupantu | yatkiñca durita-mmayi |\nIdamaha-māmamṛta yonau | satye jyotiṣi juhomi svāhā || 31.1 (tai. ara. 6.31.1)"
+    },
+    {
+      "label": "Passage 59",
+      "text": "सूर्यश्च मा मन्युश्च मन्युपतयश्च मन्यु॑कृते॒भ्यः ।\nपापेभ्यो॑ रक्ष॒न्ताम् । यद्रात्रिया पाप॑मका॒र्॒षम् ।\nमनसा वाचा॑ हस्ता॒भ्याम् । पद्भ्या-मुदरे॑ण शि॒श्ना ।\nरात्रि॒-स्तद॑वलु॒पन्तु । यत्किञ्च॑ दुरि॒त-म्मयि॑ ।\nइदमह-माममृ॑त यो॒नौ । सूर्ये ज्योतिषि जुहो॑मि स्वा॒हा ॥ 32.1 (तै. अर. 6.32.1)",
+      "translit": "Sūryaśca mā manyuśca manyupatayaśca manyukṛtebhyaḥ |\nPāpebhyo rakṣantām | yadrātriyā pāpamakārṣam |\nManasā vācā hastābhyām | padbhyā-mudareṇa śiśnā |\nRātri-stadavalupantu | yatkiñca durita-mmayi |\nIdamaha-māmamṛta yonau | sūrye jyotiṣi juhomi svāhā || 32.1 (tai. ara. 6.32.1)"
+    },
+    {
+      "label": "Passage 60",
+      "text": "प्रणवस्य ऋष्यादि विवरणं (4.29)\nओमित्येकाक्ष॑र-म्ब्र॒ह्म । अग्निर्देवता ब्रह्म॑ इत्या॒र्​षम् ।\nगायत्र-ञ्छन्द-म्परमात्मं॑ सरू॒पम् । सायुज्यं-विँ॑नियो॒गम् ॥ 33.1 (तै. अर. 6.33.1)",
+      "translit": "Praṇavasya ṛṣyādi vivaraṇaṁ (4.29)\nOmityekākṣara-mbrahma | agnirdevatā brahma ityārṣam |\nGāyatra-ñchanda-mparamātmaṁ sarūpam | sāyujyaṁ-vim̐niyogam || 33.1 (tai. ara. 6.33.1)"
+    },
+    {
+      "label": "Passage 61",
+      "text": "गायत्र्यावाहन मन्त्राः (4.30)\nआया॑तु॒ वर॑दा दे॒वी॒ अ॒क्षर॑-म्ब्रह्म॒ सम्मि॑तम् ।\nगा॒य॒त्री᳚-ञ्छन्द॑सा-म्मा॒तेद-म्ब्र॑ह्म जु॒षस्व॑ मे ।\nयदह्ना᳚-त्कुरु॑ते पा॒प॒-न्तदह्ना᳚-त्प्रति॒मुच्य॑ते ।\nय-द्रात्रिया᳚-त्कुरु॑ते पा॒प॒-न्त-द्रात्रिया᳚-त्प्रति॒मुच्य॑ते ।\nसर्व॑ व॒र्णे म॑हादे॒वि॒ स॒न्ध्या वि॑द्ये स॒रस्व॑ति ॥ 34.2 (तै. अर. 6.34.1)",
+      "translit": "Gāyatryāvāhana mantrāḥ (4.30)\nĀyātu varadā devī akṣara-mbrahma sammitam |\nGāyatrī᳚-ñchandasā-mmāteda-mbrahma juṣasva me |\nYadahnā᳚-tkurute pāpa-ntadahnā᳚-tpratimucyate |\nYa-drātriyā᳚-tkurute pāpa-nta-drātriyā᳚-tpratimucyate |\nSarva varṇe mahādevi sandhyā vidye sarasvati || 34.2 (tai. ara. 6.34.1)"
+    },
+    {
+      "label": "Passage 62",
+      "text": "ओजो॑-ऽसि॒ सहो॑-ऽसि॒ बल॑मसि॒ भ्राजो॑-ऽसि दे॒वाना॒-न्धाम॒नामा॑॑-ऽसि॒ विश्व॑मसि वि॒श्वायु॒-स्सर्व॑मसि स॒र्वायु-रभिभूरों-गायत्री-मावा॑हया॒मि॒ सावित्री-मावा॑हया॒मि॒ सरस्वती-मावा॑हया॒मि॒ छन्दर्​षी-नावा॑हया॒मि॒ श्रिय-मावा॑हया॒मि॒ गायत्रिया गायत्री छन्दो विश्वामित्र ऋषि-स्सविता देवता-ऽग्निर्मुख-म्ब्रह्मा शिरो विष्णुर्​हृदयग्ं रुद्र-श्शिखा पृथिवीयोनिः प्राणापान-व्यानोदान-समाना सप्राणा श्वेतवर्णा साङ्ख्यायन-सगोत्रा गायत्री चतुर्विग्ंशत्यक्षरा त्रिपदा॑ षट्कु॒क्षिः॒ पञ्च शीर्​षोपनयने वि॑नियो॒गः॒-\nओ-म्भूः । ओ-म्भुवः । ओग्ं सुवः । ओ-म्महः । ओ-ञ्जनः । ओ-न्तपः । ओग्ं स॒त्यम् । ओ-न्त-थ्स॑वि॒तुर्वरे᳚ण्य॒-म्भर्गो॑ दे॒वस्य॑ धीमहि । धियो॒ यो नः॑ प्रचो॒दया᳚त् । ओमापो॒ ज्योती॒ रसो॒-ऽमृत॒-म्ब्रह्म॒ भूर्भुव॒स्सुव॒रोम् ॥ 35.2 (तै. अर. 6.35.1)",
+      "translit": "Ojo-’si saho-’si balamasi bhrājo-’si devānā-ndhāmanāmā-’si viśvamasi viśvāyu-ssarvamasi sarvāyu-rabhibhūroṁ-gāyatrī-māvāhayāmi sāvitrī-māvāhayāmi sarasvatī-māvāhayāmi chandarṣī-nāvāhayāmi śriya-māvāhayāmi gāyatriyā gāyatrī chando viśvāmitra ṛṣi-ssavitā devatā-’gnirmukha-mbrahmā śiro viṣṇurhṛdayagṁ rudra-śśikhā pṛthivīyoniḥ prāṇāpāna-vyānodāna-samānā saprāṇā śvetavarṇā sāṅkhyāyana-sagotrā gāyatrī caturvigṁśatyakṣarā tripadā ṣaṭkukṣiḥ pañca śīrṣopanayane viniyogaḥ-\nO-mbhūḥ | o-mbhuvaḥ | ogṁ suvaḥ | o-mmahaḥ | o-ñjanaḥ | o-ntapaḥ | ogṁ satyam | o-nta-thsaviturvare᳚ṇya-mbhargo devasya dhīmahi | dhiyo yo naḥ pracodayā᳚t | omāpo jyotī raso-’mṛta-mbrahma bhūrbhuvassuvarom || 35.2 (tai. ara. 6.35.1)"
+    },
+    {
+      "label": "Passage 63",
+      "text": "गायत्री उपस्थान मन्त्राः (4.31)\nउ॒त्तमे॑ शिख॑रे जा॒ते॒ भू॒म्या-म्प॑र्वत॒ मूर्ध॑नि ।\nब्रा॒ह्मणे᳚भ्यो-ऽभ्य॑नुज्ञा॒ता॒ ग॒च्छ दे॑वि य॒थासु॑खम् ।\nस्तुतो मया वरदा वे॑दमा॒ता॒ प्रचोदयन्ती पवने᳚ द्विजा॒ता ।\nआयुः पृथिव्यां-द्रविण-म्ब्र॑ह्मव॒र्च॒स॒-म्मह्य-न्दत्वा प्रजातु-म्ब्र॑ह्मलो॒कम् ॥ 36.2 (तै. अर. 6.36.1)",
+      "translit": "Gāyatrī upasthāna mantrāḥ (4.31)\nUttame śikhare jāte bhūmyā-mparvata mūrdhani |\nBrāhmaṇe᳚bhyo-’bhyanujñātā gaccha devi yathāsukham |\nStuto mayā varadā vedamātā pracodayantī pavane᳚ dvijātā |\nĀyuḥ pṛthivyāṁ-draviṇa-mbrahmavarcasa-mmahya-ndatvā prajātu-mbrahmalokam || 36.2 (tai. ara. 6.36.1)"
+    },
+    {
+      "label": "Passage 64",
+      "text": "आदित्यदेवता मन्त्रः (4.32)\nघृणि॒-स्सूर्य॑ आदि॒त्यो न प्रभा॑-वा॒त्यक्ष॑रम् ।\nमधु॑क्षरन्ति॒ त-द्र॑सम् ।\nस॒त्यं-वैँ त-द्रस॒-मापो॒ ज्योती॒रसो॒-ऽमृत॒-म्ब्रह्म॒ भूर्भुव॒स्सुव॒रोम् ॥ 37.1 (तै. अर. 6.37.1)",
+      "translit": "Ādityadevatā mantraḥ (4.32)\nGhṛṇi-ssūrya ādityo na prabhā-vātyakṣaram |\nMadhukṣaranti ta-drasam |\nSatyaṁ-vaim̐ ta-drasa-māpo jyotīraso-’mṛta-mbrahma bhūrbhuvassuvarom || 37.1 (tai. ara. 6.37.1)"
+    },
+    {
+      "label": "Passage 65",
+      "text": "त्रिसुपर्णमन्त्राः (4.33)\nब्रह्म॑ मेतु॒ माम् । मधु॑ मेतु॒ माम् । ब्रह्म॑-मे॒व मधु॑ मेतु॒ माम् ।\nयास्ते॑ सोम प्र॒जाव॒थ्सो-ऽभि॒सो अ॒हम् । दुस्ष्व॑प्न॒ह-न्दु॑रुष्वह ।\nयास्ते॑ सोम प्रा॒णाग्​स्ता-ञ्जु॑होमि । त्रिसु॑पर्ण॒ मया॑चित-म्ब्राह्म॒णाय॑ दद्यात् ।\nब्र॒ह्म॒ह॒त्यां-वाँ ए॒ते घ्न॑न्ति । ये ब्रा᳚ह्म॒णा-स्त्रिसु॑पर्ण॒-म्पठ॑न्ति ।\nते सोम॒-म्प्राप्नु॑वन्ति । आ॒स॒ह॒स्रा-त्प॒क्ति-म्पुन॑न्ति । ओम् ॥ 38.1 (तै. अर. 6.38.1)",
+      "translit": "Trisuparṇamantrāḥ (4.33)\nBrahma metu mām | madhu metu mām | brahma-meva madhu metu mām |\nYāste soma prajāvathso-’bhiso aham | dusṣvapnaha-nduruṣvaha |\nYāste soma prāṇāgstā-ñjuhomi | trisuparṇa mayācita-mbrāhmaṇāya dadyāt |\nBrahmahatyāṁ-vām̐ ete ghnanti | ye brā᳚hmaṇā-strisuparṇa-mpaṭhanti |\nTe soma-mprāpnuvanti | āsahasrā-tpakti-mpunanti | om || 38.1 (tai. ara. 6.38.1)"
+    },
+    {
+      "label": "Passage 66",
+      "text": "ब्रह्म॑ मे॒धया᳚ । मधु॑ मे॒धया᳚ ।\nब्रह्म॑मे॒व मधु॑ मे॒धया᳚ । अ॒द्या नो॑ देव सवितः प्र॒जाव॑थ्सावी॒-स्सौभ॑गम् ।\nपरा॑ दु॒स्ष्वप्नि॑यग्ं सुव । विश्वा॑नि देव सवित-र्दुरि॒तानि॒ परा॑सुव ।\nय-द्भ॒द्र-न्तन्म॒ आसु॑व । मधु॒वाता॑ ऋताय॒ते मधु॑क्षरन्ति॒ सिन्ध॑वः ।\nमाद्ध्वी᳚र्न-स्स॒न्त्वोष॑धीः । मधु॒नक्त॑ मु॒तोषसि॒ मधु॑म॒-त्पार्थि॑व॒ग्ं॒ रजः॑ ।\nमधु॒द्यौर॑स्तु नः पि॒ता । मधु॑मान्नो॒ वन॒स्पति॒-र्मधु॑माग्ं अस्तु॒ सूर्यः॑ ।\nमाद्ध्वी॒ र्गावो॑ भवन्तु नः । य इ॒म-न्त्रिसु॑पर्ण॒-मया॑चित-म्ब्राह्म॒णाय॑ दद्यात् ।\nभ्रू॒ण॒ह॒त्यां-वाँ ए॒ते घ्न॑न्ति । ये ब्रा᳚ह्म॒णा-स्त्रिसु॑पर्ण॒-म्पठ॑न्ति ।\nते सोम॒-म्प्राप्नु॑वन्ति । आ॒स॒ह॒स्रा-त्प॒क्ति-म्पुन॑न्ति । ओम् ॥ 39.7 (तै. अर. 6.39.1)",
+      "translit": "Brahma medhayā᳚ | madhu medhayā᳚ |\nBrahmameva madhu medhayā᳚ | adyā no deva savitaḥ prajāvathsāvī-ssaubhagam |\nParā dusṣvapniyagṁ suva | viśvāni deva savita-rduritāni parāsuva |\nYa-dbhadra-ntanma āsuva | madhuvātā ṛtāyate madhukṣaranti sindhavaḥ |\nMāddhvī᳚rna-ssantvoṣadhīḥ | madhunakta mutoṣasi madhuma-tpārthivagṁ rajaḥ |\nMadhudyaurastu naḥ pitā | madhumānno vanaspati-rmadhumāgṁ astu sūryaḥ |\nMāddhvī rgāvo bhavantu naḥ | ya ima-ntrisuparṇa-mayācita-mbrāhmaṇāya dadyāt |\nBhrūṇahatyāṁ-vām̐ ete ghnanti | ye brā᳚hmaṇā-strisuparṇa-mpaṭhanti |\nTe soma-mprāpnuvanti | āsahasrā-tpakti-mpunanti | om || 39.7 (tai. ara. 6.39.1)"
+    },
+    {
+      "label": "Passage 67",
+      "text": "ब्रह्म॑ मे॒धवा᳚ । मधु॑ मे॒धवा᳚ । ब्रह्म॑मे॒व मधु॑ मे॒धवा᳚ ।\nब्र॒ह्मा दे॒वाना᳚-म्पद॒वीः क॑वी॒ना-मृषि॒-र्विप्रा॑णा-म्महि॒षो मृ॒गाणा᳚म् ।\nश्ये॒नो गृद्ध्रा॑णा॒ग्॒ स्वधि॑ति॒-र्वना॑ना॒ग्ं॒ सोमः॑ प॒वित्र॒-मत्ये॑ति॒ रेभन्न्॑ ।\nह॒ग्ं॒स-श्शु॑चि॒ष-द्वसु॑रन्तरिक्ष॒ सद्धोता॑- वेदि॒ष-दति॑थि-र्दुरोण॒सत् ।\nनृ॒षद्व॑र॒-सदृ॑त॒-स-द्व्यो॑म॒-सद॒ब्जा- गो॒जा ऋ॑त॒जा अ॑द्रि॒जा ऋ॒त-म्बृ॒हत् ।\nऋ॒चेत्वा॑ रु॒चेत्वा॒ समि-थ्स्र॑वन्ति स॒रितो॒ न धेनाः᳚ ।\nअ॒न्तर्-हृ॒दा मन॑सा पू॒यमा॑नाः ।\nघृ॒तस्य॒ धारा॑ अ॒भिचा॑कशीमि ।\nहि॒र॒ण्ययो॑ वेत॒सो मद्ध्य॑ आसाम् ।\nतस्मि᳚न्-थ्सुप॒र्णो म॑धु॒कृ-त्कु॑ला॒यी भज॑न्नास्ते॒ मधु॑ दे॒वता᳚भ्यः ।\nतस्या॑ सते॒ हर॑य-स्स॒प्ततीरे᳚ स्व॒धा-न्दुहा॑ना अ॒मृत॑स्य॒ धारा᳚म् ।\nय इ॒द-न्त्रिसु॑पर्ण॒-मया॑चित-म्ब्राह्म॒णाय॑ दद्यात् ।\nवी॒र॒ह॒त्यां-वाँ ए॒ते घ्न॑न्ति । ये ब्रा᳚ह्म॒णा-स्त्रिसु॑पर्ण॒-म्पठ॑न्ति ।\nते सोम॒-म्प्राप्नु॑वन्ति । आ॒स॒ह॒स्रा-त्प॒ङ्क्ति-म्पुन॑न्ति । ओम् ॥ 40.6 (तै. अर. 6.40.1)",
+      "translit": "Brahma medhavā᳚ | madhu medhavā᳚ | brahmameva madhu medhavā᳚ |\nBrahmā devānā᳚-mpadavīḥ kavīnā-mṛṣi-rviprāṇā-mmahiṣo mṛgāṇā᳚m |\nŚyeno gṛddhrāṇāg svadhiti-rvanānāgṁ somaḥ pavitra-matyeti rebhann |\nHagṁsa-śśuciṣa-dvasurantarikṣa saddhotā- vediṣa-datithi-rduroṇasat |\nNṛṣadvara-sadṛta-sa-dvyoma-sadabjā- gojā ṛtajā adrijā ṛta-mbṛhat |\nṚcetvā rucetvā sami-thsravanti sarito na dhenāḥ᳚ |\nAntar-hṛdā manasā pūyamānāḥ |\nGhṛtasya dhārā abhicākaśīmi |\nHiraṇyayo vetaso maddhya āsām |\nTasmi᳚n-thsuparṇo madhukṛ-tkulāyī bhajannāste madhu devatā᳚bhyaḥ |\nTasyā sate haraya-ssaptatīre᳚ svadhā-nduhānā amṛtasya dhārā᳚m |\nYa ida-ntrisuparṇa-mayācita-mbrāhmaṇāya dadyāt |\nVīrahatyāṁ-vām̐ ete ghnanti | ye brā᳚hmaṇā-strisuparṇa-mpaṭhanti |\nTe soma-mprāpnuvanti | āsahasrā-tpaṅkti-mpunanti | om || 40.6 (tai. ara. 6.40.1)"
+    },
+    {
+      "label": "Passage 68",
+      "text": "मेधा सूक्तं (4.34)\nमे॒धादे॒वी जु॒षमा॑णा न॒ आगा᳚-द्वि॒श्वाची॑ भ॒द्रा सु॑मन॒स्य मा॑ना ।\nत्वया॒ जुष्टा॑ नु॒दमा॑ना दु॒रुक्ता᳚-न्बृ॒हद्व॑देम वि॒दथे॑ सु॒वीराः᳚ ।\nत्वया॒ जुष्ट॑ ऋ॒षि-र्भ॑वति देवि॒ त्वया॒ ब्रह्मा॑-ऽऽग॒तश्री॑ रु॒त त्वया᳚ ।\nत्वया॒ जुष्ट॑श्चि॒त्रं-विँ॑न्दते वसु॒ सा नो॑ जुषस्व॒ द्रवि॑णो नमेधे ॥ 41.1 (तै. अर. 6.41.1)",
+      "translit": "Medhā sūktaṁ (4.34)\nMedhādevī juṣamāṇā na āgā᳚-dviśvācī bhadrā sumanasya mānā |\nTvayā juṣṭā nudamānā duruktā᳚-nbṛhadvadema vidathe suvīrāḥ᳚ |\nTvayā juṣṭa ṛṣi-rbhavati devi tvayā brahmā-’’gataśrī ruta tvayā᳚ |\nTvayā juṣṭaścitraṁ-vim̐ndate vasu sā no juṣasva draviṇo namedhe || 41.1 (tai. ara. 6.41.1)"
+    },
+    {
+      "label": "Passage 69",
+      "text": "मे॒धा-म्म॒ इन्द्रो॑ ददातु मे॒धा-न्दे॒वी सर॑स्वती ।\nमे॒धा-म्मे॑ अ॒श्विना॑-वु॒भावाध॑त्ता॒-म्पुष्क॑रस्रजा ॥\nअ॒फ्स॒रासु॑ च॒ या मे॒धा ग॑न्ध॒र्वेषु॑ च॒ यन्मनः॑ ।\nदैवी᳚-म्मे॒धा सर॑स्वती॒ सा मा᳚-म्मे॒धा सु॒रभि॑-र्जुषता॒ग्॒ स्वाहा᳚ ॥ 42.1 (तै. अर. 6.42.1)",
+      "translit": "Medhā-mma indro dadātu medhā-ndevī sarasvatī |\nMedhā-mme aśvinā-vubhāvādhattā-mpuṣkarasrajā ||\nAphsarāsu ca yā medhā gandharveṣu ca yanmanaḥ |\nDaivī᳚-mmedhā sarasvatī sā mā᳚-mmedhā surabhi-rjuṣatāg svāhā᳚ || 42.1 (tai. ara. 6.42.1)"
+    },
+    {
+      "label": "Passage 70",
+      "text": "आमा᳚-म्मे॒धा सु॒रभि॑-र्वि॒श्वरू॑पा॒ हिर॑ण्यवर्णा॒ जग॑ती जग॒म्या ।\nऊर्ज॑स्वती॒ पय॑सा॒ पिन्व॑माना॒ सा मा᳚-म्मे॒धा सु॒प्रती॑का जुषन्ताम् ॥ 43.1 (तै. अर. 6.43.1)",
+      "translit": "Āmā᳚-mmedhā surabhi-rviśvarūpā hiraṇyavarṇā jagatī jagamyā |\nŪrjasvatī payasā pinvamānā sā mā᳚-mmedhā supratīkā juṣantām || 43.1 (tai. ara. 6.43.1)"
+    },
+    {
+      "label": "Passage 71",
+      "text": "मयि॑ मे॒धा-म्मयि॑ प्र॒जा-म्मय्य॒ग्निस्तेजो॑ दधातु॒ मयि॑ मे॒धा-म्मयि॑ प्र॒जा-म्मयीन्द्र॑ इन्द्रि॒य-न्द॑धातु॒ मयि॑ मे॒धा-म्मयि॑ प्र॒जा-म्मयि॒ सूर्यो॒ भ्राजो॑ दधातु ॥ 44.1 (तै. अर. 6.44.1)",
+      "translit": "Mayi medhā-mmayi prajā-mmayyagnistejo dadhātu mayi medhā-mmayi prajā-mmayīndra indriya-ndadhātu mayi medhā-mmayi prajā-mmayi sūryo bhrājo dadhātu || 44.1 (tai. ara. 6.44.1)"
+    },
+    {
+      "label": "Passage 72",
+      "text": "मृत्युनिवारण मन्त्राः (4.35)\nअपै॑तु मृ॒त्यु-र॒मृत॑न्न॒ आग॑न्. वैवस्व॒तो नो॒ अभ॑यङ्कृणोतु ।\nप॒र्णं-वँन॒स्पते॑ रिवा॒भिनः॑ शीयताग्ं र॒यि-स्सच॑तान्न॒-श्शची॒पतिः॑ ॥ 45.1 (तै. अर. 6.45.1)",
+      "translit": "Mṛtyunivāraṇa mantrāḥ (4.35)\nApaitu mṛtyu-ramṛtanna āgan. vaivasvato no abhayaṅkṛṇotu |\nParṇaṁ-vam̐naspate rivābhinaḥ śīyatāgṁ rayi-ssacatānna-śśacīpatiḥ || 45.1 (tai. ara. 6.45.1)"
+    },
+    {
+      "label": "Passage 73",
+      "text": "पर॑-म्मृत्यो॒ अनु॒ परे॑हि॒ पन्थां॒-यँस्ते॒स्व इत॑रो देव॒याना᳚त् ।\nचक्षु॑ष्मते शृण्व॒ते ते᳚ ब्रवीमि॒ मानः॑ प्र॒जाग्ं री॑रिषो॒ मोत वी॒रान् ॥ 46.1 (तै. अर. 6.46.1)",
+      "translit": "Para-mmṛtyo anu parehi panthāṁ-yam̐stesva itaro devayānā᳚t |\nCakṣuṣmate śṛṇvate te᳚ bravīmi mānaḥ prajāgṁ rīriṣo mota vīrān || 46.1 (tai. ara. 6.46.1)"
+    },
+    {
+      "label": "Passage 74",
+      "text": "वात॑-म्प्रा॒ण-म्मन॑सा॒ न्वार॑भामहे प्र॒जाप॑तिं॒-योँ भुव॑नस्य गो॒पाः ।\nसनो॑ मृ॒त्यो स्त्रा॑यता॒-म्पात्वग्ंह॑सो॒ ज्योग् जी॒वा ज॒राम॑शीमहि ॥ 47.1 (तै. अर. 6.47.1)",
+      "translit": "Vāta-mprāṇa-mmanasā nvārabhāmahe prajāpatiṁ-yom̐ bhuvanasya gopāḥ |\nSano mṛtyo strāyatā-mpātvagṁhaso jyog jīvā jarāmaśīmahi || 47.1 (tai. ara. 6.47.1)"
+    },
+    {
+      "label": "Passage 75",
+      "text": "अ॒मु॒त्र॒ भूया॒दध॒ यद्य॒मस्य॒ बृह॑स्पते अ॒भिश॑स्ते॒र मु॑ञ्चः ।\nप्रत्यौ॑हता म॒श्विना॑ मृ॒त्यु म॑स्मा-द्दे॒वाना॑मग्ने भि॒षजा॒ शची॑भिः ॥ 48.1 (तै. अर. 6.48.1)",
+      "translit": "Amutra bhūyādadha yadyamasya bṛhaspate abhiśastera muñcaḥ |\nPratyauhatā maśvinā mṛtyu masmā-ddevānāmagne bhiṣajā śacībhiḥ || 48.1 (tai. ara. 6.48.1)"
+    },
+    {
+      "label": "Passage 76",
+      "text": "हरि॒ग्ं॒ हर॑न्त॒- मनु॑यन्ति दे॒वा विश्व॒स्येशा॑नं-वृँष॒भ-म्म॑ती॒नाम् ।\nब्रह्म॒ सरू॑प॒-मनु॑मे॒दमा॑गा॒-दय॑न॒-म्मा विव॑धी॒-र्विक्र॑मस्व ॥ 49.1 (तै. अर. 6.49.1)",
+      "translit": "Harigṁ haranta- manuyanti devā viśvasyeśānaṁ-vṛm̐ṣabha-mmatīnām |\nBrahma sarūpa-manumedamāgā-dayana-mmā vivadhī-rvikramasva || 49.1 (tai. ara. 6.49.1)"
+    },
+    {
+      "label": "Passage 77",
+      "text": "शल्कै॑र॒ग्नि-मि॑न्धा॒न उ॒भौ लो॒कौ स॑नेम॒हम् ।\nउ॒भयो᳚ र्लो॒कया॑र्-ऋ॒ध्द्वा-ऽति॑ मृ॒त्यु-न्त॑राम्य॒हम् ॥ 50.1 (तै. अर. 6.50.1)",
+      "translit": "Śalkairagni-mindhāna ubhau lokau sanemaham |\nUbhayo᳚ rlokayār-ṛdhdvā-’ti mṛtyu-ntarāmyaham || 50.1 (tai. ara. 6.50.1)"
+    },
+    {
+      "label": "Passage 78",
+      "text": "मा छि॑दो मृत्यो॒ मा व॑धी॒र्​मा मे॒ बलं॒-विँवृ॑हो॒ मा प्रमो॑षीः ।\nप्र॒जा-म्मा मे॑ रीरिष॒ आयु॑रुग्र नृ॒चक्ष॑स-न्त्वा ह॒विषा॑ विधेम ॥ 51.1 (तै. अर. 6.51.1)",
+      "translit": "Mā chido mṛtyo mā vadhīrmā me balaṁ-vim̐vṛho mā pramoṣīḥ |\nPrajā-mmā me rīriṣa āyurugra nṛcakṣasa-ntvā haviṣā vidhema || 51.1 (tai. ara. 6.51.1)"
+    },
+    {
+      "label": "Passage 79",
+      "text": "मा नो॑ म॒हान्त॑मु॒त मा नो॑ अर्भ॒क-म्मा न॒ उक्ष॑न्तमु॒त मा न॑ उक्षि॒तम् ।\nमा नो॑ वधीः पि॒तर॒-म्मोत मा॒तर॑-म्प्रि॒या मा न॑स्त॒नुवो॑ रुद्र रीरिषः ॥ 52.1 (तै. अर. 6.52.1)",
+      "translit": "Mā no mahāntamuta mā no arbhaka-mmā na ukṣantamuta mā na ukṣitam |\nMā no vadhīḥ pitara-mmota mātara-mpriyā mā nastanuvo rudra rīriṣaḥ || 52.1 (tai. ara. 6.52.1)"
+    },
+    {
+      "label": "Passage 80",
+      "text": "मा न॑स्तो॒के तन॑ये॒ मा न॒ आयु॑षि॒ मा नो॒ गोषु॒ मा नो॒ अश्वे॑षु रीरिषः ।\nवी॒रान्मा नो॑ रुद्र भामि॒तोव॑धीर्-ह॒विष्म॑न्तो॒ नम॑सा विधेम ते ॥ 53.1 (तै. अर. 6.53.1)",
+      "translit": "Mā nastoke tanaye mā na āyuṣi mā no goṣu mā no aśveṣu rīriṣaḥ |\nVīrānmā no rudra bhāmitovadhīr-haviṣmanto namasā vidhema te || 53.1 (tai. ara. 6.53.1)"
+    },
+    {
+      "label": "Passage 81",
+      "text": "प्रजापति-प्रार्थना मन्त्रः (4.36)\nप्रजा॑पते॒ न त्वदे॒ता-न्य॒न्यो विश्वा॑ जा॒तानि॒ परि॒ता ब॑भूव ।\nय-त्का॑मास्ते जुहु॒मस्तन्नो॑ अस्तु व॒यग्ग्​ स्या॑म॒ पत॑यो रयी॒णाम् ॥ 54.1 (तै. अर. 6.54.1)",
+      "translit": "Prajāpati-prārthanā mantraḥ (4.36)\nPrajāpate na tvadetā-nyanyo viśvā jātāni paritā babhūva |\nYa-tkāmāste juhumastanno astu vayagg syāma patayo rayīṇām || 54.1 (tai. ara. 6.54.1)"
+    },
+    {
+      "label": "Passage 82",
+      "text": "इन्द्रप्रार्थना मन्त्रः (4.37)\nस्व॒स्ति॒दा वि॒शस्पति॑-र्वृत्र॒हा विमृधो॑ व॒शी ।\nवृषेन्द्रः॑ पु॒र ए॑तु नस्स्वस्ति॒दा अ॑भय-ङ्क॒रः ॥ 55.1 (तै. अर. 6.55.1)",
+      "translit": "Indraprārthanā mantraḥ (4.37)\nSvastidā viśaspati-rvṛtrahā vimṛdho vaśī |\nVṛṣendraḥ pura etu nassvastidā abhaya-ṅkaraḥ || 55.1 (tai. ara. 6.55.1)"
+    },
+    {
+      "label": "Passage 83",
+      "text": "मृत्युञ्जय मन्त्राः (4.38)\nत्र्य॑म्बकं-यँजामहे सुग॒न्धि-म्पु॑ष्टि॒वर्ध॑नम् ।\nउ॒र्वा॒रु॒कमि॑व॒ बन्ध॑ना-न्मृ॒त्यो-र्मु॑क्षीय॒ मा-ऽमृता᳚त् ॥ 56.1 (तै. अर. 6.56.1)",
+      "translit": "Mṛtyuñjaya mantrāḥ (4.38)\nTryambakaṁ-yam̐jāmahe sugandhi-mpuṣṭivardhanam |\nUrvārukamiva bandhanā-nmṛtyo-rmukṣīya mā-’mṛtā᳚t || 56.1 (tai. ara. 6.56.1)"
+    },
+    {
+      "label": "Passage 84",
+      "text": "ये ते॑ स॒हस्र॑म॒युत॒-म्पाशा॒ मृत्यो॒ मर्त्या॑य॒ हन्त॑वे ।\nतान्. य॒ज्ञस्य॑ मा॒यया॒ सर्वा॒नव॑ यजामहे । मृ॒त्यवे॒ स्वाहा॑ मृ॒त्यवे॒ स्वाहा᳚ ॥ 58.1 (तै. अर. 6.57-58)",
+      "translit": "Ye te sahasramayuta-mpāśā mṛtyo martyāya hantave |\nTān. yajñasya māyayā sarvānava yajāmahe | mṛtyave svāhā mṛtyave svāhā᳚ || 58.1 (tai. ara. 6.57-58)"
+    },
+    {
+      "label": "Passage 85",
+      "text": "पापनिवारका मन्त्राः (4.39)\nदे॒वकृ॑त॒स्यैन॑सो-ऽव॒यज॑नमसि॒ स्वाहा᳚ ।\nम॒नु॒ष्य॑कृत॒स्यैन॑सो ऽव॒यज॑नमसि॒ स्वाहा᳚ ।\nपि॒तृकृ॑त॒स्यैन॑सो ऽव॒यज॑नमसि॒ स्वाहा᳚ ।\nआ॒त्मकृ॑त॒स्यैन॑सो ऽव॒यज॑नमसि॒ स्वाहा᳚ ।\nअ॒न्यकृ॑त॒स्यैन॑सो ऽव॒यज॑नमसि॒ स्वाहा᳚ ।\nअ॒स्मत्कृ॑त॒स्यैन॑सो ऽव॒यज॑नमसि॒ स्वाहा᳚ ।\nयद्दि॒वा च॒ नक्त॒-ञ्चैन॑श्चकृ॒म तस्या॑ व॒यज॑नमसि॒ स्वाहा᳚ ।\nय-थ्स्व॒पन्त॑श्च॒ जाग्र॑त॒-श्चैन॑श्च-कृ॒म तस्या॑ व॒यज॑नमसि॒ स्वाहा᳚ ।\nय-थ्सु॒षुप्त॑श्च॒ जाग्र॑त॒-श्चैन॑श्च-कृ॒म तस्या॑ व॒यज॑नमसि॒ स्वाहा᳚ ।\nय-द्वि॒द्वाग्ंस॒श्चा वि॑द्वाग्ंस॒श्चैन॑श्च-कृ॒म तस्या॑ व॒यज॑नमसि॒ स्वाहा᳚ ।\nएनस एनसो वयजनम॑सि स्वा॒हा ॥ 59.1 (तै. अर. 6.59.1)",
+      "translit": "Pāpanivārakā mantrāḥ (4.39)\nDevakṛtasyainaso-’vayajanamasi svāhā᳚ |\nManuṣyakṛtasyainaso ’vayajanamasi svāhā᳚ |\nPitṛkṛtasyainaso ’vayajanamasi svāhā᳚ |\nĀtmakṛtasyainaso ’vayajanamasi svāhā᳚ |\nAnyakṛtasyainaso ’vayajanamasi svāhā᳚ |\nAsmatkṛtasyainaso ’vayajanamasi svāhā᳚ |\nYaddivā ca nakta-ñcainaścakṛma tasyā vayajanamasi svāhā᳚ |\nYa-thsvapantaśca jāgrata-ścainaśca-kṛma tasyā vayajanamasi svāhā᳚ |\nYa-thsuṣuptaśca jāgrata-ścainaśca-kṛma tasyā vayajanamasi svāhā᳚ |\nYa-dvidvāgṁsaścā vidvāgṁsaścainaśca-kṛma tasyā vayajanamasi svāhā᳚ |\nEnasa enaso vayajanamasi svāhā || 59.1 (tai. ara. 6.59.1)"
+    },
+    {
+      "label": "Passage 86",
+      "text": "वसु-प्रार्थना मन्त्रः (4.40)\nयद्वो॑ देवाश्चकृ॒म जि॒ह्वया॑ गु॒रुमन॑सो वा॒ प्रयु॑ती देव॒ हेड॑नम् ।\nअरा॑वा॒यो नो॑ अ॒भिदु॑च्छुना॒यते॒ तस्मि॒-न्तदेनो॑ वसवो॒ निधे॑तन॒ स्वाहा᳚ ॥ 60.1 (तै. अर. 6.60.1)",
+      "translit": "Vasu-prārthanā mantraḥ (4.40)\nYadvo devāścakṛma jihvayā gurumanaso vā prayutī deva heḍanam |\nArāvāyo no abhiducchunāyate tasmi-ntadeno vasavo nidhetana svāhā᳚ || 60.1 (tai. ara. 6.60.1)"
+    },
+    {
+      "label": "Passage 87",
+      "text": "कामो-ऽकार्​षीत् - मन्युरकार्​षीत् मन्त्रः (4.41)\nकामो-ऽकार्​षी᳚-न्नमो॒ नमः ।\nकामो-ऽकार्​षी-त्कामः करोति नाह-ङ्करोमि कामः कर्ता नाह-ङ्कर्ता कामः॑ कार॒यिता नाह॑-ङ्कार॒यिता एष ते काम कामा॑य स्वा॒हा ॥ 61.1 (तै. अर. 6.61.1)",
+      "translit": "Kāmo-’kārṣīt - manyurakārṣīt mantraḥ (4.41)\nKāmo-’kārṣī᳚-nnamo namaḥ |\nKāmo-’kārṣī-tkāmaḥ karoti nāha-ṅkaromi kāmaḥ kartā nāha-ṅkartā kāmaḥ kārayitā nāha-ṅkārayitā eṣa te kāma kāmāya svāhā || 61.1 (tai. ara. 6.61.1)"
+    },
+    {
+      "label": "Passage 88",
+      "text": "मन्युरकार्​षी᳚-न्नमो॒ नमः ।\nमन्युरकार्​षी-न्मन्युः करोति नाह-ङ्करोमि मन्युः कर्ता नाह-ङ्कर्ता मन्युः॑ कार॒यिता नाह॑-ङ्कार॒यिता एष ते मन्यो मन्य॑वे स्वा॒हा ॥ 62.1 (तै. अर. 6.62.1)",
+      "translit": "Manyurakārṣī᳚-nnamo namaḥ |\nManyurakārṣī-nmanyuḥ karoti nāha-ṅkaromi manyuḥ kartā nāha-ṅkartā manyuḥ kārayitā nāha-ṅkārayitā eṣa te manyo manyave svāhā || 62.1 (tai. ara. 6.62.1)"
+    },
+    {
+      "label": "Passage 89",
+      "text": "विरजा होम मन्त्राः (4.42)\nतिलाञ्जुहोमि सरसाग्ं सपिष्टा-न्गन्धार मम चित्ते रम॑न्तु स्वा॒हा ।\nगावो हिरण्य-न्धनमन्नपानग्ं सर्वेषाग्​ श्रि॑यै स्वा॒हा ।\nश्रियञ्च लक्ष्मिञ्च पुष्टिञ्च कीर्ति॑-ञ्चा नृ॒ण्यताम् । ब्रह्मण्य-म्ब॑हुपु॒त्रताम् ।\nश्रद्धामेधे प्रजा-स्सन्ददा॑तु स्वा॒हा ॥ 63.3 (तै. अर. 6.63.1)",
+      "translit": "Virajā homa mantrāḥ (4.42)\nTilāñjuhomi sarasāgṁ sapiṣṭā-ngandhāra mama citte ramantu svāhā |\nGāvo hiraṇya-ndhanamannapānagṁ sarveṣāg śriyai svāhā |\nŚriyañca lakṣmiñca puṣṭiñca kīrti-ñcā nṛṇyatām | brahmaṇya-mbahuputratām |\nŚraddhāmedhe prajā-ssandadātu svāhā || 63.3 (tai. ara. 6.63.1)"
+    },
+    {
+      "label": "Passage 90",
+      "text": "तिलाः कृष्णा-स्ति॑ला-श्श्वे॒ता॒-स्तिला-स्सौम्या व॑शानु॒गाः ।\nतिलाः पुनन्तु॑ मे पा॒पं॒-यँत्किञ्चि-द्दुरित-म्म॑यि स्वा॒हा ।\nचोर॒स्यान्न-न्न॑वश्रा॒द्ध॒-म्ब्र॒ह्म॒हा गु॑रुत॒ल्पगः ।\nगोस्तेयग्ं स॑रापा॒न॒-म्भ्रूणहत्या तिला शान्तिग्ं शमय॑न्तु स्वा॒हा ।\nश्रीश्च लक्ष्मीश्च पुष्टीश्च कीर्ति॑-ञ्चा नृ॒ण्यताम् ।\nब्रह्मण्य-म्ब॑हुपु॒त्रताम् ।\nश्रद्धामेधे प्रज्ञातु जातवेद-स्सन्ददा॑तु स्वा॒हा ॥ 64.3 (तै. अर. 6.64.1)",
+      "translit": "Tilāḥ kṛṣṇā-stilā-śśvetā-stilā-ssaumyā vaśānugāḥ |\nTilāḥ punantu me pāpaṁ-yam̐tkiñci-ddurita-mmayi svāhā |\nCorasyānna-nnavaśrāddha-mbrahmahā gurutalpagaḥ |\nGosteyagṁ sarāpāna-mbhrūṇahatyā tilā śāntigṁ śamayantu svāhā |\nŚrīśca lakṣmīśca puṣṭīśca kīrti-ñcā nṛṇyatām |\nBrahmaṇya-mbahuputratām |\nŚraddhāmedhe prajñātu jātaveda-ssandadātu svāhā || 64.3 (tai. ara. 6.64.1)"
+    },
+    {
+      "label": "Passage 91",
+      "text": "प्राणापान-व्यानोदान-समाना मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nवां-मन-श्चक्षुः-श्रोत्र-जिह्वा-घ्राण-रेतो-बुद्ध्याकूति-स्सङ्कल्पा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nत्वक्-चर्म-माग्ंस-रुधिर-मेदो-मज्जा-स्नायवो-ऽस्थीनि मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nशिरः पाणि पाद पार्​श्व पृष्ठो-रूदर-जङ्घ-शिश्र्नोपस्थ पायवो मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nउत्तिष्ठ पुरुष हरित-पिङ्गल लोहिताक्षि देहि देहि ददापयिता मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ॥ 65.5 (तै. अर. 6.65.1)",
+      "translit": "Prāṇāpāna-vyānodāna-samānā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nVāṁ-mana-ścakṣuḥ-śrotra-jihvā-ghrāṇa-reto-buddhyākūti-ssaṅkalpā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nTvak-carma-māgṁsa-rudhira-medo-majjā-snāyavo-’sthīni me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nŚiraḥ pāṇi pāda pārśva pṛṣṭho-rūdara-jaṅgha-śiśrnopastha pāyavo me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nUttiṣṭha puruṣa harita-piṅgala lohitākṣi dehi dehi dadāpayitā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ || 65.5 (tai. ara. 6.65.1)"
+    },
+    {
+      "label": "Passage 92",
+      "text": "पृथिव्याप स्तेजो वायु-राकाशा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nशब्द-स्पर्​श-रूपरस-गन्धा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nमनो-वाक्-काय-कर्माणि मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nअव्यक्तभावै-र॑हङ्का॒र॒-र्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nआत्मा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nअन्तरात्मा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nपरमात्मा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ।\nक्षु॒धे स्वाहा᳚ । क्षुत्पि॑पासाय॒ स्वाहा᳚ । विवि॑ट्यै॒ स्वाहा᳚ ।\nऋग्वि॑धानाय॒ स्वाहा᳚ । क॒षो᳚त्काय॒ स्वाहा᳚ ।\nक्षु॒त्पि॒पा॒साम॑ल-ञ्ज्ये॒ष्ठा॒म॒ल॒क्ष्मी-र्ना॑शया॒म्यहम् ।\nअभू॑ति॒-मस॑मृद्धि॒ञ्च॒ सर्वां (सर्वा) निर्णुद मे पाप्मा॑नग्ग्​ स्वा॒हा ।\nअन्नमय-प्राणमय-मनोमय-विज्ञानमय-मानन्दमय-मात्मा मे॑ शुद्ध्य॒न्ता॒-ञ्ज्योति॑ र॒हं-विँ॒रजा॑ विपा॒प्मा भू॑यास॒ग्ग्॒ स्वाहा᳚ ॥ 66.10 (तै. अर. 6.66.1)",
+      "translit": "Pṛthivyāpa stejo vāyu-rākāśā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nŚabda-sparśa-rūparasa-gandhā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nMano-vāk-kāya-karmāṇi me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nAvyaktabhāvai-rahaṅkāra-rjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nĀtmā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nAntarātmā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nParamātmā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ |\nKṣudhe svāhā᳚ | kṣutpipāsāya svāhā᳚ | viviṭyai svāhā᳚ |\nṚgvidhānāya svāhā᳚ | kaṣo᳚tkāya svāhā᳚ |\nKṣutpipāsāmala-ñjyeṣṭhāmalakṣmī-rnāśayāmyaham |\nAbhūti-masamṛddhiñca sarvāṁ (sarvā) nirṇuda me pāpmānagg svāhā |\nAnnamaya-prāṇamaya-manomaya-vijñānamaya-mānandamaya-mātmā me śuddhyantā-ñjyoti rahaṁ-vim̐rajā vipāpmā bhūyāsagg svāhā᳚ || 66.10 (tai. ara. 6.66.1)"
+    },
+    {
+      "label": "Passage 93",
+      "text": "वैश्वदेव मन्त्राः (4.43)\nअ॒ग्नये॒ स्वाहा᳚ । विश्वे᳚भ्यो दे॒वेभ्य॒-स्स्वाहा᳚ ।\nध्रु॒वाय॑ भू॒माय॒ स्वाहा᳚ । ध्रु॒व॒क्षित॑ये॒ स्वाहा᳚ ।\nअ॒च्यु॒त॒क्षित॑ये॒ स्वाहा᳚ । अ॒ग्नये᳚ स्विष्ट॒कृते॒ स्वाहा᳚ ।\nधर्मा॑य॒ स्वाहा᳚ । अध॑र्माय॒ स्वाहा᳚ ।\nअ॒द्भ्य-स्स्वाहा᳚ । ओ॒ष॒धि॒व॒न॒स्प॒तिभ्य॒-स्स्वाहा᳚ । 67.1 (तै. अर. 6.67.1)",
+      "translit": "Vaiśvadeva mantrāḥ (4.43)\nAgnaye svāhā᳚ | viśve᳚bhyo devebhya-ssvāhā᳚ |\nDhruvāya bhūmāya svāhā᳚ | dhruvakṣitaye svāhā᳚ |\nAcyutakṣitaye svāhā᳚ | agnaye᳚ sviṣṭakṛte svāhā᳚ |\nDharmāya svāhā᳚ | adharmāya svāhā᳚ |\nAdbhya-ssvāhā᳚ | oṣadhivanaspatibhya-ssvāhā᳚ | 67.1 (tai. ara. 6.67.1)"
+    },
+    {
+      "label": "Passage 94",
+      "text": "र॒क्षो॒दे॒व॒ज॒नेभ्य॒-स्स्वाहा᳚ ।\nगृह्या᳚भ्य॒-स्स्वाहा᳚ । अ॒व॒साने᳚भ्य॒-स्स्वाहा᳚ ।\nअ॒व॒सान॑पतिभ्य॒-स्स्वाहा᳚ । स॒र्व॒भू॒तेभ्य॒-स्स्वाहा᳚ ।\nआमा॑य॒ स्वाहा᳚ । अ॒न्तरि॑क्षाय॒ स्वाहा᳚ ।\nयदेज॑ति॒ जग॑ति॒ यच्च॒ चेष्ट॑ति॒ नाम्नो॑ भा॒गो-ऽय-न्नाम्ने॒ स्वाहा᳚ ।\nपृ॒थि॒व्यै स्वाहा᳚ । अ॒न्तरि॑क्षाय॒ स्वाहा᳚ । 67.2 (तै. अर. 6.67.2)",
+      "translit": "Rakṣodevajanebhya-ssvāhā᳚ |\nGṛhyā᳚bhya-ssvāhā᳚ | avasāne᳚bhya-ssvāhā᳚ |\nAvasānapatibhya-ssvāhā᳚ | sarvabhūtebhya-ssvāhā᳚ |\nĀmāya svāhā᳚ | antarikṣāya svāhā᳚ |\nYadejati jagati yacca ceṣṭati nāmno bhāgo-’ya-nnāmne svāhā᳚ |\nPṛthivyai svāhā᳚ | antarikṣāya svāhā᳚ | 67.2 (tai. ara. 6.67.2)"
+    },
+    {
+      "label": "Passage 95",
+      "text": "दि॒वे स्वाहा᳚ । सूर्या॑य॒ स्वाहा᳚ ।\nच॒न्द्रम॑से॒ स्वाहा᳚ । नक्ष॑त्रेभ्य॒-स्स्वाहा᳚ ।\nइन्द्रा॑य॒ स्वाहा᳚ । बृह॒स्पत॑ये॒ स्वाहा᳚ ।\nप्र॒जाप॑तये॒ स्वाहा᳚ । ब्रह्म॑णे॒ स्वाहा᳚ ।\nस्व॒धा पि॒तृभ्य॒-स्स्वाहा᳚ । नमो॑ रु॒द्राय॑ पशु॒पत॑ये॒ स्वाहा᳚ । 67.3 (तै. अर. 6.67.3)",
+      "translit": "Dive svāhā᳚ | sūryāya svāhā᳚ |\nCandramase svāhā᳚ | nakṣatrebhya-ssvāhā᳚ |\nIndrāya svāhā᳚ | bṛhaspataye svāhā᳚ |\nPrajāpataye svāhā᳚ | brahmaṇe svāhā᳚ |\nSvadhā pitṛbhya-ssvāhā᳚ | namo rudrāya paśupataye svāhā᳚ | 67.3 (tai. ara. 6.67.3)"
+    },
+    {
+      "label": "Passage 96",
+      "text": "दे॒वेभ्य॒-स्स्वाहा᳚ । पि॒तृभ्यः॑ स्व॒धा-ऽस्तु॑ ।\nभू॒तेभ्यो॒ नमः॑ । म॒नु॒ष्ये᳚भ्यो॒ हन्ता᳚ ।\nप्र॒जाप॑तये॒ स्वाहा᳚ । प॒र॒मे॒ष्ठिने॒ स्वाहा᳚ ।\nयथा कू॑प-श्श॒तधा॑र-स्स॒हस्र॑धारो॒ अक्षि॑तः ।\nए॒वा मे॑ अस्तु धा॒न्यग्ं स॒हस्र॑धार॒-मक्षि॑तम् ।\nधन॑धान्यै॒ स्वाहा᳚ ॥ ये भू॒ताः प्र॒चर॑न्ति॒ दिवा॒नक्त॒-म्बलि॑-मि॒च्छन्तो॑ वि॒तुद॑स्य॒ प्रेष्याः᳚ ।\nतेभ्यो॑ ब॒लि-म्पु॑ष्टि॒कामो॑ हरामि॒ मयि॒ पुष्टि॒-म्पुष्टि॑पति-र्दधातु॒ स्वाहा᳚ ॥ 67.4 (तै. अर. 6.67.4)",
+      "translit": "Devebhya-ssvāhā᳚ | pitṛbhyaḥ svadhā-’stu |\nBhūtebhyo namaḥ | manuṣye᳚bhyo hantā᳚ |\nPrajāpataye svāhā᳚ | parameṣṭhine svāhā᳚ |\nYathā kūpa-śśatadhāra-ssahasradhāro akṣitaḥ |\nEvā me astu dhānyagṁ sahasradhāra-makṣitam |\nDhanadhānyai svāhā᳚ || ye bhūtāḥ pracaranti divānakta-mbali-micchanto vitudasya preṣyāḥ᳚ |\nTebhyo bali-mpuṣṭikāmo harāmi mayi puṣṭi-mpuṣṭipati-rdadhātu svāhā᳚ || 67.4 (tai. ara. 6.67.4)"
+    },
+    {
+      "label": "Passage 97",
+      "text": "(ओ॒ष॒धि॒व॒न॒स्प॒तिभ्य॒-स्स्वाहा॒ - ऽन्तरि॑क्षाय॒ स्वाहा॒ - नमो॑ रु॒द्राय॑ पशु॒पत॑ये॒ स्वाहा॑ - वि॒तुद॑स्य॒ प्रेष्या॒ एक॑-ञ्च)",
+      "translit": "(oṣadhivanaspatibhya-ssvāhā - ’ntarikṣāya svāhā - namo rudrāya paśupataye svāhā - vitudasya preṣyā eka-ñca)"
+    },
+    {
+      "label": "Passage 98",
+      "text": "ओ᳚-न्त-द्ब्र॒ह्म । ओ᳚-न्त-द्वा॒युः ।\nओ᳚-न्तदा॒त्मा । ओ᳚-न्त-थ्स॒त्यम् ।\nओ᳚-न्त-थ्सर्व᳚म् । ओ᳚-न्त-त्पुरो॒-र्नमः ।\nअन्तश्चरति॑ भूते॒षु॒ गुहायां-विँ॑श्व मू॒र्तिषु ।\nत्वं-यँज्ञस्त्वं-वँषट्कारस्त्व-मिद्रस्त्वग्ं रुद्रस्त्वं​विँष्णुस्त्व-म्ब्रह्मत्व॑-म्प्रजा॒पतिः ।\nत्व-न्त॑दाप॒ आपो॒ ज्योती॒ रसो॒-ऽमृत॒-म्ब्रह्म॒ भूर्भुव॒स्सुव॒रोम् ॥ 68.2 (तै. अर. 6.68.1)",
+      "translit": "O᳚-nta-dbrahma | o᳚-nta-dvāyuḥ |\nO᳚-ntadātmā | o᳚-nta-thsatyam |\nO᳚-nta-thsarva᳚m | o᳚-nta-tpuro-rnamaḥ |\nAntaścarati bhūteṣu guhāyāṁ-vim̐śva mūrtiṣu |\nTvaṁ-yam̐jñastvaṁ-vam̐ṣaṭkārastva-midrastvagṁ rudrastvaṁvim̐ṣṇustva-mbrahmatva-mprajāpatiḥ |\nTva-ntadāpa āpo jyotī raso-’mṛta-mbrahma bhūrbhuvassuvarom || 68.2 (tai. ara. 6.68.1)"
+    },
+    {
+      "label": "Passage 99",
+      "text": "4.44 प्राणाहुति मन्त्राः\nश्र॒द्धाया᳚-म्प्रा॒णे निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nश्र॒द्धाया॑मपा॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nश्र॒द्धायां᳚-व्याँ॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nश्र॒द्धाया॑मुदा॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nश्र॒द्धायाग्ं॑ समा॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nब्रह्म॑णि म आ॒त्मा-ऽमृ॑त॒त्वाय॑ ॥\nअ॒मृ॒तो॒प॒स्तर॑णमसि ॥\nश्र॒द्धाया᳚-म्प्रा॒णे निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nशि॒वो मा॑ वि॒शाप्र॑दाहाय । प्रा॒णाय॒ स्वाहा᳚ ।\nश्र॒द्धाया॑मपा॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nशि॒वो मा॑ वि॒शाप्र॑दाहाय । अ॒पा॒नाय॒ स्वाहा᳚ ।\nश्र॒द्धायां᳚-व्याँ॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nशि॒वो मा॑ वि॒शाप्र॑दाहाय । व्या॒नाय॒ स्वाहा᳚ ।\nश्र॒द्धाया॑-मुदा॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nशि॒वो मा॑ वि॒शाप्र॑दाहाय । उ॒दा॒नाय॒ स्वाहा᳚ ।\nश्र॒द्धायाग्ं॑ समा॒ने निवि॑ष्टो॒-ऽमृत॑-ञ्जुहोमि ।\nशि॒वो मा॑ वि॒शाप्र॑दाहाय । स॒मा॒नाय॒ स्वाहा᳚ ।\nब्रह्म॑णि म आ॒त्मा-ऽमृ॑त॒त्वाय॑ ॥\nअ॒मृ॒ता॒पि॒धा॒नम॑सि ॥ 69.4 (तै. अर. 6.69.1)",
+      "translit": "4.44 prāṇāhuti mantrāḥ\nŚraddhāyā᳚-mprāṇe niviṣṭo-’mṛta-ñjuhomi |\nŚraddhāyāmapāne niviṣṭo-’mṛta-ñjuhomi |\nŚraddhāyāṁ᳚-vyām̐ne niviṣṭo-’mṛta-ñjuhomi |\nŚraddhāyāmudāne niviṣṭo-’mṛta-ñjuhomi |\nŚraddhāyāgṁ samāne niviṣṭo-’mṛta-ñjuhomi |\nBrahmaṇi ma ātmā-’mṛtatvāya ||\nAmṛtopastaraṇamasi ||\nŚraddhāyā᳚-mprāṇe niviṣṭo-’mṛta-ñjuhomi |\nŚivo mā viśāpradāhāya | prāṇāya svāhā᳚ |\nŚraddhāyāmapāne niviṣṭo-’mṛta-ñjuhomi |\nŚivo mā viśāpradāhāya | apānāya svāhā᳚ |\nŚraddhāyāṁ᳚-vyām̐ne niviṣṭo-’mṛta-ñjuhomi |\nŚivo mā viśāpradāhāya | vyānāya svāhā᳚ |\nŚraddhāyā-mudāne niviṣṭo-’mṛta-ñjuhomi |\nŚivo mā viśāpradāhāya | udānāya svāhā᳚ |\nŚraddhāyāgṁ samāne niviṣṭo-’mṛta-ñjuhomi |\nŚivo mā viśāpradāhāya | samānāya svāhā᳚ |\nBrahmaṇi ma ātmā-’mṛtatvāya ||\nAmṛtāpidhānamasi || 69.4 (tai. ara. 6.69.1)"
+    },
+    {
+      "label": "Passage 100",
+      "text": "भुक्तान्नाभिमन्त्रण मन्त्राः (4.45)\nश्र॒द्धाया᳚-म्प्रा॒णे निवि॑श्या॒-ऽमृतग्ं॑ हु॒तम् । प्रा॒ण मन्ने॑नाप्यायस्व ।\nश्र॒द्धाया॑मपा॒ने निवि॑श्या॒-ऽमृतग्ं॑ हु॒तम् । अ॒पा॒न मन्ने॑नाप्यायस्व ।\nश्र॒द्धायां᳚-व्याँ॒ने निवि॑श्या॒-ऽमृतग्ं॑ हु॒तम् । व्या॒न मन्ने॑नाप्यायस्व ।\nश्र॒द्धाया॑-मुदा॒ने निवि॑श्या॒-ऽमृतग्ं॑ हु॒तम् । उ॒दा॒न मन्ने॑नाप्यायस्व ।\nश्र॒द्धायाग्ं॑ समा॒ने निवि॑श्या॒-ऽमृतग्ं॑ हु॒तम् । स॒मान॒ मन्ने॑नाप्यायस्व ॥ 70.1 (तै. अर0.1)",
+      "translit": "Bhuktānnābhimantraṇa mantrāḥ (4.45)\nŚraddhāyā᳚-mprāṇe niviśyā-’mṛtagṁ hutam | prāṇa mannenāpyāyasva |\nŚraddhāyāmapāne niviśyā-’mṛtagṁ hutam | apāna mannenāpyāyasva |\nŚraddhāyāṁ᳚-vyām̐ne niviśyā-’mṛtagṁ hutam | vyāna mannenāpyāyasva |\nŚraddhāyā-mudāne niviśyā-’mṛtagṁ hutam | udāna mannenāpyāyasva |\nŚraddhāyāgṁ samāne niviśyā-’mṛtagṁ hutam | samāna mannenāpyāyasva || 70.1 (tai. ara0.1)"
+    },
+    {
+      "label": "Passage 101",
+      "text": "भोजनान्ते आत्मानुसन्धान मन्त्राः (4.46)\nअङ्गुष्ठमात्रः पुरुषो-ऽङ्गुष्ठञ्च॑ समा॒श्रितः । ईश-स्सर्वस्य जगतः प्रभुः प्रीणाति॑ विश्व॒भुक् ॥ 71.1 (तै. अर. 6.71.1)",
+      "translit": "Bhojanānte ātmānusandhāna mantrāḥ (4.46)\nAṅguṣṭhamātraḥ puruṣo-’ṅguṣṭhañca samāśritaḥ | īśa-ssarvasya jagataḥ prabhuḥ prīṇāti viśvabhuk || 71.1 (tai. ara. 6.71.1)"
+    },
+    {
+      "label": "Passage 102",
+      "text": "अवयवस्वस्थता प्रार्थना मन्त्रः (4.47)\nवाम्म॑ आ॒सन्न् । न॒सोः प्रा॒णः । अ॒क्ष्यो-श्चक्षुः॑ ।\nकर्ण॑यो॒-श्श्रोत्र᳚म् । बा॒हु॒वो-र्बल᳚म् । ऊ॒रु॒वो रोजः॑ ।\nअरि॑ष्टा॒ विश्वा॒न्यङ्गा॑नि त॒नूः । त॒नुवा॑ मे स॒ह नम॑स्ते अस्तु॒ मा मा॑ हिग्ंसीः ॥ 72.1 (तै. अर. 6.72.1)",
+      "translit": "Avayavasvasthatā prārthanā mantraḥ (4.47)\nVāmma āsann | nasoḥ prāṇaḥ | akṣyo-ścakṣuḥ |\nKarṇayo-śśrotra᳚m | bāhuvo-rbala᳚m | ūruvo rojaḥ |\nAriṣṭā viśvānyaṅgāni tanūḥ | tanuvā me saha namaste astu mā mā higṁsīḥ || 72.1 (tai. ara. 6.72.1)"
+    },
+    {
+      "label": "Passage 103",
+      "text": "इन्द्र सप्तर्​षि सं​वाँद मन्त्रः (4.48)\nवयः॑ सुप॒र्णा उप॑सेदु॒रिन्द्र॑-म्प्रि॒य मे॑धा॒ ऋष॑यो॒ नाध॑मानाः ।\nअप॑द्ध्वा॒न्त मू᳚र्णु॒हि पू॒र्धि चक्षु॑-र्मुमु॒ग्ध्य॑स्मा-न्नि॒धये॑ ऽवब॒द्धान् ॥ 73.1 (तै. अर. 6.73.1)",
+      "translit": "Indra saptarṣi saṁvām̐da mantraḥ (4.48)\nVayaḥ suparṇā upasedurindra-mpriya medhā ṛṣayo nādhamānāḥ |\nApaddhvānta mū᳚rṇuhi pūrdhi cakṣu-rmumugdhyasmā-nnidhaye ’vabaddhān || 73.1 (tai. ara. 6.73.1)"
+    },
+    {
+      "label": "Passage 104",
+      "text": "हृदयालम्भन मन्त्रः (4.49)\nप्राणाना-ङ्ग्रन्थिरसि रुद्रो मा॑ विशा॒न्तकः । तेनान्नेना᳚-प्याय॒स्व ॥ 74.1 (तै. अर. 6.74.1)",
+      "translit": "Hṛdayālambhana mantraḥ (4.49)\nPrāṇānā-ṅgranthirasi rudro mā viśāntakaḥ | tenānnenā᳚-pyāyasva || 74.1 (tai. ara. 6.74.1)"
+    },
+    {
+      "label": "Passage 105",
+      "text": "देवता प्राणनिरूपण मन्त्रः (4.50)\nनमो रुद्राय विष्णवे मृत्यु॑र्मे पा॒हि ॥ 75.1 (तै. अर. 6.75.1)",
+      "translit": "Devatā prāṇanirūpaṇa mantraḥ (4.50)\nNamo rudrāya viṣṇave mṛtyurme pāhi || 75.1 (tai. ara. 6.75.1)"
+    },
+    {
+      "label": "Passage 106",
+      "text": "अग्नि स्तुति मन्त्रः (4.51)\nत्वम॑ग्ने॒ द्युभि॒-स्त्वमा॑शु-शु॒क्षणि॒-स्त्वम॒द्भ्य-स्त्वमश्म॑न॒स्परि॑ ।\nत्वं-वँने᳚भ्य॒-स्त्वमोष॑धीभ्य॒-स्त्व-न्नृ॒णा-न्नृ॑पते जायसे॒ शुचिः॑ ॥ 76.1 (तै. अर. 6.76.1)",
+      "translit": "Agni stuti mantraḥ (4.51)\nTvamagne dyubhi-stvamāśu-śukṣaṇi-stvamadbhya-stvamaśmanaspari |\nTvaṁ-vam̐ne᳚bhya-stvamoṣadhībhya-stva-nnṛṇā-nnṛpate jāyase śuciḥ || 76.1 (tai. ara. 6.76.1)"
+    },
+    {
+      "label": "Passage 107",
+      "text": "अभीष्ट याचना मन्त्रः (4.52)\nशि॒वेन॑ मे॒ सन्ति॑ष्ठस्व स्यो॒नेन॑ मे॒ सन्ति॑ष्ठस्व सुभू॒तेन॑ मे॒ सन्ति॑ष्ठस्व ब्रह्मवर्च॒सेन॑ मे॒ सन्ति॑ष्ठस्व य॒ज्ञस्यर्धि॒ मनु॒ सन्ति॑ष्ठ॒ स्वोप॑ ते यज्ञ॒ नम॒ उप॑ ते॒ नम॒ उप॑ ते॒ नमः॑ ॥ 77.1 (तै. अर. 6.77.1)",
+      "translit": "Abhīṣṭa yācanā mantraḥ (4.52)\nŚivena me santiṣṭhasva syonena me santiṣṭhasva subhūtena me santiṣṭhasva brahmavarcasena me santiṣṭhasva yajñasyardhi manu santiṣṭha svopa te yajña nama upa te nama upa te namaḥ || 77.1 (tai. ara. 6.77.1)"
+    },
+    {
+      "label": "Passage 108",
+      "text": "पर तत्त्व निरूपणं (4.53)\nस॒त्य-म्पर॒-म्परग्ं॑ स॒त्यग्ं स॒त्येन॒ न सु॑व॒र्गा-ल्लो॒काच्च्य॑वन्ते क॒दाच॒न स॒ताग्ं हि स॒त्य-न्तस्मा᳚-थ्स॒त्ये र॑मन्ते॒,\nतप॒ इति॒ तपो॒ नानश॑ना॒-त्परं॒-यँद्धि पर॒-न्तप॒स्त-द्दुध॑र्​ष॒-न्त-द्दुरा॑धर्​ष॒-न्तस्मा॒-त्तप॑सि रमन्ते॒,\nदम॒ इति॒ निय॑त-म्ब्रह्मचा॒रिण॒-स्तस्मा॒-द्दमे॑ रमन्ते॒,\nशम॒ इत्यर॑ण्ये मु॒नय॒-स्तस्मा॒च्छमे॑ रमन्ते,\nदा॒नमिति॒ सर्वा॑णि भू॒तानि॑ प्र॒शग्ंस॑न्ति दा॒नान्नाति॑ दु॒श्चर॒-न्तस्मा᳚-द्दा॒ने र॑मन्ते,\nध॒र्म इति॒ धर्मे॑ण॒ सर्व॑मि॒द-म्परि॑गृहीत-न्ध॒र्मान्नाति॑-दु॒ष्कर॒-न्तस्मा᳚--द्ध॒र्मे र॑मन्ते,\nप्र॒जन॒ इति॒ भूयाग्ं॑॑स॒-स्तस्मा॒-द्भूयि॑ष्ठाः॒ प्रजा॑यन्ते॒ तस्मा॒-द्भूयि॑ष्ठाः ॑ने रमन्ते॒,\n-ऽग्नय॒ इत्या॑ह॒ तस्मा॑-द॒ग्नय॒ आधा॑तव्या अग्निहो॒त्र-मित्या॑ह॒ तस्मा॑-दग्निहो॒त्रे र॑मन्ते,\nय॒ज्ञ इति॑ य॒ज्ञो हि दे॒वा स्तस्मा᳚-द्य॒ज्ञे र॑मन्ते,\nमान॒स-मिति॑ वि॒द्वाग्ंस॒-स्तस्मा᳚-द्वि॒द्वाग्ंस॑ ए॒व मा॑न॒से र॑मन्ते,\nन्या॒स इति॑ ब्र॒ह्मा ब्र॒ह्मा हि परः॒ परो॑ हि ब्र॒ह्मा तानि॒ वा ए॒तान्यव॑राणि॒ पराग्ं॑सि न्या॒स ए॒वात्य॑रेचय॒-द्य ए॒वं-वेँदे᳚त्युप॒निषत् ॥ 78.11 (तै. अर. 6.78.1)",
+      "translit": "Para tattva nirūpaṇaṁ (4.53)\nSatya-mpara-mparagṁ satyagṁ satyena na suvargā-llokāccyavante kadācana satāgṁ hi satya-ntasmā᳚-thsatye ramante,\nTapa iti tapo nānaśanā-tparaṁ-yam̐ddhi para-ntapasta-ddudharṣa-nta-ddurādharṣa-ntasmā-ttapasi ramante,\nDama iti niyata-mbrahmacāriṇa-stasmā-ddame ramante,\nŚama ityaraṇye munaya-stasmācchame ramante,\nDānamiti sarvāṇi bhūtāni praśagṁsanti dānānnāti duścara-ntasmā᳚-ddāne ramante,\nDharma iti dharmeṇa sarvamida-mparigṛhīta-ndharmānnāti-duṣkara-ntasmā᳚--ddharme ramante,\nPrajana iti bhūyāgṁsa-stasmā-dbhūyiṣṭhāḥ prajāyante tasmā-dbhūyiṣṭhāḥ ne ramante,\n-’gnaya ityāha tasmā-dagnaya ādhātavyā agnihotra-mityāha tasmā-dagnihotre ramante,\nYajña iti yajño hi devā stasmā᳚-dyajñe ramante,\nMānasa-miti vidvāgṁsa-stasmā᳚-dvidvāgṁsa eva mānase ramante,\nNyāsa iti brahmā brahmā hi paraḥ paro hi brahmā tāni vā etānyavarāṇi parāgṁsi nyāsa evātyarecaya-dya evaṁ-vem̐de᳚tyupaniṣat || 78.11 (tai. ara. 6.78.1)"
+    },
+    {
+      "label": "Passage 109",
+      "text": "4.54 ज्ञान साधन निरूपणं\nप्रा॒जा॒प॒त्यो हारु॑णि-स्सुप॒र्णेयः॑ प्र॒जाप॑ति-म्पि॒तर॒-मुप॑ससार॒ कि-म्भ॑गव॒न्तः प॑र॒मं-वँ॑द॒न्तीति॒ तस्मै॒ प्रो॑वाच,\nस॒त्येन॑ वा॒युरावा॑ति स॒त्ये-ना॑दि॒त्यो रो॑चते दि॒वि स॒त्यं-वाँ॒चः प्र॑ति॒ष्ठा स॒त्ये स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा᳚-थ्स॒त्य-म्प॑र॒मं-वँद॑न्ति॒,\nतप॑सा दे॒वा दे॒वता॒-मग्र॑ आय॒-न्तप॒सर्​ष॑य॒-स्सुव॒रन्व॑-विन्द॒-न्तप॑सा स॒पत्ना॒-न्प्रणु॑दा॒-मारा॑ती॒ स्तप॑सि स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा॒-त्तपः॑ पर॒मं-वँद॑न्ति॒,\nदमे॑न दा॒न्ताः कि॒ल्बिष॑-मवधू॒न्वन्ति॒ दमे॑न ब्रह्मचा॒रिण॒-स्सुव॑रगच्छ॒-न्दमो॑ भू॒ताना᳚-न्दुरा॒धर्​ष॒-न्दमे॑ स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा॒-द्दमः॑ पर॒मं-वँद॑न्ति॒,\nशमे॑न शा॒न्ता-श्शि॒व-मा॒चर॑न्ति॒ शमे॑न ना॒क-म्मु॒नयो॒-ऽन्ववि॑न्द॒न् छमो॑ भू॒ताना᳚-न्दुरा॒धर्​ष॒-ञ्छमे॑ स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा॒च्छमः॑ पर॒मं-वँद॑न्ति,\nदा॒नं-यँ॒ज्ञानां॒-वँरू॑थ॒-न्दक्षि॑णा लो॒के दा॒तारग्ं॑ सर्व भू॒तान्यु॑पजी॒वन्ति॑ दा॒नेनारा॑ती॒-रपा॑नुदन्त दा॒नेन॑ द्विष॒न्तो मि॒त्रा भ॑वन्ति दा॒ने स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा᳚-द्दा॒न-म्प॑र॒मं-वँद॑न्ति,\nध॒र्मो विश्व॑स्य॒ जग॑तः प्रति॒ष्ठा लो॒के ध॒र्मिष्ठ॑-म्प्र॒जा उ॑पस॒र्पन्ति॑ ध॒र्मेण॑ पा॒प-म॑प॒नुद॑ति ध॒र्मे स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा᳚-द्ध॒र्म-म्प॑र॒मं-वँद॑न्ति,\nप्र॒जन॑नं॒-वैँ प्र॑ति॒ष्ठा लो॒के सा॒धु प्र॒जाया᳚ स्त॒न्तुन्-त॑न्वा॒नः पि॑तृ॒णा म॑नृ॒णो भव॑ति॒ तदे॑व त॒स्या अनृ॑ण॒-न्तस्मा᳚-त्प्र॒जन॑न-म्पर॒मं-वँद॑न्त्य॒,\nग्नयो॒ वै त्रयी॑ वि॒द्या दे॑व॒यानः॒ पन्था॑ गार्​हप॒त्य ऋक्-पृ॑थि॒वी र॑थन्त॒र-म॑न्वाहा-र्य॒पच॑नं॒-यँजु॑र॒न्तरि॑क्षं-वाँमदे॒व्य मा॑हव॒नीय॒-स्साम॑सुव॒र्गो लो॒को बृ॒हत्-तस्मा॑-द॒ग्नी-न्प॑र॒मं-वँद॑न्त्य,\nग्निहो॒त्रग्ं सा॑य-म्प्रा॒त-र्गृ॒हाणां॒-निष्कृ॑ति॒-स्स्वि॑ष्टग्ं सुहु॒तं-यँ॑ज्ञक्रतू॒ना-म्प्राय॑णग्ं सुव॒र्गस्य॑ लो॒कस्य॒ ज्योति॒-स्तस्मा॑-दग्निहो॒त्र-म्प॑र॒मं-वँद॑न्ति,\nय॒ज्ञ इति॑ य॒ज्ञेन॒ हि दे॒वा दिव॑-ङ्ग॒ता य॒ज्ञेनासु॑रा॒-नपा॑नुदन्त य॒ज्ञेन॑ द्विष॒न्तो मि॒त्रा भ॑वन्ति य॒ज्ञे स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा᳚-द्य॒ज्ञ-म्प॑र॒मं-वँद॑न्ति,\nमान॒सं-वैँ प्रा॑जाप॒त्य-म्प॒वित्र॑-म्मान॒सेन॒ मन॑सा सा॒धु प॑श्यति मान॒सा ऋष॑यः प्र॒जा अ॑सृजन्त मान॒से स॒र्व-म्प्रति॑ष्ठित॒-न्तस्मा᳚-न्मान॒स-म्प॑र॒मं-वँद॑न्ति,\nन्या॒स इ॒त्याहु॑-र्मनी॒षिणो᳚ ब्र॒ह्माण॑-म्ब्र॒ह्मा विश्वः॑ कत॒म-स्स्व॑य॒भुंः प्र॒जाप॑ति-स्सं​वँथ्सर॒ इति॑, सं​वँथ्स॒रो॑ ऽसावा॑दि॒त्यो य ए॒ष आ॑दि॒त्ये पुरु॑ष॒-स्स प॑रमे॒ष्ठी ब्रह्मा॒त्मा,",
+      "translit": "4.54 jñāna sādhana nirūpaṇaṁ\nPrājāpatyo hāruṇi-ssuparṇeyaḥ prajāpati-mpitara-mupasasāra ki-mbhagavantaḥ paramaṁ-vam̐dantīti tasmai provāca,\nSatyena vāyurāvāti satye-nādityo rocate divi satyaṁ-vām̐caḥ pratiṣṭhā satye sarva-mpratiṣṭhita-ntasmā᳚-thsatya-mparamaṁ-vam̐danti,\nTapasā devā devatā-magra āya-ntapasarṣaya-ssuvaranva-vinda-ntapasā sapatnā-npraṇudā-mārātī stapasi sarva-mpratiṣṭhita-ntasmā-ttapaḥ paramaṁ-vam̐danti,\nDamena dāntāḥ kilbiṣa-mavadhūnvanti damena brahmacāriṇa-ssuvaragaccha-ndamo bhūtānā᳚-ndurādharṣa-ndame sarva-mpratiṣṭhita-ntasmā-ddamaḥ paramaṁ-vam̐danti,\nŚamena śāntā-śśiva-mācaranti śamena nāka-mmunayo-’nvavindan chamo bhūtānā᳚-ndurādharṣa-ñchame sarva-mpratiṣṭhita-ntasmācchamaḥ paramaṁ-vam̐danti,\nDānaṁ-yam̐jñānāṁ-vam̐rūtha-ndakṣiṇā loke dātāragṁ sarva bhūtānyupajīvanti dānenārātī-rapānudanta dānena dviṣanto mitrā bhavanti dāne sarva-mpratiṣṭhita-ntasmā᳚-ddāna-mparamaṁ-vam̐danti,\nDharmo viśvasya jagataḥ pratiṣṭhā loke dharmiṣṭha-mprajā upasarpanti dharmeṇa pāpa-mapanudati dharme sarva-mpratiṣṭhita-ntasmā᳚-ddharma-mparamaṁ-vam̐danti,\nPrajananaṁ-vaim̐ pratiṣṭhā loke sādhu prajāyā᳚ stantun-tanvānaḥ pitṛṇā manṛṇo bhavati tadeva tasyā anṛṇa-ntasmā᳚-tprajanana-mparamaṁ-vam̐dantya,\nGnayo vai trayī vidyā devayānaḥ panthā gārhapatya ṛk-pṛthivī rathantara-manvāhā-ryapacanaṁ-yam̐jurantarikṣaṁ-vām̐madevya māhavanīya-ssāmasuvargo loko bṛhat-tasmā-dagnī-nparamaṁ-vam̐dantya,\nGnihotragṁ sāya-mprāta-rgṛhāṇāṁ-niṣkṛti-ssviṣṭagṁ suhutaṁ-yam̐jñakratūnā-mprāyaṇagṁ suvargasya lokasya jyoti-stasmā-dagnihotra-mparamaṁ-vam̐danti,\nYajña iti yajñena hi devā diva-ṅgatā yajñenāsurā-napānudanta yajñena dviṣanto mitrā bhavanti yajñe sarva-mpratiṣṭhita-ntasmā᳚-dyajña-mparamaṁ-vam̐danti,\nMānasaṁ-vaim̐ prājāpatya-mpavitra-mmānasena manasā sādhu paśyati mānasā ṛṣayaḥ prajā asṛjanta mānase sarva-mpratiṣṭhita-ntasmā᳚-nmānasa-mparamaṁ-vam̐danti,\nNyāsa ityāhu-rmanīṣiṇo᳚ brahmāṇa-mbrahmā viśvaḥ katama-ssvayabhuṁḥ prajāpati-ssaṁvam̐thsara iti, saṁvam̐thsaro ’sāvādityo ya eṣa āditye puruṣa-ssa parameṣṭhī brahmātmā,"
+    },
+    {
+      "label": "Passage 110",
+      "text": "याभि॑रादि॒त्य-स्तप॑ति र॒श्मिभि॒स्ताभिः॑ प॒र्जन्यो॑ वर्​षति प॒र्जन्ये॑-नौषधि-वनस्प॒तयः॒ प्रजा॑यन्त ओषधि-वनस्प॒तिभि॒-रन्न॑-म्भव॒त्यन्ने॑न प्रा॒णाः प्रा॒णै-र्बल॒-म्बले॑न॒ तप॒-स्तप॑सा श्र॒द्धा श्र॒द्धया॑ मे॒धा मे॒धया॑ मनी॒षा म॑नी॒षया॒ मनो॒ मन॑सा॒ शान्ति॒-श्शान्त्या॑ चि॒त्त-ञ्चि॒त्तेन॒ स्मृति॒ग्ग्॒ स्मृत्या॒ स्मार॒ग्ग्॒ स्मारे॑ण वि॒ज्ञानं॑-विँ॒ज्ञाने॑-ना॒त्मानं॑-वेँदयति॒ तस्मा॑द॒न्न-न्दद॒न्-थ्सर्वा᳚ण्ये॒तानि॑ ददा॒-त्यन्ना᳚-त्प्रा॒णा भ॑वन्ति,\nभू॒ताना᳚-म्प्रा॒णै-र्मनो॒ मन॑सश्च वि॒ज्ञानं॑-विँ॒ज्ञाना॑-दान॒न्दो ब्र॑ह्म यो॒नि-स्स वा ए॒ष पुरु॑षः पञ्च॒धा प॑ञ्चा॒त्मा येन॒ सर्व॑मि॒द-म्प्रोत॑-म्पृथि॒वी चा॒न्तरि॑क्ष-ञ्च॒ द्यौश्च॒ दिश॑श्चावान्तरदि॒शाश्च॒ स वै सर्व॑मि॒द-ञ्जग॒थ्स स॒भूतग्ं॑ स भ॒व्य-ञ्जि॑ज्ञास क्लृ॒प्त ऋ॑त॒जा रयि॑ष्ठा,\nश्र॒द्धा स॒त्यो मह॑स्वा-न्त॒पसो॒ परि॑ष्ठा॒द् (वरि॑ष्ठा॒द्) ज्ञात्वा॑ तमे॒व-म्मन॑सा हृ॒दा च॒ भूयो॑ न मृ॒त्यु-मुप॑याहि वि॒द्वा-न्तस्मा᳚-न्न्या॒स-मे॒षा-न्तप॑सा-मतिरिक्त॒माहु॑-र्वसुर॒ण्वो॑ वि॒भूर॑सि प्रा॒णे त्वमसि॑ सन्धा॒ता\nब्रह्म॑-न्त्वमसि॑ विश्व॒धृत्ते॑-जो॒दास् त्वम॑स्य॒ग्नि-र॑सि वर्चो॒दा-स्त्वम॑सि॒ सूर्य॑स्य द्युम्नो॒दा स्त्वम॑सि च॒न्द्रम॑स उपया॒मगृ॑हीतो-ऽसि ब्र॒ह्मणे᳚ त्वा॒ महस॒,\nओमित्या॒त्मानं॑-युँञ्जीतै॒तद्वै म॑होप॒निष॑द-न्दे॒वाना॒-ङ्गुह्यं॒-यँ ए॒वं-वेँद॑ ब्र॒ह्मणो॑ महि॒मान॑-माप्नोति॒ तस्मा᳚-द्ब्र॒ह्मणो॑ महि॒मान॑-मित्युप॒निषत् ॥ 79.20 (तै. अर. 6.79.1)",
+      "translit": "Yābhirāditya-stapati raśmibhistābhiḥ parjanyo varṣati parjanye-nauṣadhi-vanaspatayaḥ prajāyanta oṣadhi-vanaspatibhi-ranna-mbhavatyannena prāṇāḥ prāṇai-rbala-mbalena tapa-stapasā śraddhā śraddhayā medhā medhayā manīṣā manīṣayā mano manasā śānti-śśāntyā citta-ñcittena smṛtigg smṛtyā smāragg smāreṇa vijñānaṁ-vim̐jñāne-nātmānaṁ-vem̐dayati tasmādanna-ndadan-thsarvā᳚ṇyetāni dadā-tyannā᳚-tprāṇā bhavanti,\nBhūtānā᳚-mprāṇai-rmano manasaśca vijñānaṁ-vim̐jñānā-dānando brahma yoni-ssa vā eṣa puruṣaḥ pañcadhā pañcātmā yena sarvamida-mprota-mpṛthivī cāntarikṣa-ñca dyauśca diśaścāvāntaradiśāśca sa vai sarvamida-ñjagathsa sabhūtagṁ sa bhavya-ñjijñāsa klṛpta ṛtajā rayiṣṭhā,\nŚraddhā satyo mahasvā-ntapaso pariṣṭhād (variṣṭhād) jñātvā tameva-mmanasā hṛdā ca bhūyo na mṛtyu-mupayāhi vidvā-ntasmā᳚-nnyāsa-meṣā-ntapasā-matiriktamāhu-rvasuraṇvo vibhūrasi prāṇe tvamasi sandhātā\nBrahma-ntvamasi viśvadhṛtte-jodās tvamasyagni-rasi varcodā-stvamasi sūryasya dyumnodā stvamasi candramasa upayāmagṛhīto-’si brahmaṇe᳚ tvā mahasa,\nOmityātmānaṁ-yum̐ñjītaitadvai mahopaniṣada-ndevānā-ṅguhyaṁ-yam̐ evaṁ-vem̐da brahmaṇo mahimāna-māpnoti tasmā᳚-dbrahmaṇo mahimāna-mityupaniṣat || 79.20 (tai. ara. 6.79.1)"
+    },
+    {
+      "label": "Passage 111",
+      "text": "ज्ञानयज्ञः (4.55)\nतस्यै॒वं-विँ॒दुषो॑ य॒ज्ञस्या॒त्मा यज॑मानः-श्र॒ध्दापत्नी॒ शरी॑र-मि॒द्ध्ममुरो॒ वेदि॒-र्लोमा॑नि\nब॒र॒ःइ-र्वे॒दः-शिखा॒ हृद॑यं॒-यूँपः॒ काम॒ आज्य॑-म्म॒न्युः प॒शु-स्तपो॒-ऽग्नि-र्दमः॑ शमयि॒ता दक्षि॑णा॒-वाघोता᳚ प्रा॒ण उ॑द्ग॒ता\nचक्षु॑रध्व॒र्यु-र्मनो॒ ब्रह्मा॒ श्रोत्र॑म॒ग्नी-ध्याव॒ध्द्रिय॑ते॒\nसा दी॒क्षा यदश्र्ना॑ति॒ तध्दवि॒-र्यत्पिब॑ति॒ तद॑स्य सोमपा॒नं-यँद्रम॑ते॒\nतदु॑प॒सदो॒ य-थ्स॒ञ्चर॑-त्युप॒विश॑-त्यु॒त्तिष्ठ॑ते च॒ सप्र॑व॒र्ग्यो॑\nयन्मुख॒-न्तदा॑हव॒नीयो॒ या व्याहृ॑ति-राहु॒ति-र्यद॑स्य वि॒ज्ञान॒-न्तज्जु॒होति॒ यथ्सा॒य-म्प्रा॒तर॑त्ति॒ तथ्स॒मिधं॒-यँत्प्रा॒त-र्म॒द्ध्यन्दि॑नग्ं सा॒य-ञ्च॒ तानि॒ सव॑नानि॒ ये\nअ॑होरा॒त्रे ते द॑र्​शपूर्णमा॒सौ ये᳚-ऽर्धमा॒साश्च॒ मासा᳚श्च॒ ते चा॑तुर्मा॒स्यानि॒ य ऋ॒तव॒स्ते प॑शुब॒न्धा ये सं॑​वँथ्स॒राश्च॑ परिवथ्स॒राश्च॒ ते-ऽह॑र्​ग॒णा-स्स॑र्व वेद॒सं-वाँ\nए॒त-थ्स॒त्रं-यँन्मर॑ण॒-न्तद॑व॒भृथ॑ ए॒तद्वै ज॑रामर्य-मग्निहो॒त्रग्ं स॒त्रं-यँ ए॒वं-विँ॒द्वा-नु॑द॒गय॑ने प्र॒मीय॑ते\nदे॒वाना॑मे॒व म॑हि॒मान॑-ङ्ग॒त्वा-ऽऽदि॒त्यस्य॒ सायु॑ज्य-ङ्गच्छ॒त्यथ॒ यो द॑क्षि॒णे प्र॒मीय॑ते\nपितृ॒णा-मे॒व म॑हि॒मान॑-ङ्ग॒त्वा च॒न्द्रम॑स॒-स्सायु॑ज्यग्ं सलो॒कता॑-माप्नोत्ये॒तौ वै सू᳚र्या चन्द्र॒मसौ᳚-र्महि॒मानौ᳚ ब्राह्म॒णो\nवि॒द्वा-न॒भिज॑यति॒ तस्मा᳚-द्ब्र॒ह्मणो॑ महि॒मान॑माप्नोति॒ तस्मा᳚-द्ब्र॒ह्मणो॑ महि॒मान॑-मित्युप॒निषत् ॥ 80.1 (तै. अर. 6.80.1)",
+      "translit": "Jñānayajñaḥ (4.55)\nTasyaivaṁ-vim̐duṣo yajñasyātmā yajamānaḥ-śradhdāpatnī śarīra-middhmamuro vedi-rlomāni\nBaraḥi-rvedaḥ-śikhā hṛdayaṁ-yūm̐paḥ kāma ājya-mmanyuḥ paśu-stapo-’gni-rdamaḥ śamayitā dakṣiṇā-vāghotā᳚ prāṇa udgatā\nCakṣuradhvaryu-rmano brahmā śrotramagnī-dhyāvadhdriyate\nSā dīkṣā yadaśrnāti tadhdavi-ryatpibati tadasya somapānaṁ-yam̐dramate\nTadupasado ya-thsañcara-tyupaviśa-tyuttiṣṭhate ca sapravargyo\nYanmukha-ntadāhavanīyo yā vyāhṛti-rāhuti-ryadasya vijñāna-ntajjuhoti yathsāya-mprātaratti tathsamidhaṁ-yam̐tprāta-rmaddhyandinagṁ sāya-ñca tāni savanāni ye\nAhorātre te darśapūrṇamāsau ye᳚-’rdhamāsāśca māsā᳚śca te cāturmāsyāni ya ṛtavaste paśubandhā ye saṁvam̐thsarāśca parivathsarāśca te-’hargaṇā-ssarva vedasaṁ-vām̐\nEta-thsatraṁ-yam̐nmaraṇa-ntadavabhṛtha etadvai jarāmarya-magnihotragṁ satraṁ-yam̐ evaṁ-vim̐dvā-nudagayane pramīyate\nDevānāmeva mahimāna-ṅgatvā-’’dityasya sāyujya-ṅgacchatyatha yo dakṣiṇe pramīyate\nPitṛṇā-meva mahimāna-ṅgatvā candramasa-ssāyujyagṁ salokatā-māpnotyetau vai sū᳚ryā candramasau᳚-rmahimānau᳚ brāhmaṇo\nVidvā-nabhijayati tasmā᳚-dbrahmaṇo mahimānamāpnoti tasmā᳚-dbrahmaṇo mahimāna-mityupaniṣat || 80.1 (tai. ara. 6.80.1)"
+    },
+    {
+      "label": "Passage 112",
+      "text": "स॒ह ना॑ ववतु । स॒ह नौ॑ भुनक्तु । स॒ह वी॒र्य॑-ङ्करवावहै । ते॒ज॒स्विना॒ वधी॑तमस्तु॒ मा वि॑द्विषा॒वहै᳚ ॥\n॥ ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥\nहरिः॒ ओम् ।\nइति महानारायणोपनिष-थ्समाप्ता",
+      "translit": "Saha nā vavatu | saha nau bhunaktu | saha vīrya-ṅkaravāvahai | tejasvinā vadhītamastu mā vidviṣāvahai᳚ ||\n|| oṁ śānti-śśānti-śśāntiḥ ||\nHariḥ om |\nIti mahānārāyaṇopaniṣa-thsamāptā"
+    },
+    {
+      "label": "Passage 113",
+      "text": "(अम्भ॒स्यैक॑पञ्चा॒शच्छ॒तं - जा॒तवे॑दसे॒ चतु॑र्दश॒ - भूरन्नं॒ - भूर॒ग्नये॒ - भूर॒ग्नये॒ चैक॑मेकं - पाहि - पा॒हि च॒त्वारि॑ चत्वारि॒ - य-श्छन्द॑सा॒-न्द्वे - नमो॒ ब्रह्म॑णे - ऋ॒त-न्तपो॒ - यथा॑ वृ॒क्षस्यैक॑ मेक - म॒णोरणी॑या॒ग्॒ श्चतु॑स्त्रिग्ंशथ् - सहस्र॒शी॑ष॒ग्ं॒ षट्वि॑ग्ंशति - रादि॒त्यो वा ए॒ष - आ॑दि॒त्यो वै तेज॒ एक॑मेकं॒ - निध॑नपतये॒ त्रयो॑विग्ंशतिः - स॒द्योजा॒त-न्त्रीणि॑ - वामदे॒वायैक॑ - म॒घोरे᳚भ्य॒ - स्तत्पुरु॑षाय॒ द्वे द्वे॒ - ईशानो - नमो हिरण्यबाहव॒ एक॑मेक - मृ॒तग्ं स॒त्य-न्द्वे - सर्वो॒ वै च॒त्वारि॒ - कद्रु॒द्राय॒ त्रीणि॒ - यस्य॒ वै कङ्क॑ती - कृणु॒ष्व पाजो - ऽदि॑ति॒ - रापो॒ वा इ॒दग्ं सर्व॒ मेक॑मेक॒ - मापः॑ पुनन्तु च॒त्वा - र्यग्निश्च - सूर्यश्च नव॑ - न॒वोमिति॑ च॒त्वा - र्याया॑तु॒ पचौ - जो॑-ऽसि॒ दशो॒ - त्तमे॑ च॒त्वारि॒ - घृणि॒स्त्रीणि॒ - ब्रह्म॑मेतु॒ मां-याँस्ते᳚ ब्रह्मह॒त्या-न्द्वाद॑श॒ - ब्रह्म॑ मे॒धया॒-ऽद्या न॑ इ॒म-म्भ्रू॑षह॒त्यां - ब्रह्म॑ मे॒धवा᳚ ब्र॒ह्मा दे॒वाना॑मि॒दं-वीँ॑रह॒त्यामेका॒न्न वि॑ग्ंशति॒ रेका॒न्नवि॑ग्ंशति--र् मे॒धा दे॒वी - मे॒धा-म्म॒ इन्द्र॑श्च॒त्वारि॑ चत्वा॒र्या - मा᳚-म्मे॒धा द्वे - मयि॑ मे॒धा मेक॒- मपै॑तु॒ - परं॒ - ँवात॑-म्प्रा॒ण - म॑मुत्र॒भूया॒-द्- द्धरि॒ग्ं॒ - शल्कै॑र॒ग्निं - मा छि॑दो मृत्यो॒ - मा नो॑ म॒हान्तं॒ - मान॑स्तो॒के - प्रजा॑पते - स्वस्ति॒दा - त्र्य॑म्बकं॒ - ँये ते॑ स॒हस्र॒-न्द्वे द्वे - मृ॒त्यवे॒ स्वाहैकं॑ - दे॒वकृ॑त॒स्यैका॑दश॒ - यद्वो॑ देवाः॒ - कामो-ऽकार्​षी॒न् - मन्युरकार्​षी॒-द्द्वे द्वे॒ - तिलाञ्जुहोमि गाव-श्श्रिय-म्प्र॑जाः पञ्च॒ - तिलाः कृण्षाश्चोर॑स्य॒ श्रीः प्रज्ञातु जातवे॑द-स्स॒प्त - प्राण वा-क्त्वक् छिर उत्तिष्ठ पुरुष॑ पञ्च॒ - पृथिवी शब्द मनो वाग् व्यक्ता-ऽऽत्मा-ऽन्तरात्मा परमात्मा मे᳚ क्षु॒धे-ऽन्नमय॒ पञ्च॑दशा॒ - ग्नये॒ स्वाहैक॑चत्वारि॒ग्ं॒श - र्दो᳚ न्तद्ब्र॒ह्म नव॑ - श्र॒द्धाया᳚-म्प्रा॒णे निविष्ट॒ श्चतु॑र्विग्ंशतिः - श्र॒द्धाया॒-न्दशा - ङ्गुष्ठ मात्रः पुरुषो द्वे - वाम्म॑ आ॒सन्न॒ष्टौ - वयः॑ सुप॒र्​षाः - प्राणाना-ङ्ग्रन्थिरसि द्वे द्वे - नमो रुद्रायैकं॒ - त्वम॑ग्ने॒ द्युभिर्॒ द्वे - शि॒वेन॑ मे॒ सन्ति॑ष्ठस्व - स॒त्यं - प्रा॑जाप॒त्य - स्तस्यै॒व मेक॑ मेक॒ मशतिः)",
+      "translit": "(ambhasyaikapañcāśacchataṁ - jātavedase caturdaśa - bhūrannaṁ - bhūragnaye - bhūragnaye caikamekaṁ - pāhi - pāhi catvāri catvāri - ya-śchandasā-ndve - namo brahmaṇe - ṛta-ntapo - yathā vṛkṣasyaika meka - maṇoraṇīyāg ścatustrigṁśath - sahasraśīṣagṁ ṣaṭvigṁśati - rādityo vā eṣa - ādityo vai teja ekamekaṁ - nidhanapataye trayovigṁśatiḥ - sadyojāta-ntrīṇi - vāmadevāyaika - maghore᳚bhya - statpuruṣāya dve dve - īśāno - namo hiraṇyabāhava ekameka - mṛtagṁ satya-ndve - sarvo vai catvāri - kadrudrāya trīṇi - yasya vai kaṅkatī - kṛṇuṣva pājo - ’diti - rāpo vā idagṁ sarva mekameka - māpaḥ punantu catvā - ryagniśca - sūryaśca nava - navomiti catvā - ryāyātu pacau - jo-’si daśo - ttame catvāri - ghṛṇistrīṇi - brahmametu māṁ-yām̐ste᳚ brahmahatyā-ndvādaśa - brahma medhayā-’dyā na ima-mbhrūṣahatyāṁ - brahma medhavā᳚ brahmā devānāmidaṁ-vīm̐rahatyāmekānna vigṁśati rekānnavigṁśati--r medhā devī - medhā-mma indraścatvāri catvāryā - mā᳚-mmedhā dve - mayi medhā meka- mapaitu - paraṁ - m̐vāta-mprāṇa - mamutrabhūyā-d- ddharigṁ - śalkairagniṁ - mā chido mṛtyo - mā no mahāntaṁ - mānastoke - prajāpate - svastidā - tryambakaṁ - m̐ye te sahasra-ndve dve - mṛtyave svāhaikaṁ - devakṛtasyaikādaśa - yadvo devāḥ - kāmo-’kārṣīn - manyurakārṣī-ddve dve - tilāñjuhomi gāva-śśriya-mprajāḥ pañca - tilāḥ kṛṇṣāścorasya śrīḥ prajñātu jātaveda-ssapta - prāṇa vā-ktvak chira uttiṣṭha puruṣa pañca - pṛthivī śabda mano vāg vyaktā-’’tmā-’ntarātmā paramātmā me᳚ kṣudhe-’nnamaya pañcadaśā - gnaye svāhaikacatvārigṁśa - rdo᳚ ntadbrahma nava - śraddhāyā᳚-mprāṇe niviṣṭa ścaturvigṁśatiḥ - śraddhāyā-ndaśā - ṅguṣṭha mātraḥ puruṣo dve - vāmma āsannaṣṭau - vayaḥ suparṣāḥ - prāṇānā-ṅgranthirasi dve dve - namo rudrāyaikaṁ - tvamagne dyubhir dve - śivena me santiṣṭhasva - satyaṁ - prājāpatya - stasyaiva meka meka maśatiḥ)"
+    }
+  ]
+}

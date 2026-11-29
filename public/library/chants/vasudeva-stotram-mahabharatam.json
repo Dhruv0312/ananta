@@ -1,0 +1,166 @@
+{
+  "id": "vasudeva-stotram-mahabharatam",
+  "slug": "vasudeva-stotram-mahabharatam",
+  "title": "Vasudeva Stotram (Mahabharatam)",
+  "sanskritTitle": "वासुदेव स्तोत्रम् (महाभारतम्)",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(श्रीमहाभारते भीष्मपर्वणि पञ्चषष्टितमोऽध्याये श्लो: 47)",
+      "translit": "(śrīmahābhārate bhīṣmaparvaṇi pañcaṣaṣṭitamo’dhyāye ślo: 47)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "विश्वावसुर्विश्वमूर्तिर्विश्वेशो\nविष्वक्सेनो विश्वकर्मा वशी च ।\nविश्वेश्वरो वासुदेवोऽसि तस्मा-\n-द्योगात्मानं दैवतं त्वामुपैमि ॥ 47 ॥",
+      "translit": "Viśvāvasurviśvamūrtirviśveśo\nViṣvakseno viśvakarmā vaśī ca |\nViśveśvaro vāsudevo’si tasmā-\n-dyogātmānaṁ daivataṁ tvāmupaimi || 47 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "जय विश्व महादेव जय लोकहितेरत ।\nजय योगीश्वर विभो जय योगपरावर ॥ 48 ॥",
+      "translit": "Jaya viśva mahādeva jaya lokahiterata |\nJaya yogīśvara vibho jaya yogaparāvara || 48 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पद्मगर्भ विशालाक्ष जय लोकेश्वरेश्वर ।\nभूतभव्यभवन्नाथ जय सौम्यात्मजात्मज ॥ 49 ॥",
+      "translit": "Padmagarbha viśālākṣa jaya lokeśvareśvara |\nBhūtabhavyabhavannātha jaya saumyātmajātmaja || 49 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "असङ्ख्येयगुणाधार जय सर्वपरायण ।\nनारायण सुदुष्पार जय शार्ङ्गधनुर्धर ॥ 50 ॥",
+      "translit": "Asaṅkhyeyaguṇādhāra jaya sarvaparāyaṇa |\nNārāyaṇa suduṣpāra jaya śārṅgadhanurdhara || 50 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "जय सर्वगुणोपेत विश्वमूर्ते निरामय ।\nविश्वेश्वर महाबाहो जय लोकार्थतत्पर ॥ 51 ॥",
+      "translit": "Jaya sarvaguṇopeta viśvamūrte nirāmaya |\nViśveśvara mahābāho jaya lokārthatatpara || 51 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "महोरगवराहाद्य हरिकेश विभो जय ।\nहरिवास दिशामीश विश्वावासामिताव्यय ॥ 52 ॥",
+      "translit": "Mahoragavarāhādya harikeśa vibho jaya |\nHarivāsa diśāmīśa viśvāvāsāmitāvyaya || 52 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "व्यक्ताव्यक्तामितस्थान नियतेन्द्रिय सत्क्रिय ।\nअसङ्ख्येयात्मभावज्ञ जय गम्भीरकामद ॥ 53 ॥",
+      "translit": "Vyaktāvyaktāmitasthāna niyatendriya satkriya |\nAsaṅkhyeyātmabhāvajña jaya gambhīrakāmada || 53 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "अनन्तविदित ब्रह्मन् नित्यभूतविभावन ।\nकृतकार्य कृतप्रज्ञ धर्मज्ञ विजयावह ॥ 54 ॥",
+      "translit": "Anantavidita brahman nityabhūtavibhāvana |\nKṛtakārya kṛtaprajña dharmajña vijayāvaha || 54 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "गुह्यात्मन् सर्वयोगात्मन् स्फुट सम्भूत सम्भव ।\nभूताद्य लोकतत्त्वेश जय भूतविभावन ॥ 55 ॥",
+      "translit": "Guhyātman sarvayogātman sphuṭa sambhūta sambhava |\nBhūtādya lokatattveśa jaya bhūtavibhāvana || 55 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "आत्मयोने महाभाग कल्पसङ्क्षेपतत्पर ।\nउद्भावनमनोभाव जय ब्रह्मजनप्रिय ॥ 56 ॥",
+      "translit": "Ātmayone mahābhāga kalpasaṅkṣepatatpara |\nUdbhāvanamanobhāva jaya brahmajanapriya || 56 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "निसर्गसर्गनिरत कामेश परमेश्वर ।\nअमृतोद्भव सद्भाव मुक्तात्मन् विजयप्रद ॥ 57 ॥",
+      "translit": "Nisargasarganirata kāmeśa parameśvara |\nAmṛtodbhava sadbhāva muktātman vijayaprada || 57 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "प्रजापतिपते देव पद्मनाभ महाबल ।\nआत्मभूत महाभूत सत्वात्मन् जय सर्वदा ॥ 58 ॥",
+      "translit": "Prajāpatipate deva padmanābha mahābala |\nĀtmabhūta mahābhūta satvātman jaya sarvadā || 58 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "पादौ तव धरा देवी दिशो बाहु दिवं शिरः ।\nमूर्तिस्तेऽहं सुराः कायश्चन्द्रादित्यौ च चक्षुषी ॥ 59 ॥",
+      "translit": "Pādau tava dharā devī diśo bāhu divaṁ śiraḥ |\nMūrtiste’haṁ surāḥ kāyaścandrādityau ca cakṣuṣī || 59 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "बलं तपश्च सत्यं च कर्म धर्मात्मजं तव ।\nतेजोऽग्निः पवनः श्वास आपस्ते स्वेदसम्भवाः ॥ 60 ॥",
+      "translit": "Balaṁ tapaśca satyaṁ ca karma dharmātmajaṁ tava |\nTejo’gniḥ pavanaḥ śvāsa āpaste svedasambhavāḥ || 60 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "अश्विनौ श्रवणौ नित्यं देवी जिह्वा सरस्वती ।\nवेदाः संस्कारनिष्ठा हि त्वयीदं जगदाश्रितम् ॥ 61 ॥",
+      "translit": "Aśvinau śravaṇau nityaṁ devī jihvā sarasvatī |\nVedāḥ saṁskāraniṣṭhā hi tvayīdaṁ jagadāśritam || 61 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "न सङ्ख्या न परीमाणं न तेजो न पराक्रमम् ।\nन बलं योगयोगीश जानीमस्ते न सम्भवम् ॥ 62 ॥",
+      "translit": "Na saṅkhyā na parīmāṇaṁ na tejo na parākramam |\nNa balaṁ yogayogīśa jānīmaste na sambhavam || 62 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "त्वद्भक्तिनिरता देव नियमैस्त्वां समाश्रिताः ।\nअर्चयामः सदा विष्णो परमेशं महेश्वरम् ॥ 63 ॥",
+      "translit": "Tvadbhaktiniratā deva niyamaistvāṁ samāśritāḥ |\nArcayāmaḥ sadā viṣṇo parameśaṁ maheśvaram || 63 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "ऋषयो देवगन्धर्वा यक्षराक्षसपन्नगाः ।\nपिशाचा मानुषाश्चैव मृगपक्षिसरीसृपाः ॥ 64 ॥",
+      "translit": "Ṛṣayo devagandharvā yakṣarākṣasapannagāḥ |\nPiśācā mānuṣāścaiva mṛgapakṣisarīsṛpāḥ || 64 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "एवमादि मया सृष्टं पृथिव्यां त्वत्प्रसादजम् ।\nपद्मनाभ विशालाक्ष कृष्ण दुःखप्रणाशन ॥ 65 ॥",
+      "translit": "Evamādi mayā sṛṣṭaṁ pṛthivyāṁ tvatprasādajam |\nPadmanābha viśālākṣa kṛṣṇa duḥkhapraṇāśana || 65 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "त्वं गतिः सर्वभूतानां त्वं नेता त्वं जगद्गुरुः ।\nत्वत्प्रसादेन देवेश सुखिनो विबुधाः सदा ॥ 66 ॥",
+      "translit": "Tvaṁ gatiḥ sarvabhūtānāṁ tvaṁ netā tvaṁ jagadguruḥ |\nTvatprasādena deveśa sukhino vibudhāḥ sadā || 66 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "पृथिवी निर्भया देव त्वत्प्रसादात्सदाऽभवत् ।\nतस्माद्भव विशालाक्ष यदुवंशविवर्धनः ॥ 67 ॥",
+      "translit": "Pṛthivī nirbhayā deva tvatprasādātsadā’bhavat |\nTasmādbhava viśālākṣa yaduvaṁśavivardhanaḥ || 67 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "धर्मसंस्थापनार्थाय दैत्यानां च वधाय च ।\nजगतो धारणार्थाय विज्ञाप्यं कुरु मे प्रभो ॥ 68 ॥",
+      "translit": "Dharmasaṁsthāpanārthāya daityānāṁ ca vadhāya ca |\nJagato dhāraṇārthāya vijñāpyaṁ kuru me prabho || 68 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "यत्तत्परमकं गुह्यं त्वत्प्रसादादिदं विभो ।\nवासुदेव तदेतत्ते मयोद्गीतं यथातथम् ॥ 69 ॥",
+      "translit": "Yattatparamakaṁ guhyaṁ tvatprasādādidaṁ vibho |\nVāsudeva tadetatte mayodgītaṁ yathātatham || 69 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "सृष्ट्वा सङ्कर्षणं देवं स्वयमात्मानमात्मना ।\nकृष्ण त्वमात्मनो साक्षी प्रद्युम्नं चात्मसम्भवम् ॥ 70 ॥",
+      "translit": "Sṛṣṭvā saṅkarṣaṇaṁ devaṁ svayamātmānamātmanā |\nKṛṣṇa tvamātmano sākṣī pradyumnaṁ cātmasambhavam || 70 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "प्रद्युम्नादनिरुद्धं त्वं यं विदुर्विष्णुमव्ययम् ।\nअनिरुद्धोऽसृजन्मां वै ब्रह्माणं लोकधारिणम् ॥ 71 ॥",
+      "translit": "Pradyumnādaniruddhaṁ tvaṁ yaṁ vidurviṣṇumavyayam |\nAniruddho’sṛjanmāṁ vai brahmāṇaṁ lokadhāriṇam || 71 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "वासुदेवमयः सोऽहं त्वयैवास्मि विनिर्मितः ।\n[तस्माद्याचामि लोकेश चतुरात्मानमात्मना।]\nविभज्य भागशोऽऽत्मानं व्रज मानुषतां विभो ॥ 72 ॥",
+      "translit": "Vāsudevamayaḥ so’haṁ tvayaivāsmi vinirmitaḥ |\n[tasmādyācāmi lokeśa caturātmānamātmanā |]\nVibhajya bhāgaśo’’tmānaṁ vraja mānuṣatāṁ vibho || 72 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "तत्रासुरवधं कृत्वा सर्वलोकसुखाय वै ।\nधर्मं प्राप्य यशः प्राप्य योगं प्राप्स्यसि तत्त्वतः ॥ 73 ॥",
+      "translit": "Tatrāsuravadhaṁ kṛtvā sarvalokasukhāya vai |\nDharmaṁ prāpya yaśaḥ prāpya yogaṁ prāpsyasi tattvataḥ || 73 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "त्वां हि ब्रह्मर्षयो लोके देवाश्चामितविक्रम ।\nतैस्तैर्हि नामभिर्युक्ता गायन्ति परमात्मकम् ॥ 74 ॥",
+      "translit": "Tvāṁ hi brahmarṣayo loke devāścāmitavikrama |\nTaistairhi nāmabhiryuktā gāyanti paramātmakam || 74 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "स्थिताश्च सर्वे त्वयि भूतसङ्घाः\nकृत्वाश्रयं त्वां वरदं सुबाहो ।\nअनादिमध्यान्तमपारयोगं\nलोकस्य सेतुं प्रवदन्ति विप्राः ॥ 75 ॥",
+      "translit": "Sthitāśca sarve tvayi bhūtasaṅghāḥ\nKṛtvāśrayaṁ tvāṁ varadaṁ subāho |\nAnādimadhyāntamapārayogaṁ\nLokasya setuṁ pravadanti viprāḥ || 75 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "इति श्रीमहाभारते भीष्मपर्वणि पञ्चषष्टितमोऽध्याये वासुदेव स्तोत्रम् ।",
+      "translit": "Iti śrīmahābhārate bhīṣmaparvaṇi pañcaṣaṣṭitamo’dhyāye vāsudeva stotram |"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "kubera-stotram",
+  "slug": "kubera-stotram",
+  "title": "Kubera Stotram",
+  "sanskritTitle": "कुबेर स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "कुबेरो धनद श्रीदः राजराजो धनेश्वरः ।\nधनलक्ष्मीप्रियतमो धनाढ्यो धनिकप्रियः ॥ 1 ॥",
+      "translit": "Kubero dhanada śrīdaḥ rājarājo dhaneśvaraḥ |\nDhanalakṣmīpriyatamo dhanāḍhyo dhanikapriyaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "दाक्षिण्यो धर्मनिरतः दयावन्तो धृढव्रतः ।\nदिव्य लक्षण सम्पन्नो दीनार्ति जनरक्षकः ॥ 2 ॥",
+      "translit": "Dākṣiṇyo dharmanirataḥ dayāvanto dhṛḍhavrataḥ |\nDivya lakṣaṇa sampanno dīnārti janarakṣakaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "धान्यलक्ष्मी समाराध्यो धैर्यलक्ष्मी विराजितः ।\nदयारूपो धर्मबुद्धिः धर्म संरक्षणोत्सकः ॥ 3 ॥",
+      "translit": "Dhānyalakṣmī samārādhyo dhairyalakṣmī virājitaḥ |\nDayārūpo dharmabuddhiḥ dharma saṁrakṣaṇotsakaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "निधीश्वरो निरालम्बो निधीनां परिपालकः ।\nनियन्ता निर्गुणाकारः निष्कामो निरुपद्रवः ॥ 4 ॥",
+      "translit": "Nidhīśvaro nirālambo nidhīnāṁ paripālakaḥ |\nNiyantā nirguṇākāraḥ niṣkāmo nirupadravaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नवनाग समाराध्यो नवसङ्ख्या प्रवर्तकः ।\nमान्यश्चैत्ररथाधीशः महागुणगणान्वितः ॥ 5 ॥",
+      "translit": "Navanāga samārādhyo navasaṅkhyā pravartakaḥ |\nMānyaścaitrarathādhīśaḥ mahāguṇagaṇānvitaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "याज्ञिको यजनासक्तः यज्ञभुग्यज्ञरक्षकः ।\nराजचन्द्रो रमाधीशो रञ्जको राजपूजितः ॥ 6 ॥",
+      "translit": "Yājñiko yajanāsaktaḥ yajñabhugyajñarakṣakaḥ |\nRājacandro ramādhīśo rañjako rājapūjitaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "विचित्रवस्त्रवेषाढ्यः वियद्गमन मानसः ।\nविजयो विमलो वन्द्यो वन्दारु जनवत्सलः ॥ 7 ॥",
+      "translit": "Vicitravastraveṣāḍhyaḥ viyadgamana mānasaḥ |\nVijayo vimalo vandyo vandāru janavatsalaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "विरूपाक्ष प्रियतमो विरागी विश्वतोमुखः ।\nसर्वव्याप्तो सदानन्दः सर्वशक्ति समन्वितः ॥ 8 ॥",
+      "translit": "Virūpākṣa priyatamo virāgī viśvatomukhaḥ |\nSarvavyāpto sadānandaḥ sarvaśakti samanvitaḥ || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "सामदानरतः सौम्यः सर्वबाधानिवारकः ।\nसुप्रीतः सुलभः सोमो सर्वकार्यधुरन्धरः ॥ 9 ॥",
+      "translit": "Sāmadānarataḥ saumyaḥ sarvabādhānivārakaḥ |\nSuprītaḥ sulabhaḥ somo sarvakāryadhurandharaḥ || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "सामगानप्रियः साक्षाद्विभव श्री विराजितः ।\nअश्ववाहन सम्प्रीतो अखिलाण्ड प्रवर्तकः ॥ 10 ॥",
+      "translit": "Sāmagānapriyaḥ sākṣādvibhava śrī virājitaḥ |\nAśvavāhana samprīto akhilāṇḍa pravartakaḥ || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "अव्ययोर्चन सम्प्रीतः अमृतास्वादन प्रियः ।\nअलकापुरसंवासी अहङ्कारविवर्जितः ॥ 11 ॥",
+      "translit": "Avyayorcana samprītaḥ amṛtāsvādana priyaḥ |\nAlakāpurasaṁvāsī ahaṅkāravivarjitaḥ || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "उदारबुद्धिरुद्दामवैभवो नरवाहनः ।\nकिन्नरेशो वैश्रवणः कालचक्रप्रवर्तकः ॥ 12 ॥",
+      "translit": "Udārabuddhiruddāmavaibhavo naravāhanaḥ |\nKinnareśo vaiśravaṇaḥ kālacakrapravartakaḥ || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "अष्टलक्ष्म्या समायुक्तः अव्यक्तोऽमलविग्रहः ।\nलोकाराध्यो लोकपालो लोकवन्द्यो सुलक्षणः ॥ 13 ॥",
+      "translit": "Aṣṭalakṣmyā samāyuktaḥ avyakto’malavigrahaḥ |\nLokārādhyo lokapālo lokavandyo sulakṣaṇaḥ || 13 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "सुलभः सुभगः शुद्धो शङ्कराराधनप्रियः ।\nशान्तः शुद्धगुणोपेतः शाश्वतः शुद्धविग्रहः ॥ 14 ॥",
+      "translit": "Sulabhaḥ subhagaḥ śuddho śaṅkarārādhanapriyaḥ |\nŚāntaḥ śuddhaguṇopetaḥ śāśvataḥ śuddhavigrahaḥ || 14 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "सर्वागमज्ञो सुमतिः सर्वदेवगणार्चकः ।\nशङ्खहस्तधरः श्रीमान् परं ज्योतिः परात्परः ॥ 15 ॥",
+      "translit": "Sarvāgamajño sumatiḥ sarvadevagaṇārcakaḥ |\nŚaṅkhahastadharaḥ śrīmān paraṁ jyotiḥ parātparaḥ || 15 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "शमादिगुणसम्पन्नः शरण्यो दीनवत्सलः ।\nपरोपकारी पापघ्नः तरुणादित्यसन्निभः ॥ 16 ॥",
+      "translit": "Śamādiguṇasampannaḥ śaraṇyo dīnavatsalaḥ |\nParopakārī pāpaghnaḥ taruṇādityasannibhaḥ || 16 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "दान्तः सर्वगुणोपेतः सुरेन्द्रसमवैभवः ।\nविश्वख्यातो वीतभयः अनन्तानन्तसौख्यदः ॥ 17 ॥",
+      "translit": "Dāntaḥ sarvaguṇopetaḥ surendrasamavaibhavaḥ |\nViśvakhyāto vītabhayaḥ anantānantasaukhyadaḥ || 17 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "प्रातः काले पठेत् स्तोत्रं शुचिर्भूत्वा दिने दिने ।\nतेन प्राप्नोति पुरुषः श्रियं देवेन्द्रसन्निभम् ॥ 18 ॥",
+      "translit": "Prātaḥ kāle paṭhet stotraṁ śucirbhūtvā dine dine |\nTena prāpnoti puruṣaḥ śriyaṁ devendrasannibham || 18 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "इति श्री कुबेर स्तोत्रम् ॥",
+      "translit": "Iti śrī kubera stotram ||"
+    }
+  ]
+}

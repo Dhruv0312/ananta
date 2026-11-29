@@ -1,0 +1,371 @@
+{
+  "id": "govinda-damodara-stotram",
+  "slug": "govinda-damodara-stotram",
+  "title": "Govinda Damodara Stotram",
+  "sanskritTitle": "गोविन्द दामोदर स्तोत्रम्",
+  "deity": "Lord Krishna",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अग्रे कुरूणामथ पाण्डवानां\nदुःशासनेनाहृतवस्त्रकेशा ।\nकृष्णा तदाक्रोशदनन्यनाथा\nगोविन्द दामोदर माधवेति ॥ 1॥",
+      "translit": "Agre kurūṇāmatha pāṇḍavānāṁ\nDuḥśāsanenāhṛtavastrakeśā |\nKṛṣṇā tadākrośadananyanāthā\nGovinda dāmodara mādhaveti || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "श्रीकृष्ण विष्णो मधुकैटभारे\nभक्तानुकम्पिन् भगवन् मुरारे ।\nत्रायस्व मां केशव लोकनाथ\nगोविन्द दामोदर माधवेति ॥ 2॥",
+      "translit": "Śrīkṛṣṇa viṣṇo madhukaiṭabhāre\nBhaktānukampin bhagavan murāre |\nTrāyasva māṁ keśava lokanātha\nGovinda dāmodara mādhaveti || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "विक्रेतुकामा किल गोपकन्या\nमुरारिपादार्पितचित्तवृत्तिः ।\nदध्यादिकं मोहवशादवोचद्\nगोविन्द दामोदर माधवेति ॥ 3॥",
+      "translit": "Vikretukāmā kila gopakanyā\nMurāripādārpitacittavṛttiḥ |\nDadhyādikaṁ mohavaśādavocad\nGovinda dāmodara mādhaveti || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "उलूखले सम्भृततण्डुलांश्च\nसङ्घट्टयन्त्यो मुसलैः प्रमुग्धाः ।\nगायन्ति गोप्यो जनितानुरागा\nगोविन्द दामोदर माधवेति ॥ 4॥",
+      "translit": "Ulūkhale sambhṛtataṇḍulāṁśca\nSaṅghaṭṭayantyo musalaiḥ pramugdhāḥ |\nGāyanti gopyo janitānurāgā\nGovinda dāmodara mādhaveti || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "काचित्कराम्भोजपुटे निषण्णं\nक्रीडाशुकं किंशुकरक्ततुण्डम् ।\nअध्यापयामास सरोरुहाक्षी\nगोविन्द दामोदर माधवेति ॥ 5॥",
+      "translit": "Kācitkarāmbhojapuṭe niṣaṇṇaṁ\nKrīḍāśukaṁ kiṁśukaraktatuṇḍam |\nAdhyāpayāmāsa saroruhākṣī\nGovinda dāmodara mādhaveti || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गृहे गृहे गोपवधूसमूहः\nप्रतिक्षणं पिञ्जरसारिकाणाम् ।\nस्खलद्गिरां वाचयितुं प्रवृत्तो\nगोविन्द दामोदर माधवेति ॥ 6॥",
+      "translit": "Gṛhe gṛhe gopavadhūsamūhaḥ\nPratikṣaṇaṁ piñjarasārikāṇām |\nSkhaladgirāṁ vācayituṁ pravṛtto\nGovinda dāmodara mādhaveti || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पर्य्यङ्किकाभाजमलं कुमारं\nप्रस्वापयन्त्योऽखिलगोपकन्याः ।\nजगुः प्रबन्धं स्वरतालबन्धं\nगोविन्द दामोदर माधवेति ॥ 7॥",
+      "translit": "Paryyaṅkikābhājamalaṁ kumāraṁ\nPrasvāpayantyo’khilagopakanyāḥ |\nJaguḥ prabandhaṁ svaratālabandhaṁ\nGovinda dāmodara mādhaveti || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "रामानुजं वीक्षणकेलिलोलं\nगोपी गृहीत्वा नवनीतगोलम् ।\nआबालकं बालकमाजुहाव\nगोविन्द दामोदर माधवेति ॥ 8॥",
+      "translit": "Rāmānujaṁ vīkṣaṇakelilolaṁ\nGopī gṛhītvā navanītagolam |\nĀbālakaṁ bālakamājuhāva\nGovinda dāmodara mādhaveti || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "विचित्रवर्णाभरणाभिरामे-\nऽभिधेहि वक्त्राम्बुजराजहंसि ।\nसदा मदीये रसनेऽग्ररङ्गे\nगोविन्द दामोदर माधवेति ॥ 9॥",
+      "translit": "Vicitravarṇābharaṇābhirāme-\n’bhidhehi vaktrāmbujarājahaṁsi |\nSadā madīye rasane’graraṅge\nGovinda dāmodara mādhaveti || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "अङ्काधिरूढं शिशुगोपगूढं\nस्तनं धयन्तं कमलैककान्तम् ।\nसम्बोधयामास मुदा यशोदा\nगोविन्द दामोदर माधवेति ॥ 10॥",
+      "translit": "Aṅkādhirūḍhaṁ śiśugopagūḍhaṁ\nStanaṁ dhayantaṁ kamalaikakāntam |\nSambodhayāmāsa mudā yaśodā\nGovinda dāmodara mādhaveti || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "क्रीडन्तमन्तर्व्रजमात्मजं स्वं\nसमं वयस्यैः पशुपालबालैः ।\nप्रेम्णा यशोदा प्रजुहाव कृष्णं\nगोविन्द दामोदर माधवेति ॥ 11॥",
+      "translit": "Krīḍantamantarvrajamātmajaṁ svaṁ\nSamaṁ vayasyaiḥ paśupālabālaiḥ |\nPremṇā yaśodā prajuhāva kṛṣṇaṁ\nGovinda dāmodara mādhaveti || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "यशोदया गाढमुलूखलेन\nगोकण्ठपाशेन निबध्यमानः ।\nरुरोद मन्दं नवनीतभोजी\nगोविन्द दामोदर माधवेति ॥ 12॥",
+      "translit": "Yaśodayā gāḍhamulūkhalena\nGokaṇṭhapāśena nibadhyamānaḥ |\nRuroda mandaṁ navanītabhojī\nGovinda dāmodara mādhaveti || 12 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "निजाङ्गणे कङ्कणकेलिलोलं\nगोपी गृहीत्वा नवनीतगोलम् ।\nआमर्दयत्पाणितलेन नेत्रे\nगोविन्द दामोदर माधवेति ॥ 13॥",
+      "translit": "Nijāṅgaṇe kaṅkaṇakelilolaṁ\nGopī gṛhītvā navanītagolam |\nĀmardayatpāṇitalena netre\nGovinda dāmodara mādhaveti || 13 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "गृहे गृहे गोपवधूकदम्बाः\nसर्वे मिलित्वा समवाययोगे ।\nपुण्यानि नामानि पठन्ति नित्यं\nगोविन्द दामोदर माधवेति ॥ 14॥",
+      "translit": "Gṛhe gṛhe gopavadhūkadambāḥ\nSarve militvā samavāyayoge |\nPuṇyāni nāmāni paṭhanti nityaṁ\nGovinda dāmodara mādhaveti || 14 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "मन्दारमूले वदनाभिरामं\nबिम्बाधरे पूरितवेणुनादम् ।\nगोगोपगोपीजनमध्यसंस्थं\nगोविन्द दामोदर माधवेति ॥ 15॥",
+      "translit": "Mandāramūle vadanābhirāmaṁ\nBimbādhare pūritaveṇunādam |\nGogopagopījanamadhyasaṁsthaṁ\nGovinda dāmodara mādhaveti || 15 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "उत्थाय गोप्यो¶रात्रभागे\nस्मृत्वा यशोदासुतबालकेलिम् ।\nगायन्ति प्रोच्चैर्दधि मन्थयन्त्यो\nगोविन्द दामोदर माधवेति ॥ 16॥",
+      "translit": "Utthāya gopyo¶rātrabhāge\nSmṛtvā yaśodāsutabālakelim |\nGāyanti proccairdadhi manthayantyo\nGovinda dāmodara mādhaveti || 16 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "जग्धोऽथ दत्तो नवनीतपिण्डो\nगृहे यशोदा विचिकित्सयन्ती ।\nउवाच सत्यं वद हे मुरारे\nगोविन्द दामोदर माधवेति ॥ 17॥",
+      "translit": "Jagdho’tha datto navanītapiṇḍo\nGṛhe yaśodā vicikitsayantī |\nUvāca satyaṁ vada he murāre\nGovinda dāmodara mādhaveti || 17 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "अभ्यर्च्य गेहं युवतिः प्रवृद्ध-\nप्रेमप्रवाहा दधि निर्ममन्थ ।\nगायन्ति गोप्योऽथ सखीसमेता\nगोविन्द दामोदर माधवेति ॥ 18॥",
+      "translit": "Abhyarcya gehaṁ yuvatiḥ pravṛddha-\nPremapravāhā dadhi nirmamantha |\nGāyanti gopyo’tha sakhīsametā\nGovinda dāmodara mādhaveti || 18 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "क्वचित् प्रभाते दधिपूर्णपात्रे\nनिक्षिप्य मन्थं युवती मुकुन्दम् ।\nआलोक्य गानं विविधं करोति\nगोविन्द दामोदर माधवेति ॥ 19॥",
+      "translit": "Kvacit prabhāte dadhipūrṇapātre\nNikṣipya manthaṁ yuvatī mukundam |\nĀlokya gānaṁ vividhaṁ karoti\nGovinda dāmodara mādhaveti || 19 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "क्रीडापरं भोजनमज्जनार्थं\nहितैषिणी स्त्री तनुजं यशोदा ।\nआजूहवत् प्रेमपरिप्लुताक्षी\nगोविन्द दामोदर माधवेति ॥ 20॥",
+      "translit": "Krīḍāparaṁ bhojanamajjanārthaṁ\nHitaiṣiṇī strī tanujaṁ yaśodā |\nĀjūhavat premapariplutākṣī\nGovinda dāmodara mādhaveti || 20 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "सुखं शयानं निलये च विष्णुं\nदेवर्षिमुख्या मुनयः प्रपन्नाः ।\nतेनाच्युते तन्मयतां व्रजन्ति\nगोविन्द दामोदर माधवेति ॥ 21॥",
+      "translit": "Sukhaṁ śayānaṁ nilaye ca viṣṇuṁ\nDevarṣimukhyā munayaḥ prapannāḥ |\nTenācyute tanmayatāṁ vrajanti\nGovinda dāmodara mādhaveti || 21 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "विहाय निद्रामरुणोदये च\nविधाय कृत्यानि च विप्रमुख्याः ।\nवेदावसाने प्रपठन्ति नित्यं\nगोविन्द दामोदर माधवेति ॥ 22॥",
+      "translit": "Vihāya nidrāmaruṇodaye ca\nVidhāya kṛtyāni ca vipramukhyāḥ |\nVedāvasāne prapaṭhanti nityaṁ\nGovinda dāmodara mādhaveti || 22 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "वृन्दावने गोपगणाश्च गोप्यो\nविलोक्य गोविन्दवियोगखिन्नाम् ।\nराधां जगुः साश्रुविलोचनाभ्यां\nगोविन्द दामोदर माधवेति ॥ 23॥",
+      "translit": "Vṛndāvane gopagaṇāśca gopyo\nVilokya govindaviyogakhinnām |\nRādhāṁ jaguḥ sāśruvilocanābhyāṁ\nGovinda dāmodara mādhaveti || 23 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "प्रभातसञ्चारगता नु गावस्-\nतद्रक्षणार्थं  तनयं यशोदा ।\nप्राबोधयत् पाणितलेन मन्दं\nगोविन्द दामोदर माधवेति ॥ 24॥",
+      "translit": "Prabhātasañcāragatā nu gāvas-\nTadrakṣaṇārthaṁ tanayaṁ yaśodā |\nPrābodhayat pāṇitalena mandaṁ\nGovinda dāmodara mādhaveti || 24 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "प्रवालशोभा इव दीर्घकेशा\nवाताम्बुपर्णाशनपूतदेहाः ।\nमूले तरूणां मुनयः पठन्ति\nगोविन्द दामोदर माधवेति ॥ 25॥",
+      "translit": "Pravālaśobhā iva dīrghakeśā\nVātāmbuparṇāśanapūtadehāḥ |\nMūle tarūṇāṁ munayaḥ paṭhanti\nGovinda dāmodara mādhaveti || 25 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "एवं ब्रुवाणा विरहातुरा भृशं\nव्रजस्त्रियः कृष्णविषक्तमानसाः ।\nविसृज्य लज्जां रुरुदुः स्म सुस्वरं\nगोविन्द दामोदर माधवेति ॥ 26॥",
+      "translit": "Evaṁ bruvāṇā virahāturā bhṛśaṁ\nVrajastriyaḥ kṛṣṇaviṣaktamānasāḥ |\nVisṛjya lajjāṁ ruruduḥ sma susvaraṁ\nGovinda dāmodara mādhaveti || 26 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "गोपी कदाचिन्मणिपञ्जरस्थं\nशुकं वचो वाचयितुं प्रवृत्ता ।\nआनन्दकन्द व्रजचन्द्र कृष्ण\nगोविन्द दामोदर माधवेति ॥ 27॥",
+      "translit": "Gopī kadācinmaṇipañjarasthaṁ\nŚukaṁ vaco vācayituṁ pravṛttā |\nĀnandakanda vrajacandra kṛṣṇa\nGovinda dāmodara mādhaveti || 27 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "गोवत्सबालैः शिशुकाकपक्षं\nबध्नन्तमम्भोजदलायताक्षम् ।\nउवाच माता चिबुकं गृहीत्वा\nगोविन्द दामोदर माधवेति ॥ 28॥",
+      "translit": "Govatsabālaiḥ śiśukākapakṣaṁ\nBadhnantamambhojadalāyatākṣam |\nUvāca mātā cibukaṁ gṛhītvā\nGovinda dāmodara mādhaveti || 28 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "प्रभातकाले वरवल्लवौघा\nगोरक्षणार्थं धृतवेत्रदण्डाः ।\nआकारयामासुरनन्तमाद्यं\nगोविन्द दामोदर माधवेति ॥ 29॥",
+      "translit": "Prabhātakāle varavallavaughā\nGorakṣaṇārthaṁ dhṛtavetradaṇḍāḥ |\nĀkārayāmāsuranantamādyaṁ\nGovinda dāmodara mādhaveti || 29 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "जलाशये कालियमर्दनाय\nयदा कदम्बादपतन्मुरारिः ।\nगोपाङ्गनाश्चुक्रुशुरेत्य गोपा\nगोविन्द दामोदर माधवेति ॥ 30॥",
+      "translit": "Jalāśaye kāliyamardanāya\nYadā kadambādapatanmurāriḥ |\nGopāṅganāścukruśuretya gopā\nGovinda dāmodara mādhaveti || 30 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "अक्रूरमासाद्य यदा मुकुन्दश्-\nचापोत्सवार्थं मथुरां प्रविष्टः ।\nतदा स पौरैर्जयसीत्यभाषि\nगोविन्द दामोदर माधवेति ॥ 31॥",
+      "translit": "Akrūramāsādya yadā mukundaś-\nCāpotsavārthaṁ mathurāṁ praviṣṭaḥ |\nTadā sa paurairjayasītyabhāṣi\nGovinda dāmodara mādhaveti || 31 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "कंसस्य दूतेन यदैव नीतौ\nवृन्दावनान्ताद् वसुदेवसूनू । (सूनौ)\nरुरोद गोपी भवनस्य मध्ये\nगोविन्द दामोदर माधवेति ॥ 32॥",
+      "translit": "Kaṁsasya dūtena yadaiva nītau\nVṛndāvanāntād vasudevasūnū | (sūnau)\nRuroda gopī bhavanasya madhye\nGovinda dāmodara mādhaveti || 32 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "सरोवरे कालियनागबद्धं\nशिशुं यशोदातनयं निशम्य ।\nचक्रुर्लुठन्त्यः पथि गोपबाला\nगोविन्द दामोदर माधवेति ॥ 33॥",
+      "translit": "Sarovare kāliyanāgabaddhaṁ\nŚiśuṁ yaśodātanayaṁ niśamya |\nCakrurluṭhantyaḥ pathi gopabālā\nGovinda dāmodara mādhaveti || 33 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "अक्रूरयाने यदुवंशनाथं\nसङ्गच्छमानं मथुरां निरीक्ष्य ।\nऊचुर्वियोगत् किल गोपबाला\nगोविन्द दामोदर माधवेति ॥ 34॥",
+      "translit": "Akrūrayāne yaduvaṁśanāthaṁ\nSaṅgacchamānaṁ mathurāṁ nirīkṣya |\nŪcurviyogat kila gopabālā\nGovinda dāmodara mādhaveti || 34 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "चक्रन्द गोपी नलिनीवनान्ते\nकृष्णेन हीना कुसुमे शयाना ।\nप्रफुल्लनीलोत्पललोचनाभ्यां\nगोविन्द दामोदर माधवेति ॥ 35॥",
+      "translit": "Cakranda gopī nalinīvanānte\nKṛṣṇena hīnā kusume śayānā |\nPraphullanīlotpalalocanābhyāṁ\nGovinda dāmodara mādhaveti || 35 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "मातापितृभ्यां परिवार्यमाणा\nगेहं प्रविष्टा विललाप गोपी ।\nआगत्य मां पालय विश्वनाथ\nगोविन्द दामोदर माधवेति ॥ 36॥",
+      "translit": "Mātāpitṛbhyāṁ parivāryamāṇā\nGehaṁ praviṣṭā vilalāpa gopī |\nĀgatya māṁ pālaya viśvanātha\nGovinda dāmodara mādhaveti || 36 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "वृन्दावनस्थं हरिमाशु बुद्ध्वा\nगोपी गता कापि वनं निशायाम् ।\nतत्राप्यदृष्ट्वाऽतिभयादवोचद्\nगोविन्द दामोदर माधवेति ॥ 37॥",
+      "translit": "Vṛndāvanasthaṁ harimāśu buddhvā\nGopī gatā kāpi vanaṁ niśāyām |\nTatrāpyadṛṣṭvā’tibhayādavocad\nGovinda dāmodara mādhaveti || 37 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "सुखं शयाना निलये निजेऽपि\nनामानि विष्णोः प्रवदन्ति मर्त्याः ।\nते निश्चितं तन्मयतां व्रजन्ति\nगोविन्द दामोदर माधवेति ॥ 38॥",
+      "translit": "Sukhaṁ śayānā nilaye nije’pi\nNāmāni viṣṇoḥ pravadanti martyāḥ |\nTe niścitaṁ tanmayatāṁ vrajanti\nGovinda dāmodara mādhaveti || 38 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "सा नीरजाक्षीमवलोक्य राधां\nरुरोद गोविन्दवियोगखिन्नाम् ।\nसखी प्रफुल्लोत्पललोचनाभ्यां\nगोविन्द दामोदर माधवेति ॥ 39॥",
+      "translit": "Sā nīrajākṣīmavalokya rādhāṁ\nRuroda govindaviyogakhinnām |\nSakhī praphullotpalalocanābhyāṁ\nGovinda dāmodara mādhaveti || 39 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "जिह्वे रसज्ञे मधुरप्रिया त्वं\nसत्यं हितं त्वां परमं वदामि ।\nआवर्णयेथा मधुराक्षराणि\nगोविन्द दामोदर माधवेति ॥ 40॥",
+      "translit": "Jihve rasajñe madhurapriyā tvaṁ\nSatyaṁ hitaṁ tvāṁ paramaṁ vadāmi |\nĀvarṇayethā madhurākṣarāṇi\nGovinda dāmodara mādhaveti || 40 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "आत्यन्तिकव्याधिहरं जनानां\nचिकित्सकं वेदविदो वदन्ति ।\nसंसारतापत्रयनाशबीजं\nगोविन्द दामोदर माधवेति ॥ 41॥",
+      "translit": "Ātyantikavyādhiharaṁ janānāṁ\nCikitsakaṁ vedavido vadanti |\nSaṁsāratāpatrayanāśabījaṁ\nGovinda dāmodara mādhaveti || 41 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "ताताज्ञया गच्छति रामचन्द्रे\nसलक्ष्मणेऽरण्यचये ससीते ।\nचक्रन्द रामस्य निजा जनित्री\nगोविन्द दामोदर माधवेति ॥ 42॥",
+      "translit": "Tātājñayā gacchati rāmacandre\nSalakṣmaṇe’raṇyacaye sasīte |\nCakranda rāmasya nijā janitrī\nGovinda dāmodara mādhaveti || 42 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "एकाकिनी दण्डककाननान्तात्\nसा नीयमाना दशकन्धरेण ।\nसीता तदाक्रन्ददनन्यनाथा\nगोविन्द दामोदर माधवेति ॥ 43॥",
+      "translit": "Ekākinī daṇḍakakānanāntāt\nSā nīyamānā daśakandhareṇa |\nSītā tadākrandadananyanāthā\nGovinda dāmodara mādhaveti || 43 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "रामाद्वियुक्ता जनकात्मजा सा\nविचिन्तयन्ती हृदि रामरूपम् ।\nरुरोद सीता रघुनाथ पाहि\nगोविन्द दामोदर माधवेति ॥ 44॥",
+      "translit": "Rāmādviyuktā janakātmajā sā\nVicintayantī hṛdi rāmarūpam |\nRuroda sītā raghunātha pāhi\nGovinda dāmodara mādhaveti || 44 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "प्रसीद विष्णो रघुवंशनाथ\nसुरासुराणां सुखदुःखहेतो ।\nरुरोद सीता तु समुद्रमध्ये\nगोविन्द दामोदर माधवेति ॥ 45॥",
+      "translit": "Prasīda viṣṇo raghuvaṁśanātha\nSurāsurāṇāṁ sukhaduḥkhaheto |\nRuroda sītā tu samudramadhye\nGovinda dāmodara mādhaveti || 45 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "अन्तर्जले ग्राहगृहीतपादो\nविसृष्टविक्लिष्टसमस्तबन्धुः ।\nतदा गजेन्द्रो नितरां जगाद\nगोविन्द दामोदर माधवेति ॥ 46॥",
+      "translit": "Antarjale grāhagṛhītapādo\nVisṛṣṭavikliṣṭasamastabandhuḥ |\nTadā gajendro nitarāṁ jagāda\nGovinda dāmodara mādhaveti || 46 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "हंसध्वजः शङ्खयुतो ददर्श\nपुत्रं कटाहे प्रतपन्तमेनम् ।\nपुण्यानि नामानि हरेर्जपन्तं\nगोविन्द दामोदर माधवेति ॥ 47॥",
+      "translit": "Haṁsadhvajaḥ śaṅkhayuto dadarśa\nPutraṁ kaṭāhe pratapantamenam |\nPuṇyāni nāmāni harerjapantaṁ\nGovinda dāmodara mādhaveti || 47 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "दुर्वाससो वाक्यमुपेत्य कृष्णा\nसा चाब्रवीत् काननवासिनीशम् ।\nअन्तः प्रविष्टं मनसा जुहाव\nगोविन्द दामोदर माधवेति ॥ 48॥",
+      "translit": "Durvāsaso vākyamupetya kṛṣṇā\nSā cābravīt kānanavāsinīśam |\nAntaḥ praviṣṭaṁ manasā juhāva\nGovinda dāmodara mādhaveti || 48 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "ध्येयः सदा योगिभिरप्रमेयः\nचिन्ताहरश्चिन्तितपारिजातः ।\nकस्तूरिकाकल्पितनीलवर्णो\nगोविन्द दामोदर माधवेति ॥ 49॥",
+      "translit": "Dhyeyaḥ sadā yogibhiraprameyaḥ\nCintāharaścintitapārijātaḥ |\nKastūrikākalpitanīlavarṇo\nGovinda dāmodara mādhaveti || 49 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "संसारकूपे पतितोऽत्यगाधे\nमोहान्धपूर्णे विषयाभितप्ते ।\nकरावलम्बं मम देहि विष्णो\nगोविन्द दामोदर माधवेति ॥ 50॥",
+      "translit": "Saṁsārakūpe patito’tyagādhe\nMohāndhapūrṇe viṣayābhitapte |\nKarāvalambaṁ mama dehi viṣṇo\nGovinda dāmodara mādhaveti || 50 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "भजस्व मन्त्रं भवबन्धमुक्त्यै\nजिह्वे रसज्ञे सुलभं मनोज्ञम् ।\nद्वैपायनाद्यैर्मुनिभिः प्रजप्तं\nगोविन्द दामोदर माधवेति ॥ 51॥",
+      "translit": "Bhajasva mantraṁ bhavabandhamuktyai\nJihve rasajñe sulabhaṁ manojñam |\nDvaipāyanādyairmunibhiḥ prajaptaṁ\nGovinda dāmodara mādhaveti || 51 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "त्वामेव याचे मम देहि जिह्वे\nसमागते दण्डधरे कृतान्ते ।\nवक्तव्यमेवं मधुरं सुभक्त्या\nगोविन्द दामोदर माधवेति ॥ 52॥",
+      "translit": "Tvāmeva yāce mama dehi jihve\nSamāgate daṇḍadhare kṛtānte |\nVaktavyamevaṁ madhuraṁ subhaktyā\nGovinda dāmodara mādhaveti || 52 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "गोपाल वंशीधर रूपसिन्धो\nलोकेश नारायण दीनबन्धो ।\nउच्चस्वरैस्त्वं वद सर्वदैव\nगोविन्द दामोदर माधवेति ॥ 53॥",
+      "translit": "Gopāla vaṁśīdhara rūpasindho\nLokeśa nārāyaṇa dīnabandho |\nUccasvaraistvaṁ vada sarvadaiva\nGovinda dāmodara mādhaveti || 53 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "जिह्वे सदैवं भज सुन्दराणि\nनामानि कृष्णस्य मनोहराणि ।\nसमस्तभक्तार्तिविनाशनानि\nगोविन्द दामोदर माधवेति ॥ 54॥",
+      "translit": "Jihve sadaivaṁ bhaja sundarāṇi\nNāmāni kṛṣṇasya manoharāṇi |\nSamastabhaktārtivināśanāni\nGovinda dāmodara mādhaveti || 54 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "गोविन्द गोविन्द हरे मुरारे\nगोविन्द गोविन्द मुकुन्द कृष्ण ।\nगोविन्द गोविन्द रथाङ्गपाणे\nगोविन्द दामोदर माधवेति ॥ 55॥",
+      "translit": "Govinda govinda hare murāre\nGovinda govinda mukunda kṛṣṇa |\nGovinda govinda rathāṅgapāṇe\nGovinda dāmodara mādhaveti || 55 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "सुखावसाने त्विदमेव सारं\nदुःखावसाने त्विदमेव गेयम् ।\nदेहावसाने त्विदमेव जाप्यं\nगोविन्द दामोदर माधवेति ॥ 56॥",
+      "translit": "Sukhāvasāne tvidameva sāraṁ\nDuḥkhāvasāne tvidameva geyam |\nDehāvasāne tvidameva jāpyaṁ\nGovinda dāmodara mādhaveti || 56 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "दुर्वारवाक्यं परिगृह्य कृष्णा\nमृगीव भीता तु कथं कथञ्चित् ।\nसभां प्रविष्टा मनसा जुहाव\nगोविन्द दामोदर माधवेति ॥ 57॥",
+      "translit": "Durvāravākyaṁ parigṛhya kṛṣṇā\nMṛgīva bhītā tu kathaṁ kathañcit |\nSabhāṁ praviṣṭā manasā juhāva\nGovinda dāmodara mādhaveti || 57 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "श्रीकृष्ण राधावर गोकुलेश\nगोपाल गोवर्धन नाथ विष्णो ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 58॥",
+      "translit": "Śrīkṛṣṇa rādhāvara gokuleśa\nGopāla govardhana nātha viṣṇo |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 58 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "श्रीनाथ विश्वेश्वर विश्वमूर्ते\nश्रीदेवकीनन्दन दैत्यशत्रो ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 59॥",
+      "translit": "Śrīnātha viśveśvara viśvamūrte\nŚrīdevakīnandana daityaśatro |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 59 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "गोपीपते कंसरिपो मुकुन्द\nलक्ष्मीपते केशव वासुदेव ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 60॥",
+      "translit": "Gopīpate kaṁsaripo mukunda\nLakṣmīpate keśava vāsudeva |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 60 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "गोपीजनाह्लादकर व्रजेश\nगोचारणारण्यकृतप्रवेश ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 61॥",
+      "translit": "Gopījanāhlādakara vrajeśa\nGocāraṇāraṇyakṛtapraveśa |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 61 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "प्राणेश विश्वम्भर कैटभारे\nवैकुण्ठ नारायण चक्रपाणे ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 62॥",
+      "translit": "Prāṇeśa viśvambhara kaiṭabhāre\nVaikuṇṭha nārāyaṇa cakrapāṇe |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 62 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "हरे मुरारे मधुसूदनाद्य\nश्रीराम सीतावर रावणारे ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 63॥",
+      "translit": "Hare murāre madhusūdanādya\nŚrīrāma sītāvara rāvaṇāre |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 63 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "श्रीयादवेन्द्राद्रिधराम्बुजाक्ष\nगोगोपगोपीसुखदानदक्ष ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 64॥",
+      "translit": "Śrīyādavendrādridharāmbujākṣa\nGogopagopīsukhadānadakṣa |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 64 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "धराभरोत्तारणगोपवेष\nविहारलीलाकृतबन्धुशेष ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 65॥",
+      "translit": "Dharābharottāraṇagopaveṣa\nVihāralīlākṛtabandhuśeṣa |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 65 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "बकीबकाघासुरधेनुकारे\nकेशीतृणावर्तविघातदक्ष ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 66॥",
+      "translit": "Bakībakāghāsuradhenukāre\nKeśītṛṇāvartavighātadakṣa |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 66 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "श्रीजानकीजीवन रामचन्द्र\nनिशाचरारे भरताग्रजेश ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 67॥",
+      "translit": "Śrījānakījīvana rāmacandra\nNiśācarāre bharatāgrajeśa |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 67 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "नारायणानन्त हरे नृसिंह\nप्रह्लादबाधाहर हे कृपालो ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 68॥",
+      "translit": "Nārāyaṇānanta hare nṛsiṁha\nPrahlādabādhāhara he kṛpālo |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 68 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "लीलामनुष्याकृतिरामरूप\nप्रतापदासीकृतसर्वभूप ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 69॥",
+      "translit": "Līlāmanuṣyākṛtirāmarūpa\nPratāpadāsīkṛtasarvabhūpa |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 69 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "श्रीकृष्ण गोविन्द हरे मुरारे\nहे नाथ नारायण वासुदेव ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 70॥",
+      "translit": "Śrīkṛṣṇa govinda hare murāre\nHe nātha nārāyaṇa vāsudeva |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 70 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "वक्तुं समर्थोऽपि न वक्ति कश्चिद्-\nअहो जनानां व्यसनाभिमुख्यम् ।\nजिह्वे पिबस्वामृतमेतदेव\nगोविन्द दामोदर माधवेति ॥ 71॥",
+      "translit": "Vaktuṁ samartho’pi na vakti kaścid-\nAho janānāṁ vyasanābhimukhyam |\nJihve pibasvāmṛtametadeva\nGovinda dāmodara mādhaveti || 71 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "इति श्रीबिल्वमङ्गलाचार्यविरचितं श्रीगोविन्ददामोदरस्तोत्रं सम्पूर्णम् ।",
+      "translit": "Iti śrībilvamaṅgalācāryaviracitaṁ śrīgovindadāmodarastotraṁ sampūrṇam |"
+    }
+  ]
+}

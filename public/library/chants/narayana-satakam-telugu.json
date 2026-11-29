@@ -1,0 +1,536 @@
+{
+  "id": "narayana-satakam-telugu",
+  "slug": "narayana-satakam-telugu",
+  "title": "Narayana Satakam (Telugu)",
+  "sanskritTitle": "नारायण शतकम् (तॆलुगु)",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "शा.\tश्रीरामामणि पाणिपङ्कजमृदुश्रीतज्ञ पादाब्ज शृं\nगाराकारशरीर, चारुकरुणागम्भीर, सद्भक्तमं\nदाराम्भोरुहपत्रलोचन कलाधारोरुसम्पत्सुधा\nपारावारविहार, ना दुरितमुल्‌ भञ्जिम्पु नारायणा!\t1",
+      "translit": "Śā.\tśrīrāmāmaṇi pāṇipaṅkajamṛduśrītajña pādābja śṛṁ\nGārākāraśarīra, cārukaruṇāgambhīra, sadbhaktamaṁ\nDārāmbhoruhapatralocana kalādhārorusampatsudhā\nPārāvāravihāra, nā duritamul bhañjimpu nārāyaṇā!\t1"
+    },
+    {
+      "label": "Passage 2",
+      "text": "म.\tकडकुं बायक वेयिनोल्लु गल या काकोदराधीशुఁडुन्‌\nगडमुट्ट न्विनुतिम्प लेक निगुड\\न्‌ ग्रालङ्ग नॊप्पारु मि\nम्मडर\\न्‌ सन्नुति सेय नादुवशमे! यज्ञानि, लोभात्मुఁड\\न्‌\nजडुఁड, न्नज्ञुఁड, नैकजिह्वुఁड, जनस्तब्धुण्ड, नारायणा!\t2",
+      "translit": "Ma.\tkaḍakuṁ bāyaka veyinollu gala yā kākodarādhīśuఁḍun\nGaḍamuṭṭa nvinutimpa leka niguḍa\\n grālaṅga naॊppāru mi\nMmaḍara\\n sannuti seya nāduvaśame! yajñāni, lobhātmuఁḍa\\n\nJaḍuఁḍa, nnajñuఁḍa, naikajihvuఁḍa, janastabdhuṇḍa, nārāyaṇā!\t2"
+    },
+    {
+      "label": "Passage 3",
+      "text": "शा.\tने नीदासुఁड नीवु नापतिवि निन्ने कानि यॊण्डॆव्वरि\\न्‌\nध्यानिम्पं ब्रणुतिम्प नट्लगुटकु न्ना नेर्चु चन्दम्बुन\\न्‌\nनी नामस्तुतु लाचरिञ्चु नॆडल न्ने तप्पुलुं गल्गिन\\न्‌\nवानिन्‌ लोఁगॊनुमय्य, तण्ड्रि, विहितव्यापार, नारायणा!\t3",
+      "translit": "Śā.\tne nīdāsuఁḍa nīvu nāpativi ninne kāni yaॊṇḍaॆvvari\\n\nDhyānimpaṁ braṇutimpa naṭlaguṭaku nnā nercu candambuna\\n\nNī nāmastutu lācariñcu naॆḍala nne tappuluṁ galgina\\n\nVānin loఁgaॊnumayya, taṇḍri, vihitavyāpāra, nārāyaṇā!\t3"
+    },
+    {
+      "label": "Passage 4",
+      "text": "म.\tनॆरय न्निर्मल मैन नी स्तुतिकथानीकम्बु पद्यम्बुलो\nनॊरुगुल्‌ मिक्किलि गल्गॆनेनियुఁ गडु न्योगम्बॆ चर्चिम्पఁगाఁ\nगुऋग ण्पैननु वङ्कबोयिनఁ गडुं गुज्जैनఁ बेडॆत्तिनं\nजॆऱकुं गोलकु तीपु गाक कलदे, चे दॆन्दु, नारायणा!\t4",
+      "translit": "Ma.\tnaॆraya nnirmala maina nī stutikathānīkambu padyambulo\nNaॊrugul mikkili galgaॆneniyuఁ gaḍu nyogambaॆ carcimpaఁgāఁ\nGuṛga ṇpainanu vaṅkaboyinaఁ gaḍuṁ gujjainaఁ beḍaॆttinaṁ\nJaॆrakuṁ golaku tīpu gāka kalade, ce daॆndu, nārāyaṇā!\t4"
+    },
+    {
+      "label": "Passage 5",
+      "text": "म.\tचदुवुल्‌ पॆक्कुलु सङ्ग्रहिञ्चि पिदपं जालङ्ग सुज्ञानि यै\nमदिलोఁ बायक निन्नु निल्पఁ दगु नामर्मम्बु वीक्षिम्पఁडे\nमॊदलं गाडिद चारुगन्धविततुल्‌ मोवङ्ग शक्यम्बॆ का\nकदि सौरभ्यपरीक्ष जूड कुशले यव्यक्त, नारायणा!\t5",
+      "translit": "Ma.\tcaduvul paॆkkulu saṅgrahiñci pidapaṁ jālaṅga sujñāni yai\nMadiloఁ bāyaka ninnu nilpaఁ dagu nāmarmambu vīkṣimpaఁḍe\nMaॊdalaṁ gāḍida cārugandhavitatul movaṅga śakyambaॆ kā\nKadi saurabhyaparīkṣa jūḍa kuśale yavyakta, nārāyaṇā!\t5"
+    },
+    {
+      "label": "Passage 6",
+      "text": "म.\tललिఁ गब्बम्बु कराट मिव्वसुध नॆल्लं न्मिञ्चॆఁ बो नीकथा\nवलि कर्पूरमु निञ्चिन न्नितरमौ व्यर्धार्थकामोदमुल्‌\nपॆलुचं बूनिन यक्कराटमु तुदिन्‌ बेतेकराटम्बॆ पो\nचलदिन्दीवरपत्रलोचन, घनश्यामाङ्ग, नारायणा!\t6",
+      "translit": "Ma.\tlaliఁ gabbambu karāṭa mivvasudha naॆllaṁ nmiñcaॆఁ bo nīkathā\nVali karpūramu niñcina nnitaramau vyardhārthakāmodamul\nPaॆlucaṁ būnina yakkarāṭamu tudin betekarāṭambaॆ po\nCaladindīvarapatralocana, ghanaśyāmāṅga, nārāyaṇā!\t6"
+    },
+    {
+      "label": "Passage 7",
+      "text": "म.\tमन मार न्नचलेन्द्रजाधिपतिकि न्मस्ताग्रमाणिक्यमै\nमुनिकोपानलदग्ध राजततिकि न्मुक्तिस्फुरन्मार्गमै\nयॆनय\\न्‌ सायकशायिकिं जननियै येपारु मिन्नेटिकिं\nजनि मूलम्बगु नङ्घ्रि नादु मदिलोఁ जर्चिन्तु, नारायणा!\t7",
+      "translit": "Ma.\tmana māra nnacalendrajādhipatiki nmastāgramāṇikyamai\nMunikopānaladagdha rājatatiki nmuktisphuranmārgamai\nYaॆnaya\\n sāyakaśāyikiṁ jananiyai yepāru minneṭikiṁ\nJani mūlambagu naṅghri nādu madiloఁ jarcintu, nārāyaṇā!\t7"
+    },
+    {
+      "label": "Passage 8",
+      "text": "शा.\tनी पुत्रुण्डु चराचरप्रततुल न्निर्मिञ्चि पॆम्पारఁगा\nनी पुण्याङ्गन सर्वजीवततुल न्नित्यम्बु रक्षिम्पఁगा\nनी पादोदक मीजगत्त्रयमुल न्निष्पापुलं जेयఁगा\nनी पॆम्पेमनि चॆप्पवच्चु सुगुणा नित्यात्म, नारायणा!\t8",
+      "translit": "Śā.\tnī putruṇḍu carācarapratatula nnirmiñci paॆmpāraఁgā\nNī puṇyāṅgana sarvajīvatatula nnityambu rakṣimpaఁgā\nNī pādodaka mījagattrayamula nniṣpāpulaṁ jeyaఁgā\nNī paॆmpemani caॆppavaccu suguṇā nityātma, nārāyaṇā!\t8"
+    },
+    {
+      "label": "Passage 9",
+      "text": "शा.\tब्रह्माण्डावलिलोन सत्वगुणिवै बाह्यम्बुनं दादिम\nब्रह्माख्यं बरतत्वबोधमुलकुन्‌ भव्याधिनाथुण्डवै\nब्रह्मेन्द्रामरवायुभुक्पतुलकु\\न्‌ भाविम्प राकुन्न ना\nजिह्मव्याप्तुल नॆन्न नादु वशमे चिद्रूप, नारायणा!\t9",
+      "translit": "Śā.\tbrahmāṇḍāvalilona satvaguṇivai bāhyambunaṁ dādima\nBrahmākhyaṁ baratatvabodhamulakun bhavyādhināthuṇḍavai\nBrahmendrāmaravāyubhukpatulaku\\n bhāvimpa rākunna nā\nJihmavyāptula naॆnna nādu vaśame cidrūpa, nārāyaṇā!\t9"
+    },
+    {
+      "label": "Passage 10",
+      "text": "म.\tधर सिंहासनमै नभम्बु गॊडुगै तद्देवतल्‌ भृत्युलै\nपरमाम्नायमु लॆल्ल वन्दिगणमै ब्रह्माण्ड मागारमै\nसिरि भार्यामणियै विरिञ्चि कॊडुकै श्रीगङ्ग सत्पुत्रियै\nवरुस न्नी घनराजसम्बु निजमै वर्धिल्लु, नारायणा!\t10",
+      "translit": "Ma.\tdhara siṁhāsanamai nabhambu gaॊḍugai taddevatal bhṛtyulai\nParamāmnāyamu laॆlla vandigaṇamai brahmāṇḍa māgāramai\nSiri bhāryāmaṇiyai viriñci kaॊḍukai śrīgaṅga satputriyai\nVarusa nnī ghanarājasambu nijamai vardhillu, nārāyaṇā!\t10"
+    },
+    {
+      "label": "Passage 11",
+      "text": "म.\tमगमीनाकृति वार्धिఁ जॊच्चि यसुरु न्मर्दिञ्चि यव्वेदमुल्‌\nमगुडं दॆच्चि विरिञ्चि किच्चि यतनि न्मन्निञ्चि येपारఁगाఁ\nबग साधिञ्चिन दिव्यमूर्ति वनि ने भाविन्तु नॆल्लप्पुडुन्‌\nखगराजध्वज भक्तवत्सल जगत्कारुण्य, नारायणा!\t11",
+      "translit": "Ma.\tmagamīnākṛti vārdhiఁ jaॊcci yasuru nmardiñci yavvedamul\nMaguḍaṁ daॆcci viriñci kicci yatani nmanniñci yepāraఁgāఁ\nBaga sādhiñcina divyamūrti vani ne bhāvintu naॆllappuḍun\nKhagarājadhvaja bhaktavatsala jagatkāruṇya, nārāyaṇā!\t11"
+    },
+    {
+      "label": "Passage 12",
+      "text": "म.\tअमरुल्‌ राक्षसनायकुल्‌ कडఁकतो नत्यन्तसामर्थ्युलै\nभ्रमरीदण्डमु मन्दराचलमुगा बाथोनिधिं द्रच्चगा\nदमकिञ्चॆ\\न्‌ भुवनत्रयम्बुनु गिरुल्‌ दन्तावलुल्‌ म्रॊग्गिनं\nगमठम्बै धरियिञ्चि मिञ्चिन जगत्कल्याण, नारायणा!\t12",
+      "translit": "Ma.\tamarul rākṣasanāyakul kaḍaఁkato natyantasāmarthyulai\nBhramarīdaṇḍamu mandarācalamugā bāthonidhiṁ draccagā\nDamakiñcaॆ\\n bhuvanatrayambunu girul dantāvalul mraॊgginaṁ\nGamaṭhambai dhariyiñci miñcina jagatkalyāṇa, nārāyaṇā!\t12"
+    },
+    {
+      "label": "Passage 13",
+      "text": "शा.\tभीमाकारवराहमै भुवनमुल्‌ भीतिल्लि कम्पिम्प नु\nद्दामोर्विं गॊनिपोयि नीरनिधिलो डाఁगुन्न गर्वान्धुनिन्‌\nहेमाक्षासुरु वीఁकఁ दाकिఁ जयलक्ष्मि\\न्‌ गारविम्पङ्ग नी\nभूमिं दक्षिणदंष्ट्र नॆत्तिन निनुं बूजिन्तु नारायणा!\t13",
+      "translit": "Śā.\tbhīmākāravarāhamai bhuvanamul bhītilli kampimpa nu\nDdāmorviṁ gaॊnipoyi nīranidhilo ḍāఁgunna garvāndhunin\nHemākṣāsuru vīఁkaఁ dākiఁ jayalakṣmi\\n gāravimpaṅga nī\nBhūmiṁ dakṣiṇadaṁṣṭra naॆttina ninuṁ būjintu nārāyaṇā!\t13"
+    },
+    {
+      "label": "Passage 14",
+      "text": "शा.\tस्तम्भम्बन्दु नृसिंहमै वॆडलि यच्चण्डाट्टहासध्वनुल्‌\nदम्भोलिं गडुवङ्ग हेमकशिपोद्दण्डासुराधीश्वरु\\न्‌\nशुम्भद्गर्भमु व्रच्चि वानि सुतुनिन्‌ शोभिल्ल मन्निञ्चि य\nज्जम्भारातिनि ब्रीतिఁ देल्चिन निनुं जर्चिन्तु, नारायणा!\t14",
+      "translit": "Śā.\tstambhambandu nṛsiṁhamai vaॆḍali yaccaṇḍāṭṭahāsadhvanul\nDambholiṁ gaḍuvaṅga hemakaśipoddaṇḍāsurādhīśvaru\\n\nŚumbhadgarbhamu vracci vāni sutunin śobhilla manniñci ya\nJjambhārātini brītiఁ delcina ninuṁ jarcintu, nārāyaṇā!\t14"
+    },
+    {
+      "label": "Passage 15",
+      "text": "म.\tमहियु न्नाकसमुं बदद्वय परीमाणम्बुगाఁ बॆट्टि या\nग्रह मॊप्पं बलिमस्तकं बॊक पदग्रस्तम्बुगा नॆम्मितो\nविहरिञ्चिन्द्र विरिञ्चि शङ्कर महाविर्भूत दिव्याकृतिन्‌\nसहजम्बै वॆलसिल्लु वामन लसच्चारित्र, नारायणा!\t15",
+      "translit": "Ma.\tmahiyu nnākasamuṁ badadvaya parīmāṇambugāఁ baॆṭṭi yā\nGraha maॊppaṁ balimastakaṁ baॊka padagrastambugā naॆmmito\nVihariñcindra viriñci śaṅkara mahāvirbhūta divyākṛtin\nSahajambai vaॆlasillu vāmana lasaccāritra, nārāyaṇā!\t15"
+    },
+    {
+      "label": "Passage 16",
+      "text": "म.\tधरणिन्‌ रक्तमहाह्रदम्बु लॆलमिं द्रैलोक्य निर्दिष्टमै\nपरगं बैतृक तर्पणम्बुकॊरकै प्रख्यातिगाఁ दीव्रतन्‌\nनिरुवै यॊक्कटिमारु क्षत्रवरुल न्नेपार निर्जिञ्चि त\nत्परशुभ्राजित रामनाममु कडु\\न्‌ धन्यम्बु, नारायणा!\t16",
+      "translit": "Ma.\tdharaṇin raktamahāhradambu laॆlamiṁ drailokya nirdiṣṭamai\nParagaṁ baitṛka tarpaṇambukaॊrakai prakhyātigāఁ dīvratan\nNiruvai yaॊkkaṭimāru kṣatravarula nnepāra nirjiñci ta\nTparaśubhrājita rāmanāmamu kaḍu\\n dhanyambu, nārāyaṇā!\t16"
+    },
+    {
+      "label": "Passage 17",
+      "text": "म.\tवरुसं दाटकिఁ जम्पि कैशिकु मघ स्वास्थ्यम्बु गाविञ्चि शं\nकरु चापं बॊगिఁ द्रुञ्चि जानकिఁ दगं गल्याणमै तण्ड्रिपं\nपरुदारन्‌ वनभूमि केఁगि जगदाह्लादम्बुगा रावणुन्‌\nधरणिं गूल्चिन रामनाममु कडु\\न्‌ धन्यम्बु, नारायणा!\t17",
+      "translit": "Ma.\tvarusaṁ dāṭakiఁ jampi kaiśiku magha svāsthyambu gāviñci śaṁ\nKaru cāpaṁ baॊgiఁ druñci jānakiఁ dagaṁ galyāṇamai taṇḍripaṁ\nParudāran vanabhūmi keఁgi jagadāhlādambugā rāvaṇun\nDharaṇiṁ gūlcina rāmanāmamu kaḍu\\n dhanyambu, nārāyaṇā!\t17"
+    },
+    {
+      "label": "Passage 18",
+      "text": "म.\tयदुवंशम्बुनఁ गृष्णु कग्रजुఁडवै याभील शौर्योन्नतिन्‌\nमदवद्धेनुक मुष्टिका द्यसुरुल\\न्‌ मर्दिञ्चि लीलारसा\nस्पद केलीरति रेवतीवदन कञ्जातान्तभृङ्गं बन\\न्‌\nविदितम्बौ बलराममूर्तिवनि निन्‌ वीक्षिन्तु, नारायणा!\t18",
+      "translit": "Ma.\tyaduvaṁśambunaఁ gṛṣṇu kagrajuఁḍavai yābhīla śauryonnatin\nMadavaddhenuka muṣṭikā dyasurula\\n mardiñci līlārasā\nSpada kelīrati revatīvadana kañjātāntabhṛṅgaṁ bana\\n\nViditambau balarāmamūrtivani nin vīkṣintu, nārāyaṇā!\t18"
+    },
+    {
+      "label": "Passage 19",
+      "text": "म.\tपुरमु ल्मूडुनु मूडुलोकमुलु नेप्रॊद्दु न्विदारिम्पఁ द\nत्पुरनारी महिमोन्नतुल्‌ सॆडुटकै बुद्धुण्डवै बुद्धितो\nवरबोधद्रुम सेवఁ जेयुटकुनै वारिं ब्रबोधिञ्चि य\nप्पुरमुल्‌ गॆल्चिन नी युपायमु जगत्पूज्यम्बु, नारायणा!\t19",
+      "translit": "Ma.\tpuramu lmūḍunu mūḍulokamulu nepraॊddu nvidārimpaఁ da\nTpuranārī mahimonnatul saॆḍuṭakai buddhuṇḍavai buddhito\nVarabodhadruma sevaఁ jeyuṭakunai vāriṁ brabodhiñci ya\nPpuramul gaॆlcina nī yupāyamu jagatpūjyambu, nārāyaṇā!\t19"
+    },
+    {
+      "label": "Passage 20",
+      "text": "म.\tकलिधर्मम्बुनఁ बापसङ्कलितुलै गर्वान्धुलै तुच्छुलै\nकुलशीलम्बुलु मानि हेयगतुलं ग्रॊव्वारु दुष्टात्मुलं\nबलिगाఁ जेयఁ दलञ्चि धर्म मॆलमिं बालिञ्चि निल्पङ्ग मी\nवलनं गल्क्यवतार मॊन्दఁगल निन्‌ वर्णिन्तु नारायणा!\t20",
+      "translit": "Ma.\tkalidharmambunaఁ bāpasaṅkalitulai garvāndhulai tucchulai\nKulaśīlambulu māni heyagatulaṁ graॊvvāru duṣṭātmulaṁ\nBaligāఁ jeyaఁ dalañci dharma maॆlamiṁ bāliñci nilpaṅga mī\nValanaṁ galkyavatāra maॊndaఁgala nin varṇintu nārāyaṇā!\t20"
+    },
+    {
+      "label": "Passage 21",
+      "text": "म.\tइरवॊन्द\\न्‌ सचराचरप्रततुल न्नॆन्नङ्ग शक्यम्बु का\nकरय\\न्‌ पद्मभवाण्ड भाण्डचयमु न्नारङ्ग मीकुक्षिलो\nनरुदार न्नुदयिञ्चुఁ बॆञ्चु नडఁगु न्नन्नारिकेलोद्भवां\nतर वाःपूरमु चन्द मॊन्दि यॆपुडुन्‌ दैत्यारि नारायणा!\t21",
+      "translit": "Ma.\tiravaॊnda\\n sacarācarapratatula nnaॆnnaṅga śakyambu kā\nKaraya\\n padmabhavāṇḍa bhāṇḍacayamu nnāraṅga mīkukṣilo\nNarudāra nnudayiñcuఁ baॆñcu naḍaఁgu nnannārikelodbhavāṁ\nTara vāḥpūramu canda maॊndi yaॆpuḍun daityāri nārāyaṇā!\t21"
+    },
+    {
+      "label": "Passage 22",
+      "text": "म.\tदलदिन्दीवर नीलनीरद समुद्यद्भासिताकार, श्री\nललना कौस्तुभचारुवक्ष विबुधश्लाघोद्भवस्थान को\nमल नाभीचरणारविन्दजनिताम्नायाद्यगङ्गा! लस\nज्जलजातायतनेत्र निन्नु मदिलोఁ जर्चिन्तु नारायणा!\t22",
+      "translit": "Ma.\tdaladindīvara nīlanīrada samudyadbhāsitākāra, śrī\nLalanā kaustubhacāruvakṣa vibudhaślāghodbhavasthāna ko\nMala nābhīcaraṇāravindajanitāmnāyādyagaṅgā! lasa\nJjalajātāyatanetra ninnu madiloఁ jarcintu nārāyaṇā!\t22"
+    },
+    {
+      "label": "Passage 23",
+      "text": "म.\tजगदाधारक भक्तवत्सल कृपाजन्मालयापाङ्ग! भू\nगगनार्केन्दुजलात्मपावक मरुत्काया! प्रदीपप्रयो\nगि गणस्तुत्य महाघनाशन! लसद्गीर्वाण संसेविता!\nत्रिगुणातीत! मुकुन्द! नादु मदिलो दीपिम्पु, नारायणा!\t23",
+      "translit": "Ma.\tjagadādhāraka bhaktavatsala kṛpājanmālayāpāṅga! bhū\nGaganārkendujalātmapāvaka marutkāyā! pradīpaprayo\nGi gaṇastutya mahāghanāśana! lasadgīrvāṇa saṁsevitā!\nTriguṇātīta! mukunda! nādu madilo dīpimpu, nārāyaṇā!\t23"
+    },
+    {
+      "label": "Passage 24",
+      "text": "शा.\tभूतव्रातमु नम्बुजासनुఁडवै पुट्टिन्तु विष्णुण्डवै\nप्रीतिं ब्रोतु हरुण्डवै चॆऋतु निर्भेद्युण्डवै त्रैगुणो\nपेतम्बै परमात्मवै निलुतु नी पॆम्पॆव्वरुं गान र\nब्जातोद्भूतसुजातपूजितपदाब्जश्रेष्ठ, नारायणा!\t24",
+      "translit": "Śā.\tbhūtavrātamu nambujāsanuఁḍavai puṭṭintu viṣṇuṇḍavai\nPrītiṁ brotu haruṇḍavai caॆṛtu nirbhedyuṇḍavai traiguṇo\nPetambai paramātmavai nilutu nī paॆmpaॆvvaruṁ gāna ra\nBjātodbhūtasujātapūjitapadābjaśreṣṭha, nārāyaṇā!\t24"
+    },
+    {
+      "label": "Passage 25",
+      "text": "म.\tवरनाभीधवलाम्बुजोदरमुन\\न्‌ वाणीशुఁ गल्पिञ्चि य\nप्पुरुषश्रेष्ठुनि फालमन्दु शिवुनिं बुट्टिञ्चि यामेटिकिं\nबरमोत्तंसमुगा वियत्तलनदिं बादम्बुलं गन्न मी\nसरि यॆव्वारलु मीरु दक्कఁग रमासाध्वीश, नारायणा!\t25",
+      "translit": "Ma.\tvaranābhīdhavalāmbujodaramuna\\n vāṇīśuఁ galpiñci ya\nPpuruṣaśreṣṭhuni phālamandu śivuniṁ buṭṭiñci yāmeṭikiṁ\nBaramottaṁsamugā viyattalanadiṁ bādambulaṁ ganna mī\nSari yaॆvvāralu mīru dakkaఁga ramāsādhvīśa, nārāyaṇā!\t25"
+    },
+    {
+      "label": "Passage 26",
+      "text": "म.\tप्रभ मीनाभि जनिञ्चिनट्टि विलसत्पद्मोरुसद्मम्बुनं\nब्रभवम्बैन विरिञ्चि फालजनित प्रस्वेदसम्भूतुఁडै\nयभिधानम्बुनु गोरि काञ्चॆनु भवुं डार्येशु लूहिम्पఁगा\nनभवाख्युण्डवु नि न्नॆऋङ्गवशमे यब्जाक्ष, नारायणा!\t26",
+      "translit": "Ma.\tprabha mīnābhi janiñcinaṭṭi vilasatpadmorusadmambunaṁ\nBrabhavambaina viriñci phālajanita prasvedasambhūtuఁḍai\nYabhidhānambunu gori kāñcaॆnu bhavuṁ ḍāryeśu lūhimpaఁgā\nNabhavākhyuṇḍavu ni nnaॆṛṅgavaśame yabjākṣa, nārāyaṇā!\t26"
+    },
+    {
+      "label": "Passage 27",
+      "text": "म.\tपटुगर्भान्तरगोलभागमुन नी ब्रह्माण्डभाण्डम्बु प्रा\nकट दिव्याद्भुतलीलఁ दाल्चि महिमं गल्पान्त मम्भोधिपै\nवटपत्राग्रमुఁ जॆन्दि यॊप्पिन मिमु न्वर्णिम्पఁगा शक्यमे\nनिटलाक्षाम्बुरुहासनादिकुलकु न्निर्वाण, नारायणा!\t27",
+      "translit": "Ma.\tpaṭugarbhāntaragolabhāgamuna nī brahmāṇḍabhāṇḍambu prā\nKaṭa divyādbhutalīlaఁ dālci mahimaṁ galpānta mambhodhipai\nVaṭapatrāgramuఁ jaॆndi yaॊppina mimu nvarṇimpaఁgā śakyame\nNiṭalākṣāmburuhāsanādikulaku nnirvāṇa, nārāyaṇā!\t27"
+    },
+    {
+      "label": "Passage 28",
+      "text": "म.\tसविशेषोरु सुवर्णबिन्दुविलस च्चक्राङ्कलिङ्गाकृति\\न्‌\nभवुचे नुद्धवुचेఁ बयोजभवुचेఁ बद्मारिचे भानुचे\nध्रुवुचे ना दिविजाधिनायकुलचे दीप्यन्मुनीन्द्रालिचे\nनवदिव्यार्चन लन्दुचुन्दुवु रमानारीश, नारायणा!\t28",
+      "translit": "Ma.\tsaviśeṣoru suvarṇabinduvilasa ccakrāṅkaliṅgākṛti\\n\nBhavuce nuddhavuceఁ bayojabhavuceఁ badmārice bhānuce\nDhruvuce nā divijādhināyakulace dīpyanmunīndrālice\nNavadivyārcana landucunduvu ramānārīśa, nārāyaṇā!\t28"
+    },
+    {
+      "label": "Passage 29",
+      "text": "म.\tसर्वम्बुन्‌ वसियिञ्चु नीतनुवुनन्‌ सर्वम्बुनं दुण्डगा\nसर्वात्मा! वसियिञ्चु दीवनि मदिन्‌ सार्थम्बुगाఁ जूचि या\nगीर्वाणादुलु वासुदेवुఁ डनुचुन्‌ गीर्तिन्तु रेप्रॊद्दु ना\nशीर्वादम्बु भवन्महामहिम लक्ष्मीनाथ, नारायणा!\t29",
+      "translit": "Ma.\tsarvambun vasiyiñcu nītanuvunan sarvambunaṁ duṇḍagā\nSarvātmā! vasiyiñcu dīvani madin sārthambugāఁ jūci yā\nGīrvāṇādulu vāsudevuఁ ḍanucun gīrtintu repraॊddu nā\nŚīrvādambu bhavanmahāmahima lakṣmīnātha, nārāyaṇā!\t29"
+    },
+    {
+      "label": "Passage 30",
+      "text": "म.\tगगनाद्यञ्चितपञ्चभूतमयमै कञ्जातजाण्डावलिन्‌\nसगुणब्रह्ममयाख्यतं दनरुचुन्‌ संसारिवै चित्कला\nसुगुणम्बै विलसिल्लु दीवु विपुलस्थूलम्बु सूक्ष्मम्बुनै\nनिगमोत्तंस गुणावतंस सुमहानित्यात्म, नारायणा!\t30",
+      "translit": "Ma.\tgaganādyañcitapañcabhūtamayamai kañjātajāṇḍāvalin\nSaguṇabrahmamayākhyataṁ danarucun saṁsārivai citkalā\nSuguṇambai vilasillu dīvu vipulasthūlambu sūkṣmambunai\nNigamottaṁsa guṇāvataṁsa sumahānityātma, nārāyaṇā!\t30"
+    },
+    {
+      "label": "Passage 31",
+      "text": "म.\tऎल रारन्‌ भवदीयनामकथनं बेमर्त्युचित्तम्बुलोఁ\nबॊलुपारं दगिलुण्डुनेनि यघमुल्‌ पॊन्दङ्ग नॆ ट्लोपॆडु\\न्‌\nकलयं बावकुचेतఁ बट्टुवडु नक्काष्ठम्बुपैఁ गीटमुल्‌\nनिलुव न्नेर्चुने भक्तपोषण कृपानित्यात्म, नारायणा!\t31",
+      "translit": "Ma.\tऎla rāran bhavadīyanāmakathanaṁ bemartyucittambuloఁ\nBaॊlupāraṁ dagiluṇḍuneni yaghamul paॊndaṅga naॆ ṭlopaॆḍu\\n\nKalayaṁ bāvakucetaఁ baṭṭuvaḍu nakkāṣṭhambupaiఁ gīṭamul\nNiluva nnercune bhaktapoṣaṇa kṛpānityātma, nārāyaṇā!\t31"
+    },
+    {
+      "label": "Passage 32",
+      "text": "म.\tकलयं दिक्कुलु निण्डि चण्डतरमै कप्पारु मेघौघमुल्‌\nवॆलय\\न्‌ घोरसमीरणस्फुरणचे वे पायुचन्दम्बुन\\न्‌\nजलदम्भोलि मृगाग्नितस्कररुजाशत्रोरगव्रातमुल्‌\nदॊलఁगु न्मी दगु दिव्यमन्त्रपठन\\न्‌ दोषघ्न, नारायणा!\t32",
+      "translit": "Ma.\tkalayaṁ dikkulu niṇḍi caṇḍataramai kappāru meghaughamul\nVaॆlaya\\n ghorasamīraṇasphuraṇace ve pāyucandambuna\\n\nJaladambholi mṛgāgnitaskararujāśatroragavrātamul\nDaॊlaఁgu nmī dagu divyamantrapaṭhana\\n doṣaghna, nārāyaṇā!\t32"
+    },
+    {
+      "label": "Passage 33",
+      "text": "म.\tकलुषागाथविनाशकारि यगुचुं गैवल्यसन्धायियै\nनलि नॊप्पारॆडु मन्त्रराजमगु नीनामम्बु प्रेमम्बुतो\nनलर न्नॆव्वनि वाक्कुनं बॊरयदे नन्नीचु घोरात्मयु\\न्‌\nवॆलयन्‌ भूरुहकोटरं बदिय सू वेदात्म, नारायणा!\t33",
+      "translit": "Ma.\tkaluṣāgāthavināśakāri yagucuṁ gaivalyasandhāyiyai\nNali naॊppāraॆḍu mantrarājamagu nīnāmambu premambuto\nNalara nnaॆvvani vākkunaṁ baॊrayade nannīcu ghorātmayu\\n\nVaॆlayan bhūruhakoṭaraṁ badiya sū vedātma, nārāyaṇā!\t33"
+    },
+    {
+      "label": "Passage 34",
+      "text": "म.\tपरमम्बै परतत्वमै सकलसम्पत्सारमै भव्यमै\nसुरसिद्धोरगयक्ष पक्षिमुनिरक्षो हृद्गुहाभ्यन्तर\nस्थिरसुज्ञानसुदीपमै श्रुतिकलासिद्धान्तमै सिद्धमै\nसरि ले कॆप्पुडु नीदुनाम ममरुन्‌ सत्यम्बु, नारायणा!\t34",
+      "translit": "Ma.\tparamambai paratatvamai sakalasampatsāramai bhavyamai\nSurasiddhoragayakṣa pakṣimunirakṣo hṛdguhābhyantara\nSthirasujñānasudīpamai śrutikalāsiddhāntamai siddhamai\nSari le kaॆppuḍu nīdunāma mamarun satyambu, nārāyaṇā!\t34"
+    },
+    {
+      "label": "Passage 35",
+      "text": "म.\tअधिकाघौघ तमोदिवाकरमुनै यद्रीन्द्रजा जिह्वकुन्‌\nसुधयै वेदविनूत्नरत्नमुलकुन्‌ सूत्राभिधानम्बुनै\nबुधसन्दोहमनोहराङ्कुरमुनै भूदेवताकोटिकिन्‌\nविधुलै मीबहुनामराजि वॆलयुन्‌ वेदात्म, नारायणा!\t35",
+      "translit": "Ma.\tadhikāghaugha tamodivākaramunai yadrīndrajā jihvakun\nSudhayai vedavinūtnaratnamulakun sūtrābhidhānambunai\nBudhasandohamanoharāṅkuramunai bhūdevatākoṭikin\nVidhulai mībahunāmarāji vaॆlayun vedātma, nārāyaṇā!\t35"
+    },
+    {
+      "label": "Passage 36",
+      "text": "म.\tपॊनर न्मुक्तिकिఁ द्रोव वेदमुलकुं बुट्टिल्लु मोदम्बुनं\nदुनिकिस्थानमु निष्टभोगमुलकु न्नुत्पत्ति येप्रॊद्दुनु\\न्‌\nघनपापम्बुल वैरि षड्रिपुलकु\\न्‌ गालावसानम्बु मी\nविनुताङ्घ्रिद्वयपद्मसेवन गदा विश्वेश, नारायणा!\t36",
+      "translit": "Ma.\tpaॊnara nmuktikiఁ drova vedamulakuṁ buṭṭillu modambunaṁ\nDunikisthānamu niṣṭabhogamulaku nnutpatti yepraॊddunu\\n\nGhanapāpambula vairi ṣaḍripulaku\\n gālāvasānambu mī\nVinutāṅghridvayapadmasevana gadā viśveśa, nārāyaṇā!\t36"
+    },
+    {
+      "label": "Passage 37",
+      "text": "म.\tभवरोगम्बुल मन्दु पातकतमोबालार्कबिम्बम्बु क\nर्म विषज्वालसुधांशुगामृत तुषारव्रातपाथोधिमू\nर्तिवि कैवल्यपदावलोकन कलादिव्याञ्जनश्रेष्ठमै\nभुविलो मीदगु मन्त्रराज ममरुन्‌ भूतात्म, नारायणा!\t37",
+      "translit": "Ma.\tbhavarogambula mandu pātakatamobālārkabimbambu ka\nRma viṣajvālasudhāṁśugāmṛta tuṣāravrātapāthodhimū\nRtivi kaivalyapadāvalokana kalādivyāñjanaśreṣṭhamai\nBhuvilo mīdagu mantrarāja mamarun bhūtātma, nārāyaṇā!\t37"
+    },
+    {
+      "label": "Passage 38",
+      "text": "म.\tवरुसन्‌ गर्मपिपीलिकाकृत तनूवल्मीकनालम्बुलोఁ\nबरुषाकारमुतो वसिञ्चिन महा पापोरगश्रेणिकिं\nबरमोच्चाटनमै रहस्यमहिमं बाटिम्पुचु न्नुण्डु मी\nतिरुमन्त्रं बगु मन्त्रराज ममरुं दिव्यात्म, नारायणा!\t38",
+      "translit": "Ma.\tvarusan garmapipīlikākṛta tanūvalmīkanālambuloఁ\nBaruṣākāramuto vasiñcina mahā pāporagaśreṇikiṁ\nBaramoccāṭanamai rahasyamahimaṁ bāṭimpucu nnuṇḍu mī\nTirumantraṁ bagu mantrarāja mamaruṁ divyātma, nārāyaṇā!\t38"
+    },
+    {
+      "label": "Passage 39",
+      "text": "म.\tहरुनि न्नद्रिज नाञ्जनेयुनि गुहु न्नय्यम्बरीषुन्‌ ध्रुवुं\nगरिఁ ब्रह्लादु विभीषणाख्युनि बलिन्‌ घण्टाश्रवु न्नारदु\\न्‌\nगर मॊप्प न्विदुरुन्‌ बराशरसुतुन्‌ गाङ्गेयुनि\\न्‌ द्रौपदिन्‌\nनरु नक्रूरुनिఁ बायकुण्डुनु भवन्नामम्बु, नारायणा!\t39",
+      "translit": "Ma.\tharuni nnadrija nāñjaneyuni guhu nnayyambarīṣun dhruvuṁ\nGariఁ brahlādu vibhīṣaṇākhyuni balin ghaṇṭāśravu nnāradu\\n\nGara maॊppa nvidurun barāśarasutun gāṅgeyuni\\n draupadin\nNaru nakrūruniఁ bāyakuṇḍunu bhavannāmambu, nārāyaṇā!\t39"
+    },
+    {
+      "label": "Passage 40",
+      "text": "शा.\tश्रीकिन्मन्दिरमैन वक्षमु, सुरज्येष्ठोद्भवस्थान ना\nभीकञ्जातमु, चन्द्रिकान्तर सुधाभिव्यक्त नेत्रम्बुलु\\न्‌,\nलोकस्तुत्य मरुन्नदीजनक मालोलाङ्घ्रियु\\न्‌ गल्गु ना\nलोकाराध्युఁड वैन निन्नॆपुडु नालोఁ जूतु, नारायणा!\t40",
+      "translit": "Śā.\tśrīkinmandiramaina vakṣamu, surajyeṣṭhodbhavasthāna nā\nBhīkañjātamu, candrikāntara sudhābhivyakta netrambulu\\n,\nLokastutya marunnadījanaka mālolāṅghriyu\\n galgu nā\nLokārādhyuఁḍa vaina ninnaॆpuḍu nāloఁ jūtu, nārāyaṇā!\t40"
+    },
+    {
+      "label": "Passage 41",
+      "text": "शा.\tविन्दुल्‌ विन्दु लटञ्चु गोपरमणुल्‌ व्रेपल्लॆलोఁ बिन्ननाఁ\nडन्दॆल्‌ म्रोयఁग मुद्दुमोमलर नि न्नालिङ्गितुं जेयुचो\nडॆन्दम्बुल्‌ दनिवार रागरसवीटीलीलल\\न्‌ देल्चु मी\nमन्दस्मेर मुखेन्दुरोचुलु ममु न्मन्निञ्चु, नारायणा!\t41",
+      "translit": "Śā.\tvindul vindu laṭañcu goparamaṇul vrepallaॆloఁ binnanāఁ\nḌandaॆl mroyaఁga muddumomalara ni nnāliṅgituṁ jeyuco\nḌaॆndambul danivāra rāgarasavīṭīlīlala\\n delcu mī\nMandasmera mukhenduroculu mamu nmanniñcu, nārāyaṇā!\t41"
+    },
+    {
+      "label": "Passage 42",
+      "text": "शा.\tविन्दु ल्वच्चिरि मीयशोदकडकु न्वेगम्बॆ पॊ म्मय्ययो\nनन्दानन्दन! चन्दनाङ्कुरम! कृष्णा! यिङ्कఁबो वेमि मा\nमन्दं जातर सेयఁबोद मिदॆ रम्मा यञ्चु मि म्मॆत्तुको\nचन्दं बब्बिन नुब्बकुण्डुदुरॆ घोषस्त्रीलु, नारायणा!\t42",
+      "translit": "Śā.\tvindu lvacciri mīyaśodakaḍaku nvegambaॆ paॊ mmayyayo\nNandānandana! candanāṅkurama! kṛṣṇā! yiṅkaఁbo vemi mā\nMandaṁ jātara seyaఁboda midaॆ rammā yañcu mi mmaॆttuko\nCandaṁ babbina nubbakuṇḍuduraॆ ghoṣastrīlu, nārāyaṇā!\t42"
+    },
+    {
+      "label": "Passage 43",
+      "text": "शा.\tअन्ना कृष्णम नेडु वेल्पुलकु मीఁदन्नार मीचट्ललो\nवॆन्नल्‌ मुट्टकु मन्न नाक्षणमुन न्विश्वाकृतिस्फूर्ति वै\nयुन्नन्‌ दिक्कुलु चूचुचुन्‌ बॆगडि निन्नोलि न्नुतुल्‌ सेयुचुन्‌\nगन्नुल्‌ मूय यशोदकुन्‌ जिऋत वै कन्पिन्तु, नारायणा!\t43",
+      "translit": "Śā.\tannā kṛṣṇama neḍu velpulaku mīఁdannāra mīcaṭlalo\nVaॆnnal muṭṭaku manna nākṣaṇamuna nviśvākṛtisphūrti vai\nYunnan dikkulu cūcucun baॆgaḍi ninnoli nnutul seyucun\nGannul mūya yaśodakun jiṛta vai kanpintu, nārāyaṇā!\t43"
+    },
+    {
+      "label": "Passage 44",
+      "text": "शा.\tउल्लोलम्बुलुगाఁ गुरुल्‌ नुदुटिपै नुप्पॊङ्ग मोमॆत्ति ध\nम्मिल्लं बल्ललनाड रागरससम्मिश्रम्बुगा नीवु व्रे\nपल्लॆं दाडुचु गोप गोनिवह गोपस्त्रील युल्लम्बु मी\nपिल्लङ्ग्रोविनि जुट्टि राఁ दिगुचु नी पॆम्पॊप्पु, नारायणा!\t44",
+      "translit": "Śā.\tullolambulugāఁ gurul nuduṭipai nuppaॊṅga momaॆtti dha\nMmillaṁ ballalanāḍa rāgarasasammiśrambugā nīvu vre\nPallaॆṁ dāḍucu gopa gonivaha gopastrīla yullambu mī\nPillaṅgrovini juṭṭi rāఁ digucu nī paॆmpaॊppu, nārāyaṇā!\t44"
+    },
+    {
+      "label": "Passage 45",
+      "text": "म.\tकसवॊप्पन्‌ पसि मेसि प्रॊद्दु गलुगं गान्तारमुं बासि य\nप्पसियु न्नीवुनु वच्चुचो नॆदुरुगाఁ बैकॊन्न गोपाङ्गना\nरसवद्वृत्तपयोधरद्वय हरिद्रालेपनामोदमुल्‌\nपसिఁ गॊञ्चुन्‌ बसिఁ गॊञ्चु वच्चुटलु ने भाविन्तु, नारायणा!\t45",
+      "translit": "Ma.\tkasavaॊppan pasi mesi praॊddu galugaṁ gāntāramuṁ bāsi ya\nPpasiyu nnīvunu vaccuco naॆdurugāఁ baikaॊnna gopāṅganā\nRasavadvṛttapayodharadvaya haridrālepanāmodamul\nPasiఁ gaॊñcun basiఁ gaॊñcu vaccuṭalu ne bhāvintu, nārāyaṇā!\t45"
+    },
+    {
+      "label": "Passage 46",
+      "text": "शा.\tचन्नुल्‌ मीदिఁकि चौकलिम्प नडुमुं जव्वाड कन्दर्पसं\nपन्नाख्यम्बु नटिञ्चु माड्कि कबरीभारम्बु लूटाडఁगा\nविन्नाणम्बु नटिम्प गोपजन गोबृन्दम्बुतो वच्चु मी\nवन्नॆल्‌ कन्नुल मुञ्चि ग्रोलुटलु ने वर्णिन्तु, नारायणा!\t46",
+      "translit": "Śā.\tcannul mīdiఁki caukalimpa naḍumuṁ javvāḍa kandarpasaṁ\nPannākhyambu naṭiñcu māḍki kabarībhārambu lūṭāḍaఁgā\nVinnāṇambu naṭimpa gopajana gobṛndambuto vaccu mī\nVannaॆl kannula muñci groluṭalu ne varṇintu, nārāyaṇā!\t46"
+    },
+    {
+      "label": "Passage 47",
+      "text": "म.\tपॆरुगुल्‌ द्रच्चुचु नॊक्कगोपिक मिमुं ब्रेमम्बुनं जूचि रा\nग रसावेशत रित्त द्रच्च निड नाकव्वम्बु नीवु न्मनो\nहरलीलं गनुगॊञ्चु धेनु वनि यय्याबोतुनुं बट्टि ती\nवरवृत्तान्तमु लेनु पुण्यकथगा वर्णिन्तु, नारायणा!\t47",
+      "translit": "Ma.\tpaॆrugul draccucu naॊkkagopika mimuṁ bremambunaṁ jūci rā\nGa rasāveśata ritta dracca niḍa nākavvambu nīvu nmano\nHaralīlaṁ ganugaॊñcu dhenu vani yayyābotunuṁ baṭṭi tī\nVaravṛttāntamu lenu puṇyakathagā varṇintu, nārāyaṇā!\t47"
+    },
+    {
+      "label": "Passage 48",
+      "text": "शा.\tकेल\\न्‌ गोलयु गूटिचिक्कमु नॊगिं गीलिञ्चि नॆत्तम्बुनं\nबीलीपिञ्चमुఁ जुट्टि नॆन्नडुमुनं बिञ्छावलि\\न्‌ गट्टि क\nर्णालङ्कार कदम्बगुच्छ मधुमत्तालीस्वनं बॊप्प नी\nवालन्‌ गाचिनभाव मिट्टि दनि ने वर्णिन्तु, नारायणा!\t48",
+      "translit": "Śā.\tkela\\n golayu gūṭicikkamu naॊgiṁ gīliñci naॆttambunaṁ\nBīlīpiñcamuఁ juṭṭi naॆnnaḍumunaṁ biñchāvali\\n gaṭṭi ka\nRṇālaṅkāra kadambaguccha madhumattālīsvanaṁ baॊppa nī\nVālan gācinabhāva miṭṭi dani ne varṇintu, nārāyaṇā!\t48"
+    },
+    {
+      "label": "Passage 49",
+      "text": "शा.\tकालिन्दीतटभूमि नालकदुपुल्‌ कालूఁदि मेय\\न्‌ समु\nत्तालोल तमालपादप शिखान्तस्थुण्डवै वेणुरं\nध्रालिन्‌ रागरसम्बु निण्ड विलसद्रागम्बु सन्धिञ्चि गो\nपालव्रातमु गण्डुगोयिललुगा वर्णिन्तु, नारायणा!\t49",
+      "translit": "Śā.\tkālindītaṭabhūmi nālakadupul kālūఁdi meya\\n samu\nTtālola tamālapādapa śikhāntasthuṇḍavai veṇuraṁ\nDhrālin rāgarasambu niṇḍa vilasadrāgambu sandhiñci go\nPālavrātamu gaṇḍugoyilalugā varṇintu, nārāyaṇā!\t49"
+    },
+    {
+      "label": "Passage 50",
+      "text": "शा.\tराणिञ्चॆन्‌ गडु नञ्चु नीसहचरुल्‌ रागिल्लि सोलङ्ग मी\nवेणुक्वाणमु वीनुलं बडि मनोवीथुल्‌ बयल्‌मुट्टఁगा\nघोणाग्रम्बुलु मीदिఁ कॆत्तुकॊनि लाङ्गूलम्बु लल्लार्चि गो\nश्रेणुल्‌ चिन्दुलु द्रॊक्कि याडुटलु नेఁ जर्चिन्तु, नारायणा!\t50",
+      "translit": "Śā.\trāṇiñcaॆn gaḍu nañcu nīsahacarul rāgilli solaṅga mī\nVeṇukvāṇamu vīnulaṁ baḍi manovīthul bayalmuṭṭaఁgā\nGhoṇāgrambulu mīdiఁ kaॆttukaॊni lāṅgūlambu lallārci go\nŚreṇul cindulu draॊkki yāḍuṭalu neఁ jarcintu, nārāyaṇā!\t50"
+    },
+    {
+      "label": "Passage 51",
+      "text": "म.\tपसुलङ्गापरि ये मॆऋङ्गु मधुरप्रायोल्लसद्वृत्तवा\nग्विसरारावमु मोवि दा वॆदुरुग्रोविं बॆट्टिनाఁ डञ्चु नि\\न्‌\nगसटुल्‌ सेयఁग नाఁडु गोपिक लतद्गानम्बुलन्‌ मन्मथ\nव्यसनासक्तुलఁ जेयुचन्दमुलु ने वर्णिन्तु, नारायणा!\t51",
+      "translit": "Ma.\tpasulaṅgāpari ye maॆṛṅgu madhuraprāyollasadvṛttavā\nGvisarārāvamu movi dā vaॆdurugroviṁ baॆṭṭināఁ ḍañcu ni\\n\nGasaṭul seyaఁga nāఁḍu gopika latadgānambulan manmatha\nVyasanāsaktulaఁ jeyucandamulu ne varṇintu, nārāyaṇā!\t51"
+    },
+    {
+      "label": "Passage 52",
+      "text": "म.\tजड यॆन्तेఁ दड वय्यॆ जॆय्यि यलसॆ\\न्‌ शैलम्बु माचेतुलं\nदिडु मन्न\\न्‌ जिरुनव्वुतो वदलिन\\न्‌ हीनोक्ति गीपॆट्ट नॆ\nक्कुडु गोवुल्‌ ब्रियमन्द निन्द्रुఁ डडलं गोवर्धनाद्रीन्द्रमुन्‌\nगॊडुगै युण्डगఁ गेलఁ बूनिति गदा गोविन्द, नारायणा!\t52",
+      "translit": "Ma.\tjaḍa yaॆnteఁ daḍa vayyaॆ jaॆyyi yalasaॆ\\n śailambu mācetulaṁ\nDiḍu manna\\n jirunavvuto vadalina\\n hīnokti gīpaॆṭṭa naॆ\nKkuḍu govul briyamanda nindruఁ ḍaḍalaṁ govardhanādrīndramun\nGaॊḍugai yuṇḍagaఁ gelaఁ būniti gadā govinda, nārāyaṇā!\t52"
+    },
+    {
+      "label": "Passage 53",
+      "text": "म.\tललिताकुञ्चितवेणियं दडविमॊल्लल्‌ जाऱ फालस्थलि\\न्‌\nदिलकं बॊय्यन जाऱఁ गुण्डलरुचुल्‌ दीपिम्प लेఁजॆक्कुलन्‌\nमॊलकन्नव्वुल चूपु लोरगिल मे न्मुव्वङ्कल\\न्‌ बोवఁगा\nनलि गैकॊन्दुवु गादॆ नीवु मुरलीनाट्यम्बु, नारायणा!\t53",
+      "translit": "Ma.\tlalitākuñcitaveṇiyaṁ daḍavimaॊllal jāra phālasthali\\n\nDilakaṁ baॊyyana jāraఁ guṇḍalarucul dīpimpa leఁjaॆkkulan\nMaॊlakannavvula cūpu loragila me nmuvvaṅkala\\n bovaఁgā\nNali gaikaॊnduvu gādaॆ nīvu muralīnāṭyambu, nārāyaṇā!\t53"
+    },
+    {
+      "label": "Passage 54",
+      "text": "शा.\tमापालं गडु ग्रॊव्वि गोपिकलतो मत्तिल्लि वर्तिन्तुवे\nमापालॆम्बुल वच्चि युण्डुदु वॆस न्मापाललो नुण्डु मी\nमापा लैनसुखाब्धिलो मुनुगुचुन्‌ मन्निञ्चि ता गॊल्ललन्‌\nमापालं गलवेल्पु वीवॆ यनि का मन्निन्तु, नारायणा!\t54",
+      "translit": "Śā.\tmāpālaṁ gaḍu graॊvvi gopikalato mattilli vartintuve\nMāpālaॆmbula vacci yuṇḍudu vaॆsa nmāpālalo nuṇḍu mī\nMāpā lainasukhābdhilo munugucun manniñci tā gaॊllalan\nMāpālaṁ galavelpu vīvaॆ yani kā mannintu, nārāyaṇā!\t54"
+    },
+    {
+      "label": "Passage 55",
+      "text": "म.\tऒककान्तामणि कॊक्क डीवु मऱियु न्नॊक्कर्तॆ कॊक्कण्ड वै\nसकलस्त्रीलकु सन्ततं बलर रासक्रीड तन्मध्य क\nल्पकमूलम्बु सवेणुनादरस मॊप्पङ्गा बदार्वेल गो\nपिकलं जॆन्दि विनोद मॊन्दुनॆड नी पॆम्पॊप्पु नारायणा!\t55",
+      "translit": "Ma.\tऒkakāntāmaṇi kaॊkka ḍīvu mariyu nnaॊkkartaॆ kaॊkkaṇḍa vai\nSakalastrīlaku santataṁ balara rāsakrīḍa tanmadhya ka\nLpakamūlambu saveṇunādarasa maॊppaṅgā badārvela go\nPikalaṁ jaॆndi vinoda maॊndunaॆḍa nī paॆmpaॊppu nārāyaṇā!\t55"
+    },
+    {
+      "label": "Passage 56",
+      "text": "म.\tललितं बैन भवत्तनूविलसनन्‌ लावण्यदिव्यामृतं\nबलुఁगु ल्वारఁग नीकटाक्षमुनఁ दा मन्दन्द गोपाङ्गनल्‌\nतलఁपु ल्पादुलु कट्टि कन्दलित नूत्नश्रीलु वाटिन्तु रा\nनॆलतल्‌ तीवॆलु चैत्रविस्फुरणमौ नी यॊप्पु नारायणा!\t56",
+      "translit": "Ma.\tlalitaṁ baina bhavattanūvilasanan lāvaṇyadivyāmṛtaṁ\nBaluఁgu lvāraఁga nīkaṭākṣamunaఁ dā mandanda gopāṅganal\nTalaఁpu lpādulu kaṭṭi kandalita nūtnaśrīlu vāṭintu rā\nNaॆlatal tīvaॆlu caitravisphuraṇamau nī yaॊppu nārāyaṇā!\t56"
+    },
+    {
+      "label": "Passage 57",
+      "text": "म.\tलीलन्‌ पूतनप्राणवायुवुलु पालिण्ड्लन्दु वॆल्लिञ्चि, दु\nश्शीलुण्डै चनु बण्डिदानवु वॆसं जिन्दै पडं दन्नि या\nरोल न्मद्दुलु गूल्चि धेनुदनुजुन्‌ रोఁजङ्ग नील्गिञ्चि वे\nकूलन्‌ कंसुनिఁ गॊट्टि गोपिकलकोर्कुल्‌ दीर्तु, नारायणा!\t57",
+      "translit": "Ma.\tlīlan pūtanaprāṇavāyuvulu pāliṇḍlandu vaॆlliñci, du\nŚśīluṇḍai canu baṇḍidānavu vaॆsaṁ jindai paḍaṁ danni yā\nRola nmaddulu gūlci dhenudanujun roఁjaṅga nīlgiñci ve\nKūlan kaṁsuniఁ gaॊṭṭi gopikalakorkul dīrtu, nārāyaṇā!\t57"
+    },
+    {
+      "label": "Passage 58",
+      "text": "म.\tरसनाग्रम्बुन नीदु नामरुचियु\\न्‌ रम्यम्बुगाఁ जॆव्लुकु\nन्नसलारङ्ग भवत्कथाभिरतियुन्‌ हस्ताब्जयुग्मम्बुलन्‌\nवॆस नीपादसुपूजितादियुगमुन्‌ विज्ञानमध्यात्मकुन्‌\nवॆस निम्पॊन्दनिवाఁडु दाఁ बशुवु सू वेदात्म, नारायणा!\t58",
+      "translit": "Ma.\trasanāgrambuna nīdu nāmaruciyu\\n ramyambugāఁ jaॆvluku\nNnasalāraṅga bhavatkathābhiratiyun hastābjayugmambulan\nVaॆsa nīpādasupūjitādiyugamun vijñānamadhyātmakun\nVaॆsa nimpaॊndanivāఁḍu dāఁ baśuvu sū vedātma, nārāyaṇā!\t58"
+    },
+    {
+      "label": "Passage 59",
+      "text": "म.\tवरकालिन्दितरङ्गडोलिकललो वैकुण्ठधामम्बुलो\nवॆर वॊप्पार नयोध्यलो मधुरलो व्रेपल्लॆलो द्वारका\nपुरिलो नाडॆडुभङ्गि नादुमदिलो भूरिप्रसन्नाननां\nबुरुहं बॊप्प नटिञ्चु टॊप्पुनु सिताम्भोजाक्ष, नारायणा!\t59",
+      "translit": "Ma.\tvarakālinditaraṅgaḍolikalalo vaikuṇṭhadhāmambulo\nVaॆra vaॊppāra nayodhyalo madhuralo vrepallaॆlo dvārakā\nPurilo nāḍaॆḍubhaṅgi nādumadilo bhūriprasannānanāṁ\nBuruhaṁ baॊppa naṭiñcu ṭaॊppunu sitāmbhojākṣa, nārāyaṇā!\t59"
+    },
+    {
+      "label": "Passage 60",
+      "text": "शा.\tचल्ल ल्वेऱॊकयूर नम्मुकॊनु नासं बोवुचोఁ द्रोव नी\nवुल्लासम्बुन नड्ड कट्टि मदनोद्योगानुलापम्बुल\\न्‌\nचल्लन्‌ जल्लनिचूपु जल्लु मनि गोपस्त्रीलपैఁ जल्लु मी\nचल्लम्बोरुतॆऱङ्गु जित्तमुन ने जर्चिन्तु नारायणा!\t60",
+      "translit": "Śā.\tcalla lveraॊkayūra nammukaॊnu nāsaṁ bovucoఁ drova nī\nVullāsambuna naḍḍa kaṭṭi madanodyogānulāpambula\\n\nCallan jallanicūpu jallu mani gopastrīlapaiఁ jallu mī\nCallamborutaॆraṅgu jittamuna ne jarcintu nārāyaṇā!\t60"
+    },
+    {
+      "label": "Passage 61",
+      "text": "म.\tकलय न्वेदमुलु\\न्‌ बुराणमुलु ब्रख्यातम्बुगा तॆल्पि मी\nवलनन्‌ भक्ति विहीनुఁ डैन पिदपन्‌ व्यर्थप्रयत्नम्बॆ पो\nगुलकान्तामणि गॊड्डु वोयिन गतिं ग्रॊव्वारुसस्यम्बु दा\nफलकालम्बुन नीचपोवु पगिदिन्‌ पद्माक्ष, नारायणा!\t61",
+      "translit": "Ma.\tkalaya nvedamulu\\n burāṇamulu brakhyātambugā taॆlpi mī\nValanan bhakti vihīnuఁ ḍaina pidapan vyarthaprayatnambaॆ po\nGulakāntāmaṇi gaॊḍḍu voyina gatiṁ graॊvvārusasyambu dā\nPhalakālambuna nīcapovu pagidin padmākṣa, nārāyaṇā!\t61"
+    },
+    {
+      "label": "Passage 62",
+      "text": "शा.\tस्नानम्बुल्‌ नदुलन्दु जेयुट गजस्नानम्बु चन्दम्बगु\\न्‌\nमौनं बॊप्प जपिञ्चुवेद मटवी मध्यम्बुलोने ड्पगुन्‌\nनानाहोममु लॆल्ल बूडिदललोन न्वेल्चु नॆय्यै चनु\nन्नीनामोक्तियु नीपदाब्जरतियुन्‌ लेकुन्न नारायणा!\t62",
+      "translit": "Śā.\tsnānambul nadulandu jeyuṭa gajasnānambu candambagu\\n\nMaunaṁ baॊppa japiñcuveda maṭavī madhyambulone ḍpagun\nNānāhomamu laॆlla būḍidalalona nvelcu naॆyyai canu\nNnīnāmoktiyu nīpadābjaratiyun lekunna nārāyaṇā!\t62"
+    },
+    {
+      "label": "Passage 63",
+      "text": "म.\tअल नीटं दगुरॊम्पिपैఁ जिलिकिन न्नानीटने पायु ना\nयिल पापम्बुलु दुर्भरत्वमु महाहेयम्बुनं बॊन्दिनं\nबलुवै जीवुनि दॊप्पఁदोఁगिनवि यीबाह्यम्बुनं बायुने\nपॊलियुं गाक भवत्सुपादजलमुं ब्रोक्षिम्प नारायणा!\t63",
+      "translit": "Ma.\tala nīṭaṁ daguraॊmpipaiఁ jilikina nnānīṭane pāyu nā\nYila pāpambulu durbharatvamu mahāheyambunaṁ baॊndinaṁ\nBaluvai jīvuni daॊppaఁdoఁginavi yībāhyambunaṁ bāyune\nPaॊliyuṁ gāka bhavatsupādajalamuṁ brokṣimpa nārāyaṇā!\t63"
+    },
+    {
+      "label": "Passage 64",
+      "text": "म.\tतनचित्ताब्जमु मीपदाब्जमुलकुं दात्पर्यसद्भक्ति तं\nतुन बन्धिञ्चिन बन्धनम्बु कतनं दुष्पापपुञ्जम्बु लॆ\nल्लनु विच्छिन्नमुलै यडङ्गु महिमोल्लासाब्धि यैनट्टि दा\nसुन किम्पॊन्दुनु मोक्षवैभवमु दा सुश्लोक नारायणा!\t64",
+      "translit": "Ma.\ttanacittābjamu mīpadābjamulakuṁ dātparyasadbhakti taṁ\nTuna bandhiñcina bandhanambu katanaṁ duṣpāpapuñjambu laॆ\nLlanu vicchinnamulai yaḍaṅgu mahimollāsābdhi yainaṭṭi dā\nSuna kimpaॊndunu mokṣavaibhavamu dā suśloka nārāyaṇā!\t64"
+    },
+    {
+      "label": "Passage 65",
+      "text": "म.\tतनुवुं जीवुఁडु नेक मैनपिदपन्‌ धर्मक्रियारम्भुఁ डै\nयनयम्बु न्मदि दन्नॆऋङ्गक तुदि न्नामायचे मग्नुఁ डै\nतनुतत्त्वादिवियोगमैन पिदपं दा नेर्चुने नीदु द\nर्शन मिम्पारఁग भक्तिवैभव महासङ्काश नारायणा!\t65",
+      "translit": "Ma.\ttanuvuṁ jīvuఁḍu neka mainapidapan dharmakriyārambhuఁ ḍai\nYanayambu nmadi dannaॆṛṅgaka tudi nnāmāyace magnuఁ ḍai\nTanutattvādiviyogamaina pidapaṁ dā nercune nīdu da\nRśana mimpāraఁga bhaktivaibhava mahāsaṅkāśa nārāyaṇā!\t65"
+    },
+    {
+      "label": "Passage 66",
+      "text": "म.\tतनकु\\न्‌ सात्विकसम्पदान्वित महादासोहभावम्बुनन्‌\nननयम्बु न्मदि नन्यदैवभजनं बारङ्ग दूलिम्पुचुन्‌\nजनिताह्लादमुतोड नीचरणमुल्‌ सद्भक्ति पूजिञ्चि नि\\न्‌\nगनुगॊन्नन्तनॆ कल्मषम्बु लडఁगुं गर्मघ्न नारायणा!\t66",
+      "translit": "Ma.\ttanaku\\n sātvikasampadānvita mahādāsohabhāvambunan\nNanayambu nmadi nanyadaivabhajanaṁ bāraṅga dūlimpucun\nJanitāhlādamutoḍa nīcaraṇamul sadbhakti pūjiñci ni\\n\nGanugaॊnnantanaॆ kalmaṣambu laḍaఁguṁ garmaghna nārāyaṇā!\t66"
+    },
+    {
+      "label": "Passage 67",
+      "text": "म.\tपरिकिम्पन्‌ हरिभक्ति भेषजुनकुन्‌ भव्यम्बु गा मीఁद मी\nचरणाम्भोरुहदर्शनम्बु गलदे सम्प्रीति नॆट्लन्नఁ दा\nधरलोఁ जोरुఁडु गन्न दुस्तर परद्रव्यम्बुपै नाशलं\nबॊरय न्नेर्चुनॆ दुर्लभं बगु गृपाम्भोजाक्ष नारायणा!\t67",
+      "translit": "Ma.\tparikimpan haribhakti bheṣajunakun bhavyambu gā mīఁda mī\nCaraṇāmbhoruhadarśanambu galade samprīti naॆṭlannaఁ dā\nDharaloఁ joruఁḍu ganna dustara paradravyambupai nāśalaṁ\nBaॊraya nnercunaॆ durlabhaṁ bagu gṛpāmbhojākṣa nārāyaṇā!\t67"
+    },
+    {
+      "label": "Passage 68",
+      "text": "म.\tपरमज्ञान विवेक पूरित महा भव्यान्तरालम्बुन\\न्‌\nपरग न्नी निजनाममन्त्र मॊनरन्‌ भक्ति न्ननुष्ठिम्पुचुं\nदुरितान्वेषण कालभूतमु वॆसन्‌ दूलङ्ग वाकट्टु वाఁ\nडरुगुन्‌ भव्यपदम्बु नॊन्दुटकु नै यव्यक्त नारायणा!\t68",
+      "translit": "Ma.\tparamajñāna viveka pūrita mahā bhavyāntarālambuna\\n\nParaga nnī nijanāmamantra maॊnaran bhakti nnanuṣṭhimpucuṁ\nDuritānveṣaṇa kālabhūtamu vaॆsan dūlaṅga vākaṭṭu vāఁ\nḌarugun bhavyapadambu naॊnduṭaku nai yavyakta nārāyaṇā!\t68"
+    },
+    {
+      "label": "Passage 69",
+      "text": "म.\tसरिघोरान्धक बोधकारण विपत्संसार मालिन्यमु\\न्‌\nपरमानन्द सुबोधकारण लसद्भस्मम्बुपै नूఁदि या\nनिरतज्ञानसुकान्तिदर्पणमुन न्निस्सङ्गुఁ डै तन्नु दा\nनरयं गाञ्चिनवाఁडु निन्नुఁगनुवाఁ डब्जाक्ष नारायणा!\t69",
+      "translit": "Ma.\tsarighorāndhaka bodhakāraṇa vipatsaṁsāra mālinyamu\\n\nParamānanda subodhakāraṇa lasadbhasmambupai nūఁdi yā\nNiratajñānasukāntidarpaṇamuna nnissaṅguఁ ḍai tannu dā\nNarayaṁ gāñcinavāఁḍu ninnuఁganuvāఁ ḍabjākṣa nārāyaṇā!\t69"
+    },
+    {
+      "label": "Passage 70",
+      "text": "म.\tपरुषालापमु लाड नोडि मदि नीपापार्जनारम्भुఁ डै\nनिरसिं चेरिकिఁ गीडु सेयक मदि न्निर्मुक्तकर्मुण्डु नै\nपरमानन्दनिषेधमुल्‌ सममुगा भाविञ्चि वीक्षिञ्चु ना\nपरमज्ञानि भवत्कृपं बॊरयु नो पद्माक्ष नारायणा!\t70",
+      "translit": "Ma.\tparuṣālāpamu lāḍa noḍi madi nīpāpārjanārambhuఁ ḍai\nNirasiṁ cerikiఁ gīḍu seyaka madi nnirmuktakarmuṇḍu nai\nParamānandaniṣedhamul samamugā bhāviñci vīkṣiñcu nā\nParamajñāni bhavatkṛpaṁ baॊrayu no padmākṣa nārāyaṇā!\t70"
+    },
+    {
+      "label": "Passage 71",
+      "text": "म.\tऒरुलं दन्नु नॆऋङ्गु निय्यॆऋकयु न्नॊप्पार नेकान्त मं\nदरयं बैपडु नन्यभामिनुलपै नाकाङ्क्षदूरत्वमुन्‌\nमरणावस्थनु नीदुनाममुलॆ सन्मानम्बुनं दोఁचुटल्‌\nधरलोन न्निवि दुर्लभम्बुलु सुधाधामाक्ष नारायणा!\t71",
+      "translit": "Ma.\tऒrulaṁ dannu naॆṛṅgu niyyaॆṛkayu nnaॊppāra nekānta maṁ\nDarayaṁ baipaḍu nanyabhāminulapai nākāṅkṣadūratvamun\nMaraṇāvasthanu nīdunāmamulaॆ sanmānambunaṁ doఁcuṭal\nDharalona nnivi durlabhambulu sudhādhāmākṣa nārāyaṇā!\t71"
+    },
+    {
+      "label": "Passage 72",
+      "text": "म.\tवॆर वॊप्प न्बहुशास्त्रमन्त्रमु लॊगि न्वीक्षिञ्चि वे तॆल्पि मी\nवरनामामृतपूर मानुचुఁ दगन्‌ वैराग्यभावम्बुन\\न्‌\nसरि नश्रान्तमुఁ गोरुवारु पिदपन्‌ संसारमातुःपयो\nधरदुग्धम्बुलु ग्रोल नेररु वॆस\\न्‌ दैत्यारि नारायणा!\t72",
+      "translit": "Ma.\tvaॆra vaॊppa nbahuśāstramantramu laॊgi nvīkṣiñci ve taॆlpi mī\nVaranāmāmṛtapūra mānucuఁ dagan vairāgyabhāvambuna\\n\nSari naśrāntamuఁ goruvāru pidapan saṁsāramātuḥpayo\nDharadugdhambulu grola neraru vaॆsa\\n daityāri nārāyaṇā!\t72"
+    },
+    {
+      "label": "Passage 73",
+      "text": "शा.\tवेदम्बन्दु सुनिश्चयुण्डगु महावेल्पॆव्वఁडो यञ्चु ना\nवेदव्यास पराशरुल्‌ वॆदकिन न्वेऱॊण्डु लेఁ डञ्चु मी\nपादाम्भोजमु लॆल्लप्रॊद्दु मदिलो भाविन्तु रत्युन्नतिन्‌\nश्रीदेवीवदनारविन्दमधुपा श्रीरङ्ग नारायणा!\t73",
+      "translit": "Śā.\tvedambandu suniścayuṇḍagu mahāvelpaॆvvaఁḍo yañcu nā\nVedavyāsa parāśarul vaॆdakina nveraॊṇḍu leఁ ḍañcu mī\nPādāmbhojamu laॆllapraॊddu madilo bhāvintu ratyunnatin\nŚrīdevīvadanāravindamadhupā śrīraṅga nārāyaṇā!\t73"
+    },
+    {
+      "label": "Passage 74",
+      "text": "म.\tसुतदाराप्तजनादिवित्तमुलपै शून्याभिलाषुण्डु नै\nयतनोद्रेकयुतम्बुलै पॊदलुनय्यै यिन्द्रियव्रातमुल्‌\nमृतिఁ बॊन्दिञ्चि दमम्बुनन्‌ शममुनन्‌ मीऱङ्ग वर्तिञ्चु नि\nर्गतसंसारि भवत्कृपं बॊरयु नो कञ्जाक्ष नारायणा!\t74",
+      "translit": "Ma.\tsutadārāptajanādivittamulapai śūnyābhilāṣuṇḍu nai\nYatanodrekayutambulai paॊdalunayyai yindriyavrātamul\nMṛtiఁ baॊndiñci damambunan śamamunan mīraṅga vartiñcu ni\nRgatasaṁsāri bhavatkṛpaṁ baॊrayu no kañjākṣa nārāyaṇā!\t74"
+    },
+    {
+      "label": "Passage 75",
+      "text": "म.\tप्रमदं बारఁग पुण्यकालगतुलन्‌ भक्ति न्ननुष्ठिम्पुचुन्‌\nनमर न्नन्न सुवर्ण गो सलिल कन्या धारुणि ग्राम दा\nनमु लाम्नाय विधोक्ति भूसुरुलकुन्‌ सन्मार्गुఁ डै यिच्चुवाఁ\nडमरेन्द्रार्चित वैभवोन्नतुఁ डगु न्नामीఁद नारायणा!\t75",
+      "translit": "Ma.\tpramadaṁ bāraఁga puṇyakālagatulan bhakti nnanuṣṭhimpucun\nNamara nnanna suvarṇa go salila kanyā dhāruṇi grāma dā\nNamu lāmnāya vidhokti bhūsurulakun sanmārguఁ ḍai yiccuvāఁ\nḌamarendrārcita vaibhavonnatuఁ ḍagu nnāmīఁda nārāyaṇā!\t75"
+    },
+    {
+      "label": "Passage 76",
+      "text": "म.\tइल नॆव्वारि मनम्बुलो नॆऋक दा नॆन्तॆन्त गल्गुण्डु ना\nकॊलदिं जॆन्दि वॆलुङ्गुचुन्दु कलय न्गोविन्द नीरूपुल\\न्‌\nअलर न्नम्बु मितम्बु लैसरसिलो नम्भोरुहम्बुल्‌ दग\\न्‌\nनिल नॊप्पारॆडु चन्द मॊन्दॆ दॆपुडु न्नीलाङ्ग नारायणा!\t76",
+      "translit": "Ma.\tila naॆvvāri manambulo naॆṛka dā naॆntaॆnta galguṇḍu nā\nKaॊladiṁ jaॆndi vaॆluṅgucundu kalaya ngovinda nīrūpula\\n\nAlara nnambu mitambu laisarasilo nambhoruhambul daga\\n\nNila naॊppāraॆḍu canda maॊndaॆ daॆpuḍu nnīlāṅga nārāyaṇā!\t76"
+    },
+    {
+      "label": "Passage 77",
+      "text": "म.\tमदिलो नुत्तमभक्ति पीठमुपयि\\न्‌ मानाथ मीपादमुल्‌\nगदियं जेर्चिन वानि के नॊडयडन्‌ गा दञ्चु नत्युन्नतिन्‌\nपदिलुं डै समवर्ति मृत्युवुनकु\\न्‌ बाठम्बुगाఁ बल्कु मी\nपदपद्मार्चकु लॆन्त पुण्युलॊ कृपापारीण नारायणा!\t77",
+      "translit": "Ma.\tmadilo nuttamabhakti pīṭhamupayi\\n mānātha mīpādamul\nGadiyaṁ jercina vāni ke naॊḍayaḍan gā dañcu natyunnatin\nPadiluṁ ḍai samavarti mṛtyuvunaku\\n bāṭhambugāఁ balku mī\nPadapadmārcaku laॆnta puṇyulaॊ kṛpāpārīṇa nārāyaṇā!\t77"
+    },
+    {
+      "label": "Passage 78",
+      "text": "म.\tकुल मॆन्नं गॊल देल येकुलजुఁडुं गोत्राभिमानाभिला\nषलुनज्ञानमु बासि ज्ञानमु मदिन्‌ सन्धिञ्चि शुद्धात्मुఁडै\nयलरारं बरुसम्बु सोఁकु निनु मुन्‌ हेमाकृतिस्तोममै\nवॆलयु न्नागतिवाఁडु मुक्ति करुगुन्‌ वेदात्म नारायणा!\t78",
+      "translit": "Ma.\tkula maॆnnaṁ gaॊla dela yekulajuఁḍuṁ gotrābhimānābhilā\nṢalunajñānamu bāsi jñānamu madin sandhiñci śuddhātmuఁḍai\nYalarāraṁ barusambu soఁku ninu mun hemākṛtistomamai\nVaॆlayu nnāgativāఁḍu mukti karugun vedātma nārāyaṇā!\t78"
+    },
+    {
+      "label": "Passage 79",
+      "text": "म.\tनिरतानन्दयोगुलै नियतुलै निर्भाग्युलै नीचुलै\nकरुणाहीनमनस्कुलै मलिनुलै कष्टात्मुलै नष्टुलै\nपरुषव्याधिनिबद्धुलै पतितुलै भग्नाङ्गुलै म्रग्गुवा\nररय न्नि न्नॊगि नात्मयं दिडनिवा रब्जाक्ष नारायणा!\t79",
+      "translit": "Ma.\tniratānandayogulai niyatulai nirbhāgyulai nīculai\nKaruṇāhīnamanaskulai malinulai kaṣṭātmulai naṣṭulai\nParuṣavyādhinibaddhulai patitulai bhagnāṅgulai mragguvā\nRaraya nni nnaॊgi nātmayaṁ diḍanivā rabjākṣa nārāyaṇā!\t79"
+    },
+    {
+      "label": "Passage 80",
+      "text": "म.\tघनभोगास्पदुलै गतौघमतुलै कारुण्युलै मुक्तुलै\nधनकीर्तिप्रदुलै दयाभिरतुलै धर्मात्मुलै नित्युलै\nमनुजाधीश्वरुलै मनोजनिभुलै मान्यस्थुलै स्वस्थुलै\nयॊनर न्नॊप्पॆडुवारु नीपदरुचि न्नूहिञ्चु नारायणा!\t80",
+      "translit": "Ma.\tghanabhogāspadulai gataughamatulai kāruṇyulai muktulai\nDhanakīrtipradulai dayābhiratulai dharmātmulai nityulai\nManujādhīśvarulai manojanibhulai mānyasthulai svasthulai\nYaॊnara nnaॊppaॆḍuvāru nīpadaruci nnūhiñcu nārāyaṇā!\t80"
+    },
+    {
+      "label": "Passage 81",
+      "text": "म.\tविदिताम्नाय निकाय भूतमुललो विज्ञानसम्पत्कला\nस्पद योगीन्द्रमनस्सरोजमुललो ब्रह्मेन्द्रदिक्पालक\nत्रिदशव्रातकिरीटरत्नमुललो दीपिञ्चुचुन्नट्टि मी\nपदपद्मम्बुलु भावगेहमुन ने भाविन्तु नारायणा!\t81",
+      "translit": "Ma.\tviditāmnāya nikāya bhūtamulalo vijñānasampatkalā\nSpada yogīndramanassarojamulalo brahmendradikpālaka\nTridaśavrātakirīṭaratnamulalo dīpiñcucunnaṭṭi mī\nPadapadmambulu bhāvagehamuna ne bhāvintu nārāyaṇā!\t81"
+    },
+    {
+      "label": "Passage 82",
+      "text": "म.\tवॆलयन्‌ यौवनकालमन्दु मरुఁडुन्‌ वृद्धाप्यकालम्बुनन्‌\nबलुरोगम्बुलु नन्त्य मन्दु यमुఁडुं बाधिम्प नट्टैन यी\nपलुजन्मम्बुलु चाल दूलिति ननुं बालिम्पवे देव मी\nफलितानन्द दयावलोकनमु नापैఁ जूपु नारायणा!\t82",
+      "translit": "Ma.\tvaॆlayan yauvanakālamandu maruఁḍun vṛddhāpyakālambunan\nBalurogambulu nantya mandu yamuఁḍuṁ bādhimpa naṭṭaina yī\nPalujanmambulu cāla dūliti nanuṁ bālimpave deva mī\nPhalitānanda dayāvalokanamu nāpaiఁ jūpu nārāyaṇā!\t82"
+    },
+    {
+      "label": "Passage 83",
+      "text": "म.\tबलुकर्मायत पाशबन्धवितति\\न्‌ बाहापरिश्रेणिकि\\न्‌\nजलयन्त्रान्वित बन्धयातनगतिन्‌ संसारकूपम्बुलो\nनलरं द्रिम्मरुचुण्डु नन्नु नकटा! यार्तुण्डनै वेఁडॆदन्‌\nवॆलय न्नीकृपचेतఁ जेकॊनवॆ नन्‌ वेवेग नारायणा!\t83",
+      "translit": "Ma.\tbalukarmāyata pāśabandhavitati\\n bāhāpariśreṇiki\\n\nJalayantrānvita bandhayātanagatin saṁsārakūpambulo\nNalaraṁ drimmarucuṇḍu nannu nakaṭā! yārtuṇḍanai veఁḍaॆdan\nVaॆlaya nnīkṛpacetaఁ jekaॊnavaॆ nan vevega nārāyaṇā!\t83"
+    },
+    {
+      "label": "Passage 84",
+      "text": "म.\tममहङ्कार विकारसन्निभ महामत्तादि लोभान्धका\nरमुचे मुक्तिकि नेఁगुमार्ग मॆऋग\\न्‌ रा दिङ्क नालोन नी\nविमलापाङ्ग दया दिवाकररुचिन्‌ वॆल्गिम्पु मिम्पार नो\nकमलानन्द विहारवक्षललिता! कञ्जाक्ष! नारायणा!\t84",
+      "translit": "Ma.\tmamahaṅkāra vikārasannibha mahāmattādi lobhāndhakā\nRamuce muktiki neఁgumārga maॆṛga\\n rā diṅka nālona nī\nVimalāpāṅga dayā divākararucin vaॆlgimpu mimpāra no\nKamalānanda vihāravakṣalalitā! kañjākṣa! nārāyaṇā!\t84"
+    },
+    {
+      "label": "Passage 85",
+      "text": "म.\tपरिपन्धिक्रिय नॊत्ति वॆण्टఁ बडुनप्पापम्बुఁ दूलिञ्चि मी\nचरणाब्जस्थिति पञ्जरम्बु शरणेच्छं जॊच्चितिं गावुमी\nबिरुदुं जूडुमु मीरु सूडఁग भवद्भृत्युण्डु दुःखम्बुलं\nबॊरय न्नी कपकीर्ति गादॆ शरदम्भोजाक्ष नारायणा!\t85",
+      "translit": "Ma.\tparipandhikriya naॊtti vaॆṇṭaఁ baḍunappāpambuఁ dūliñci mī\nCaraṇābjasthiti pañjarambu śaraṇecchaṁ jaॊccitiṁ gāvumī\nBiruduṁ jūḍumu mīru sūḍaఁga bhavadbhṛtyuṇḍu duḥkhambulaṁ\nBaॊraya nnī kapakīrti gādaॆ śaradambhojākṣa nārāyaṇā!\t85"
+    },
+    {
+      "label": "Passage 86",
+      "text": "म.\tसतताचारमु सूनृतम्बु कृपयुन्‌ सत्यम्बुनुन्‌ शीलमुन्‌\nनतिशान्तत्वमु चित्तशुद्धिकरमु न्नध्यात्मयु\\न्‌ ध्यानमु\\न्‌\nधृतियुन्‌ धर्ममु सर्वजीवहितमुं दूरम्बु गाकुण्ड स\nम्मतिकिं जेरुव मीनिवाससुखमुन्‌ मानाथ नारायणा!\t86",
+      "translit": "Ma.\tsatatācāramu sūnṛtambu kṛpayun satyambunun śīlamun\nNatiśāntatvamu cittaśuddhikaramu nnadhyātmayu\\n dhyānamu\\n\nDhṛtiyun dharmamu sarvajīvahitamuṁ dūrambu gākuṇḍa sa\nMmatikiṁ jeruva mīnivāsasukhamun mānātha nārāyaṇā!\t86"
+    },
+    {
+      "label": "Passage 87",
+      "text": "म.\tभवनाशि\\न्‌ गय तुङ्गभद्र यमुन\\न्‌ भागीरथिं गृष्ण वे\nत्रवति न्नर्मद पॆन्न गौतमि पयोराशि न्वियद्गङ्ग यं\nदवगाहम्बुन नैन पुण्यमुलु बॆम्पारङ्ग नेఁ डिच्चट\\न्‌\nभवदङ्घ्रिस्मरणम्बुनं गलुगु पो पद्माक्ष नारायणा!\t87",
+      "translit": "Ma.\tbhavanāśi\\n gaya tuṅgabhadra yamuna\\n bhāgīrathiṁ gṛṣṇa ve\nTravati nnarmada paॆnna gautami payorāśi nviyadgaṅga yaṁ\nDavagāhambuna naina puṇyamulu baॆmpāraṅga neఁ ḍiccaṭa\\n\nBhavadaṅghrismaraṇambunaṁ galugu po padmākṣa nārāyaṇā!\t87"
+    },
+    {
+      "label": "Passage 88",
+      "text": "म.\tधर ग्रामाधिपु निण्टिदासुఁडु वॆसं दा द्रोहमुं जेसिनन्‌\nपरगं जॆल्लुट सूचि ती भुवनसम्पाद्युण्ड वैनट्टि मी\nवरदासावलि दासदासि ननि दुर्वारौघमुल्‌ जेसिति\\न्‌\nकरुणं जेकॊनि कावु मय्य त्रिजगत्कल्याण नारायणा!\t88",
+      "translit": "Ma.\tdhara grāmādhipu niṇṭidāsuఁḍu vaॆsaṁ dā drohamuṁ jesinan\nParagaṁ jaॆlluṭa sūci tī bhuvanasampādyuṇḍa vainaṭṭi mī\nVaradāsāvali dāsadāsi nani durvāraughamul jesiti\\n\nKaruṇaṁ jekaॊni kāvu mayya trijagatkalyāṇa nārāyaṇā!\t88"
+    },
+    {
+      "label": "Passage 89",
+      "text": "म.\tगणुतिम्प\\न्‌ बहुधर्मशास्त्रनिगमौघं बॆप्पुडु न्नि न्नका\nरणबन्धुं डनि चॆप्प नत्तॆऱఁगु दूरं बन्दकुण्डङ्ग ने\nब्रणतुल्‌ जेसॆदఁ गॊन्त यैनఁ गणुतिम्पं बाडि लेकुण्डिनन्‌\nऋणमा नानुति नीवु श्रीपतिवि नी के लप्पु? नारायणा!\t89",
+      "translit": "Ma.\tgaṇutimpa\\n bahudharmaśāstranigamaughaṁ baॆppuḍu nni nnakā\nRaṇabandhuṁ ḍani caॆppa nattaॆraఁgu dūraṁ bandakuṇḍaṅga ne\nBraṇatul jesaॆdaఁ gaॊnta yainaఁ gaṇutimpaṁ bāḍi lekuṇḍinan\nṚṇamā nānuti nīvu śrīpativi nī ke lappu? nārāyaṇā!\t89"
+    },
+    {
+      "label": "Passage 90",
+      "text": "म.\tकरिनाथुण्डु जलग्रहग्रहण दुःखाक्रान्तुఁडै यीश मी\nशरणं बन्नఁ गृशानु भानुशततेजस्फूर्ति यैनट्टि मी\nकरचक्रम्बुन नक्रकण्ठमु वॆस\\न्‌ खण्डिञ्चि मिञ्चॆं दया\nपरसद्भक्त भयानक प्रकर सत्प्राकट्य नारायणा!\t90",
+      "translit": "Ma.\tkarināthuṇḍu jalagrahagrahaṇa duḥkhākrāntuఁḍai yīśa mī\nŚaraṇaṁ bannaఁ gṛśānu bhānuśatatejasphūrti yainaṭṭi mī\nKaracakrambuna nakrakaṇṭhamu vaॆsa\\n khaṇḍiñci miñcaॆṁ dayā\nParasadbhakta bhayānaka prakara satprākaṭya nārāyaṇā!\t90"
+    },
+    {
+      "label": "Passage 91",
+      "text": "शा.\tएभावम्बुन नि\\न्‌ दलञ्चॆ गजयूधेन्द्रुण्डु आपन्नुఁडै\nयेभावम्बुन द्रौप दय्यॆड रमाधीशा यनॆ न्वायसं\nबेभावम्बुन नीशरण्य मनॆनो यी नी कृपादृष्टिचे\nनाभावम्बुन नीतलम्पुఁ गलुग न्ना किम्मु नारायणा!\t91",
+      "translit": "Śā.\tebhāvambuna ni\\n dalañcaॆ gajayūdhendruṇḍu āpannuఁḍai\nYebhāvambuna draupa dayyaॆḍa ramādhīśā yanaॆ nvāyasaṁ\nBebhāvambuna nīśaraṇya manaॆno yī nī kṛpādṛṣṭice\nNābhāvambuna nītalampuఁ galuga nnā kimmu nārāyaṇā!\t91"
+    },
+    {
+      "label": "Passage 92",
+      "text": "शा.\tनीलग्रीवुఁडु चेतिपुन्क विडिचॆ न्नीयिन्ति भिक्षम्बुन\\न्‌\nनीलग्रीवुఁडु यीश्वराख्यఁ दनरॆ न्नीनामजप्यम्बुनन्‌\nनीलग्रीवुఁडु मिञ्चि त्रुञ्चॆఁ बुरमुल्‌ नीप्रापु सेविञ्चिनन्‌\nनीलग्रीव मुखाब्जभास्कर कृपानित्यात्म नारायणा!\t92",
+      "translit": "Śā.\tnīlagrīvuఁḍu cetipunka viḍicaॆ nnīyinti bhikṣambuna\\n\nNīlagrīvuఁḍu yīśvarākhyaఁ danaraॆ nnīnāmajapyambunan\nNīlagrīvuఁḍu miñci truñcaॆఁ buramul nīprāpu seviñcinan\nNīlagrīva mukhābjabhāskara kṛpānityātma nārāyaṇā!\t92"
+    },
+    {
+      "label": "Passage 93",
+      "text": "म.\tनिनु वर्णिम्पनिवाఁडु मूఁग मदिलो नीनाममुन्‌ वीनुल\\न्‌\nविनि मोदिम्पनिवाఁडु चॆव्डु मरि नि\\न्‌ वेड्क\\न्‌ मनोवीथिनि\\न्‌\nगनि पूजिम्पनिवाఁडु नाशकरुఁडौ कर्मक्रियारम्भुఁडै\nतनलोఁ गाननिवाఁडु नीचमति पो तत्वज्ञ नारायणा!\t93",
+      "translit": "Ma.\tninu varṇimpanivāఁḍu mūఁga madilo nīnāmamun vīnula\\n\nVini modimpanivāఁḍu caॆvḍu mari ni\\n veḍka\\n manovīthini\\n\nGani pūjimpanivāఁḍu nāśakaruఁḍau karmakriyārambhuఁḍai\nTanaloఁ gānanivāఁḍu nīcamati po tatvajña nārāyaṇā!\t93"
+    },
+    {
+      "label": "Passage 94",
+      "text": "म.\tनिनु वर्णिम्पनि नीचबन्धमति दा निर्मग्नमूढात्मुఁडै\nपॆनुदैवम्बुलఁ गोरि ता मनमुनन्‌ सेविञ्चुचन्दम्बु ता\nनवलं बारिन भूतियन्दु वॆलय न्नाज्याहुतुल्‌ पूनि वे\nल्चिन चन्दम्बुन व्यर्थमै तनरु जू चिद्रूप नारायणा!\t94",
+      "translit": "Ma.\tninu varṇimpani nīcabandhamati dā nirmagnamūḍhātmuఁḍai\nPaॆnudaivambulaఁ gori tā manamunan seviñcucandambu tā\nNavalaṁ bārina bhūtiyandu vaॆlaya nnājyāhutul pūni ve\nLcina candambuna vyarthamai tanaru jū cidrūpa nārāyaṇā!\t94"
+    },
+    {
+      "label": "Passage 95",
+      "text": "म.\tनिनु वर्णिम्पनि जिह्व दाఁ बदटिका? नीलाभ्रदेहाङ्गका\nनिनु नालिम्पनि चॆव्लु दाఁ बदटिका? नीरेजपत्रेक्षणा\nनिनुఁ बूजिम्पनि केलु दाఁ बदटिका? निर्वाहकक्ष्मातला\nनिनुఁ जिन्तिम्पनि यात्म दाఁ बदटिका? निर्वाण नारायणा!\t95",
+      "translit": "Ma.\tninu varṇimpani jihva dāఁ badaṭikā? nīlābhradehāṅgakā\nNinu nālimpani caॆvlu dāఁ badaṭikā? nīrejapatrekṣaṇā\nNinuఁ būjimpani kelu dāఁ badaṭikā? nirvāhakakṣmātalā\nNinuఁ jintimpani yātma dāఁ badaṭikā? nirvāṇa nārāyaṇā!\t95"
+    },
+    {
+      "label": "Passage 96",
+      "text": "शा.\tनीवे तल्लिवि नीवॆ तण्ड्रि वरय न्नीवे जगन्नाथुఁडौ\nनीवे निश्चलबान्धवुण्ड वरय न्नीवे मुनिस्तुत्युఁडौ\nनीवे शङ्करमूलमन्त्र मरयन्‌ नीवे जगत्कर्तवुन्‌\nनीवे दिक्कनुवारि वारलॆ कडु न्नीवारु नारायणा!\t96",
+      "translit": "Śā.\tnīve tallivi nīvaॆ taṇḍri varaya nnīve jagannāthuఁḍau\nNīve niścalabāndhavuṇḍa varaya nnīve munistutyuఁḍau\nNīve śaṅkaramūlamantra marayan nīve jagatkartavun\nNīve dikkanuvāri vāralaॆ kaḍu nnīvāru nārāyaṇā!\t96"
+    },
+    {
+      "label": "Passage 97",
+      "text": "म.\tअपराधम्बुलु निन्नु नम्मि विनु मे नाजन्मपर्यन्तमु\\न्‌\nविपरीतम्बुगఁ जेसिनाఁड निఁक नीवे दिक्कु नालोनिकि\\न्‌\nगपटं बिन्तयु लेक दण्डधरुकुं गट्टीक रक्षिम्पु मी\nकृपकुं बात्रुఁड नय्य धर्मपुरि लक्ष्मीनाथ नारायणा!\t97",
+      "translit": "Ma.\taparādhambulu ninnu nammi vinu me nājanmaparyantamu\\n\nViparītambugaఁ jesināఁḍa niఁka nīve dikku nāloniki\\n\nGapaṭaṁ bintayu leka daṇḍadharukuṁ gaṭṭīka rakṣimpu mī\nKṛpakuṁ bātruఁḍa nayya dharmapuri lakṣmīnātha nārāyaṇā!\t97"
+    },
+    {
+      "label": "Passage 98",
+      "text": "शा.\tचॆल्लं जेसिति पातकम्बुलु मदि\\न्‌ श्रीनाथ मीनाममुल्‌\nपॊल्लुल्‌ बोवनि नम्मि पद्यशतमुन्‌ बूर्णम्बुगाఁ जॆप्पितिन्‌\nचॆल्लम्बो ननु नम्मॆ वीఁडनि दयं जेपट्टि रक्षिम्पुमी\nतल्लिं दण्ड्रियु नीवु गाक यॊरुले तर्किम्प नारायणा!\t98",
+      "translit": "Śā.\tcaॆllaṁ jesiti pātakambulu madi\\n śrīnātha mīnāmamul\nPaॊllul bovani nammi padyaśatamun būrṇambugāఁ jaॆppitin\nCaॆllambo nanu nammaॆ vīఁḍani dayaṁ jepaṭṭi rakṣimpumī\nTalliṁ daṇḍriyu nīvu gāka yaॊrule tarkimpa nārāyaṇā!\t98"
+    },
+    {
+      "label": "Passage 99",
+      "text": "म.\tनरसिं हाच्युत वासुदेव विकसन्नालीकपत्राक्ष भू\nधर गोविन्द मुकुन्द केशव जगत्त्रा ताहितल्पाम्बुजो\nदर दामोदर तार्क्ष्यवाहन महादैत्यारि वैकुण्ठमं\nदिर पीताम्बर भक्तवत्सल कृपन्‌ दीविम्पु नारायणा!\t99",
+      "translit": "Ma.\tnarasiṁ hācyuta vāsudeva vikasannālīkapatrākṣa bhū\nDhara govinda mukunda keśava jagattrā tāhitalpāmbujo\nDara dāmodara tārkṣyavāhana mahādaityāri vaikuṇṭhamaṁ\nDira pītāmbara bhaktavatsala kṛpan dīvimpu nārāyaṇā!\t99"
+    },
+    {
+      "label": "Passage 100",
+      "text": "म.\tकडकण्टं गडलेनि सम्पद लॊगिं गाविम्पु लक्ष्मीश पा\nल्कडलिन्‌ बन्नगशायिवै भुवनमुल्‌ गल्पिञ्चु सत्पुत्रुनि\\न्‌\nबॊडम\\न्‌ जेसिन नाभिपङ्कज जगत्पुण्यात्म भागीरथी\nपडतिं गन्न पदारविन्दमुल ने भाविन्तु नारायणा!\t100",
+      "translit": "Ma.\tkaḍakaṇṭaṁ gaḍaleni sampada laॊgiṁ gāvimpu lakṣmīśa pā\nLkaḍalin bannagaśāyivai bhuvanamul galpiñcu satputruni\\n\nBaॊḍama\\n jesina nābhipaṅkaja jagatpuṇyātma bhāgīrathī\nPaḍatiṁ ganna padāravindamula ne bhāvintu nārāyaṇā!\t100"
+    },
+    {
+      "label": "Passage 101",
+      "text": "म.\tतपमुल्‌ मन्त्रसमस्तयज्ञफलमुल्‌ दानक्रियारम्भमुल्‌\nजपमुल्‌ पुण्यसुतीर्थसेवफलमुल्‌ सद्वेदविज्ञानमु\\न्‌\nउपवासव्रतशीलकर्मफलमुल्‌ ऒप्पार निन्नात्मलो\nनुपमिम्पं गलवारिके गलुगु वेयु न्नेल नारायणा!\t101",
+      "translit": "Ma.\ttapamul mantrasamastayajñaphalamul dānakriyārambhamul\nJapamul puṇyasutīrthasevaphalamul sadvedavijñānamu\\n\nUpavāsavrataśīlakarmaphalamul ऒppāra ninnātmalo\nNupamimpaṁ galavārike galugu veyu nnela nārāyaṇā!\t101"
+    },
+    {
+      "label": "Passage 102",
+      "text": "शा.\tश्रीनारायण यन्नఁ जालु दुरितश्रेणि न्निवारिम्पఁगा\nनानन्दस्थिति गल्गु नञ्चु निगमार्थानेक मॆल्लप्पुडु\\न्‌\nनानाभङ्गुलఁ जॆप्प नेनु विनि श्रीनारायणा यञ्चु नि\nन्ने ने नॆप्पुडु गॊल्तु ब्रोवఁ गदॆ तण्ड्री नन्नु नारायणा!\t102",
+      "translit": "Śā.\tśrīnārāyaṇa yannaఁ jālu duritaśreṇi nnivārimpaఁgā\nNānandasthiti galgu nañcu nigamārthāneka maॆllappuḍu\\n\nNānābhaṅgulaఁ jaॆppa nenu vini śrīnārāyaṇā yañcu ni\nNne ne naॆppuḍu gaॊltu brovaఁ gadaॆ taṇḍrī nannu nārāyaṇā!\t102"
+    },
+    {
+      "label": "Passage 103",
+      "text": "म.\tकलिताघौघ विनाशकारि यगुचुं गैवल्यसन्धायियै\nनलि नॊप्पारॆडु मन्त्रराज मगु नीनामम्बु प्रेमम्बुन\\न्‌\nअलर न्नॆव्वनि वाक्कुनं बॊरयदो यन्नीचु देहम्बु दा\nवॆलय\\न्‌ भूरुहकोटरं बदिय सू वेदात्म नारायणा!\t103",
+      "translit": "Ma.\tkalitāghaugha vināśakāri yagucuṁ gaivalyasandhāyiyai\nNali naॊppāraॆḍu mantrarāja magu nīnāmambu premambuna\\n\nAlara nnaॆvvani vākkunaṁ baॊrayado yannīcu dehambu dā\nVaॆlaya\\n bhūruhakoṭaraṁ badiya sū vedātma nārāyaṇā!\t103"
+    },
+    {
+      "label": "Passage 104",
+      "text": "म.\tरमणीयम्बुग नादिमम्बु नवतारम्बु\\न्‌ भवद्दिव्यरू\nपमु नामामृतमु\\न्‌ दलम्प दशकप्रा प्तय्यॆఁ गृष्णावता\nरमु सुज्ञानमु मोक्षमु\\न्‌ द्विविधसम्प्राप्ति\\न्‌ शतान्ध्राख्य का\nव्यमु नर्पिञ्चिति मीपदाब्जमुलकु\\न्‌ वैकुण्ठ नारायणा!\t104",
+      "translit": "Ma.\tramaṇīyambuga nādimambu navatārambu\\n bhavaddivyarū\nPamu nāmāmṛtamu\\n dalampa daśakaprā ptayyaॆఁ gṛṣṇāvatā\nRamu sujñānamu mokṣamu\\n dvividhasamprāpti\\n śatāndhrākhya kā\nVyamu narpiñciti mīpadābjamulaku\\n vaikuṇṭha nārāyaṇā!\t104"
+    },
+    {
+      "label": "Passage 105",
+      "text": "शा.\tनीमूर्तुल्‌ गन नीकथल्‌ विनఁ दुदि\\न्‌ नी पाद निर्माल्यनि\nष्ठामोदम्बु नॆऋङ्ग, नीचरणातोयं बाड, नैवेद्यमुल्‌\nनीमं बॊप्प भजिम्प नीजपमु वर्णिम्प\\न्‌ गृपं जेयवे\nश्री मिञ्च\\न्‌ बहुजन्म जन्ममुलकु\\न्‌ श्रीयादिनारायणा!\t105",
+      "translit": "Śā.\tnīmūrtul gana nīkathal vinaఁ dudi\\n nī pāda nirmālyani\nṢṭhāmodambu naॆṛṅga, nīcaraṇātoyaṁ bāḍa, naivedyamul\nNīmaṁ baॊppa bhajimpa nījapamu varṇimpa\\n gṛpaṁ jeyave\nŚrī miñca\\n bahujanma janmamulaku\\n śrīyādinārāyaṇā!\t105"
+    }
+  ]
+}

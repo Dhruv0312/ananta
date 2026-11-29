@@ -1,0 +1,36 @@
+{
+  "id": "maya-panchakam",
+  "slug": "maya-panchakam",
+  "title": "Maya Panchakam",
+  "sanskritTitle": "माया पञ्चकं",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "निरुपमनित्यनिरंशकेऽप्यखण्डे –\nमयि चिति सर्वविकल्पनादिशून्ये ।\nघटयति जगदीशजीवभेदं –\nत्वघटितघटनापटीयसी माया ॥ 1 ॥",
+      "translit": "Nirupamanityaniraṁśake’pyakhaṇḍe –\nMayi citi sarvavikalpanādiśūnye |\nGhaṭayati jagadīśajīvabhedaṁ –\nTvaghaṭitaghaṭanāpaṭīyasī māyā || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "श्रुतिशतनिगमान्तशोधकान-\nप्यहह धनादिनिदर्शनेन सद्यः ।\nकलुषयति चतुष्पदाद्यभिन्ना-\nनघटितघटनापटीयसी माया ॥ 2 ॥",
+      "translit": "Śrutiśatanigamāntaśodhakāna-\nPyahaha dhanādinidarśanena sadyaḥ |\nKaluṣayati catuṣpadādyabhinnā-\nNaghaṭitaghaṭanāpaṭīyasī māyā || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सुखचिदखण्डविबोधमद्वितीयं –\nवियदनलादिविनिर्मिते नियोज्य ।\nभ्रमयति भवसागरे नितान्तं –\nत्वघटितघटनापटीयसी माया ॥ 3 ॥",
+      "translit": "Sukhacidakhaṇḍavibodhamadvitīyaṁ –\nViyadanalādivinirmite niyojya |\nBhramayati bhavasāgare nitāntaṁ –\nTvaghaṭitaghaṭanāpaṭīyasī māyā || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "अपगतगुणवर्णजातिभेदे –\nसुखचिति विप्रविडाद्यहङ्कृतिं च ।\nस्फुटयति सुतदारगेहमोहं –\nत्वघटितघटनापटीयसी माया ॥ 4 ॥",
+      "translit": "Apagataguṇavarṇajātibhede –\nSukhaciti vipraviḍādyahaṅkṛtiṁ ca |\nSphuṭayati sutadāragehamohaṁ –\nTvaghaṭitaghaṭanāpaṭīyasī māyā || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "विधिहरिहरविभेदमप्यखण्डे –\nबत विरचय्य बुधानपि प्रकामम् ।\nभ्रमयति हरिहरभेदभावा-\nनघटितघटनापटीयसी माया ॥ 5 ॥",
+      "translit": "Vidhihariharavibhedamapyakhaṇḍe –\nBata viracayya budhānapi prakāmam |\nBhramayati hariharabhedabhāvā-\nNaghaṭitaghaṭanāpaṭīyasī māyā || 5 ||"
+    }
+  ]
+}

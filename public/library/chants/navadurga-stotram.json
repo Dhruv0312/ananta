@@ -1,0 +1,51 @@
+{
+  "id": "navadurga-stotram",
+  "slug": "navadurga-stotram",
+  "title": "Navadurga Stotram",
+  "sanskritTitle": "नवदुर्गा स्तॊत्रम्",
+  "deity": "Goddess Devi",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ईश्वर उवाच ।",
+      "translit": "Īśvara uvāca |"
+    },
+    {
+      "label": "Passage 2",
+      "text": "शृणु देवि प्रवक्ष्यामि कवचं सर्वसिद्धिदम् ।\nपठित्वा पाठयित्वा च नरो मुच्येत सङ्कटात् ॥ 1 ॥",
+      "translit": "Śṛṇu devi pravakṣyāmi kavacaṁ sarvasiddhidam |\nPaṭhitvā pāṭhayitvā ca naro mucyeta saṅkaṭāt || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अज्ञात्वा कवचं देवि दुर्गामन्त्रं च यो जपेत् ।\nन चाप्नोति फलं तस्य परं च नरकं व्रजेत् ॥ 2 ॥",
+      "translit": "Ajñātvā kavacaṁ devi durgāmantraṁ ca yo japet |\nNa cāpnoti phalaṁ tasya paraṁ ca narakaṁ vrajet || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "उमादेवी शिरः पातु ललाटे शूलधारिणी ।\nचक्षुषी खेचरी पातु कर्णौ चत्वरवासिनी ॥ 3 ॥",
+      "translit": "Umādevī śiraḥ pātu lalāṭe śūladhāriṇī |\nCakṣuṣī khecarī pātu karṇau catvaravāsinī || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "सुगन्धा नासिकं पातु वदनं सर्वधारिणी ।\nजिह्वां च चण्डिकादेवी ग्रीवां सौभद्रिका तथा ॥ 4 ॥",
+      "translit": "Sugandhā nāsikaṁ pātu vadanaṁ sarvadhāriṇī |\nJihvāṁ ca caṇḍikādevī grīvāṁ saubhadrikā tathā || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "अशोकवासिनी चेतो द्वौ बाहू वज्रधारिणी ।\nहृदयं ललितादेवी उदरं सिंहवाहिनी ॥ 5 ॥",
+      "translit": "Aśokavāsinī ceto dvau bāhū vajradhāriṇī |\nHṛdayaṁ lalitādevī udaraṁ siṁhavāhinī || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "कटिं भगवती देवी द्वावूरू विन्ध्यवासिनी ।\nमहाबला च जङ्घे द्वे पादौ भूतलवासिनी ॥ 6 ॥",
+      "translit": "Kaṭiṁ bhagavatī devī dvāvūrū vindhyavāsinī |\nMahābalā ca jaṅghe dve pādau bhūtalavāsinī || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "एवं स्थिताऽसि देवि त्वं त्रैलोक्ये रक्षणात्मिका ।\nरक्ष मां सर्वगात्रेषु दुर्गे देवि नमोऽस्तु ते ॥ 7 ॥",
+      "translit": "Evaṁ sthitā’si devi tvaṁ trailokye rakṣaṇātmikā |\nRakṣa māṁ sarvagātreṣu durge devi namo’stu te || 7 ||"
+    }
+  ]
+}

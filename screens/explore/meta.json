@@ -1,0 +1,18 @@
+﻿{
+    "deviceType":  "DESKTOP",
+    "height":  "5978",
+    "htmlCode":  {
+                     "downloadUrl":  "https://stitch.googleapis.com/v1/projects/4897269085292579315/files/5420492120364770392:download",
+                     "mimeType":  "text/html",
+                     "name":  "projects/4897269085292579315/files/5420492120364770392"
+                 },
+    "name":  "projects/4897269085292579315/screens/8b06aa49473d44e99b7edd5f56532c70",
+    "screenType":  "DESIGN",
+    "screenshot":  {
+                       "downloadUrl":  "https://stitch.googleapis.com/v1/projects/4897269085292579315/files/7551048559028158371:download",
+                       "mimeType":  "image/jpeg",
+                       "name":  "projects/4897269085292579315/files/7551048559028158371"
+                   },
+    "title":  "Explore",
+    "width":  "2560"
+}

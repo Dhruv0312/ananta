@@ -1,0 +1,56 @@
+{
+  "id": "madhurashtakam",
+  "slug": "madhurashtakam",
+  "title": "Madhurashtakam",
+  "sanskritTitle": "मधुराष्टकम्",
+  "deity": "Lord Krishna",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अधरं मधुरं वदनं मधुरं\nनयनं मधुरं हसितं मधुरम् ।\nहृदयं मधुरं गमनं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 1 ॥",
+      "translit": "Adharaṁ madhuraṁ vadanaṁ madhuraṁ\nNayanaṁ madhuraṁ hasitaṁ madhuram |\nHṛdayaṁ madhuraṁ gamanaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वचनं मधुरं चरितं मधुरं\nवसनं मधुरं वलितं मधुरम् ।\nचलितं मधुरं भ्रमितं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 2 ॥",
+      "translit": "Vacanaṁ madhuraṁ caritaṁ madhuraṁ\nVasanaṁ madhuraṁ valitaṁ madhuram |\nCalitaṁ madhuraṁ bhramitaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "वेणु-र्मधुरो रेणु-र्मधुरः\nपाणि-र्मधुरः पादौ मधुरौ ।\nनृत्यं मधुरं सख्यं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 3 ॥",
+      "translit": "Veṇu-rmadhuro reṇu-rmadhuraḥ\nPāṇi-rmadhuraḥ pādau madhurau |\nNṛtyaṁ madhuraṁ sakhyaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "गीतं मधुरं पीतं मधुरं\nभुक्तं मधुरं सुप्तं मधुरम् ।\nरूपं मधुरं तिलकं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 4 ॥",
+      "translit": "Gītaṁ madhuraṁ pītaṁ madhuraṁ\nBhuktaṁ madhuraṁ suptaṁ madhuram |\nRūpaṁ madhuraṁ tilakaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "करणं मधुरं तरणं मधुरं\nहरणं मधुरं स्मरणं मधुरम् ।\nवमितं मधुरं शमितं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 5 ॥",
+      "translit": "Karaṇaṁ madhuraṁ taraṇaṁ madhuraṁ\nHaraṇaṁ madhuraṁ smaraṇaṁ madhuram |\nVamitaṁ madhuraṁ śamitaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गुञ्जा मधुरा माला मधुरा\nयमुना मधुरा वीची मधुरा ।\nसलिलं मधुरं कमलं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 6 ॥",
+      "translit": "Guñjā madhurā mālā madhurā\nYamunā madhurā vīcī madhurā |\nSalilaṁ madhuraṁ kamalaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "गोपी मधुरा लीला मधुरा\nयुक्तं मधुरं मुक्तं मधुरम् ।\nदृष्टं मधुरं शिष्टं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 7 ॥",
+      "translit": "Gopī madhurā līlā madhurā\nYuktaṁ madhuraṁ muktaṁ madhuram |\nDṛṣṭaṁ madhuraṁ śiṣṭaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "गोपा मधुरा गावो मधुरा\nयष्टि र्मधुरा सृष्टि र्मधुरा ।\nदलितं मधुरं फलितं मधुरं\nमधुराधिपतेरखिलं मधुरम् ॥ 8 ॥",
+      "translit": "Gopā madhurā gāvo madhurā\nYaṣṭi rmadhurā sṛṣṭi rmadhurā |\nDalitaṁ madhuraṁ phalitaṁ madhuraṁ\nMadhurādhipaterakhilaṁ madhuram || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "॥ इति श्रीमद्वल्लभाचार्यविरचितं मधुराष्टकं सम्पूर्णम् ॥",
+      "translit": "|| iti śrīmadvallabhācāryaviracitaṁ madhurāṣṭakaṁ sampūrṇam ||"
+    }
+  ]
+}

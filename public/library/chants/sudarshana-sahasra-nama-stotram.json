@@ -1,0 +1,831 @@
+{
+  "id": "sudarshana-sahasra-nama-stotram",
+  "slug": "sudarshana-sahasra-nama-stotram",
+  "title": "Sudarshana Sahasra Nama Stotram",
+  "sanskritTitle": "सुदर्शन सहस्र नाम स्तोत्रम्",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "श्री गणेशाय नमः ॥",
+      "translit": "Śrī gaṇeśāya namaḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "श्रीसुदर्शन परब्रह्मणे नमः ॥",
+      "translit": "Śrīsudarśana parabrahmaṇe namaḥ ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अथ श्रीसुदर्शन सहस्रनाम स्तोत्रम् ॥",
+      "translit": "Atha śrīsudarśana sahasranāma stotram ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "कैलासशिखरे रम्ये मुक्तामाणिक्य मण्डपे ।\nरक्तसिंहासनासीनं प्रमथैः परिवारितम् ॥ 1॥",
+      "translit": "Kailāsaśikhare ramye muktāmāṇikya maṇḍape |\nRaktasiṁhāsanāsīnaṁ pramathaiḥ parivāritam || 1 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "बद्धाञ्जलिपुटा भूत्वा पप्रच्छ विनयान्विता ।\nभर्तारं सर्वधर्मज्ञं पार्वती परमेश्वरम् ॥ 2॥",
+      "translit": "Baddhāñjalipuṭā bhūtvā papraccha vinayānvitā |\nBhartāraṁ sarvadharmajñaṁ pārvatī parameśvaram || 2 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "पार्वती --\nयत् त्वयोक्तं जगन्नाथ सुभ्रुशं क्षेममिच्छताम् ।\nसौदर्शनं रुते शास्त्रं नास्तिचान्यदिति प्रभो ॥ 3॥",
+      "translit": "Pārvatī --\nYat tvayoktaṁ jagannātha subhruśaṁ kṣemamicchatām |\nSaudarśanaṁ rute śāstraṁ nāsticānyaditi prabho || 3 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "तत्र काचित् विवक्षास्थि तमर्थं प्रति मे प्रभो ।\nएवमुक्तस्त्वहिर्बुद्ध्न्यः पार्वतीं प्रत्युवाच ताम् ॥ 4॥",
+      "translit": "Tatra kācit vivakṣāsthi tamarthaṁ prati me prabho |\nEvamuktastvahirbuddhnyaḥ pārvatīṁ pratyuvāca tām || 4 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "अहिर्बुद्ध्न्य --\nसंशयो यदि ते तत्र तं ब्रूहि त्वं वरानने ।\nइत्येवमुक्ता गिरिजा गिरिशेन महात्मना ॥ 5॥",
+      "translit": "Ahirbuddhnya --\nSaṁśayo yadi te tatra taṁ brūhi tvaṁ varānane |\nItyevamuktā girijā giriśena mahātmanā || 5 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "पुनः प्रोवाच सर्वज्ञं ज्ञानमुद्राधरं पतिम् ॥",
+      "translit": "Punaḥ provāca sarvajñaṁ jñānamudrādharaṁ patim ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "पार्वत्युवाच --\nलोके सौदर्शनं मन्त्रं यन्त्रन्तत्तत् प्रयोगवत् ॥ 6॥",
+      "translit": "Pārvatyuvāca --\nLoke saudarśanaṁ mantraṁ yantrantattat prayogavat || 6 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "सर्वं विज्ञातुमभ्यत्र यथावत् समनुष्ठितुम् ।\nअतिवेलमशक्तानां तं मार्गं भृशमीछ्ताम् ॥ 7॥",
+      "translit": "Sarvaṁ vijñātumabhyatra yathāvat samanuṣṭhitum |\nAtivelamaśaktānāṁ taṁ mārgaṁ bhṛśamīchtām || 7 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "को मार्गः का कथिस्तेषां कार्यसिद्धिः कथं भवेत् ।\nएतन्मे ब्रूहि लोकेश त्वदन्यः को वदेतमुम् ॥ 8॥",
+      "translit": "Ko mārgaḥ kā kathisteṣāṁ kāryasiddhiḥ kathaṁ bhavet |\nEtanme brūhi lokeśa tvadanyaḥ ko vadetamum || 8 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "ईश्वर उवाच --\nअहं ते कथयिश्यामि सर्व सिद्धिकरं शुभम् ।\nअनायासेन यज्जप्त्वा नरस्सिद्धिमवाप्नुयात् ॥ 9॥",
+      "translit": "Īśvara uvāca --\nAhaṁ te kathayiśyāmi sarva siddhikaraṁ śubham |\nAnāyāsena yajjaptvā narassiddhimavāpnuyāt || 9 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "तश्च सौदर्शनं दिव्यं गुह्यं नामसहस्रकम् ।\nनियमात् पठतां नॄणां चिन्तितार्थ प्रदायकम् ॥ 10॥",
+      "translit": "Taśca saudarśanaṁ divyaṁ guhyaṁ nāmasahasrakam |\nNiyamāt paṭhatāṁ nṝṇāṁ cintitārtha pradāyakam || 10 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "तस्य नामसहस्रस्य सोऽहमेव ऋषिः स्मृतः ।\nछन्दोनुष्टुप् देवता तु परमात्मा सुदर्शनः ॥ 11॥",
+      "translit": "Tasya nāmasahasrasya so’hameva ṛṣiḥ smṛtaḥ |\nChandonuṣṭup devatā tu paramātmā sudarśanaḥ || 11 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "श्रीं बीजं ह्रीं तु शक्तिस्सा क्लीं कीलकमुदाहृतम् ।\nसमस्ताभीष्ट सिध्यर्थे विनियोग उदाहृतः ॥ 12॥",
+      "translit": "Śrīṁ bījaṁ hrīṁ tu śaktissā klīṁ kīlakamudāhṛtam |\nSamastābhīṣṭa sidhyarthe viniyoga udāhṛtaḥ || 12 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "शङ्खं चक्रं च चापादि ध्यानमस्य समीरितम् ॥",
+      "translit": "Śaṅkhaṁ cakraṁ ca cāpādi dhyānamasya samīritam ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "ध्यानं --\nशङ्खं चक्रं च चापं परशुमसिमिशुं शूल पाशाङ्कुशाब्जम्\nबिभ्राणं वज्रखेटौ हल मुसल गदा कुन्दमत्युग्र दंष्ट्रम् ।\nज्वाला केशं त्रिनेत्रं ज्वल दलननिभं हार केयूर भूषम्\nध्यायेत् षट्कोण संस्थं सकल रिपुजन प्राण संहारि चक्रम् ॥",
+      "translit": "Dhyānaṁ --\nŚaṅkhaṁ cakraṁ ca cāpaṁ paraśumasimiśuṁ śūla pāśāṅkuśābjam\nBibhrāṇaṁ vajrakheṭau hala musala gadā kundamatyugra daṁṣṭram |\nJvālā keśaṁ trinetraṁ jvala dalananibhaṁ hāra keyūra bhūṣam\nDhyāyet ṣaṭkoṇa saṁsthaṁ sakala ripujana prāṇa saṁhāri cakram ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "॥ हरिः ओम् ॥",
+      "translit": "|| hariḥ om ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "श्रीचक्रः श्रीकरः श्रीशः श्रीविष्णुः श्रीविभावनः ।\nश्रीमदान्त्य हरः श्रीमान् श्रीवत्सकृत लक्षणः ॥ 1॥",
+      "translit": "Śrīcakraḥ śrīkaraḥ śrīśaḥ śrīviṣṇuḥ śrīvibhāvanaḥ |\nŚrīmadāntya haraḥ śrīmān śrīvatsakṛta lakṣaṇaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "श्रीनिधिः श्रीवरः स्रग्वी श्रीलक्ष्मी करपूजितः ।\nश्रीरतः श्रीविभुः सिन्धुकन्यापतिः अधोक्षजः ॥ 2॥",
+      "translit": "Śrīnidhiḥ śrīvaraḥ sragvī śrīlakṣmī karapūjitaḥ |\nŚrīrataḥ śrīvibhuḥ sindhukanyāpatiḥ adhokṣajaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "अच्युतश्चाम्बुजग्रीवः सहस्रारः सनातनः ।\nसमर्चितो वेदमूर्तिः समतीत सुराग्रजः ॥ 3॥",
+      "translit": "Acyutaścāmbujagrīvaḥ sahasrāraḥ sanātanaḥ |\nSamarcito vedamūrtiḥ samatīta surāgrajaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "षट्कोण मध्यगो वीरः सर्वगोऽष्टभुजः प्रभुः ।\nचण्डवेगो भीमरवः शिपिविष्टार्चितो हरिः ॥ 4॥",
+      "translit": "Ṣaṭkoṇa madhyago vīraḥ sarvago’ṣṭabhujaḥ prabhuḥ |\nCaṇḍavego bhīmaravaḥ śipiviṣṭārcito hariḥ || 4 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "शाश्वतः सकलः श्यामः श्यामलः शकटार्थनः ।\nदैत्यारिः शारदस्कन्धः सकटाक्षः शिरीषगः ॥ 5॥",
+      "translit": "Śāśvataḥ sakalaḥ śyāmaḥ śyāmalaḥ śakaṭārthanaḥ |\nDaityāriḥ śāradaskandhaḥ sakaṭākṣaḥ śirīṣagaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "शरपारिर्भक्तवश्यः शशाङ्को वामनोव्ययः ।\nवरूथीवारिजः कञ्जलोचनो वसुधादिपः ॥ 6॥",
+      "translit": "Śarapārirbhaktavaśyaḥ śaśāṅko vāmanovyayaḥ |\nVarūthīvārijaḥ kañjalocano vasudhādipaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "वरेण्यो वाहनोऽनन्तः चक्रपाणिर्गदाग्रजः ।\nगभीरो गोलकाधीशो गदापणिस्सुलोचनः ॥ 7॥",
+      "translit": "Vareṇyo vāhano’nantaḥ cakrapāṇirgadāgrajaḥ |\nGabhīro golakādhīśo gadāpaṇissulocanaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "सहस्राक्षः चतुर्बाहुः शङ्खचक्र गदाधरः ।\nभीषणो भीतिदो भद्रो भीमाभीष्ट फलप्रदः ॥ 8॥",
+      "translit": "Sahasrākṣaḥ caturbāhuḥ śaṅkhacakra gadādharaḥ |\nBhīṣaṇo bhītido bhadro bhīmābhīṣṭa phalapradaḥ || 8 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "भीमार्चितो भीमसेनो भानुवंश प्रकाशकः ।\nप्रह्लादवरदः बाललोचनो लोकपूजितः ॥ 9॥",
+      "translit": "Bhīmārcito bhīmaseno bhānuvaṁśa prakāśakaḥ |\nPrahlādavaradaḥ bālalocano lokapūjitaḥ || 9 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "उत्तरामानदो मानी मानवाभीष्ट सिद्धिदः ।\nभक्तपालः पापहारी बलदो दहनध्वजः ॥ 10॥",
+      "translit": "Uttarāmānado mānī mānavābhīṣṭa siddhidaḥ |\nBhaktapālaḥ pāpahārī balado dahanadhvajaḥ || 10 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "करीशः कनको दाता कामपाल पुरातनः ।\nअक्रूरः क्रूरजनकः क्रूरदंष्ट्रः कुलादिपः ॥ 11॥",
+      "translit": "Karīśaḥ kanako dātā kāmapāla purātanaḥ |\nAkrūraḥ krūrajanakaḥ krūradaṁṣṭraḥ kulādipaḥ || 11 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "क्रूरकर्मा क्रूररूपि क्रूरहारी कुशेशयः ।\nमन्दरो मानिनीकान्तो मधुहा माधवप्रियः ॥ 12॥",
+      "translit": "Krūrakarmā krūrarūpi krūrahārī kuśeśayaḥ |\nMandaro māninīkānto madhuhā mādhavapriyaḥ || 12 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "सुप्रतप्त स्वर्णरूपी बाणासुर भुजान्तकृत् ।\nधराधरो दानवारिर्दनुजेन्द्रारि पूजितः ॥ 13॥",
+      "translit": "Supratapta svarṇarūpī bāṇāsura bhujāntakṛt |\nDharādharo dānavārirdanujendrāri pūjitaḥ || 13 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "भाग्यप्रदो महासत्त्वो विश्वात्मा विगतज्वरः ।\nसुराचार्यार्चितो वश्यो वासुदेवो वसुप्रदः ॥ 14॥",
+      "translit": "Bhāgyaprado mahāsattvo viśvātmā vigatajvaraḥ |\nSurācāryārcito vaśyo vāsudevo vasupradaḥ || 14 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "प्रणतार्तिहरः श्रेष्टः शरण्यः पापनाशनः ।\nपावको वारणाद्रीशो वैकुण्ठो विगतकल्मषः ॥ 15॥",
+      "translit": "Praṇatārtiharaḥ śreṣṭaḥ śaraṇyaḥ pāpanāśanaḥ |\nPāvako vāraṇādrīśo vaikuṇṭho vigatakalmaṣaḥ || 15 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "वज्रदंष्ट्रो वज्रनखो वायुरूपी निराश्रयः ।\nनिरीहो निस्पृहो नित्यो नीतिज्ञो नीतिपावनः ॥ 16॥",
+      "translit": "Vajradaṁṣṭro vajranakho vāyurūpī nirāśrayaḥ |\nNirīho nispṛho nityo nītijño nītipāvanaḥ || 16 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "नीरूपो नारदनुतो नकुलाचल वासकृत् ।\nनित्यानन्दो बृहद्भानुः बृहदीशः पुरातनः ॥ 17॥",
+      "translit": "Nīrūpo nāradanuto nakulācala vāsakṛt |\nNityānando bṛhadbhānuḥ bṛhadīśaḥ purātanaḥ || 17 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "निधिनामधिपोऽनन्दो नरकार्णव तारकः ।\nअगाधोऽविरलो मर्त्यो ज्वालाकेशः ककार्च्चितः ॥ 18॥",
+      "translit": "Nidhināmadhipo’nando narakārṇava tārakaḥ |\nAgādho’viralo martyo jvālākeśaḥ kakārccitaḥ || 18 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "तरुणस्तनुकृत् भक्तः परमः चित्तसम्भवः ।\nचिन्त्यस्सत्वनिधिः साग्रस्चिदानन्दः शिवप्रियः ॥ 19॥",
+      "translit": "Taruṇastanukṛt bhaktaḥ paramaḥ cittasambhavaḥ |\nCintyassatvanidhiḥ sāgrascidānandaḥ śivapriyaḥ || 19 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "शिन्शुमारश्शतमखः शातकुम्भ निभप्रभः ।\nभोक्तारुणेशो बलवान् बालग्रह निवारकः ॥ 20॥",
+      "translit": "Śinśumāraśśatamakhaḥ śātakumbha nibhaprabhaḥ |\nBhoktāruṇeśo balavān bālagraha nivārakaḥ || 20 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "सर्वारिष्ट प्रशमनो महाभय निवारकः ।\nबन्धुः सुबन्धुः सुप्रीतस्सन्तुष्टस्सुरसन्नुतः ॥ 21॥",
+      "translit": "Sarvāriṣṭa praśamano mahābhaya nivārakaḥ |\nBandhuḥ subandhuḥ suprītassantuṣṭassurasannutaḥ || 21 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "बीजकेश्यो बको भानुः अमितार्चिर्पाम्पतिः ।\nसुयज्ञो ज्योतिषश्शान्तो विरूपाक्षः सुरेश्वरः ॥ 22॥",
+      "translit": "Bījakeśyo bako bhānuḥ amitārcirpāmpatiḥ |\nSuyajño jyotiṣaśśānto virūpākṣaḥ sureśvaraḥ || 22 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "वह्निप्राकार संवीतो रक्तगर्भः प्रभाकरः ।\nसुशीलः सुभगः स्वक्षः सुमुखः सुखदः सुखी ॥ 23॥",
+      "translit": "Vahniprākāra saṁvīto raktagarbhaḥ prabhākaraḥ |\nSuśīlaḥ subhagaḥ svakṣaḥ sumukhaḥ sukhadaḥ sukhī || 23 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "महासुरः शिरच्छेता पाकशासन वन्दितः ।\nशतमूर्ति सहस्रारो हिरण्य ज्योतिरव्ययः ॥ 24॥",
+      "translit": "Mahāsuraḥ śiracchetā pākaśāsana vanditaḥ |\nŚatamūrti sahasrāro hiraṇya jyotiravyayaḥ || 24 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "मण्डली मण्डलाकारः चन्द्रसूर्याग्नि लोचनः ।\nप्रभञ्जनः तीक्ष्णधारः प्रशान्तः शारदप्रियः ॥ 25॥",
+      "translit": "Maṇḍalī maṇḍalākāraḥ candrasūryāgni locanaḥ |\nPrabhañjanaḥ tīkṣṇadhāraḥ praśāntaḥ śāradapriyaḥ || 25 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "भक्तप्रियो बलिहरो लावण्योलक्षणप्रियः ।\nविमलो दुर्लभस्सोम्यस्सुलभो भीमविक्रमः ॥ 26॥",
+      "translit": "Bhaktapriyo baliharo lāvaṇyolakṣaṇapriyaḥ |\nVimalo durlabhassomyassulabho bhīmavikramaḥ || 26 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "जितमन्युः जितारातिः महाक्षो भृगुपूजितः ।\nतत्त्वरूपः तत्त्ववेदिः सर्वतत्व प्रतिष्ठितः ॥27॥",
+      "translit": "Jitamanyuḥ jitārātiḥ mahākṣo bhṛgupūjitaḥ |\nTattvarūpaḥ tattvavediḥ sarvatatva pratiṣṭhitaḥ || 27 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "भावज्ञो बन्धुजनको दीनबन्धुः पुराणवित् ।\nशस्त्रेशो निर्मतो नेता नरो नानासुरप्रियः ॥ 28॥",
+      "translit": "Bhāvajño bandhujanako dīnabandhuḥ purāṇavit |\nŚastreśo nirmato netā naro nānāsurapriyaḥ || 28 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "नाभिचक्रो नतामित्रो नधीश करपूजितः ।\nदमनः कालिकः कर्मी कान्तः कालार्थनः कविः ॥ 29॥",
+      "translit": "Nābhicakro natāmitro nadhīśa karapūjitaḥ |\nDamanaḥ kālikaḥ karmī kāntaḥ kālārthanaḥ kaviḥ || 29 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "वसुन्धरो वायुवेगो वराहो वरुणालयः ।\nकमनीयकृतिः कालः कमलासन सेवितः ।\nकृपालुः कपिलः कामी कामितार्थ प्रदायकः ॥ 30॥",
+      "translit": "Vasundharo vāyuvego varāho varuṇālayaḥ |\nKamanīyakṛtiḥ kālaḥ kamalāsana sevitaḥ |\nKṛpāluḥ kapilaḥ kāmī kāmitārtha pradāyakaḥ || 30 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "धर्मसेतुर्धर्मपालो धर्मी धर्ममयः परः ।\nज्वालाजिम्हः शिखामौलीः सुरकार्य प्रवर्तकः ॥ 31॥",
+      "translit": "Dharmaseturdharmapālo dharmī dharmamayaḥ paraḥ |\nJvālājimhaḥ śikhāmaulīḥ surakārya pravartakaḥ || 31 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "कलाधरः सुरारिघ्नः कोपहा कालरूपदृक् ।\nदाताऽऽनन्दमयो दिव्यो ब्रह्मरूपी प्रकाशकृत् ॥ 32 ।\nसर्वयज्ञमयो यज्ञो यज्ञभुक् यज्ञभावनः ।\nवह्निध्वजो वह्निसखो वञ्जुलद्रुम मूलकः ॥ 33॥",
+      "translit": "Kalādharaḥ surārighnaḥ kopahā kālarūpadṛk |\nDātā’’nandamayo divyo brahmarūpī prakāśakṛt || 32 |\nSarvayajñamayo yajño yajñabhuk yajñabhāvanaḥ |\nVahnidhvajo vahnisakho vañjuladruma mūlakaḥ || 33 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "दक्षहा दानकारी च नरो नारायणप्रियः ।\nदैत्यदण्डधरो दान्तः शुभ्राङ्गः शुभदायकः ॥ 34॥",
+      "translit": "Dakṣahā dānakārī ca naro nārāyaṇapriyaḥ |\nDaityadaṇḍadharo dāntaḥ śubhrāṅgaḥ śubhadāyakaḥ || 34 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "लोहिताक्षो महारौद्रौ मायारूपधरः खगः ।\nउन्नतो भानुजः साङ्गो महाचक्रः पराक्रमी ॥ 35॥",
+      "translit": "Lohitākṣo mahāraudrau māyārūpadharaḥ khagaḥ |\nUnnato bhānujaḥ sāṅgo mahācakraḥ parākramī || 35 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "अग्नीशोऽग्निमयः द्वग्निलोचनोग्नि समप्रभः ।\nअग्निमानग्निरसनो युद्धसेवी रविप्रियः ॥ 36॥",
+      "translit": "Agnīśo’gnimayaḥ dvagnilocanogni samaprabhaḥ |\nAgnimānagnirasano yuddhasevī ravipriyaḥ || 36 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "आश्रित घौघ विध्वंसी नित्यानन्द प्रदायकः ।\nअसुरघ्नो महाबाहूर्भीमकर्मा शुभप्रदः ॥ 37॥",
+      "translit": "Āśrita ghaugha vidhvaṁsī nityānanda pradāyakaḥ |\nAsuraghno mahābāhūrbhīmakarmā śubhapradaḥ || 37 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "शशाङ्क प्रणवाधारः समस्थाशी विषापहः ।\nतर्को वितर्को विमलो बिलको बादरायणः ॥ 38॥",
+      "translit": "Śaśāṅka praṇavādhāraḥ samasthāśī viṣāpahaḥ |\nTarko vitarko vimalo bilako bādarāyaṇaḥ || 38 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "बदिरग्नस्चक्रवालः षट्कोणान्तर्गतस्शिखीः ।\nदृतधन्वा शोडषाक्षो दीर्घबाहूर्दरीमुखः ॥ 39॥",
+      "translit": "Badiragnascakravālaḥ ṣaṭkoṇāntargatasśikhīḥ |\nDṛtadhanvā śoḍaṣākṣo dīrghabāhūrdarīmukhaḥ || 39 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "प्रसन्नो वामजनको निम्नो नीतिकरः शुचिः ।\nनरभेदि सिंहरूपी पुराधीशः पुरन्दरः ॥ 40॥",
+      "translit": "Prasanno vāmajanako nimno nītikaraḥ śuciḥ |\nNarabhedi siṁharūpī purādhīśaḥ purandaraḥ || 40 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "रविस्तुतो यूतपालो युतपारिस्सताङ्गतिः ।\nहृषिकेशो द्वित्रमूर्तिः द्विरष्टायुदभृत् वरः ॥ 41॥",
+      "translit": "Ravistuto yūtapālo yutapārissatāṅgatiḥ |\nHṛṣikeśo dvitramūrtiḥ dviraṣṭāyudabhṛt varaḥ || 41 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "दिवाकरो निशानाथो दिलीपार्चित विग्रहः ।\nधन्वन्तरिस्श्यामलारिर्भक्तशोक विनाशकः ॥ 42॥",
+      "translit": "Divākaro niśānātho dilīpārcita vigrahaḥ |\nDhanvantarisśyāmalārirbhaktaśoka vināśakaḥ || 42 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "रिपुप्राण हरो जेता शूरस्चातुर्य विग्रहः ।\nविधाता सच्चिदानन्दस्सर्वदुष्ट निवारकः ॥ 43॥",
+      "translit": "Ripuprāṇa haro jetā śūrascāturya vigrahaḥ |\nVidhātā saccidānandassarvaduṣṭa nivārakaḥ || 43 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "उल्को महोल्को रक्तोल्कस्सहस्रोल्कस्शतार्चिषः ।\nबुद्धो बौद्धहरो बौद्ध जनमोहो बुधाश्रयः ॥ 44 ॥",
+      "translit": "Ulko maholko raktolkassahasrolkasśatārciṣaḥ |\nBuddho bauddhaharo bauddha janamoho budhāśrayaḥ || 44 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "पूर्णबोधः पूर्णरूपः पूर्णकामो महाद्युतिः ।\nपूर्णमन्त्रः पूर्णगात्रः पूर्णषाड्गुण्य विग्रहः ॥ 45॥",
+      "translit": "Pūrṇabodhaḥ pūrṇarūpaḥ pūrṇakāmo mahādyutiḥ |\nPūrṇamantraḥ pūrṇagātraḥ pūrṇaṣāḍguṇya vigrahaḥ || 45 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "पूर्णनेमिः पूर्ननाभिः पूर्णाशी पूर्णमानसः ।\nपूर्णसारः पूर्णशक्तिः रङ्गसेवि रणप्रियः ॥ 46॥",
+      "translit": "Pūrṇanemiḥ pūrnanābhiḥ pūrṇāśī pūrṇamānasaḥ |\nPūrṇasāraḥ pūrṇaśaktiḥ raṅgasevi raṇapriyaḥ || 46 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "पूरिताशोऽरिष्टदाति पूर्णार्थः पूर्णभूषणः ।\nपद्मगर्भः पारिजातः परमित्रस्शराकृतिः ॥ 47॥",
+      "translit": "Pūritāśo’riṣṭadāti pūrṇārthaḥ pūrṇabhūṣaṇaḥ |\nPadmagarbhaḥ pārijātaḥ paramitrasśarākṛtiḥ || 47 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "भूबृत्वपुः पुण्यमूर्ति भूभृतां पतिराशुकः ।\nभाग्योदयो भक्तवश्यो गिरिजावल्लभप्रियः ॥ 48॥",
+      "translit": "Bhūbṛtvapuḥ puṇyamūrti bhūbhṛtāṁ patirāśukaḥ |\nBhāgyodayo bhaktavaśyo girijāvallabhapriyaḥ || 48 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "गविष्टो गजमानीशो गमनागमन प्रियः ।\nब्रह्मचारि बन्धुमानी सुप्रतीकस्सुविक्रमः ॥ 49॥",
+      "translit": "Gaviṣṭo gajamānīśo gamanāgamana priyaḥ |\nBrahmacāri bandhumānī supratīkassuvikramaḥ || 49 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "शङ्कराभीष्टदो भव्यः साचिव्यस्सव्यलक्षणः ।\nमहाहंसस्सुखकरो नाभाग तनयार्चितः ॥ 50॥",
+      "translit": "Śaṅkarābhīṣṭado bhavyaḥ sācivyassavyalakṣaṇaḥ |\nMahāhaṁsassukhakaro nābhāga tanayārcitaḥ || 50 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "कोटिसूर्यप्रभो दीप्तो विद्युत्कोटि समप्रभः ।\nवज्रकल्पो वज्रसखो वज्रनिर्घात निस्वनः ॥ 51॥",
+      "translit": "Koṭisūryaprabho dīpto vidyutkoṭi samaprabhaḥ |\nVajrakalpo vajrasakho vajranirghāta nisvanaḥ || 51 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "गिरीशो मानदो मान्यो नारायण करालयः ।\nअनिरुद्धः परामर्षी उपेन्द्रः पूर्णविग्रहः ॥ 52॥",
+      "translit": "Girīśo mānado mānyo nārāyaṇa karālayaḥ |\nAniruddhaḥ parāmarṣī upendraḥ pūrṇavigrahaḥ || 52 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "आयुधेशस्शतारिघ्नः शमनः शतसैनिकः ।\nसर्वासुर वधोद्युक्तः सूर्य दुर्मान भेदकः ॥ 53॥",
+      "translit": "Āyudheśasśatārighnaḥ śamanaḥ śatasainikaḥ |\nSarvāsura vadhodyuktaḥ sūrya durmāna bhedakaḥ || 53 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "राहुविप्लोषकारी च काशीनगर दाहकः ।\nपीयुषांशु परञ्ज्योतिः सम्पूर्ण क्रतुभुक् प्रभुः ॥ 54॥",
+      "translit": "Rāhuviploṣakārī ca kāśīnagara dāhakaḥ |\nPīyuṣāṁśu parañjyotiḥ sampūrṇa kratubhuk prabhuḥ || 54 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "मान्धातृ वरदस्शुद्धो हरसेव्यस्शचीष्टदः ।\nसहिष्णुर्बलभुक् वीरो लोकभृल्लोकनायकः ॥55॥",
+      "translit": "Māndhātṛ varadasśuddho harasevyasśacīṣṭadaḥ |\nSahiṣṇurbalabhuk vīro lokabhṛllokanāyakaḥ || 55 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "दुर्वासोमुनि दर्पघ्नो जयतो विजयप्रियः ।\nपुराधीशोऽसुरारातिः गोविन्द करभूषणः ॥ 56॥",
+      "translit": "Durvāsomuni darpaghno jayato vijayapriyaḥ |\nPurādhīśo’surārātiḥ govinda karabhūṣaṇaḥ || 56 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "रथरूपी रथाधीशः कालचक्र कृपानिधिः ।\nचक्ररूपधरो विष्णुः स्थूलसूक्ष्मश्शिखिप्रभः ॥ 57॥",
+      "translit": "Ratharūpī rathādhīśaḥ kālacakra kṛpānidhiḥ |\nCakrarūpadharo viṣṇuḥ sthūlasūkṣmaśśikhiprabhaḥ || 57 ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "शरणागत सन्त्राता वेतालारिर्महाबलः ।\nज्ञानदो वाक्पतिर्मानी महावेगो महामणिः ॥ 58॥",
+      "translit": "Śaraṇāgata santrātā vetālārirmahābalaḥ |\nJñānado vākpatirmānī mahāvego mahāmaṇiḥ || 58 ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "विद्युत् केशो विहारेशः पद्मयोनिः चतुर्भुजः ।\nकामात्मा कामदः कामी कालनेमि शिरोहरः ॥ 59॥",
+      "translit": "Vidyut keśo vihāreśaḥ padmayoniḥ caturbhujaḥ |\nKāmātmā kāmadaḥ kāmī kālanemi śiroharaḥ || 59 ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "शुभ्रस्शुचीस्शुनासीरः शुक्रमित्रः शुभाननः ।\nवृषकायो वृषारातिः वृषभेन्द्र सुपूजितः ॥ 60॥",
+      "translit": "Śubhrasśucīsśunāsīraḥ śukramitraḥ śubhānanaḥ |\nVṛṣakāyo vṛṣārātiḥ vṛṣabhendra supūjitaḥ || 60 ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "विश्वम्भरो वीतिहोत्रो वीर्यो विश्वजनप्रियः ।\nविश्वकृत्  विश्वभो विश्वहर्ता साहसकर्मकृत् ॥ 61॥",
+      "translit": "Viśvambharo vītihotro vīryo viśvajanapriyaḥ |\nViśvakṛt viśvabho viśvahartā sāhasakarmakṛt || 61 ||"
+    },
+    {
+      "label": "Passage 80",
+      "text": "बाणबाहूहरो ज्योतिः परात्मा शोकनाशनः ।\nविमलादिपतिः पुण्यो ज्ञाता ज्ञेयः प्रकाशकः ॥ 62॥",
+      "translit": "Bāṇabāhūharo jyotiḥ parātmā śokanāśanaḥ |\nVimalādipatiḥ puṇyo jñātā jñeyaḥ prakāśakaḥ || 62 ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "म्लेच्छ प्रहारी दुष्टघ्नः सूर्यमण्डलमध्यगः ।\nदिगम्बरो वृशाद्रीशो विविधायुध रूपकः ॥ 63॥",
+      "translit": "Mleccha prahārī duṣṭaghnaḥ sūryamaṇḍalamadhyagaḥ |\nDigambaro vṛśādrīśo vividhāyudha rūpakaḥ || 63 ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "सत्ववान् सत्यवागीशः सत्यधर्म परायणः ।\nरुद्रप्रीतिकरो रुद्र वरदो रुग्विभेदकः ॥ 64॥",
+      "translit": "Satvavān satyavāgīśaḥ satyadharma parāyaṇaḥ |\nRudraprītikaro rudra varado rugvibhedakaḥ || 64 ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "नारायणो नक्रभेदी गजेन्द्र परिमोक्षकः ।\nधर्मप्रियः षडाधारो वेदात्मा गुणसागरः ॥ 65॥",
+      "translit": "Nārāyaṇo nakrabhedī gajendra parimokṣakaḥ |\nDharmapriyaḥ ṣaḍādhāro vedātmā guṇasāgaraḥ || 65 ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "गदामित्रः पृथुभुजो रसातल विभेदकः ।\nतमोवैरी महातेजाः महाराजो महातपाः ॥ 66॥",
+      "translit": "Gadāmitraḥ pṛthubhujo rasātala vibhedakaḥ |\nTamovairī mahātejāḥ mahārājo mahātapāḥ || 66 ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "समस्तारिहरः शान्त क्रूरो योगेश्वरेश्वरः ।\nस्थविरस्स्वर्ण वर्णाङ्गः शत्रुसैन्य विनाशकृत् ॥ 67॥",
+      "translit": "Samastāriharaḥ śānta krūro yogeśvareśvaraḥ |\nSthavirassvarṇa varṇāṅgaḥ śatrusainya vināśakṛt || 67 ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "प्राज्ञो विश्वतनुत्राता श‍ऋतिस्मृतिमयः कृति ।\nव्यक्ताव्यक्त स्वरूपांसः कालचक्रः कलानिधिः ॥ 68॥",
+      "translit": "Prājño viśvatanutrātā śaṛtismṛtimayaḥ kṛti |\nVyaktāvyakta svarūpāṁsaḥ kālacakraḥ kalānidhiḥ || 68 ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "महाध्युतिरमेयात्मा वज्रनेमिः प्रभानिधिः ।\nमहास्फुलिङ्ग धारार्चिः महायुद्ध कृतच्युतः ॥ 69॥",
+      "translit": "Mahādhyutirameyātmā vajranemiḥ prabhānidhiḥ |\nMahāsphuliṅga dhārārciḥ mahāyuddha kṛtacyutaḥ || 69 ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "कृतज्ञस्सहनो वाग्मी ज्वालामाला विभूषणः ।\nचतुर्मुखनुतः श्रीमान् भ्राजिष्णुर्भक्तवत्सलः ॥ 70॥",
+      "translit": "Kṛtajñassahano vāgmī jvālāmālā vibhūṣaṇaḥ |\nCaturmukhanutaḥ śrīmān bhrājiṣṇurbhaktavatsalaḥ || 70 ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "चातुर्यगमनश्चक्री चातुर्वर्ग प्रदायकः ।\nविचित्रमाल्याभरणः तीक्ष्णधारः सुरार्चितः ॥ 71॥",
+      "translit": "Cāturyagamanaścakrī cāturvarga pradāyakaḥ |\nVicitramālyābharaṇaḥ tīkṣṇadhāraḥ surārcitaḥ || 71 ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "युगकृत् युगपालश्च युगसन्धिर्युगान्तकृत् ।\nसुतीक्ष्णारगणो गम्यो बलिध्वंसी त्रिलोकपः ॥ 72॥",
+      "translit": "Yugakṛt yugapālaśca yugasandhiryugāntakṛt |\nSutīkṣṇāragaṇo gamyo balidhvaṁsī trilokapaḥ || 72 ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "त्रिनेत्रस्त्रिजगद्वन्ध्यः तृणीकृत महासुरः ।\nत्रिकालज्ञस्त्रिलोकज्ञः त्रिनाभिः त्रिजगत्प्रियः ॥ 73॥",
+      "translit": "Trinetrastrijagadvandhyaḥ tṛṇīkṛta mahāsuraḥ |\nTrikālajñastrilokajñaḥ trinābhiḥ trijagatpriyaḥ || 73 ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "सर्वयन्त्रमयो मन्त्रस्सर्वशत्रु निबर्हणः ।\nसर्वगस्सर्ववित् सौम्यस्सर्वलोकहितङ्करः ॥74॥",
+      "translit": "Sarvayantramayo mantrassarvaśatru nibarhaṇaḥ |\nSarvagassarvavit saumyassarvalokahitaṅkaraḥ || 74 ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "आदिमूलः सद्गुणाढ्यो वरेण्यस्त्रिगुणात्मकः ।\nध्यानगम्यः कल्मषघ्नः कलिगर्व प्रभेदकः ॥ 75॥",
+      "translit": "Ādimūlaḥ sadguṇāḍhyo vareṇyastriguṇātmakaḥ |\nDhyānagamyaḥ kalmaṣaghnaḥ kaligarva prabhedakaḥ || 75 ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "कमनीय तनुत्राणः कुण्डली मण्डिताननः ।\nसुकुण्ठीकृत चण्डेशः सुसन्त्रस्थ षडाननः ॥ 76॥",
+      "translit": "Kamanīya tanutrāṇaḥ kuṇḍalī maṇḍitānanaḥ |\nSukuṇṭhīkṛta caṇḍeśaḥ susantrastha ṣaḍānanaḥ || 76 ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "विषाधीकृत विघ्नेशो विगतानन्द नन्दिकः ।\nमथित प्रमथव्यूहः प्रणत प्रमदाधिपः ॥ 77॥",
+      "translit": "Viṣādhīkṛta vighneśo vigatānanda nandikaḥ |\nMathita pramathavyūhaḥ praṇata pramadādhipaḥ || 77 ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "प्राणभिक्षा प्रदोऽनन्तो लोकसाक्षी महास्वनः ।\nमेधावी शाश्वथोऽक्रूरः क्रूरकर्माऽपराजितः ॥ 78॥",
+      "translit": "Prāṇabhikṣā prado’nanto lokasākṣī mahāsvanaḥ |\nMedhāvī śāśvatho’krūraḥ krūrakarmā’parājitaḥ || 78 ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "अरी दृष्टोऽप्रमेयात्मा सुन्दरश्शत्रुतापनः ।\nयोग योगीश्वराधीशो भक्ताभीष्ट प्रपूरकः ॥ 79॥",
+      "translit": "Arī dṛṣṭo’prameyātmā sundaraśśatrutāpanaḥ |\nYoga yogīśvarādhīśo bhaktābhīṣṭa prapūrakaḥ || 79 ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "सर्वकामप्रदोऽचिन्त्यः शुभाङ्गः कुलवर्धनः ।\nनिर्विकारोऽन्तरूपो नरनारायणप्रियः ॥ 80॥",
+      "translit": "Sarvakāmaprado’cintyaḥ śubhāṅgaḥ kulavardhanaḥ |\nNirvikāro’ntarūpo naranārāyaṇapriyaḥ || 80 ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "मन्त्र यन्त्र स्वरूपात्मा परमन्त्र प्रभेदकः ।\nभूतवेताल विध्वंसी चण्ड कूष्माण्ड खण्डनः ॥ 81॥",
+      "translit": "Mantra yantra svarūpātmā paramantra prabhedakaḥ |\nBhūtavetāla vidhvaṁsī caṇḍa kūṣmāṇḍa khaṇḍanaḥ || 81 ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "यक्ष रक्षोगण ध्वंसी महाकृत्या प्रदाहकः ।\nसकलीकृत मारीचः भैरव ग्रह भेदकः ॥ 82॥",
+      "translit": "Yakṣa rakṣogaṇa dhvaṁsī mahākṛtyā pradāhakaḥ |\nSakalīkṛta mārīcaḥ bhairava graha bhedakaḥ || 82 ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "चूर्णिकृत महाभूतः कबलीकृत दुर्ग्रहः ।\nसुदुर्ग्रहो जम्भभेदी सूचीमुख निषूदनः ॥ 83॥",
+      "translit": "Cūrṇikṛta mahābhūtaḥ kabalīkṛta durgrahaḥ |\nSudurgraho jambhabhedī sūcīmukha niṣūdanaḥ || 83 ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "वृकोदरबलोद्धर्त्ता  पुरन्दर बलानुगः ।\nअप्रमेय बलः स्वामी भक्तप्रीति विवर्धनः ॥ 84॥",
+      "translit": "Vṛkodarabaloddharttā purandara balānugaḥ |\nAprameya balaḥ svāmī bhaktaprīti vivardhanaḥ || 84 ||"
+    },
+    {
+      "label": "Passage 103",
+      "text": "महाभूतेश्वरश्शूरो नित्यस्शारदविग्रहः ।\nधर्माध्यक्षो विधर्मघ्नः सुधर्मस्थापकश्शिवः ॥ 85॥",
+      "translit": "Mahābhūteśvaraśśūro nityasśāradavigrahaḥ |\nDharmādhyakṣo vidharmaghnaḥ sudharmasthāpakaśśivaḥ || 85 ||"
+    },
+    {
+      "label": "Passage 104",
+      "text": "विधूमज्वलनो भानुर्भानुमान् भास्वतां पतिः ।\nजगन्मोहन पाटीरस्सर्वोपद्रव शोधकः ॥ 86॥",
+      "translit": "Vidhūmajvalano bhānurbhānumān bhāsvatāṁ patiḥ |\nJaganmohana pāṭīrassarvopadrava śodhakaḥ || 86 ||"
+    },
+    {
+      "label": "Passage 105",
+      "text": "कुलिशाभरणो ज्वालावृतस्सौभाग्य वर्धनः ।\nग्रहप्रध्वंसकः स्वात्मरक्षको धारणात्मकः ॥ 87॥",
+      "translit": "Kuliśābharaṇo jvālāvṛtassaubhāgya vardhanaḥ |\nGrahapradhvaṁsakaḥ svātmarakṣako dhāraṇātmakaḥ || 87 ||"
+    },
+    {
+      "label": "Passage 106",
+      "text": "सन्तापनो वज्रसारस्सुमेधाऽमृत सागरः ।\nसन्तान पञ्जरो बाणताटङ्को वज्रमालिकः ॥ 88॥",
+      "translit": "Santāpano vajrasārassumedhā’mṛta sāgaraḥ |\nSantāna pañjaro bāṇatāṭaṅko vajramālikaḥ || 88 ||"
+    },
+    {
+      "label": "Passage 107",
+      "text": "मेखालग्निशिखो वज्र पञ्जरस्ससुराङ्कुशः ।\nसर्वरोग प्रशमनो गान्धर्व विशिखाकृतिः ॥ 89॥",
+      "translit": "Mekhālagniśikho vajra pañjarassasurāṅkuśaḥ |\nSarvaroga praśamano gāndharva viśikhākṛtiḥ || 89 ||"
+    },
+    {
+      "label": "Passage 108",
+      "text": "प्रमोह मण्डलो भूत ग्रह श‍ऋङ्खल कर्मकृत् ।\nकलावृतो महाशङ्खु धारणस्शल्य चन्द्रिकः ॥ 90॥",
+      "translit": "Pramoha maṇḍalo bhūta graha śaṛṅkhala karmakṛt |\nKalāvṛto mahāśaṅkhu dhāraṇasśalya candrikaḥ || 90 ||"
+    },
+    {
+      "label": "Passage 109",
+      "text": "छेदनो धारकस्शल्य क्षूत्रोन्मूलन तत्परः ।\nबन्धनावरणस्शल्य कृन्तनो वज्रकीलकः ॥ 91॥",
+      "translit": "Chedano dhārakasśalya kṣūtronmūlana tatparaḥ |\nBandhanāvaraṇasśalya kṛntano vajrakīlakaḥ || 91 ||"
+    },
+    {
+      "label": "Passage 110",
+      "text": "प्रतीकबन्धनो ज्वाला मण्डलस्शस्त्रधारणः ।\nइन्द्राक्षीमालिकः कृत्या दण्डस्चित्तप्रभेदकः ॥ 92॥",
+      "translit": "Pratīkabandhano jvālā maṇḍalasśastradhāraṇaḥ |\nIndrākṣīmālikaḥ kṛtyā daṇḍascittaprabhedakaḥ || 92 ||"
+    },
+    {
+      "label": "Passage 111",
+      "text": "ग्रह वागुरिकस्सर्व बन्धनो वज्रभेदकः ।\nलघुसन्तान सङ्कल्पो बद्धग्रह विमोचनः ॥ 93॥",
+      "translit": "Graha vāgurikassarva bandhano vajrabhedakaḥ |\nLaghusantāna saṅkalpo baddhagraha vimocanaḥ || 93 ||"
+    },
+    {
+      "label": "Passage 112",
+      "text": "मौलिकाञ्चन सन्धाता विपक्ष मतभेदकः ।\nदिग्बन्धन करस्सूची मुखाग्निस्चित्तपातकः ॥ 94॥",
+      "translit": "Maulikāñcana sandhātā vipakṣa matabhedakaḥ |\nDigbandhana karassūcī mukhāgniscittapātakaḥ || 94 ||"
+    },
+    {
+      "label": "Passage 113",
+      "text": "चोराग्नि मण्डलाकारः परकङ्काल मर्दनः ।\nतान्त्रीकस्शत्रुवंशघ्नो नानानिगल मोचनः ॥ 95॥",
+      "translit": "Corāgni maṇḍalākāraḥ parakaṅkāla mardanaḥ |\nTāntrīkasśatruvaṁśaghno nānānigala mocanaḥ || 95 ||"
+    },
+    {
+      "label": "Passage 114",
+      "text": "समस्थलोक सारङ्गः सुमहा विषदूषणः ।\nसुमहा मेरुकोदण्डः सर्व वश्यकरेश्वरः ॥ 96॥",
+      "translit": "Samasthaloka sāraṅgaḥ sumahā viṣadūṣaṇaḥ |\nSumahā merukodaṇḍaḥ sarva vaśyakareśvaraḥ || 96 ||"
+    },
+    {
+      "label": "Passage 115",
+      "text": "निखिलाकर्षणपटुः सर्व सम्मोह कर्मकृत् ।\nसंस्थम्बन करः सर्व भूतोच्चाटन तत्परः ॥ 97॥",
+      "translit": "Nikhilākarṣaṇapaṭuḥ sarva sammoha karmakṛt |\nSaṁsthambana karaḥ sarva bhūtoccāṭana tatparaḥ || 97 ||"
+    },
+    {
+      "label": "Passage 116",
+      "text": "अहितामय कारी च द्विषन्मारण कारकः ।\nएकायन गदामित्र विद्वेषण परायणः ॥ 98॥",
+      "translit": "Ahitāmaya kārī ca dviṣanmāraṇa kārakaḥ |\nEkāyana gadāmitra vidveṣaṇa parāyaṇaḥ || 98 ||"
+    },
+    {
+      "label": "Passage 117",
+      "text": "सर्वार्थ सिद्धिदो दाता विधाता विश्वपालकः ।\nविरूपाक्षो महावक्षाः वरिष्टो माधवप्रियः ॥ 99॥",
+      "translit": "Sarvārtha siddhido dātā vidhātā viśvapālakaḥ |\nVirūpākṣo mahāvakṣāḥ variṣṭo mādhavapriyaḥ || 99 ||"
+    },
+    {
+      "label": "Passage 118",
+      "text": "अमित्रकर्शन शान्तः प्रशान्तः प्रणतार्तिहा ।\nरमणीयो रणोत्साहो रक्ताक्षो रणपण्डितः ॥ 100॥",
+      "translit": "Amitrakarśana śāntaḥ praśāntaḥ praṇatārtihā |\nRamaṇīyo raṇotsāho raktākṣo raṇapaṇḍitaḥ || 100 ||"
+    },
+    {
+      "label": "Passage 119",
+      "text": "रणान्तकृत् रताकारः रताङ्गो रविपूजितः ।\nवीरहा विविधाकारः वरुणाराधितो वशीः ।\nसर्व शत्रु वधाकाङ्क्षी शक्तिमान् भक्तमानदः ॥ 101॥",
+      "translit": "Raṇāntakṛt ratākāraḥ ratāṅgo ravipūjitaḥ |\nVīrahā vividhākāraḥ varuṇārādhito vaśīḥ |\nSarva śatru vadhākāṅkṣī śaktimān bhaktamānadaḥ || 101 ||"
+    },
+    {
+      "label": "Passage 120",
+      "text": "सर्वलोकधरः पुण्यः पुरुषः पुरुषोत्तमः ।\nपुराणः पुण्डरीकाक्षः परमर्म प्रभेदकः ॥ 102॥",
+      "translit": "Sarvalokadharaḥ puṇyaḥ puruṣaḥ puruṣottamaḥ |\nPurāṇaḥ puṇḍarīkākṣaḥ paramarma prabhedakaḥ || 102 ||"
+    },
+    {
+      "label": "Passage 121",
+      "text": "वीरासनगतो वर्मी सर्वाधारो निरङ्कुशः ।\nजगत्रक्षो जगन्मूर्तिः जगदानन्द वर्धनः ॥ 103॥",
+      "translit": "Vīrāsanagato varmī sarvādhāro niraṅkuśaḥ |\nJagatrakṣo jaganmūrtiḥ jagadānanda vardhanaḥ || 103 ||"
+    },
+    {
+      "label": "Passage 122",
+      "text": "शारदः शकटारातिः शङ्करस्शकटाकृतिः ।\nविरक्तो रक्तवर्णाढ्यो रामसायक रूपदृत् ॥ 104॥",
+      "translit": "Śāradaḥ śakaṭārātiḥ śaṅkarasśakaṭākṛtiḥ |\nVirakto raktavarṇāḍhyo rāmasāyaka rūpadṛt || 104 ||"
+    },
+    {
+      "label": "Passage 123",
+      "text": "महावराह् दंष्ट्रात्मा नृसिंह नगरात्मकः ।\nसमदृङ्मोक्षदो वन्ध्यो विहारी वीतकल्मषः ॥ 105॥",
+      "translit": "Mahāvarāh daṁṣṭrātmā nṛsiṁha nagarātmakaḥ |\nSamadṛṅmokṣado vandhyo vihārī vītakalmaṣaḥ || 105 ||"
+    },
+    {
+      "label": "Passage 124",
+      "text": "गम्भीरो गर्भगो गोप्ता गभस्तिर्गुह्यगोगुरुः ।\nश्रीधरः श्रीरतस्श्रान्तः शत्रुघ्नस्श‍ऋतिगोचरः ॥ 106॥",
+      "translit": "Gambhīro garbhago goptā gabhastirguhyagoguruḥ |\nŚrīdharaḥ śrīratasśrāntaḥ śatrughnasśaṛtigocaraḥ || 106 ||"
+    },
+    {
+      "label": "Passage 125",
+      "text": "पुराणो विततो वीरः पवित्रस्चरणाह्वयः ।\nमहाधीरो महावीर्यो महाबल पराक्रमः ॥ 107॥",
+      "translit": "Purāṇo vitato vīraḥ pavitrascaraṇāhvayaḥ |\nMahādhīro mahāvīryo mahābala parākramaḥ || 107 ||"
+    },
+    {
+      "label": "Passage 126",
+      "text": "सुविग्रहो विग्रहघ्नः सुमानी मानदायकः ।\nमायी मायापहो मन्त्री मान्यो मानविवर्धनः ॥ 108॥",
+      "translit": "Suvigraho vigrahaghnaḥ sumānī mānadāyakaḥ |\nMāyī māyāpaho mantrī mānyo mānavivardhanaḥ || 108 ||"
+    },
+    {
+      "label": "Passage 127",
+      "text": "शत्रुसंहारकस्शूरः शुक्रारिश्शङ्करार्चितः ।\nसर्वाधारः परञ्ज्योतिः प्राणः प्राणभृतच्युतः ॥ 109॥",
+      "translit": "Śatrusaṁhārakasśūraḥ śukrāriśśaṅkarārcitaḥ |\nSarvādhāraḥ parañjyotiḥ prāṇaḥ prāṇabhṛtacyutaḥ || 109 ||"
+    },
+    {
+      "label": "Passage 128",
+      "text": "चन्द्रधामाऽप्रतिद्वन्दः परमात्मा सुदुर्गमः ।\nविशुद्धात्मा महातेजाः पुण्यश्लोकः पुराणवित् ॥ 110॥",
+      "translit": "Candradhāmā’pratidvandaḥ paramātmā sudurgamaḥ |\nViśuddhātmā mahātejāḥ puṇyaślokaḥ purāṇavit || 110 ||"
+    },
+    {
+      "label": "Passage 129",
+      "text": "समस्थ जगदाधारो विजेता विक्रमः क्रमः ।\nआदिदेवो ध्रुवो दृश्यः सात्त्विकः प्रीतिवर्धनः ॥ 111॥",
+      "translit": "Samastha jagadādhāro vijetā vikramaḥ kramaḥ |\nĀdidevo dhruvo dṛśyaḥ sāttvikaḥ prītivardhanaḥ || 111 ||"
+    },
+    {
+      "label": "Passage 130",
+      "text": "सर्वलोकाश्रयस्सेव्यः सर्वात्मा वंशवर्धनः ।\nदुराधर्षः प्रकाशात्मा सर्वदृक् सर्ववित्समः ॥ 112॥",
+      "translit": "Sarvalokāśrayassevyaḥ sarvātmā vaṁśavardhanaḥ |\nDurādharṣaḥ prakāśātmā sarvadṛk sarvavitsamaḥ || 112 ||"
+    },
+    {
+      "label": "Passage 131",
+      "text": "सद्गतिस्सत्वसम्पन्नः नित्यसङ्कल्प कल्पकः ।\nवर्णी वाचस्पतिर्वाग्मी महाशक्तिः कलानिधिः ॥ 113॥",
+      "translit": "Sadgatissatvasampannaḥ nityasaṅkalpa kalpakaḥ |\nVarṇī vācaspatirvāgmī mahāśaktiḥ kalānidhiḥ || 113 ||"
+    },
+    {
+      "label": "Passage 132",
+      "text": "अन्तरिक्षगतिः कल्यः कलिकालुष्य मोचनः ।\nसत्यधर्मः प्रसन्नात्मा प्रकृष्टो व्योमवाहनः ॥ 114॥",
+      "translit": "Antarikṣagatiḥ kalyaḥ kalikāluṣya mocanaḥ |\nSatyadharmaḥ prasannātmā prakṛṣṭo vyomavāhanaḥ || 114 ||"
+    },
+    {
+      "label": "Passage 133",
+      "text": "शितधारस्शिखि रौद्रो भद्रो रुद्रसुपूजितः ।\nदरिमुखाग्निजम्भघ्नो वीरहा वासवप्रियः ॥ 115॥",
+      "translit": "Śitadhārasśikhi raudro bhadro rudrasupūjitaḥ |\nDarimukhāgnijambhaghno vīrahā vāsavapriyaḥ || 115 ||"
+    },
+    {
+      "label": "Passage 134",
+      "text": "दुस्तरस्सुदुरारोहो दुर्ज्ञेयो दुष्टनिग्रहः ।\nभूतावासो भूतहन्ता भूतेशो भूतभावनः ॥ 116॥",
+      "translit": "Dustarassudurāroho durjñeyo duṣṭanigrahaḥ |\nBhūtāvāso bhūtahantā bhūteśo bhūtabhāvanaḥ || 116 ||"
+    },
+    {
+      "label": "Passage 135",
+      "text": "भावज्ञो भवरोगघ्नो मनोवेगी महाभुजः ।\nसर्वदेवमयः कान्तः स्मृतिमान् सर्वपावनः ॥ 117॥",
+      "translit": "Bhāvajño bhavarogaghno manovegī mahābhujaḥ |\nSarvadevamayaḥ kāntaḥ smṛtimān sarvapāvanaḥ || 117 ||"
+    },
+    {
+      "label": "Passage 136",
+      "text": "नीतिमन् सर्वजित् सौम्यो महर्षीरपराजितः ।\nरुद्राम्बरीष वरदो जितमायः पुरातनः ॥ 118॥",
+      "translit": "Nītiman sarvajit saumyo maharṣīraparājitaḥ |\nRudrāmbarīṣa varado jitamāyaḥ purātanaḥ || 118 ||"
+    },
+    {
+      "label": "Passage 137",
+      "text": "अध्यात्म निलयो भोक्ता सम्पूर्णस्सर्वकामदः ।\nसत्योऽक्षरो गभीरात्मा विश्वभर्ता मरीचिमान् ॥ 119॥",
+      "translit": "Adhyātma nilayo bhoktā sampūrṇassarvakāmadaḥ |\nSatyo’kṣaro gabhīrātmā viśvabhartā marīcimān || 119 ||"
+    },
+    {
+      "label": "Passage 138",
+      "text": "निरञ्जनो जितभ्रांशुः अग्निगर्भोऽग्नि गोचरः ।\nसर्वजित् सम्भवो विष्णुः पूज्यो मन्त्रवितक्रियः ॥ 120॥",
+      "translit": "Nirañjano jitabhrāṁśuḥ agnigarbho’gni gocaraḥ |\nSarvajit sambhavo viṣṇuḥ pūjyo mantravitakriyaḥ || 120 ||"
+    },
+    {
+      "label": "Passage 139",
+      "text": "शतावर्त्तः कलानाथः कालः कालमयो हरिः ।\nअरूपो रूपसम्पन्नो विश्वरूपो विरूपकृत् ॥ 121॥",
+      "translit": "Śatāvarttaḥ kalānāthaḥ kālaḥ kālamayo hariḥ |\nArūpo rūpasampanno viśvarūpo virūpakṛt || 121 ||"
+    },
+    {
+      "label": "Passage 140",
+      "text": "स्वाम्यात्मा समरश्लाघी सुव्रतो विजयांवितः ।\nचण्ड्घ्नस्चण्डकिरणः चतुरस्चारणप्रियः ॥ 122॥",
+      "translit": "Svāmyātmā samaraślāghī suvrato vijayāṁvitaḥ |\nCaṇḍghnascaṇḍakiraṇaḥ caturascāraṇapriyaḥ || 122 ||"
+    },
+    {
+      "label": "Passage 141",
+      "text": "पुण्यकीर्तिः परामर्षी नृसिंहो नाभिमध्यगः ।\nयज्ञात्म यज्ञसङ्कल्पो यज्ञकेतुर्महेश्वरः ॥ 123॥",
+      "translit": "Puṇyakīrtiḥ parāmarṣī nṛsiṁho nābhimadhyagaḥ |\nYajñātma yajñasaṅkalpo yajñaketurmaheśvaraḥ || 123 ||"
+    },
+    {
+      "label": "Passage 142",
+      "text": "जितारिर्यज्ञनिलयश्शरण्यश्शकटाकृतिः ।\nउत्त्मोऽनुत्त्मोनङ्गस्साङ्गस्सर्वाङ्ग शोभनः ॥ 124॥",
+      "translit": "Jitāriryajñanilayaśśaraṇyaśśakaṭākṛtiḥ |\nUttmo’nuttmonaṅgassāṅgassarvāṅga śobhanaḥ || 124 ||"
+    },
+    {
+      "label": "Passage 143",
+      "text": "कालाग्निः कालनेमिघ्नः कामि कारुण्यसागरः ।\nरमानन्दकरो रामो रजनीशान्तरस्थितः ॥ 125॥",
+      "translit": "Kālāgniḥ kālanemighnaḥ kāmi kāruṇyasāgaraḥ |\nRamānandakaro rāmo rajanīśāntarasthitaḥ || 125 ||"
+    },
+    {
+      "label": "Passage 144",
+      "text": "संवर्धन समरांवेषी द्विषत्प्राण परिग्रहः ।\nमहाभिमानी सन्धाता सर्वाधीशो महागुरुः ॥ 126\nसिद्धः सर्वजगद्योनिः सिद्धार्थस्सर्वसिद्धिदः ।\nचतुर्वेदमयश्शास्था सर्वशास्त्र विशारदः ॥ 127 ॥",
+      "translit": "Saṁvardhana samarāṁveṣī dviṣatprāṇa parigrahaḥ |\nMahābhimānī sandhātā sarvādhīśo mahāguruḥ || 126\nSiddhaḥ sarvajagadyoniḥ siddhārthassarvasiddhidaḥ |\nCaturvedamayaśśāsthā sarvaśāstra viśāradaḥ || 127 ||"
+    },
+    {
+      "label": "Passage 145",
+      "text": "तिरस्कृतार्क तेजस्को भास्कराराधितश्शुभः ।\nव्यापी विश्वम्भरो व्यग्रः स्वयञ्ज्योतिरनन्तकृत् ॥ 128॥",
+      "translit": "Tiraskṛtārka tejasko bhāskarārādhitaśśubhaḥ |\nVyāpī viśvambharo vyagraḥ svayañjyotiranantakṛt || 128 ||"
+    },
+    {
+      "label": "Passage 146",
+      "text": "जयशीलो जयाकाङ्क्षी जातवेदो जयप्रदः ।\nकविः कल्याणदः काम्यो मोक्षदो मोहनाकृतिः ॥ 129॥",
+      "translit": "Jayaśīlo jayākāṅkṣī jātavedo jayapradaḥ |\nKaviḥ kalyāṇadaḥ kāmyo mokṣado mohanākṛtiḥ || 129 ||"
+    },
+    {
+      "label": "Passage 147",
+      "text": "कुङ्कुमारुण सर्वाङ्ग कमलाक्षः कवीश्वरः ।\nसुविक्रमो निष्कलङ्को विश्वक्सेनो विहारकृत् ॥ 130॥",
+      "translit": "Kuṅkumāruṇa sarvāṅga kamalākṣaḥ kavīśvaraḥ |\nSuvikramo niṣkalaṅko viśvakseno vihārakṛt || 130 ||"
+    },
+    {
+      "label": "Passage 148",
+      "text": "कदम्बासुर विध्वंसी केतनग्रह दाहकः ।\nजुगुप्साग्नस्तीक्ष्णधारो वैकुण्ठ भुजवासकृत् ॥ 131॥",
+      "translit": "Kadambāsura vidhvaṁsī ketanagraha dāhakaḥ |\nJugupsāgnastīkṣṇadhāro vaikuṇṭha bhujavāsakṛt || 131 ||"
+    },
+    {
+      "label": "Passage 149",
+      "text": "सारज्ञः करुणामूर्तिः वैष्णवो विष्णुभक्तिदः ।\nसुक्रुतज्ञो महोदारो दुष्कृतघ्नस्सुविग्रहः ॥ 132॥",
+      "translit": "Sārajñaḥ karuṇāmūrtiḥ vaiṣṇavo viṣṇubhaktidaḥ |\nSukrutajño mahodāro duṣkṛtaghnassuvigrahaḥ || 132 ||"
+    },
+    {
+      "label": "Passage 150",
+      "text": "सर्वाभीष्ट प्रदोऽन्तो नित्यानन्दो गुणाकरः ।\nचक्री कुन्दधरः खड्गी परश्वत धरोऽग्निभृत् ॥ 133॥",
+      "translit": "Sarvābhīṣṭa prado’nto nityānando guṇākaraḥ |\nCakrī kundadharaḥ khaḍgī paraśvata dharo’gnibhṛt || 133 ||"
+    },
+    {
+      "label": "Passage 151",
+      "text": "दृताङ्कुशो दण्डधरः शक्तिहस्थस्सुशङ्खभ्रुत् ।\nधन्वी दृतमहापाशो हलि मुसलभूषणः ॥ 134॥",
+      "translit": "Dṛtāṅkuśo daṇḍadharaḥ śaktihasthassuśaṅkhabhrut |\nDhanvī dṛtamahāpāśo hali musalabhūṣaṇaḥ || 134 ||"
+    },
+    {
+      "label": "Passage 152",
+      "text": "गदायुधधरो वज्री  महाशूल लसत्भुजः ।\nसमस्तायुध सम्पूर्णस्सुदर्शन महाप्रभुः ॥ 135॥",
+      "translit": "Gadāyudhadharo vajrī mahāśūla lasatbhujaḥ |\nSamastāyudha sampūrṇassudarśana mahāprabhuḥ || 135 ||"
+    },
+    {
+      "label": "Passage 153",
+      "text": "॥  फलश‍ऋतिः  ॥",
+      "translit": "|| phalaśaṛtiḥ ||"
+    },
+    {
+      "label": "Passage 154",
+      "text": "इति सौदर्शनं दिव्यं गुह्यं नामसहस्रकम् ।\nसर्वसिद्धिकरं सर्व यन्त्र मन्त्रात्मकं परम् ॥ 136॥",
+      "translit": "Iti saudarśanaṁ divyaṁ guhyaṁ nāmasahasrakam |\nSarvasiddhikaraṁ sarva yantra mantrātmakaṁ param || 136 ||"
+    },
+    {
+      "label": "Passage 155",
+      "text": "एतन्नाम सहस्रं तु नित्यं यः पठेत् सुधीः ।\nश‍ऋणोति वा श्रावयति तस्य सिद्धिः करस्तिता ॥ 137॥",
+      "translit": "Etannāma sahasraṁ tu nityaṁ yaḥ paṭhet sudhīḥ |\nŚaṛṇoti vā śrāvayati tasya siddhiḥ karastitā || 137 ||"
+    },
+    {
+      "label": "Passage 156",
+      "text": "दैत्यानां देवशत्रूणां दुर्जयानां महौजसाम् ।\nविनाशार्थमिदं देवि हरो रासाधितं मया ॥ 138॥",
+      "translit": "Daityānāṁ devaśatrūṇāṁ durjayānāṁ mahaujasām |\nVināśārthamidaṁ devi haro rāsādhitaṁ mayā || 138 ||"
+    },
+    {
+      "label": "Passage 157",
+      "text": "शत्रुसंहारकमिदं सर्वदा जयवर्धनम् ।\nजल शैल महारण्य दुर्गमेषु महापति ॥ 139॥",
+      "translit": "Śatrusaṁhārakamidaṁ sarvadā jayavardhanam |\nJala śaila mahāraṇya durgameṣu mahāpati || 139 ||"
+    },
+    {
+      "label": "Passage 158",
+      "text": "भयङ्करेषु शापत्सु सम्प्राप्तेषु महत्सुच ।\nयस्सकृत् पठनं कुर्यात् तस्य नैव भवेत् भयम् ॥ 140॥",
+      "translit": "Bhayaṅkareṣu śāpatsu samprāpteṣu mahatsuca |\nYassakṛt paṭhanaṁ kuryāt tasya naiva bhavet bhayam || 140 ||"
+    },
+    {
+      "label": "Passage 159",
+      "text": "ब्रह्मघ्नश्च पशुघ्नश्च मातापितॄ विनिन्दकः ।\nदेवानां दूषकश्चापि गुरुतल्पगतोऽपि वा ॥ 141॥",
+      "translit": "Brahmaghnaśca paśughnaśca mātāpitṝ vinindakaḥ |\nDevānāṁ dūṣakaścāpi gurutalpagato’pi vā || 141 ||"
+    },
+    {
+      "label": "Passage 160",
+      "text": "जप्त्वा सकृतिदं स्तोत्रं मुच्यते सर्वकिल्बिषैः ।\nतिष्ठन् गच्छन् स्वपन् भुञ्जन् जाग्रन्नपि हसन्नपि ॥ 142॥",
+      "translit": "Japtvā sakṛtidaṁ stotraṁ mucyate sarvakilbiṣaiḥ |\nTiṣṭhan gacchan svapan bhuñjan jāgrannapi hasannapi || 142 ||"
+    },
+    {
+      "label": "Passage 161",
+      "text": "सुदर्शन नृसिंहेति यो वदेत्तु सकृन्नरः ।\nस वै न लिप्यते  पापैः भुक्तिं मुक्तिं च विन्दति ॥ 143॥",
+      "translit": "Sudarśana nṛsiṁheti yo vadettu sakṛnnaraḥ |\nSa vai na lipyate pāpaiḥ bhuktiṁ muktiṁ ca vindati || 143 ||"
+    },
+    {
+      "label": "Passage 162",
+      "text": "आदयो व्यादयस्सर्वे रोगा रोगादिदेवताः ।\nशीघ्रं नश्यन्ति ते सर्वे पठनात्तस्य वै नृणाम् ॥ 144॥",
+      "translit": "Ādayo vyādayassarve rogā rogādidevatāḥ |\nŚīghraṁ naśyanti te sarve paṭhanāttasya vai nṛṇām || 144 ||"
+    },
+    {
+      "label": "Passage 163",
+      "text": "बहूनात्र किमुक्तेन जप्त्वेदं मन्त्र पुष्कलम् ।\nयत्र मर्त्यश्चरेत् तत्र रक्षति श्रीसुदर्शनः ॥ 145॥",
+      "translit": "Bahūnātra kimuktena japtvedaṁ mantra puṣkalam |\nYatra martyaścaret tatra rakṣati śrīsudarśanaḥ || 145 ||"
+    },
+    {
+      "label": "Passage 164",
+      "text": "इति श्री विहगेश्वर उत्तरखण्डे उमामहेश्वरसंवादे\nमन्त्रविधाने श्री सुदर्शन सहस्रनाम स्तोत्रं नाम\nषोडश प्रकाशः ॥",
+      "translit": "Iti śrī vihageśvara uttarakhaṇḍe umāmaheśvarasaṁvāde\nMantravidhāne śrī sudarśana sahasranāma stotraṁ nāma\nṢoḍaśa prakāśaḥ ||"
+    }
+  ]
+}

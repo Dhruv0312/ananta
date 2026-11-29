@@ -1,0 +1,16 @@
+{
+  "id": "3",
+  "slug": "om-namah-shivaya",
+  "title": "Om Namah Shivaya",
+  "deity": "Lord Shiva",
+  "tradition": "Bhajan",
+  "sourceBadge": "Dhuni",
+  "stanzas": [
+    {
+      "label": "Mūla Mantra",
+      "text": "ॐ नमः शिवाय",
+      "translit": "Om Namah Shivaya",
+      "meaning": "Salutations to Shiva, the auspicious inner witness and ground of peaceful consciousness."
+    }
+  ]
+}

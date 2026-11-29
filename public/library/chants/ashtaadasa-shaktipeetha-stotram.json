@@ -1,0 +1,41 @@
+{
+  "id": "ashtaadasa-shaktipeetha-stotram",
+  "slug": "ashtaadasa-shaktipeetha-stotram",
+  "title": "Ashtaadasa Shaktipeetha Stotram",
+  "sanskritTitle": "अष्टादश शक्तिपीठ स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "लङ्कायां शाङ्करीदेवी कामाक्षी काञ्चिकापुरे ।\nप्रद्युम्ने शृङ्खलादेवी चामुण्डी क्रौञ्चपट्टणे ॥ 1 ॥",
+      "translit": "Laṅkāyāṁ śāṅkarīdevī kāmākṣī kāñcikāpure |\nPradyumne śṛṅkhalādevī cāmuṇḍī krauñcapaṭṭaṇe || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अलम्पुरे जोगुलाम्बा श्रीशैले भ्रमराम्बिका ।\nकॊल्हापुरे महालक्ष्मी मुहुर्ये एकवीरा ॥ 2 ॥",
+      "translit": "Alampure jogulāmbā śrīśaile bhramarāmbikā |\nKaॊlhāpure mahālakṣmī muhurye ekavīrā || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "उज्जयिन्यां महाकाली पीठिकायां पुरुहूतिका ।\nओढ्यायां गिरिजादेवी माणिक्या दक्षवाटिके ॥ 3 ॥",
+      "translit": "Ujjayinyāṁ mahākālī pīṭhikāyāṁ puruhūtikā |\nOḍhyāyāṁ girijādevī māṇikyā dakṣavāṭike || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "हरिक्षेत्रे कामरूपी प्रयागे माधवेश्वरी ।\nज्वालायां वैष्णवीदेवी गया माङ्गल्यगौरिका ॥ 4 ॥",
+      "translit": "Harikṣetre kāmarūpī prayāge mādhaveśvarī |\nJvālāyāṁ vaiṣṇavīdevī gayā māṅgalyagaurikā || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "वारणाश्यां विशालाक्षी काश्मीरेतु सरस्वती ।\nअष्टादश सुपीठानि योगिनामपि दुर्लभम् ॥ 5 ॥",
+      "translit": "Vāraṇāśyāṁ viśālākṣī kāśmīretu sarasvatī |\nAṣṭādaśa supīṭhāni yogināmapi durlabham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "सायङ्काले पठेन्नित्यं सर्वशत्रुविनाशनम् ।\nसर्वरोगहरं दिव्यं सर्वसम्पत्करं शुभम् ॥ 6 ॥",
+      "translit": "Sāyaṅkāle paṭhennityaṁ sarvaśatruvināśanam |\nSarvarogaharaṁ divyaṁ sarvasampatkaraṁ śubham || 6 ||"
+    }
+  ]
+}

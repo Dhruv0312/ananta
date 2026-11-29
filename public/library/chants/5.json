@@ -1,0 +1,311 @@
+{
+  "id": "5",
+  "slug": "hanuman-chalisa",
+  "title": "Hanuman Chalisa",
+  "deity": "Lord Hanuman",
+  "tradition": "Bhajan",
+  "sourceBadge": "Awadhi / Tulsidas",
+  "stanzas": [
+    {
+      "text": "श्रीगुरु चरन सरोजरज निज मनु मुकुरु सुधारि।\nबरनउँ रघुबर बिमल जसु जो दायकु फल चारि॥",
+      "translit": "Śrīguru carana sarojaraja nija manu mukuru sudhāri |\nBaranaum̐ raghubara bimala jasu jo dāyaku phala cāri ||",
+      "label": "Doha 1",
+      "section": "Opening Dohas",
+      "meaning": "Cleansing the mirror of my mind with the dust of my Guru's lotus feet, I describe the pure glory of Rama, bestower of the four fruits of life."
+    },
+    {
+      "text": "बुद्धिहीन तनु जानिके सुमिरौं पवन-कुमार।\nबल बुद्धि बिद्या देहु मोहिं हरहु कलेस बिकार॥",
+      "translit": "Buddhihīna tanu jānike sumirauṁ pavana-kumāra |\nBala buddhi bidyā dehu mohiṁ harahu kalesa bikāra ||",
+      "label": "Doha 2",
+      "section": "Opening Dohas",
+      "meaning": "Knowing myself to be ignorant, I remember you, O Son of the Wind. Grant me strength, wisdom, and knowledge, and remove my afflictions."
+    },
+    {
+      "text": "जय हनुमान ज्ञान गुन सागर।\nजय कपीस तिहुँ लोक उजागर॥",
+      "translit": "Jaya hanumāna jñāna guna sāgara |\nJaya kapīsa tihum̐ loka ujāgara ||",
+      "label": "Chaupai 1",
+      "section": "Chaupais 1–20",
+      "meaning": "Glory to Hanuman, ocean of wisdom and virtue. Glory to the Lord of Monkeys, illuminator of three worlds."
+    },
+    {
+      "text": "रामदूत अतुलित बल धामा।\nअंजनि-पुत्र पवनसुत नामा॥",
+      "translit": "Rāmadūta atulita bala dhāmā |\nAṁjani-putra pavanasuta nāmā ||",
+      "label": "Chaupai 2",
+      "section": "Chaupais 1–20",
+      "meaning": "Messenger of Rama, abode of matchless strength. Son of Anjani, known as Son of the Wind."
+    },
+    {
+      "text": "महाबीर बिक्रम बजरंगी।\nकुमति निवार सुमति के संगी॥",
+      "translit": "Mahābīra bikrama bajaraṁgī |\nKumati nivāra sumati ke saṁgī ||",
+      "label": "Chaupai 3",
+      "section": "Chaupais 1–20",
+      "meaning": "Great hero, mighty Bajrangi. Dispeller of evil thoughts and companion of good sense."
+    },
+    {
+      "text": "कंचन बरन बिराज सुबेसा।\nकानन कुंडल कुंचित केसा॥",
+      "translit": "Kaṁcana barana birāja subesā |\nKānana kuṁḍala kuṁcita kesā ||",
+      "label": "Chaupai 4",
+      "section": "Chaupais 1–20",
+      "meaning": "Golden-hued body, beautifully adorned. Earrings in ears and curly hair."
+    },
+    {
+      "text": "हाथ बज्र और ध्वजा बिराजै।\nकाँधे मूँज जनेऊ साजै॥",
+      "translit": "Hātha bajra aura dhvajā birājai |\nKām̐dhe mūm̐ja janeū sājai ||",
+      "label": "Chaupai 5",
+      "section": "Chaupais 1–20",
+      "meaning": "Thunderbolt mace and flag adorn your hands. Sacred thread of munja grass graces your shoulder."
+    },
+    {
+      "text": "शंकर सुवन केसरी नंदन।\nतेज प्रताप महा जग बंदन॥",
+      "translit": "Śaṁkara suvana kesarī naṁdana |\nTeja pratāpa mahā jaga baṁdana ||",
+      "label": "Chaupai 6",
+      "section": "Chaupais 1–20",
+      "meaning": "Incarnation of Shiva, son of Kesari. Your radiance and valor are worshipped by the world."
+    },
+    {
+      "text": "विद्यावान गुनी अति चातुर।\nराम काज करिबे को आतुर॥",
+      "translit": "Vidyāvāna gunī ati cātura |\nRāma kāja karibe ko ātura ||",
+      "label": "Chaupai 7",
+      "section": "Chaupais 1–20",
+      "meaning": "Learned, virtuous, and supremely clever. Ever eager to serve Rama's purpose."
+    },
+    {
+      "text": "प्रभु चरित्र सुनिबे को रसिया।\nराम लखन सीता मन बसिया॥",
+      "translit": "Prabhu caritra sunibe ko rasiyā |\nRāma lakhana sītā mana basiyā ||",
+      "label": "Chaupai 8",
+      "section": "Chaupais 1–20",
+      "meaning": "Lover of hearing the Lord's tales. Rama, Lakshmana, and Sita dwell in your heart."
+    },
+    {
+      "text": "सूक्ष्म रूप धरि सियहिं दिखावा।\nबिकट रूप धरि लंक जरावा॥",
+      "translit": "Sūkṣma rūpa dhari siyahiṁ dikhāvā |\nBikaṭa rūpa dhari laṁka jarāvā ||",
+      "label": "Chaupai 9",
+      "section": "Chaupais 1–20",
+      "meaning": "In tiny form you appeared before Sita. In fierce form you burned Lanka."
+    },
+    {
+      "text": "भीम रूप धरि असुर संहारे।\nरामचंद्र के काज सँवारे॥",
+      "translit": "Bhīma rūpa dhari asura saṁhāre |\nRāmacaṁdra ke kāja sam̐vāre ||",
+      "label": "Chaupai 10",
+      "section": "Chaupais 1–20",
+      "meaning": "In fearsome form you destroyed demons. You accomplished all of Rama's tasks."
+    },
+    {
+      "text": "लाय सजीवन लखन जियाये।\nश्रीरघुबीर हरषि उर लाये॥",
+      "translit": "Lāya sajīvana lakhana jiyāye |\nŚrīraghubīra haraṣi ura lāye ||",
+      "label": "Chaupai 11",
+      "section": "Chaupais 1–20",
+      "meaning": "Bringing the Sanjeevani herb, you revived Lakshmana. Overjoyed, Rama embraced you."
+    },
+    {
+      "text": "रघुपति कीन्ही बहुत बड़ाई।\nतुम मम प्रिय भरतहि सम भाई॥",
+      "translit": "Raghupati kīnhī bahuta baṛāī |\nTuma mama priya bharatahi sama bhāī ||",
+      "label": "Chaupai 12",
+      "section": "Chaupais 1–20",
+      "meaning": "Rama praised you greatly, saying: You are dear to me as my brother Bharata."
+    },
+    {
+      "text": "सहस बदन तुम्हरो जस गावैं।\nअस कहि श्रीपति कंठ लगावैं॥",
+      "translit": "Sahasa badana tumharo jasa gāvaiṁ |\nAsa kahi śrīpati kaṁṭha lagāvaiṁ ||",
+      "label": "Chaupai 13",
+      "section": "Chaupais 1–20",
+      "meaning": "The thousand-headed Shesha sings your glory — saying this, Lord Rama embraced you."
+    },
+    {
+      "text": "सनकादिक ब्रह्मादि मुनीसा।\nनारद सारद सहित अहीसा॥",
+      "translit": "Sanakādika brahmādi munīsā |\nNārada sārada sahita ahīsā ||",
+      "label": "Chaupai 14",
+      "section": "Chaupais 1–20",
+      "meaning": "Sanaka and other sages, Brahma and great saints, Narada, Saraswati, and Shesha all sing your praise."
+    },
+    {
+      "text": "जम कुबेर दिगपाल जहाँ ते।\nकबि कोबिद कहि सके कहाँ ते॥",
+      "translit": "Jama kubera digapāla jahām̐ te |\nKabi kobida kahi sake kahām̐ te ||",
+      "label": "Chaupai 15",
+      "section": "Chaupais 1–20",
+      "meaning": "Yama, Kubera, and the guardian deities — what poet or scholar can fully describe your glory?"
+    },
+    {
+      "text": "तुम उपकार सुग्रीवहिं कीन्हा।\nराम मिलाय राज पद दीन्हा॥",
+      "translit": "Tuma upakāra sugrīvahiṁ kīnhā |\nRāma milāya rāja pada dīnhā ||",
+      "label": "Chaupai 16",
+      "section": "Chaupais 1–20",
+      "meaning": "You helped Sugriva — introducing him to Rama, you gave him his kingdom."
+    },
+    {
+      "text": "तुम्हरो मंत्र विभीषन माना।\nलंकेश्वर भए सब जग जाना॥",
+      "translit": "Tumharo maṁtra vibhīṣana mānā |\nLaṁkeśvara bhae saba jaga jānā ||",
+      "label": "Chaupai 17",
+      "section": "Chaupais 1–20",
+      "meaning": "Vibhishana heeded your counsel and became Lord of Lanka — the whole world knows this."
+    },
+    {
+      "text": "जुग सहस्र जोजन पर भानू।\nलील्यो ताहि मधुर फल जानू॥",
+      "translit": "Juga sahasra jojana para bhānū |\nLīlyo tāhi madhura phala jānū ||",
+      "label": "Chaupai 18",
+      "section": "Chaupais 1–20",
+      "meaning": "The sun, thousands of yojanas away — you swallowed it thinking it a sweet fruit."
+    },
+    {
+      "text": "प्रभु मुद्रिका मेलि मुख माहीं।\nजलधि लाँघि गये अचरज नाहीं॥",
+      "translit": "Prabhu mudrikā meli mukha māhīṁ |\nJaladhi lām̐ghi gaye acaraja nāhīṁ ||",
+      "label": "Chaupai 19",
+      "section": "Chaupais 1–20",
+      "meaning": "Placing the Lord's ring in your mouth, you leaped across the ocean — no surprise."
+    },
+    {
+      "text": "दुर्गम काज जगत के जेते।\nसुगम अनुग्रह तुम्हरे तेते॥",
+      "translit": "Durgama kāja jagata ke jete |\nSugama anugraha tumhare tete ||",
+      "label": "Chaupai 20",
+      "section": "Chaupais 1–20",
+      "meaning": "All the impossible tasks of the world become easy by your grace."
+    },
+    {
+      "text": "राम दुआरे तुम रखवारे।\nहोत न आज्ञा बिनु पैसारे॥",
+      "translit": "Rāma duāre tuma rakhavāre |\nHota na ājñā binu paisāre ||",
+      "label": "Chaupai 21",
+      "section": "Chaupais 21–40",
+      "meaning": "You are the gatekeeper of Rama's door. None may enter without your permission."
+    },
+    {
+      "text": "सब सुख लहै तुम्हारी सरना।\nतुम रक्षक काहू को डर ना॥",
+      "translit": "Saba sukha lahai tumhārī saranā |\nTuma rakṣaka kāhū ko ḍara nā ||",
+      "label": "Chaupai 22",
+      "section": "Chaupais 21–40",
+      "meaning": "All happiness comes in your refuge. With you as protector, there is no fear."
+    },
+    {
+      "text": "आपन तेज सम्हारो आपै।\nतीनों लोक हाँक तें काँपै॥",
+      "translit": "Āpana teja samhāro āpai |\nTīnoṁ loka hām̐ka teṁ kām̐pai ||",
+      "label": "Chaupai 23",
+      "section": "Chaupais 21–40",
+      "meaning": "Only you can contain your own radiance. All three worlds tremble at your roar."
+    },
+    {
+      "text": "भूत पिसाच निकट नहिं आवै।\nमहाबीर जब नाम सुनावै॥",
+      "translit": "Bhūta pisāca nikaṭa nahiṁ āvai |\nMahābīra jaba nāma sunāvai ||",
+      "label": "Chaupai 24",
+      "section": "Chaupais 21–40",
+      "meaning": "Evil spirits dare not come near when one chants the great hero's name."
+    },
+    {
+      "text": "नासै रोग हरै सब पीरा।\nजपत निरंतर हनुमत बीरा॥",
+      "translit": "Nāsai roga harai saba pīrā |\nJapata niraṁtara hanumata bīrā ||",
+      "label": "Chaupai 25",
+      "section": "Chaupais 21–40",
+      "meaning": "Diseases perish and all pain vanishes by constantly chanting brave Hanuman's name."
+    },
+    {
+      "text": "संकट तें हनुमान छुडावै।\nमन क्रम बचन ध्यान जो लावै॥",
+      "translit": "Saṁkaṭa teṁ hanumāna chuḍāvai |\nMana krama bacana dhyāna jo lāvai ||",
+      "label": "Chaupai 26",
+      "section": "Chaupais 21–40",
+      "meaning": "Hanuman frees from all troubles those who meditate on him in thought, deed, and word."
+    },
+    {
+      "text": "सब पर राम तपस्वी राजा।\nतिन के काज सकल तुम साजा॥",
+      "translit": "Saba para rāma tapasvī rājā |\nTina ke kāja sakala tuma sājā ||",
+      "label": "Chaupai 27",
+      "section": "Chaupais 21–40",
+      "meaning": "Above all is Rama, the ascetic king. You accomplished all his tasks."
+    },
+    {
+      "text": "और मनोरथ जो कोई लावै।\nसोइ अमित जीवन फल पावै॥",
+      "translit": "Aura manoratha jo koī lāvai |\nSoi amita jīvana phala pāvai ||",
+      "label": "Chaupai 28",
+      "section": "Chaupais 21–40",
+      "meaning": "Whoever comes with any desire receives the boundless fruit of life."
+    },
+    {
+      "text": "चारों जुग परताप तुम्हारा।\nहै परसिद्ध जगत उजियारा॥",
+      "translit": "Cāroṁ juga paratāpa tumhārā |\nHai parasiddha jagata ujiyārā ||",
+      "label": "Chaupai 29",
+      "section": "Chaupais 21–40",
+      "meaning": "Your glory spans all four ages. Your fame illuminates the world."
+    },
+    {
+      "text": "साधु-संत के तुम रखवारे।\nअसुर निकंदन राम दुलारे॥",
+      "translit": "Sādhu-saṁta ke tuma rakhavāre |\nAsura nikaṁdana rāma dulāre ||",
+      "label": "Chaupai 30",
+      "section": "Chaupais 21–40",
+      "meaning": "Protector of saints and sages, destroyer of demons, beloved of Rama."
+    },
+    {
+      "text": "अष्ट सिद्धि नौ निधि के दाता।\nअस बर दीन जानकी माता॥",
+      "translit": "Aṣṭa siddhi nau nidhi ke dātā |\nAsa bara dīna jānakī mātā ||",
+      "label": "Chaupai 31",
+      "section": "Chaupais 21–40",
+      "meaning": "Bestower of eight siddhis and nine nidhis — this boon was given by Mother Janaki."
+    },
+    {
+      "text": "राम रसायन तुम्हरे पासा।\nसदा रहो रघुपति के दासा॥",
+      "translit": "Rāma rasāyana tumhare pāsā |\nSadā raho raghupati ke dāsā ||",
+      "label": "Chaupai 32",
+      "section": "Chaupais 21–40",
+      "meaning": "You hold the elixir of Rama's devotion. May you ever remain Rama's servant."
+    },
+    {
+      "text": "तुम्हरे भजन राम को पावै।\nजनम-जनम के दुख बिसरावै॥",
+      "translit": "Tumhare bhajana rāma ko pāvai |\nJanama-janama ke dukha bisarāvai ||",
+      "label": "Chaupai 33",
+      "section": "Chaupais 21–40",
+      "meaning": "Through your worship one attains Rama and forgets the sorrows of many lifetimes."
+    },
+    {
+      "text": "अंत काल रघुबर पुर जाई।\nजहाँ जन्म हरि-भक्त कहाई॥",
+      "translit": "Aṁta kāla raghubara pura jāī |\nJahām̐ janma hari-bhakta kahāī ||",
+      "label": "Chaupai 34",
+      "section": "Chaupais 21–40",
+      "meaning": "At life's end one goes to Rama's abode, and wherever born again, is known as Hari's devotee."
+    },
+    {
+      "text": "और देवता चित्त न धरई।\nहनुमत सेई सर्ब सुख करई॥",
+      "translit": "Aura devatā citta na dharaī |\nHanumata seī sarba sukha karaī ||",
+      "label": "Chaupai 35",
+      "section": "Chaupais 21–40",
+      "meaning": "Even without worshipping other deities, serving Hanuman brings all happiness."
+    },
+    {
+      "text": "संकट कटै मिटै सब पीरा।\nजो सुमिरै हनुमत बलबीरा॥",
+      "translit": "Saṁkaṭa kaṭai miṭai saba pīrā |\nJo sumirai hanumata balabīrā ||",
+      "label": "Chaupai 36",
+      "section": "Chaupais 21–40",
+      "meaning": "All troubles vanish and pain disappears for those who remember mighty Hanuman."
+    },
+    {
+      "text": "जय जय जय हनुमान गोसाईं।\nकृपा करहु गुरुदेव की नाईं॥",
+      "translit": "Jaya jaya jaya hanumāna gosāīṁ |\nKṛpā karahu gurudeva kī nāīṁ ||",
+      "label": "Chaupai 37",
+      "section": "Chaupais 21–40",
+      "meaning": "Victory, victory, victory to Lord Hanuman! Bestow grace upon us like a Guru."
+    },
+    {
+      "text": "जो सत बार पाठ कर कोई।\nछूटहि बंदि महा सुख होई॥",
+      "translit": "Jo sata bāra pāṭha kara koī |\nChūṭahi baṁdi mahā sukha hoī ||",
+      "label": "Chaupai 38",
+      "section": "Chaupais 21–40",
+      "meaning": "Whoever recites this a hundred times is freed from bondage and attains great bliss."
+    },
+    {
+      "text": "जो यह पढ़ै हनुमान चालीसा।\nहोय सिद्धि साखी गौरीसा॥",
+      "translit": "Jo yaha paṛhai hanumāna cālīsā |\nHoya siddhi sākhī gaurīsā ||",
+      "label": "Chaupai 39",
+      "section": "Chaupais 21–40",
+      "meaning": "Whoever reads this Hanuman Chalisa attains perfection — Shiva and Parvati are witness."
+    },
+    {
+      "text": "तुलसीदास सदा हरि चेरा।\nकीजै नाथ हृदय महँ डेरा॥",
+      "translit": "Tulasīdāsa sadā hari cerā |\nKījai nātha hṛdaya maham̐ ḍerā ||",
+      "label": "Chaupai 40",
+      "section": "Chaupais 21–40",
+      "meaning": "Tulsidas, ever servant of Hari, prays: O Lord, make my heart your dwelling."
+    },
+    {
+      "text": "पवनतनय संकट हरन मंगल मूरति रूप।\nराम लखन सीता सहित हृदय बसहु सुर भूप॥",
+      "translit": "Pavanatanaya saṁkaṭa harana maṁgala mūrati rūpa |\nRāma lakhana sītā sahita hṛdaya basahu sura bhūpa ||",
+      "label": "Closing Doha",
+      "section": "Closing Doha",
+      "meaning": "O Son of Wind, remover of troubles, embodiment of auspiciousness! Along with Rama, Lakshmana, and Sita, dwell in my heart, O King of Gods!"
+    }
+  ]
+}

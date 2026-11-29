@@ -1,0 +1,26 @@
+{
+  "id": "sri-surya-namaskara-mantras",
+  "slug": "sri-surya-namaskara-mantras",
+  "title": "Sri Surya Namaskara Mantras",
+  "sanskritTitle": "श्री सूर्य नमस्कार मन्त्राः",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ध्येयः सदा सवितृमण्डलमध्यवर्ती\nनारायणः सरसिजासन सन्निविष्टः ।\nकेयूरवान् मकरकुण्डलवान् किरीटी\nहारी हिरण्मयवपुः धृतशङ्खचक्रः ॥",
+      "translit": "Dhyeyaḥ sadā savitṛmaṇḍalamadhyavartī\nNārāyaṇaḥ sarasijāsana sanniviṣṭaḥ |\nKeyūravān makarakuṇḍalavān kirīṭī\nHārī hiraṇmayavapuḥ dhṛtaśaṅkhacakraḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ॐ मित्राय नमः । 1\nॐ रवये नमः । 2\nॐ सूर्याय नमः । 3\nॐ भानवे नमः । 4\nॐ खगाय नमः । 5\nॐ पूष्णे नमः । 6\nॐ हिरण्यगर्भाय नमः । 7\nॐ मरीचये नमः । 8\nॐ आदित्याय नमः । 9\nॐ सवित्रे नमः । 10\nॐ अर्काय नमः । 11\nॐ भास्कराय नमः । 12",
+      "translit": "Oṁ mitrāya namaḥ | 1\nOṁ ravaye namaḥ | 2\nOṁ sūryāya namaḥ | 3\nOṁ bhānave namaḥ | 4\nOṁ khagāya namaḥ | 5\nOṁ pūṣṇe namaḥ | 6\nOṁ hiraṇyagarbhāya namaḥ | 7\nOṁ marīcaye namaḥ | 8\nOṁ ādityāya namaḥ | 9\nOṁ savitre namaḥ | 10\nOṁ arkāya namaḥ | 11\nOṁ bhāskarāya namaḥ | 12"
+    },
+    {
+      "label": "Passage 3",
+      "text": "आदित्यस्य नमस्कारान् ये कुर्वन्ति दिने दिने ।\nआयुः प्रज्ञां बलं वीर्यं तेजस्तेषां च जायते ॥",
+      "translit": "Ādityasya namaskārān ye kurvanti dine dine |\nĀyuḥ prajñāṁ balaṁ vīryaṁ tejasteṣāṁ ca jāyate ||"
+    }
+  ]
+}

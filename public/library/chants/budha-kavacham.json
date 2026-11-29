@@ -1,0 +1,56 @@
+{
+  "id": "budha-kavacham",
+  "slug": "budha-kavacham",
+  "title": "Budha Kavacham",
+  "sanskritTitle": "बुध कवचम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अस्य श्रीबुधकवचस्तोत्रमन्त्रस्य, कश्यप ऋषिः,\nअनुष्टुप् छन्दः, बुधो देवता, बुधप्रीत्यर्थं जपे विनियोगः ।",
+      "translit": "Asya śrībudhakavacastotramantrasya, kaśyapa ṛṣiḥ,\nAnuṣṭup chandaḥ, budho devatā, budhaprītyarthaṁ jape viniyogaḥ |"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अथ बुध कवचम्\nबुधस्तु पुस्तकधरः कुङ्कुमस्य समद्युतिः ।\nपीताम्बरधरः पातु पीतमाल्यानुलेपनः ॥ 1 ॥",
+      "translit": "Atha budha kavacam\nBudhastu pustakadharaḥ kuṅkumasya samadyutiḥ |\nPītāmbaradharaḥ pātu pītamālyānulepanaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कटिं च पातु मे सौम्यः शिरोदेशं बुधस्तथा ।\nनेत्रे ज्ञानमयः पातु श्रोत्रे पातु निशाप्रियः ॥ 2 ॥",
+      "translit": "Kaṭiṁ ca pātu me saumyaḥ śirodeśaṁ budhastathā |\nNetre jñānamayaḥ pātu śrotre pātu niśāpriyaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "घ्राणं गन्धप्रियः पातु जिह्वां विद्याप्रदो मम ।\nकण्ठं पातु विधोः पुत्रो भुजौ पुस्तकभूषणः ॥ 3 ॥",
+      "translit": "Ghrāṇaṁ gandhapriyaḥ pātu jihvāṁ vidyāprado mama |\nKaṇṭhaṁ pātu vidhoḥ putro bhujau pustakabhūṣaṇaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "वक्षः पातु वराङ्गश्च हृदयं रोहिणीसुतः ।\nनाभिं पातु सुराराध्यो मध्यं पातु खगेश्वरः ॥ 4 ॥",
+      "translit": "Vakṣaḥ pātu varāṅgaśca hṛdayaṁ rohiṇīsutaḥ |\nNābhiṁ pātu surārādhyo madhyaṁ pātu khageśvaraḥ || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "जानुनी रौहिणेयश्च पातु जङ्घे??उखिलप्रदः ।\nपादौ मे बोधनः पातु पातु सौम्यो??उखिलं वपुः ॥ 5 ॥",
+      "translit": "Jānunī rauhiṇeyaśca pātu jaṅghe??ukhilapradaḥ |\nPādau me bodhanaḥ pātu pātu saumyo??ukhilaṁ vapuḥ || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "अथ फलश्रुतिः\nएतद्धि कवचं दिव्यं सर्वपापप्रणाशनम् ।\nसर्वरोगप्रशमनं सर्वदुःखनिवारणम् ॥ 6 ॥",
+      "translit": "Atha phalaśrutiḥ\nEtaddhi kavacaṁ divyaṁ sarvapāpapraṇāśanam |\nSarvarogapraśamanaṁ sarvaduḥkhanivāraṇam || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "आयुरारोग्यशुभदं पुत्रपौत्रप्रवर्धनम् ।\nयः पठेच्छृणुयाद्वापि सर्वत्र विजयी भवेत् ॥ 7 ॥",
+      "translit": "Āyurārogyaśubhadaṁ putrapautrapravardhanam |\nYaḥ paṭhecchṛṇuyādvāpi sarvatra vijayī bhavet || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "॥ इति श्रीब्रह्मवैवर्तपुराणे बुधकवचं सम्पूर्णम् ॥",
+      "translit": "|| iti śrībrahmavaivartapurāṇe budhakavacaṁ sampūrṇam ||"
+    }
+  ]
+}

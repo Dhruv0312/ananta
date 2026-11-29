@@ -1,0 +1,36 @@
+{
+  "id": "vishnu-shodasha-nama-stotram",
+  "slug": "vishnu-shodasha-nama-stotram",
+  "title": "Vishnu Shodasha Nama Stotram",
+  "sanskritTitle": "विष्णु शोडश नाम स्तोत्रम्",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "औषधे चिन्तयेद्विष्णुं भोजने च जनार्दनम् ।\nशयने पद्मनाभं च विवाहे च प्रजापतिम् ॥ 1 ॥",
+      "translit": "Auṣadhe cintayedviṣṇuṁ bhojane ca janārdanam |\nŚayane padmanābhaṁ ca vivāhe ca prajāpatim || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "युद्धे चक्रधरं देवं प्रवासे च त्रिविक्रमम् ।\nनारायणं तनुत्यागे श्रीधरं प्रियसङ्गमे ॥ 2 ॥",
+      "translit": "Yuddhe cakradharaṁ devaṁ pravāse ca trivikramam |\nNārāyaṇaṁ tanutyāge śrīdharaṁ priyasaṅgame || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "दुस्स्वप्ने स्मर गोविन्दं सङ्कटे मधुसूदनम् ।\nकानने नारसिंहं च पावके जलशायिनम् ॥ 3 ॥",
+      "translit": "Dussvapne smara govindaṁ saṅkaṭe madhusūdanam |\nKānane nārasiṁhaṁ ca pāvake jalaśāyinam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "जलमध्ये वराहं च पर्वते रघुनन्दनम् ।\nगमने वामनं चैव सर्वकालेषु माधवम् ॥ 4 ॥",
+      "translit": "Jalamadhye varāhaṁ ca parvate raghunandanam |\nGamane vāmanaṁ caiva sarvakāleṣu mādhavam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "षोडशैतानि नामानि प्रातरूत्थाय यः पठेत् ।\nसर्वपापविनिर्मुक्तो विष्णुलोके महीयते ॥ 5 ॥",
+      "translit": "Ṣoḍaśaitāni nāmāni prātarūtthāya yaḥ paṭhet |\nSarvapāpavinirmukto viṣṇuloke mahīyate || 5 ||"
+    }
+  ]
+}

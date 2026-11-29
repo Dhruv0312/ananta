@@ -1,0 +1,41 @@
+{
+  "id": "sarpa-suktam",
+  "slug": "sarpa-suktam",
+  "title": "Sarpa Suktam",
+  "sanskritTitle": "सर्प सूक्तम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नमो॑ अस्तु स॒र्पेभ्यो॒ ये के च॑ पृथि॒वी मनु॑ ।\nये अ॒न्तरि॑क्षे॒ ये दि॒वि तेभ्यः॑ स॒र्पेभ्यो॒ नमः॑ । (तै.सं.4.2.3)",
+      "translit": "Namo astu sarpebhyo ye ke ca pṛthivī manu |\nYe antarikṣe ye divi tebhyaḥ sarpebhyo namaḥ | (tai.saṁ.4.2.3)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ये॑-ऽदो रो॑च॒ने दि॒वो ये वा॒ सूर्य॑स्य र॒श्मिषु॑ ।\nयेषा॑म॒प्सु सदः॑ कृ॒त-न्तेभ्यः॑ स॒र्पेभ्यो॒ नमः॑ ।",
+      "translit": "Ye-’do rocane divo ye vā sūryasya raśmiṣu |\nYeṣāmapsu sadaḥ kṛta-ntebhyaḥ sarpebhyo namaḥ |"
+    },
+    {
+      "label": "Passage 3",
+      "text": "या इष॑वो यातु॒धाना॑नां॒-येँ वा॒ वन॒स्पती॒ग्ं॒‍ रनु॑ ।\nये वा॑-ऽव॒टेषु॒ शेर॑ते॒ तेभ्यः॑ स॒र्पेभ्यो॒ नमः॑ ।",
+      "translit": "Yā iṣavo yātudhānānāṁ-yem̐ vā vanaspatīgṁ ranu |\nYe vā-’vaṭeṣu śerate tebhyaḥ sarpebhyo namaḥ |"
+    },
+    {
+      "label": "Passage 4",
+      "text": "इ॒दग्ं स॒र्पेभ्यो॑ ह॒विर॑स्तु॒ जुष्टम्᳚ ।\nआ॒श्रे॒षा येषा॑मनु॒यन्ति॒ चेतः॑ ।\nये अ॒न्तरि॑क्ष-म्पृथि॒वी-ङ्क्षि॒यन्ति॑ ।\nते न॑स्स॒र्पासो॒ हव॒माग॑मिष्ठाः ।\nये रो॑च॒ने सूर्य॒स्यापि॑ स॒र्पाः ।\nये दिव॑-न्दे॒वीमनु॑स॒न्चर॑न्ति ।\nयेषा॑माश्रे॒षा अ॑नु॒यन्ति॒ कामम्᳚ ।\nतेभ्य॑स्स॒र्पेभ्यो॒ मधु॑मज्जुहोमि ॥ 2 ॥",
+      "translit": "Idagṁ sarpebhyo havirastu juṣṭam᳚ |\nĀśreṣā yeṣāmanuyanti cetaḥ |\nYe antarikṣa-mpṛthivī-ṅkṣiyanti |\nTe nassarpāso havamāgamiṣṭhāḥ |\nYe rocane sūryasyāpi sarpāḥ |\nYe diva-ndevīmanusancaranti |\nYeṣāmāśreṣā anuyanti kāmam᳚ |\nTebhyassarpebhyo madhumajjuhomi || 2 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नि॒घृष्वै॑रस॒मायु॑तैः ।\nकालैर्​हरित्व॑माप॒न्नैः ।\nइन्द्राया॑हि स॒हस्र॑युक् ।\nअ॒ग्निर्वि॒भ्राष्टि॑वसनः ।\nवा॒युश्वेत॑सिकद्रु॒कः ।\nसं॒​वँ॒थ्स॒रो वि॑षू॒वर्णैः᳚ ।\nनित्या॒स्ते-ऽनुच॑रास्त॒व ।\nसुब्रह्मण्योग्ं सुब्रह्मण्योग्ं सु॑ब्रह्मण्योग्म् ॥ 3 ॥",
+      "translit": "Nighṛṣvairasamāyutaiḥ |\nKālairharitvamāpannaiḥ |\nIndrāyāhi sahasrayuk |\nAgnirvibhrāṣṭivasanaḥ |\nVāyuśvetasikadrukaḥ |\nSaṁvam̐thsaro viṣūvarṇaiḥ᳚ |\nNityāste-’nucarāstava |\nSubrahmaṇyogṁ subrahmaṇyogṁ subrahmaṇyogm || 3 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ॐ शान्ति-श्शान्ति-श्शान्तिः ॥",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ ||"
+    }
+  ]
+}

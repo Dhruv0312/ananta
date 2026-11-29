@@ -1,0 +1,513 @@
+{
+  "slug": "patanjali-yoga-sutras",
+  "number": 3,
+  "sanskritLabel": "विभूतिपादः",
+  "subtitle": "Vibhuti Pada",
+  "title": "Vibhuti Pada",
+  "slokaRange": "Sutras 1–54",
+  "audioUrl": "https://archive.org/download/maharishi_patanjali/08TrutiyaAdhyayaVibhutipadSutra1To21.mp3",
+  "audioDurationSec": 2231,
+  "audioParts": [
+    {
+      "label": "Sutras 1–21",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/08TrutiyaAdhyayaVibhutipadSutra1To21.mp3",
+      "durationSec": 2231
+    },
+    {
+      "label": "Sutras 22–40",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/09TrutiyaAdhyayaVibhutipadSutra22To40.mp3",
+      "durationSec": 2329
+    },
+    {
+      "label": "Sutras 41–55",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/10TrutiyaAdhyayaVibhutipadSutra41To55.mp3",
+      "durationSec": 2238
+    }
+  ],
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [],
+      "iast": [
+        "desha-bandhash chittasya dharana."
+      ],
+      "translation": "The binding of the perceiving consciousness to a certain region is attention (dharana).",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 2,
+      "devanagari": [],
+      "iast": [
+        "tatra pratyayaikatanata dhyanam"
+      ],
+      "translation": "A prolonged holding of the perceiving consciousness in that region is meditation (dhyana).",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 3,
+      "devanagari": [],
+      "iast": [
+        "tad evarthamatra-nirbhasam svarupa-shunyam iva samadhih"
+      ],
+      "translation": "When the perceiving consciousness in this meditative is wholly given to illuminating the essential meaning of the object contemplated, and is freed from the sense of separateness and personality, this is contemplation (samadhi).",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 4,
+      "devanagari": [],
+      "iast": [
+        "trayam ekatra sanyamah"
+      ],
+      "translation": "When these three, Attention, Meditation Contemplation, are exercised at once, this is perfectly concentrated Meditation (sanyama).",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 5,
+      "devanagari": [],
+      "iast": [
+        "taj-jayat prajnalokah"
+      ],
+      "translation": "By mastering this perfectly concentrated Meditation, there comes the illumination of perception.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 6,
+      "devanagari": [],
+      "iast": [
+        "tasya bhumishu viniyogah"
+      ],
+      "translation": "This power is distributed in ascending degrees.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 7,
+      "devanagari": [],
+      "iast": [
+        "trayam antarangam purvebhyah"
+      ],
+      "translation": "This threefold power, of Attention, Meditation, Contemplation, is more interior than the means of growth previously described.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 8,
+      "devanagari": [],
+      "iast": [
+        "tad api bahirangam nirbijasya"
+      ],
+      "translation": "But this triad is still exterior to the soul vision which is unconditioned, free from the seed of mental analyses.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 9,
+      "devanagari": [],
+      "iast": [
+        "vyutthana-nirodha-sanskarayor abhibhava-pradhurbhavan nirodha-kshana-chittanvayo nirodha-parinamah"
+      ],
+      "translation": "One of the ascending degrees is the development of Control. First there is the overcoming of the mind-impress of excitation. Then comes the manifestation of the mind-impress of Control. Then the perceiving consciousness follows after the moment of Control.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 10,
+      "devanagari": [],
+      "iast": [],
+      "translation": "Through frequent repetition of this process, the mind becomes habituated to it, and there arises an equable flow of perceiving consciousness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 11,
+      "devanagari": [],
+      "iast": [
+        "sarvarthataikagratayoh kshayodayau chittasya samadhi-parinamah"
+      ],
+      "translation": "The gradual conquest of the mind's tendency to flit from one object to another, and the power of one-pointedness, make the development of Contemplation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 12,
+      "devanagari": [],
+      "iast": [
+        "tatah punah shantoditau tulya-pratyayau chittasyaikagrata-parinamah"
+      ],
+      "translation": "When, following this, the controlled manifold tendency and the aroused one-pointedness are equally balanced parts of the perceiving consciousness, his the development of one-pointedness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 13,
+      "devanagari": [],
+      "iast": [
+        "etena bhutendriyeshu dharma-lakshanavastha-parinama vyakhyatah"
+      ],
+      "translation": "Through this, the inherent character, distinctive marks and conditions of being and powers, according to their development, are made clear.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 14,
+      "devanagari": [],
+      "iast": [
+        "shantoditavyapadeshya-dharmanupati dharmi"
+      ],
+      "translation": "Every object has its characteristics which are already quiescent, those which are active, and those which are not yet definable.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 15,
+      "devanagari": [],
+      "iast": [
+        "kramanyatvam parinamanyatve hetuh"
+      ],
+      "translation": "Difference in stage is the cause of difference in development.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 16,
+      "devanagari": [],
+      "iast": [
+        "parinama-traya-sanyamad atitanagata-jnanam"
+      ],
+      "translation": "Through perfectly concentrated Meditation on the three stages of development comes a knowledge of past and future.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 17,
+      "devanagari": [],
+      "iast": [
+        "shabdartha-pratyayanam itaretaradhyasat sankaras tat-pravibhaga-sanyamat sarva-bhuta-ruta-jnanam"
+      ],
+      "translation": "The sound and the object and the thought called up by a word are confounded because they are all blurred together in the mind. By perfectly concentrated Meditation on the distinction between them, there comes an understanding of the sounds uttered by all beings.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 18,
+      "devanagari": [],
+      "iast": [
+        "sanskara-sakshatkaranat purva-jatijnanam"
+      ],
+      "translation": "When the mind-impressions become visible, there comes an understanding of previous births.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 19,
+      "devanagari": [],
+      "iast": [
+        "pratyayasya para-chitta-jnanam"
+      ],
+      "translation": "By perfectly concentrated Meditation on mind-images is gained the understanding of the thoughts of others.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 20,
+      "devanagari": [],
+      "iast": [
+        "na cha tat salambanam tasyavishayi-bhutatvat"
+      ],
+      "translation": "But since that on which the thought in the mind of another rests is not objective to the thought-reader's consciousness, he perceives the thought only, and not also that on which the thought rests.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 21,
+      "devanagari": [],
+      "iast": [
+        "kaya-rupa-sanyamat tad-grahya-shakti-stambhe chakshuh-prakashasanprayoge'ntardhanam"
+      ],
+      "translation": "By perfectly concentrated Meditation on the form of the body, by arresting the body's perceptibility, and by inhibiting the eye's power of sight, there comes the power to make the body invisible.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 22,
+      "devanagari": [],
+      "iast": [
+        "etena sthabdady antardhanam uktam"
+      ],
+      "translation": "The works which fill out the life-span may be either immediately or gradually operative. By perfectly concentrated Meditation on these comes a knowledge of the time of the end, as also through signs.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 23,
+      "devanagari": [],
+      "iast": [
+        "sopakramam nirupakramam cha karma tat-sanyamad aparanta-jnanam arishtebhyo va"
+      ],
+      "translation": "By perfectly concentrated Meditation on sympathy, compassion and kindness, is gained the power of interior union with others.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 24,
+      "devanagari": [],
+      "iast": [
+        "maitry-adishu balani"
+      ],
+      "translation": "By perfectly concentrated Meditation on power, even such power as that of the elephant may be gained.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 25,
+      "devanagari": [],
+      "iast": [
+        "baleshu hasti-baladini"
+      ],
+      "translation": "By bending upon them the awakened inner light, there comes a knowledge of things subtle, or concealed, or obscure.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 26,
+      "devanagari": [],
+      "iast": [
+        "pravritty-aloka-nyasat sukshma-vyavahita-viprakrishta-jnanam"
+      ],
+      "translation": "By perf ectly concentrated Meditation on the sun comes a knowledge of the worlds.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 27,
+      "devanagari": [],
+      "iast": [
+        "bhavana-jnanam surye sanyamat"
+      ],
+      "translation": "By perfectly concentrated Meditation on the moon comes a knowledge of the lunar mansions.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 28,
+      "devanagari": [],
+      "iast": [
+        "chandre tara-vyuha-jnanam"
+      ],
+      "translation": "By perfectly concentrated Meditation on the fixed pole-star comes a knowledge of the motions of the stars.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 29,
+      "devanagari": [],
+      "iast": [
+        "dhruve tad-gati-jnanam"
+      ],
+      "translation": "Perfectly concentrated Meditation on the centre of force in the lower trunk brings an understanding of the order of the bodily powers.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 30,
+      "devanagari": [],
+      "iast": [
+        "nabhi-chakre kaya-vyuha-jnanam"
+      ],
+      "translation": "By perfectly concentrated Meditation on the centre of f orce in the well of the throat, there comes the cessation of hunger and thirst.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 31,
+      "devanagari": [],
+      "iast": [
+        "kantha-kupe kshut-pipasa-nivrittih"
+      ],
+      "translation": "By perfectly concentrated Meditation on the centre of force in the channel called the \"tortoise-formed,\" comes steadfastness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 32,
+      "devanagari": [],
+      "iast": [
+        "kurma-nadyam sthairyam"
+      ],
+      "translation": "Through perfectly concentrated Meditation on the light in the head comes the vision of the Masters who have attained.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 33,
+      "devanagari": [],
+      "iast": [
+        "murdha-jyotishi siddha-darshanam"
+      ],
+      "translation": "Or through the divining power of tuition he knows all things.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 35,
+      "devanagari": [],
+      "iast": [
+        "hridaye chitta-sanvit"
+      ],
+      "translation": "The personal self seeks to feast on life, through a failure to perceive the distinction between the personal self and the spiritual man. All personal experience really exists for the sake of another: namely, the spiritual man. By perfectly concentrated Meditation on experience for the sake of the Self, comes a knowledge of the spiritual man.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 36,
+      "devanagari": [],
+      "iast": [
+        "sattva-purushayor atyantasankirnayoh pratyayavishesho bhogah pararthat svartha-sanyamat purusha-jnanam"
+      ],
+      "translation": "Thereupon are born the divine power of intuition, and the hearing, the touch, the vision, the taste and the power of smell of the spiritual man.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 37,
+      "devanagari": [],
+      "iast": [
+        "tatah pratibha-shravana-vedanadarshasvada-vartta jayante"
+      ],
+      "translation": "These powers stand in contradistinction to the highest spiritual vision. In mani- festation they are called magical powers.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 38,
+      "devanagari": [],
+      "iast": [
+        "te samadhav upasarga vkyutthane siddhayah"
+      ],
+      "translation": "Through the weakening of the causes of bondage, and by learning the method of sassing, the consciousness is transf erred to the other body.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 39,
+      "devanagari": [],
+      "iast": [
+        "bandha-karana-shaithilyat prachara-sanvedanach cha chittasya para-shariraveshah"
+      ],
+      "translation": "Through mastery of the upward-life comes freedom from the dangers of water, morass, and thorny places, and the power of ascension is gained.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 40,
+      "devanagari": [],
+      "iast": [
+        "udana-jayaj jala-panka-kantakadishvasanga utkrantisth cha"
+      ],
+      "translation": "By mastery of the binding-life comes radiance.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 41,
+      "devanagari": [],
+      "iast": [
+        "samana-jayaj jvalanam"
+      ],
+      "translation": "From perfectly concentrated Meditation on the correlation of hearing and the ether, comes the power of spiritual hearing.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 42,
+      "devanagari": [],
+      "iast": [
+        "shrotrakashayoh sanbandha-sanyamad divyam shrotram"
+      ],
+      "translation": "By perfectly concentrated Meditation em the correlation of the body with the ether, and by thinking of it as light as thistle-down, will come the power to traverse the ether.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 43,
+      "devanagari": [],
+      "iast": [
+        "kayakashayoh sanbandha-sanyamat laghu-tula-samapattesth chakashagamanam"
+      ],
+      "translation": "When that condition of consciousness s reached, which is far-reaching and not con- fined to the body, which is outside the body and not conditioned by it, then the veil which conceals the light is worn away.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 44,
+      "devanagari": [],
+      "iast": [
+        "bahir akalpita vrittir maha-videha tatah prakashavarana-kshayah"
+      ],
+      "translation": "Mastery of the elements comes from perfectly concentrated Meditation on their five forms: the gross, the elemental, the subtle, the inherent, the purposive.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 45,
+      "devanagari": [],
+      "iast": [
+        "sthula-svarupa-sukshmanvayarthavattva-sanyamad bhuta-jayah"
+      ],
+      "translation": "Thereupon will come the manifestation of the atomic and other powers, which are the endowment of the body, together with its unassailable force.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 46,
+      "devanagari": [],
+      "iast": [
+        "tato'nimadi-pradurbhavah kaya-sanpat tad-dharmanabhighatash cha"
+      ],
+      "translation": "Shapeliness, beauty, force, the temper of the diamond: these are the endowments of that body.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 47,
+      "devanagari": [],
+      "iast": [
+        "rupa-lavanya-bala-vajra-sanhananatvani kaya-sanpat"
+      ],
+      "translation": "Mastery over the powers of perception and action comes through perfectly concentrated Meditation on their fivefold forms; namely, their power to grasp their distinctive nature, the element of self-consciousness in them, their inherence, and their purposiveness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 48,
+      "devanagari": [],
+      "iast": [
+        "grahana-svarupasmitanvayarthavattva-sanyamad indriya-jayah"
+      ],
+      "translation": "Thence comes the power swift as thought, independent of instruments, and the mastery over matter.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 49,
+      "devanagari": [],
+      "iast": [
+        "tato manojavitam vikarana-bhavah pradhana-jayash cha"
+      ],
+      "translation": "When the spiritual man is perfectly disentangled from the psychic body, he attains to mastery over all things and to a knowledge of all.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 50,
+      "devanagari": [],
+      "iast": [
+        "sattva-purushanyata-khyati-matrasya sarvabhavadhishthatritvam sarvajnatritvam cha"
+      ],
+      "translation": "By absence of all self-indulgence at this point, when the seeds of bondage to sorrow are destroyed, pure spiritual being is attained.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 51,
+      "devanagari": [],
+      "iast": [
+        "tad-vairagyad api dosha-bija-kshaye kaivalyam"
+      ],
+      "translation": "There should be complete overcoming of allurement or pride in the invitations of the different realms of life, lest attachment to things evil arise once more.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 52,
+      "devanagari": [],
+      "iast": [
+        "sthany-upanimantrane sangha-smayakaranam punar anishta-prasangat"
+      ],
+      "translation": "From perfectly concentrated Meditatetion on the divisions of time and their succession comes that wisdom which is born of discernment.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 53,
+      "devanagari": [],
+      "iast": [
+        "kshana-tat-kramayoh sanyamad vivekajam jnanam"
+      ],
+      "translation": "Hence comes discernment between things which are of like nature, not distinguished by difference of kind, character or position.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 54,
+      "devanagari": [],
+      "iast": [
+        "jati-lakshana-deshair anyatanavachchedat tulyayos tatah pratipattih"
+      ],
+      "translation": "The wisdom which is born of discerns ment is starlike; it discerns all things, and all conditions of things, it discerns without succession: simultaneously.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 55,
+      "devanagari": [],
+      "iast": [
+        "tarakam sarva-vishayam sarvatha-vishayam akramam cheti vivekajam jnanam"
+      ],
+      "translation": "When the vessture and the spiritual man are alike pure, then perfect spiritual life is attained.",
+      "translator": "Charles Johnston (Wikisource)"
+    }
+  ]
+}

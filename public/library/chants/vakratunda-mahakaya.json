@@ -1,0 +1,21 @@
+{
+  "id": "vakratunda-mahakaya",
+  "slug": "vakratunda-mahakaya",
+  "title": "Vakratunda Mahakaya",
+  "deity": "Ganesha",
+  "tradition": "Stotra",
+  "sourceBadge": "Stotra Ratnavali",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।",
+      "translit": "Vakratuṇḍa mahākāya sūryakoṭi samaprabha |",
+      "meaning": "Greetings to Lord Ganesha, who has a curved trunk, a big body, and shines as brightly as a million suns."
+    },
+    {
+      "label": "Verse 2",
+      "text": "निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥",
+      "translit": "Nirvighnaṁ kuru me deva sarvakāryeṣu sarvadā ||"
+    }
+  ]
+}

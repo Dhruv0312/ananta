@@ -1,0 +1,36 @@
+{
+  "id": "guruvina-gulaama",
+  "slug": "guruvina-gulaama",
+  "title": "Guruvina Gulaama",
+  "sanskritTitle": "गुरुविन गुलाम",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(श्री पुरन्दरदासरु)",
+      "translit": "(śrī purandaradāsaru)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "गुरुविन गुलामनागुव तनक\nदॊरॆयदण्ण मुकुति\nपरि परि शास्त्रवनोदिदरेनु\nव्यर्थवाय्तु भकुति",
+      "translit": "Guruvina gulāmanāguva tanaka\nDaॊraॆyadaṇṇa mukuti\nPari pari śāstravanodidarenu\nVyarthavāytu bhakuti"
+    },
+    {
+      "label": "Passage 3",
+      "text": "आरु शास्त्रव ओदिदरिल्ल\nमूरु पुराणव मुगिसिदरिल्ल\nसार न्याय कथॆगल केलिदरिल्ल\nधीरनागि ता पेलिदरिल्ल",
+      "translit": "Āru śāstrava odidarilla\nMūru purāṇava mugisidarilla\nSāra nyāya kathaॆgala kelidarilla\nDhīranāgi tā pelidarilla"
+    },
+    {
+      "label": "Passage 4",
+      "text": "कॊरलॊलु मालॆ धरिसिदरिल्ल,\nबॆरलॊलु जपमणि ऎणिसिदरिल्ल\nमरुलनागि शरीरकॆ बूदि\nऒरॆसिकॊण्डु ता तिरुगिदरिल्ल",
+      "translit": "Kaॊralaॊlu mālaॆ dharisidarilla,\nBaॆralaॊlu japamaṇi ऎṇisidarilla\nMarulanāgi śarīrakaॆ būdi\nऒraॆsikaॊṇḍu tā tirugidarilla"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नारिय भोग अलिसिदरिल्ल\nशारीरिक सुखव बिडिसिदरिल्ल\nनारदवरद पुरन्दर विठ्ठलन\nसेरिकॊण्डु ता पडॆयुव तनक",
+      "translit": "Nāriya bhoga alisidarilla\nŚārīrika sukhava biḍisidarilla\nNāradavarada purandara viṭhṭhalana\nSerikaॊṇḍu tā paḍaॆyuva tanaka"
+    }
+  ]
+}

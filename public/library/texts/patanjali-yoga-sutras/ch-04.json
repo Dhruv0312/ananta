@@ -1,0 +1,328 @@
+{
+  "slug": "patanjali-yoga-sutras",
+  "number": 4,
+  "sanskritLabel": "कैवल्यपादः",
+  "subtitle": "Kaivalya Pada",
+  "title": "Kaivalya Pada",
+  "slokaRange": "Sutras 1–34",
+  "audioUrl": "https://archive.org/download/maharishi_patanjali/11ChaturthaAdhyayaKaivalyapadSutra1To10.mp3",
+  "audioDurationSec": 2331,
+  "audioParts": [
+    {
+      "label": "Sutras 1–10",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/11ChaturthaAdhyayaKaivalyapadSutra1To10.mp3",
+      "durationSec": 2331
+    },
+    {
+      "label": "Sutras 11–34",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/12ChaturthaAdhyayaKaivalyapadSutra11To34.mp3",
+      "durationSec": 2249
+    }
+  ],
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [],
+      "iast": [
+        "janmaushadhi-mantra-tapah-samadhijah siddhayah"
+      ],
+      "translation": "Psychic and spiritual powers may be inborn, or they may be gained by the use of drugs, or by incantations, or by fervour, or by Meditation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 2,
+      "devanagari": [],
+      "iast": [
+        "jaty-antara-parinamah prakrity-apurat"
+      ],
+      "translation": "The transfer of powers from one venture to another comes through the flow of the natural creative forces.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 3,
+      "devanagari": [],
+      "iast": [
+        "nimittam aprayojakam prakritinam varanabhedas tu tatah kshetrikavat"
+      ],
+      "translation": "The apparent, immediate cause is not the true cause of the creative nature-powers; but, like the husbandman in his field, it takes obstacles away.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 4,
+      "devanagari": [],
+      "iast": [
+        "nirmana-chittany asmita-matrat"
+      ],
+      "translation": "Vestures of consciousness are built up in conformity with the Boston of the feel- ing of selfhood.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 5,
+      "devanagari": [],
+      "iast": [
+        "pravritti-bhede prayojakam chittam ekam anekesham"
+      ],
+      "translation": "In the different fields of manifestation, the Consciousness, though one, is the elective cause of many states of consciousness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 6,
+      "devanagari": [],
+      "iast": [
+        "tatra dhyanajam anashayam"
+      ],
+      "translation": "Among states of consciousness, that which is born of Contemplation is free from the seed of future sorrow.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 7,
+      "devanagari": [],
+      "iast": [
+        "karmashuklakrishnam yoginas trividham itaresham"
+      ],
+      "translation": "The works of followers after Union make neither for bright pleasure nor for dark pain The works of others make for pleasure or pain, or a mingling of these.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 8,
+      "devanagari": [],
+      "iast": [
+        "tatas tad-vipakanugunanam evabhivyaktir vasananam"
+      ],
+      "translation": "From the force inherent in works comes the manifestation of those dynamic mind images which are conformable to the ripening out of each of these works.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 9,
+      "devanagari": [],
+      "iast": [
+        "jati-desha-kala-vyavahitanam apy anantaryam smriti-sanskarayor ekarupatvat"
+      ],
+      "translation": "Works separated by different nature, or place, or time, are brought together by the correspondence between memory and dynamic impression.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 10,
+      "devanagari": [],
+      "iast": [
+        "tasam anaditvam chashisho nityatvat"
+      ],
+      "translation": "The series of dynamic mind-images is beginningless, because Desire is everlasting.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 11,
+      "devanagari": [],
+      "iast": [
+        "hetu-phalashrayalambanaih sangrihitatvad esham abhave tad-abhavah"
+      ],
+      "translation": "Since the dynamic mind-images are held together by impulses of desire, by the wish for personal reward, by the substratum of mental habit, by the support of outer things desired; therefore, when these cease, the self reproduction of dynamic mind-images ceases.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 12,
+      "devanagari": [],
+      "iast": [
+        "atitanagatam svarupato'sty adhva-bhedad dharmanam"
+      ],
+      "translation": "The difference between that which is past and that which is not yet come, according to their natures, depends on the difference of phase of their properties.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 13,
+      "devanagari": [],
+      "iast": [
+        "te vyakta-sukshmah gunatmanah"
+      ],
+      "translation": "These properties, whether manifest or latent, are of the nature of the Three Potencies.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 14,
+      "devanagari": [],
+      "iast": [
+        "parinamaikatvad vastu-tattvam"
+      ],
+      "translation": "The external manifestation of an object takes place when the transformations ore in the same phase.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 15,
+      "devanagari": [],
+      "iast": [
+        "vastu-samye chitta-bhedat tayor vibhaktah panthah"
+      ],
+      "translation": "The paths of material things and of states of consciousness are distinct, as is manifest from the fact that the same object may produce different impressions in different minds.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 16,
+      "devanagari": [],
+      "iast": [
+        "na chaika-chitta-tantram vastu tad-apramanakam tada kim syat"
+      ],
+      "translation": "Nor do material objects defend upon a single mind, for how could they remain objective to others, if that mind ceased to think of them?",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 17,
+      "devanagari": [],
+      "iast": [
+        "tad-uparagapekshitvach chittasya vastu jnatajnatam"
+      ],
+      "translation": "An object is perceived, or not perceived, according as the mind is, or is not, tinged with the colour of the object.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 18,
+      "devanagari": [],
+      "iast": [
+        "sada jnatasth chitta-vrittayas tat-prabhoh purushasyaparinamitvat"
+      ],
+      "translation": "The movements of the psychic nature are perpetually ob jects of perception, since the Spiritual Man, who is the lord of them, remains unchanging.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 19,
+      "devanagari": [],
+      "iast": [
+        "na tat svabhasam drishyatvat"
+      ],
+      "translation": "The Mind is not self-luminous, since it can be seen as an object.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 20,
+      "devanagari": [],
+      "iast": [
+        "eka-samaye chobhayanavadharanam"
+      ],
+      "translation": "Nor could the Mind at the same time know itself and things external to it.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 21,
+      "devanagari": [],
+      "iast": [
+        "chittantara-drishye buddhi-buddher atiprasangah smriti-sanskarah cha"
+      ],
+      "translation": "If the Mind be thought of as seen by another more inward Mind, then there would be an endless series of perceiving Minds, and a confusion of memories.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 22,
+      "devanagari": [],
+      "iast": [
+        "chiter apratisankramayas tad-akarapattau svabuddhi-sanvedanam"
+      ],
+      "translation": "When the psychical nature takes on the form of the spiritual intelligence, by reflecting it, then the Self becomes conscious of its own spiritual intelligence.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 23,
+      "devanagari": [],
+      "iast": [
+        "drashtri-drishyoparaktam chittam sarvartham"
+      ],
+      "translation": "The psychic nature, taking on the colour of the Seer and of things seen, leads to the perception of all objects.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 24,
+      "devanagari": [],
+      "iast": [
+        "tad asankhyeya-vasanabhish chitram api parartham sanhatya-karitvat"
+      ],
+      "translation": "The psychic nature, which has been printed with mind-images of innumerable material things, exists now f or the Spiritual Man, building for him.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 25,
+      "devanagari": [],
+      "iast": [
+        "vishesha-darshina atma-bhava-bhavana-vinivrittih"
+      ],
+      "translation": "For him who discerns between the Mind and the Spiritual Man, there comes perfect fruition of the longing after the real being of the Self.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 26,
+      "devanagari": [],
+      "iast": [
+        "tada hi viveka-nimnam kaivalya-pragbharam chittam"
+      ],
+      "translation": "Thereafter, the whole personal being bends toward illumination, toward Eternal Life.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 27,
+      "devanagari": [],
+      "iast": [
+        "tach-chidreshu pratyayantarani sanskarebhyah"
+      ],
+      "translation": "In the internals of the batik, other thoughts will arise, through the impressions of the dynamic mind-images.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 28,
+      "devanagari": [],
+      "iast": [
+        "hanam esham kleshavad uktam"
+      ],
+      "translation": "These are to be overcome as it was taught that hindrances should be overcome.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 29,
+      "devanagari": [],
+      "iast": [],
+      "translation": "He who, after he has attained, is wholly free from self, reaches the essence of all that can be known, gathered together like a cloud. This is the true spiritual consciousness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 30,
+      "devanagari": [],
+      "iast": [
+        "tatah klesha-karma-nivrittih"
+      ],
+      "translation": "Thereon comes surcease from sorrow and the burden of toil.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 31,
+      "devanagari": [],
+      "iast": [
+        "tada sarvavarana-malapetasya jnanasyanantyaj jneyam alpam"
+      ],
+      "translation": "When all veils are rent, all stains washed away, his knowledge becomes infinite; little remains for him to know.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 32,
+      "devanagari": [],
+      "iast": [
+        "tatah kritarthanam parinama-krama-samaptir gunanam"
+      ],
+      "translation": "Thereafter comes the completion of the series of transformations of the three nature potencies, since their purpose is attained.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 33,
+      "devanagari": [],
+      "iast": [
+        "kshana-pratiyogi parinamaparanta-nirgrahyah kramah"
+      ],
+      "translation": "The series of transformations is divided into moments. When the series is completed, time gives place to duration.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 34,
+      "devanagari": [],
+      "iast": [
+        "purushartha-shunyanam gunanam pratiprasavah kaivalyam svarupa-pratishtha va chiti-shakter iti"
+      ],
+      "translation": "Pure spiritual life is, therefore, the in- verse resolution of the potencies of Nature, which have emptied themselves of their value for the Spiritual man; or it is the return of the power of pure Consciousness to its essential form.",
+      "translator": "Charles Johnston (Wikisource)"
+    }
+  ]
+}

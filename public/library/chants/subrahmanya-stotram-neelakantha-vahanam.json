@@ -1,0 +1,31 @@
+{
+  "id": "subrahmanya-stotram-neelakantha-vahanam",
+  "slug": "subrahmanya-stotram-neelakantha-vahanam",
+  "title": "Subrahmanya Stotram (Neelakantha Vahanam)",
+  "sanskritTitle": "सुब्रह्मण्य स्तोत्रं (नीलकण्ठ वाहनं)",
+  "deity": "Lord Subrahmanya",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नीलकण्ठ वाहनं द्विषड्बुजं किरीटिनं\nलोल रत्न कुण्डल प्रबाभिराम षण्मुखं\nशूल शक्ति दण्ड कुक्कु ताक्षमालिका धरम्\nबालमीश्वरं कुमारशैल वासिनं भजे ॥",
+      "translit": "Nīlakaṇṭha vāhanaṁ dviṣaḍbujaṁ kirīṭinaṁ\nLola ratna kuṇḍala prabābhirāma ṣaṇmukhaṁ\nŚūla śakti daṇḍa kukku tākṣamālikā dharam\nBālamīśvaraṁ kumāraśaila vāsinaṁ bhaje ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वल्लि देवयानिका समुल्लसन्त मीश्वरं\nमल्लिकादि दिव्यपुष्प मालिका विराजितं\nजल्ललि निनाद शङ्ख वादनप्रियं सदा\nपल्लवारुणं कुमारशैल वासिनं भजे ॥",
+      "translit": "Valli devayānikā samullasanta mīśvaraṁ\nMallikādi divyapuṣpa mālikā virājitaṁ\nJallali nināda śaṅkha vādanapriyaṁ sadā\nPallavāruṇaṁ kumāraśaila vāsinaṁ bhaje ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "षडाननं कुङ्कुम रक्तवर्णं\nमहामतिं दिव्य मयूर वाहनं\nरुद्रस्य सूनुं सुर सैन्य नाथं\nगुहं सदा शरणमहं भजे ॥",
+      "translit": "Ṣaḍānanaṁ kuṅkuma raktavarṇaṁ\nMahāmatiṁ divya mayūra vāhanaṁ\nRudrasya sūnuṁ sura sainya nāthaṁ\nGuhaṁ sadā śaraṇamahaṁ bhaje ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "मयूराधिरूढं महावाक्यगूढं\nमनोहारिदेहं महच्चित्तगेहम्\nमहीदेवदेवं महावेदभावं\nमहादेवबालं भजे लोकपालम् ॥",
+      "translit": "Mayūrādhirūḍhaṁ mahāvākyagūḍhaṁ\nManohāridehaṁ mahaccittageham\nMahīdevadevaṁ mahāvedabhāvaṁ\nMahādevabālaṁ bhaje lokapālam ||"
+    }
+  ]
+}

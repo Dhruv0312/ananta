@@ -1,0 +1,515 @@
+{
+  "slug": "patanjali-yoga-sutras",
+  "number": 2,
+  "sanskritLabel": "साधनपादः",
+  "subtitle": "Sadhana Pada",
+  "title": "Sadhana Pada",
+  "slokaRange": "Sutras 1–54",
+  "audioUrl": "https://archive.org/download/maharishi_patanjali/05DvitiyaAdhyayaSadhanpadSutra1To22.mp3",
+  "audioDurationSec": 2052,
+  "audioParts": [
+    {
+      "label": "Sutras 1–22",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/05DvitiyaAdhyayaSadhanpadSutra1To22.mp3",
+      "durationSec": 2052
+    },
+    {
+      "label": "Sutras 23–42",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/06DvitiyaAdhyayaSadhanpadSutra23To42.mp3",
+      "durationSec": 1999
+    },
+    {
+      "label": "Sutras 43–55",
+      "audioUrl": "https://archive.org/download/maharishi_patanjali/07DvitiyaAdhyayaSadhanpadSutra43To55.mp3",
+      "durationSec": 1994
+    }
+  ],
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [],
+      "iast": [
+        "tapah-svadhyayeshvara-pranidhanani kriya-yogah"
+      ],
+      "translation": "The practices which make for union with the Soul are: fervent aspiration, spiritual reading, and complete obedience to the Master.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 2,
+      "devanagari": [],
+      "iast": [
+        "samadhi-bhavanarthah klesha-tanukaranarthash cha"
+      ],
+      "translation": "Their aim is, to bring soul-vision, and to wear away hindrances.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 3,
+      "devanagari": [],
+      "iast": [
+        "avidyasmita-raga-dveshabhiniveshah kleshah"
+      ],
+      "translation": "These are the hindrances: the darkness of unwisdom, self-assertion, lust hate, attachment.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 4,
+      "devanagari": [],
+      "iast": [
+        "avidya kshetram uttaresham prasupta-tanu-vichchinnodaranam"
+      ],
+      "translation": "The darkness of unwisdom is the field of the others. These hindrances may be dormant, or worn thin, or suspended, or expanded.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 5,
+      "devanagari": [],
+      "iast": [
+        "anityashuchi-duhkhanatmasu nitya-shuchi-sukhatmakhyatir avidya"
+      ],
+      "translation": "The darkness of ignorance is: holding that which is unenduring, impure, full of pain, not the Soul, to be eternal, pure, full of joy, the Soul.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 6,
+      "devanagari": [],
+      "iast": [
+        "drig-darshana-shaktyor ekatmatevasmita"
+      ],
+      "translation": "Self -assertion comes from thinking of the Seer and the instrument of vision as forming one self.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 7,
+      "devanagari": [],
+      "iast": [
+        "sukhanushayl ragah"
+      ],
+      "translation": "Lust is the resting in the sense of enjoyment.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 8,
+      "devanagari": [],
+      "iast": [
+        "duhkhanushayi dveshah"
+      ],
+      "translation": "Hate is the resting in the sense of pain.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 9,
+      "devanagari": [],
+      "iast": [
+        "svarasavahi vidusho'pi tatha rudho'bhiniveshah"
+      ],
+      "translation": "Attachment is the desire toward life, even in the wise, carried forward by its own energy.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 10,
+      "devanagari": [],
+      "iast": [
+        "te pratiprasava-heyah sukshmah"
+      ],
+      "translation": "These hindrances, when they have become subtle, are to be removed by a countercurrent",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 11,
+      "devanagari": [],
+      "iast": [
+        "dhyana-heyas tad-vrittayah"
+      ],
+      "translation": "Their active turnings are to be removed by meditation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 12,
+      "devanagari": [],
+      "iast": [
+        "klesha-mulah karmashayo drishtadrishta-janma-vedaniyah"
+      ],
+      "translation": "The burden of bondage to sorrow has its root in these hindrances. It will be felt in this life, or in a life not yet manifested.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 13,
+      "devanagari": [],
+      "iast": [
+        "sati mule tad-vipako jaty-ayur-bhogah"
+      ],
+      "translation": "From this root there grow and ripen the fruits of birth, of the life-span, of all that is tasted in life.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 14,
+      "devanagari": [],
+      "iast": [
+        "te hlada-paritapa-phalah punyapunya-hetutvat"
+      ],
+      "translation": "These bear fruits of rejoicing, or of affliction, as they are sprung from holy or unholy works.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 15,
+      "devanagari": [],
+      "iast": [
+        "parinama-tapa-sanskara-duhkhair guna-vritti-virodhach cha duhkham eva sarvam vivekinah"
+      ],
+      "translation": "To him who possesses discernment, all personal life is misery, because it ever waxes and wanes, is ever afflicted with restlessness, makes ever new dynamic impresses in the mind; and because all its activities war with each other.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 16,
+      "devanagari": [],
+      "iast": [
+        "heyam duhkham anagatam"
+      ],
+      "translation": "This pain is to be warded off, before it has come.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 17,
+      "devanagari": [],
+      "iast": [
+        "drashtri-drishyayoh sanyogo heya-hetuh"
+      ],
+      "translation": "The cause of what is to be warded off, is the absorption of the Seer in things seen.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 18,
+      "devanagari": [],
+      "iast": [
+        "prakasha-kriya-sthiti-shilam bhutendriyatmakam bhogapavargarthem drishyam"
+      ],
+      "translation": "Things seen have as their property manifestation, action, inertia. They form the basis of the elements and the sense-powers. They make for experience and for liberation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 19,
+      "devanagari": [],
+      "iast": [
+        "visheshavishesha-lingamatralingani gunaparvani"
+      ],
+      "translation": "The grades or layers of the Three Potencies are the defined, the undefined, that with distinctive mark, that without distinctive mark.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 20,
+      "devanagari": [],
+      "iast": [
+        "drashta dristhimatrah shuddho'pi pratyayanupashyah"
+      ],
+      "translation": "The Seer is pure vision. Though pure, he looks out through the vesture of the mind.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 21,
+      "devanagari": [],
+      "iast": [
+        "tad-artha eva drishyasyatma"
+      ],
+      "translation": "The very essence of things seen is, that they exist for the Seer.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 22,
+      "devanagari": [],
+      "iast": [
+        "kritartham prati nashtam apy anashtam tad-anya-sadharanatvat"
+      ],
+      "translation": "Though fallen away from him who has reached the goal, things seen have not alto fallen away, since they still exist for others.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 23,
+      "devanagari": [],
+      "iast": [
+        "sva-svami-shaktyoh svarupopalabdhi-hetah sanyogah"
+      ],
+      "translation": "The association of the Seer with things seen is the cause of the realizing of the nature of things seen, and also of the realizing of the nature of the Seer.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 24,
+      "devanagari": [],
+      "iast": [
+        "tasya hetur avidya"
+      ],
+      "translation": "The cause of this association is the darkness of unwisdom.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 25,
+      "devanagari": [],
+      "iast": [
+        "tad-abhavat sanyogabhavo hanam tad drisheh kaivalyam"
+      ],
+      "translation": "The bringing of this association to an end, by bringing the darkness of unwisdom to an end, is the great liberation; this is the Seer's attainment of his own pure being.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 26,
+      "devanagari": [],
+      "iast": [
+        "viveka-khyatir aviplava hanopayah"
+      ],
+      "translation": "A discerning which is carried on without wavering is the means of liberation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 27,
+      "devanagari": [],
+      "iast": [
+        "tasya saptadha pranta-bhumih prajna"
+      ],
+      "translation": "His illuminations is sevenfold, rising In successive stages.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 28,
+      "devanagari": [],
+      "iast": [
+        "yoganganushthanad ashuddhikshaye jnanadiptir a viveka-khyateh"
+      ],
+      "translation": "From steadfastly following after the means of Yoga, until impurity is worn away, there comes the illumination of thought up to full discernment.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 29,
+      "devanagari": [],
+      "iast": [
+        "yama-niyamasana-pranayama-pratyahara-dharana-dhyana-samadhyayo'shtavangani"
+      ],
+      "translation": "The eight means of Yoga are: the Commandments, the Rules, right Poise, right Control of the life-force, Withdrawal, Attention, Meditation, Contemplation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 30,
+      "devanagari": [],
+      "iast": [
+        "tatra ahimsa-satyasteya-brahmacharyaparigraha yamah"
+      ],
+      "translation": "The Commandments are these: nom injury, truthfulness, abstaining from stealing, from impurity, from covetousness.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 31,
+      "devanagari": [],
+      "iast": [
+        "ete jati-desha-kala-samayanavachchimah sarvabhauma mahavratam"
+      ],
+      "translation": "The Commandments, not limited to any race, place, time or occasion, universal, are the great obligation.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 32,
+      "devanagari": [],
+      "iast": [
+        "shaucha-santosha-tapah-svadhyayeshvara-pranidhanani niyamah"
+      ],
+      "translation": "The Rules are these: purity, serenity fervent aspiration, spiritual reading, and per feet obedience to the Master.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 33,
+      "devanagari": [],
+      "iast": [
+        "vitarka badhane pratipaksha bhavanam"
+      ],
+      "translation": "When transgressions hinder, the weight of the imagination should be thrown' on the opposite side.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 34,
+      "devanagari": [],
+      "iast": [
+        "vitarka himsadayah krita-karitanumodita lobha-krodha-moha-purvaka mridu-madhyadhimatra duhkhajnananantaphala iti pratipaksha-bhavanam"
+      ],
+      "translation": "Transgressions are injury, falsehood, theft, incontinence, envy; whether committed, or caused, or assented to, through greed, wrath, or infatuation; whether faint, or middling, or excessive; bearing endless, fruit of ignorance and pain. Therefore must the weight be cast on the other side.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 35,
+      "devanagari": [],
+      "iast": [
+        "ahimsa-pratishthayam tat-sanniddhau vairatyagah"
+      ],
+      "translation": "Where non-injury is perfected, all enmity ceases in the presence of him who possesses it.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 36,
+      "devanagari": [],
+      "iast": [
+        "satya-pratishthayam kriya-phalashrayatvam"
+      ],
+      "translation": "When he is perfected in truth, all acts and their fruits depend on him.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 37,
+      "devanagari": [],
+      "iast": [
+        "asteya-pratishthayam sarva-ratnopasthanam"
+      ],
+      "translation": "Where cessation from theft is perfected, all treasures present themselves to him who possesses it.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 38,
+      "devanagari": [],
+      "iast": [
+        "brahmacharya-pratishthayam virya-labhah"
+      ],
+      "translation": "For him who is perfect in continence, the reward is valour and virility.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 39,
+      "devanagari": [],
+      "iast": [
+        "aparigraha-sthairye janma-kathanta-sanbodhah"
+      ],
+      "translation": "Where there is firm conquest of covetousness, he who has conquered it awakes to the how and why of life.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 40,
+      "devanagari": [],
+      "iast": [
+        "shauchat svanga-jugupsa parair asansargah"
+      ],
+      "translation": "Through purity a withdrawal from one's own bodily life, a ceasing from infatuation with the bodily life of others.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 41,
+      "devanagari": [],
+      "iast": [
+        "sattvashuddhi-saumanasyaikagryendriyajayatma-darshana-yogyatvani cha"
+      ],
+      "translation": "To the pure of heart come also a quiet spirit, one-pointed thought, the victory over sensuality, and fitness to behold the Soul.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 42,
+      "devanagari": [],
+      "iast": [
+        "santoshad anuttamah sukha-labhah"
+      ],
+      "translation": "From acceptance, the disciple gains happiness supreme.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 43,
+      "devanagari": [],
+      "iast": [
+        "kayendriya-siddhir ashuddhi-kshayat tapasah"
+      ],
+      "translation": "The perfection of the powers of the bodily vesture comes through the wearing away of impurities, and through fervent aspiration.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 44,
+      "devanagari": [],
+      "iast": [
+        "svadhyayad ishta-devata-sanprayogah"
+      ],
+      "translation": "Through spiritual reading, the disciple gains communion with the divine Power on which his heart is set.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 45,
+      "devanagari": [],
+      "iast": [
+        "samadhi-siddhir ishvara-pranidhanat"
+      ],
+      "translation": "Soul-vision is perfected through perfect obedience to the Master.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 46,
+      "devanagari": [],
+      "iast": [
+        "sthira-sukham asanam"
+      ],
+      "translation": "Right poise must be firm and without strain.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 47,
+      "devanagari": [],
+      "iast": [
+        "prayatna-shaithilyananta-samapattibhyam"
+      ],
+      "translation": "Right poise is to be gained by steady and temperate effort, and by setting the heart upon the everlasting.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 49,
+      "devanagari": [],
+      "iast": [
+        "tasmin sati shvasa-prashvasayor gativichchedah pranayamah"
+      ],
+      "translation": "When this is gained, there follows the right guidance of the life-currents, the control of the incoming and outgoing breath.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 50,
+      "devanagari": [],
+      "iast": [
+        "bahyabhyantara-stambha-vrittir deshakala-sankhyabhih paridrishto dirghasukshmah"
+      ],
+      "translation": "The life-current is either outward, or inward, or balanced; it is regulated according to place, time, number; it is prolonged and subtle.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 51,
+      "devanagari": [],
+      "iast": [
+        "bahyabhyantara-vishayakshepi chaturthah"
+      ],
+      "translation": "The fourth degree transcends external and internal objects.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 52,
+      "devanagari": [],
+      "iast": [
+        "tatah kshiyate prakashavaranam"
+      ],
+      "translation": "Thereby is worn away the veil which covers up the light.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 53,
+      "devanagari": [],
+      "iast": [
+        "dharanasu cha yogyata manasah"
+      ],
+      "translation": "Thence comes the mind's power to hold itself in the light.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 54,
+      "devanagari": [],
+      "iast": [
+        "sva-vishayasanprayoge chitta-svarupanukara ivendriyanam pratyaharah"
+      ],
+      "translation": "The right Withdrawal is the disengaging of the powers from entanglement in outer things, as the psychic nature has been withdrawn and stilled.",
+      "translator": "Charles Johnston (Wikisource)"
+    },
+    {
+      "n": 55,
+      "devanagari": [],
+      "iast": [
+        "tatah parama vashyatendriyanam"
+      ],
+      "translation": "Thereupon follows perfect mastery over the powers.",
+      "translator": "Charles Johnston (Wikisource)"
+    }
+  ]
+}

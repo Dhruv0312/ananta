@@ -1,0 +1,18 @@
+﻿{
+    "deviceType":  "DESKTOP",
+    "height":  "4354",
+    "htmlCode":  {
+                     "downloadUrl":  "https://stitch.googleapis.com/v1/projects/4897269085292579315/files/10251386889712480071:download",
+                     "mimeType":  "text/html",
+                     "name":  "projects/4897269085292579315/files/10251386889712480071"
+                 },
+    "name":  "projects/4897269085292579315/screens/7f1842a3770645a39d7ee05321a02ba5",
+    "screenType":  "DESIGN",
+    "screenshot":  {
+                       "downloadUrl":  "https://stitch.googleapis.com/v1/projects/4897269085292579315/files/5306756477555156650:download",
+                       "mimeType":  "image/jpeg",
+                       "name":  "projects/4897269085292579315/files/5306756477555156650"
+                   },
+    "title":  "Text Reader",
+    "width":  "2560"
+}

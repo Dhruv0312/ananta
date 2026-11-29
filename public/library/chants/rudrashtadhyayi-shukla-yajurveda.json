@@ -1,0 +1,1206 @@
+{
+  "id": "rudrashtadhyayi-shukla-yajurveda",
+  "slug": "rudrashtadhyayi-shukla-yajurveda",
+  "title": "Rudrashtadhyayi (Shukla Yajurveda)",
+  "sanskritTitle": "रुद्राष्टाध्यायी (शुक्ल यजुर्वेद)",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "॥ ॐ श्री गणेशाय नमः ॥\nॐ",
+      "translit": "|| oṁ śrī gaṇeśāya namaḥ ||\nOṁ"
+    },
+    {
+      "label": "Passage 2",
+      "text": "1. मङ्गलाचरणम्, ध्यानम्",
+      "translit": "1. maṅgalācaraṇam, dhyānam"
+    },
+    {
+      "label": "Passage 3",
+      "text": "वन्दे सिद्धिप्रदं देवं गणेशं प्रियपालकम् ।\nविश्वगर्भं च विघ्नेशं अनादिं मङ्गलं विभूम् ॥\nअथ ध्यानम्\nध्यायेन्नित्यं महेशं रजतगिरिनिभं चारु चन्द्रवतंसम् ।\nरत्नाकल्पोज्ज्वलाङ्गं परशुमृगवराभीतिहस्तं प्रसन्नम् ॥ 1॥",
+      "translit": "Vande siddhipradaṁ devaṁ gaṇeśaṁ priyapālakam |\nViśvagarbhaṁ ca vighneśaṁ anādiṁ maṅgalaṁ vibhūm ||\nAtha dhyānam\nDhyāyennityaṁ maheśaṁ rajatagirinibhaṁ cāru candravataṁsam |\nRatnākalpojjvalāṅgaṁ paraśumṛgavarābhītihastaṁ prasannam || 1 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पद्मासीनं समन्तात्स्तुतममरगणैर्व्याघ्रकृतिं वसानम् ।\nविश्वाद्यं विश्ववन्द्यं निखिलभयहरं पञ्चवक्त्रं त्रिनेत्रम् ॥ 2॥",
+      "translit": "Padmāsīnaṁ samantātstutamamaragaṇairvyāghrakṛtiṁ vasānam |\nViśvādyaṁ viśvavandyaṁ nikhilabhayaharaṁ pañcavaktraṁ trinetram || 2 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "2. प्रथमोऽध्यायः - गणपति मन्त्राः, शिव सङ्कल्प सूक्तम्",
+      "translit": "2. prathamo’dhyāyaḥ - gaṇapati mantrāḥ, śiva saṅkalpa sūktam"
+    },
+    {
+      "label": "Passage 6",
+      "text": "हरिः॑ ॐ\nग॒णानां॑ त्वा ग॒णप॑तिग्ं हवामहे प्रि॒याणां॑ त्वा प्रि॒यप॑तिग्ं हवामहे\nनि॒धीनां॑ त्वा॑ निधि॒पति॑ग्ं हवामहे वसो मम ।\nआहम॑जानि गर्भ॒धमा त्वम॑जासि गर्भ॒धम् ॥ 1॥",
+      "translit": "Hariḥ oṁ\nGaṇānāṁ tvā gaṇapatigṁ havāmahe priyāṇāṁ tvā priyapatigṁ havāmahe\nNidhīnāṁ tvā nidhipatigṁ havāmahe vaso mama |\nĀhamajāni garbhadhamā tvamajāsi garbhadham || 1 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "गा॒य॒त्री त्रि॒ष्टुब्जग॑त्यनु॒ष्टुप्प॒ङ्क्त्या स॒ह ।\nबृ॒ह॒त्युष्णिहा॑ क॒कुप्सू॒चीभिः॑ शम्यन्तु त्वा ॥ 2॥",
+      "translit": "Gāyatrī triṣṭubjagatyanuṣṭuppaṅktyā saha |\nBṛhatyuṣṇihā kakupsūcībhiḥ śamyantu tvā || 2 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "द्विप॑दा॒याश्चतु॑ष्पदा॒स्त्रिप॑दा॒याश्च॒षट्प॑दाः ।\nविच्छ॑न्दा॒ याश्च॒ सच्छ॑न्दा-स्सू॒चीभिः॑ शम्यन्तु त्वा ॥ 3॥",
+      "translit": "Dvipadāyāścatuṣpadāstripadāyāścaṣaṭpadāḥ |\nVicchandā yāśca sacchandā-ssūcībhiḥ śamyantu tvā || 3 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "स॒हस्तो॑मा-स्स॒हच्छ॑न्दस आ॒वृतः॑ स॒हप्र॑मा॒ ऋष॑य-स्स॒प्त दै॑व्याः ।\nपूर्वे॑षां॒ पन्था॑मनु॒दृश्य॒ धीरा॑ अ॒न्वाले॑भिरे र॒थ्यो न र॒श्मीन् ॥ 4॥",
+      "translit": "Sahastomā-ssahacchandasa āvṛtaḥ sahapramā ṛṣaya-ssapta daivyāḥ |\nPūrveṣāṁ panthāmanudṛśya dhīrā anvālebhire rathyo na raśmīn || 4 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "यज्जाग्र॑तो दू॒रमु॒दैति॒ दैवं॒ तदु॑ सु॒प्तस्य॒ तथै॒वैति॑ ।\nदू॒र॒ङ्ग॒म-ञ्ज्योति॑षां॒ ज्योति॒रेकं॒ तन्मे॒ मनः॑ शि॒वस॑ङ्कल्पमस्तु ॥ 1॥",
+      "translit": "Yajjāgrato dūramudaiti daivaṁ tadu suptasya tathaivaiti |\nDūraṅgama-ñjyotiṣāṁ jyotirekaṁ tanme manaḥ śivasaṅkalpamastu || 1 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "येन॒ कर्मा॑ण्य॒पसो॑ मनी॒षिणो॑ य॒ज्ञे कृ॒ण्वन्ति॑ वि॒दथे॑षु॒ धीराः॑ ।\nयद॑पू॒र्वं-यँ॒क्षम॒न्तः प्र॒जानां॒ तन्मे॒ मनः॑ शि॒वस॑ङ्कल्पमस्तु ॥ 2॥",
+      "translit": "Yena karmāṇyapaso manīṣiṇo yajñe kṛṇvanti vidatheṣu dhīrāḥ |\nYadapūrvaṁ-yam̐kṣamantaḥ prajānāṁ tanme manaḥ śivasaṅkalpamastu || 2 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "यत्प्र॒ज्ञान॑मु॒त चेतो॒ धृति॑श्च॒ यज्ज्योति॑र॒न्तर॒मृतं॑ प्र॒जासु॑ ।\nयस्मा॒न्न-ऽऋ॒ते कि-ञ्च॒न कर्म॑ क्रि॒यते॒ तन्मे॒ मनः॑ शि॒वस॑ङ्कल्पमस्तु ॥ 3॥",
+      "translit": "Yatprajñānamuta ceto dhṛtiśca yajjyotirantaramṛtaṁ prajāsu |\nYasmānna-’ṛte ki-ñcana karma kriyate tanme manaḥ śivasaṅkalpamastu || 3 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "येने॒द-म्भू॒त-म्भुव॑न-म्भवि॒ष्यत्परि॑गृहीतम॒मृते॑न॒ सर्व॑म् ।\nयेन॑ य॒ज्ञस्ता॒यते॑ स॒प्तहो॑ता॒ तन्मे॒ मनः॑ शि॒वस॑ङ्कल्पमस्तु ॥ 4॥",
+      "translit": "Yeneda-mbhūta-mbhuvana-mbhaviṣyatparigṛhītamamṛtena sarvam |\nYena yajñastāyate saptahotā tanme manaḥ śivasaṅkalpamastu || 4 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "यस्मि॒न्नृच॒-स्साम॒ यजू॑ग्ंषि॒ यस्मि॒-न्प्रति॑ष्ठिता रथना॒भावि॑वा॒राः ।\nयस्मि॑ग्ंश्चि॒त्तग्ं सर्व॒मोतं॑ प्र॒जानां॒ तन्मे॒ मनः॑ शि॒वस॑ङ्कल्पमस्तु ॥ 5॥",
+      "translit": "Yasminnṛca-ssāma yajūgṁṣi yasmi-npratiṣṭhitā rathanābhāvivārāḥ |\nYasmigṁścittagṁ sarvamotaṁ prajānāṁ tanme manaḥ śivasaṅkalpamastu || 5 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "सु॒षा॒र॒थिरश्वा॑निव॒ यन्म॑नु॒ष्या॒न्नेनी॒यते॒-ऽभीशु॑भिर्वा॒जिन॑ इव ।\nहृ॒त्प्रति॑ष्ठं॒ यद॑जि॒र-ञ्जवि॑ष्ठं॒ तन्मे॒ मनः॑ शि॒वस॑ङ्कल्पमस्तु ॥ 6॥",
+      "translit": "Suṣārathiraśvāniva yanmanuṣyānnenīyate-’bhīśubhirvājina iva |\nHṛtpratiṣṭhaṁ yadajira-ñjaviṣṭhaṁ tanme manaḥ śivasaṅkalpamastu || 6 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "इति रुद्रे प्रथमो-ऽध्यायः ॥ 1॥",
+      "translit": "Iti rudre prathamo-’dhyāyaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "3. द्वितीयोऽध्यायः - पुरुष सूक्तम्",
+      "translit": "3. dvitīyo’dhyāyaḥ - puruṣa sūktam"
+    },
+    {
+      "label": "Passage 18",
+      "text": "हरिः॑ ॐ\nस॒हस्र॑शीर्​षा॒ पुरु॑ष-स्सहस्रा॒क्ष-स्स॒हस्र॑पात् ।\nस भूमि॑ग्ं स॒र्वतः॑ स्पृ॒त्वात्य॑तिष्ठद्दशाङ्गु॒लम् ॥ 1॥",
+      "translit": "Hariḥ oṁ\nSahasraśīrṣā puruṣa-ssahasrākṣa-ssahasrapāt |\nSa bhūmigṁ sarvataḥ spṛtvātyatiṣṭhaddaśāṅgulam || 1 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "पुरु॑ष ए॒वेदग्ं सर्वं॒ यद्भू॒तं-यँच्च॑ भा॒व्य॒म् ।\nउ॒तामृ॑त॒त्वस्येशा॑नो॒ यदन्ने॑नाति॒रोह॑ति ॥ 2॥",
+      "translit": "Puruṣa evedagṁ sarvaṁ yadbhūtaṁ-yam̐cca bhāvyam |\nUtāmṛtatvasyeśāno yadannenātirohati || 2 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "ए॒तावा॑नस्य महि॒मातो॒ ज्याया.ण्॑श्च॒ पूरु॑षः ।\nपादो॑-ऽस्य॒ विश्वा॑ भू॒तानि॑ त्रि॒पाद॑स्या॒मृतं॑ दि॒वि ॥ 3॥",
+      "translit": "Etāvānasya mahimāto jyāyā.ṇśca pūruṣaḥ |\nPādo-’sya viśvā bhūtāni tripādasyāmṛtaṁ divi || 3 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "त्रि॒पादू॒र्ध्व उदै॒त्पुरु॑षः॒ पादो॑-ऽस्ये॒हाभ॑व॒त्पुनः॑ ।\nततो॒ विष्व॒ङ् व्य॒क्रामत्साशनानश॒ने अ॒भि ॥ 4॥",
+      "translit": "Tripādūrdhva udaitpuruṣaḥ pādo-’syehābhavatpunaḥ |\nTato viṣvaṅ vyakrāmatsāśanānaśane abhi || 4 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "ततो॑ वि॒राड॑जायत वि॒राजो॒ अधि॒ पूरु॑षः ।\nस जा॒तो अत्य॑रिच्यत प॒श्चाद्भूमि॒मथो॑ पु॒रः ॥ 5॥",
+      "translit": "Tato virāḍajāyata virājo adhi pūruṣaḥ |\nSa jāto atyaricyata paścādbhūmimatho puraḥ || 5 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "तस्मा॑द्य॒ज्ञात्स॑र्व॒हुत॒-स्सम्भृ॑त-म्पृषदा॒ज्यम् ।\nप॒शू.ण्स्ता.ण्श्च॑क्रे वाय॒व्या॒नार॒ण्या ग्रा॒म्याश्च॒ ये ॥ 6॥",
+      "translit": "Tasmādyajñātsarvahuta-ssambhṛta-mpṛṣadājyam |\nPaśū.ṇstā.ṇścakre vāyavyānāraṇyā grāmyāśca ye || 6 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "तस्मा॑द्य॒ज्ञात्स॑र्व॒हुत॒ ऋच॒-स्सामा॑नि जज्ञिरे ।\nछन्दा॑ग्ंसि जज्ञिरे॒ तस्मा॒द्यजु॒स्तस्मा॑दजायत ॥ 7॥",
+      "translit": "Tasmādyajñātsarvahuta ṛca-ssāmāni jajñire |\nChandāgṁsi jajñire tasmādyajustasmādajāyata || 7 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "तस्मा॒दश्वा॑ अजायन्त॒ ये के चो॑भ॒याद॑तः ।\nगावो॑ ह जज्ञिरे॒ तस्मा॒त्तस्मा॑ज्जा॒ता अ॑जा॒वयः॑ ॥ 8॥",
+      "translit": "Tasmādaśvā ajāyanta ye ke cobhayādataḥ |\nGāvo ha jajñire tasmāttasmājjātā ajāvayaḥ || 8 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "तं-यँ॒ज्ञ-म्ब॒र्​हिषि॒ प्रौक्ष॒न्पुरु॑ष-ञ्जा॒तम॑ग्र॒तः ।\nतेन॑ दे॒वा अ॑यजन्त सा॒ध्या ऋष॑यश्च॒ ये ॥ 9॥",
+      "translit": "Taṁ-yam̐jña-mbarhiṣi praukṣanpuruṣa-ñjātamagrataḥ |\nTena devā ayajanta sādhyā ṛṣayaśca ye || 9 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "यत्पुरु॑षं॒ व्यद॑धुः कति॒धा व्य॑कल्पयन्न् ।\nमुखं॒ किम॑स्यासी॒-त्कि-म्बा॒हू किमू॒रू पादा॑ उच्येते ॥ 10॥",
+      "translit": "Yatpuruṣaṁ vyadadhuḥ katidhā vyakalpayann |\nMukhaṁ kimasyāsī-tki-mbāhū kimūrū pādā ucyete || 10 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "ब्रा॒ह्म॒णो॒-ऽस्य॒ मुख॑मासीद्बा॒हू रा॑ज॒न्यः॒ कृ॒तः ।\nऊ॒रू तद॑स्य॒ यद्वै॑श्यः प॒द्भ्याग्ं शू॒द्रो अ॑जायत ॥ 11॥",
+      "translit": "Brāhmaṇo-’sya mukhamāsīdbāhū rājanyaḥ kṛtaḥ |\nŪrū tadasya yadvaiśyaḥ padbhyāgṁ śūdro ajāyata || 11 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "च॒न्द्रमा॒ मन॑सो जा॒तश्चक्षोः॒ सूर्यो॑ अजायत ।\nश्रोत्रा॑द्वा॒युश्च॑ प्रा॒णश्च॒ मुखा॑द॒ग्निर॑जायत ॥ 12॥",
+      "translit": "Candramā manaso jātaścakṣoḥ sūryo ajāyata |\nŚrotrādvāyuśca prāṇaśca mukhādagnirajāyata || 12 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "नाभ्या॑ आसीद॒न्तरि॑क्षग्ं शी॒र्​ष्णो द्यौ॒-स्सम॑वर्तत ।\nप॒द्भ्या-म्भूमि॒र्दिश॒-श्श्रोत्रा॒त्तथा॑ लो॒का.ण2 ॥ अ॑कल्पयन्न् ॥ 13॥",
+      "translit": "Nābhyā āsīdantarikṣagṁ śīrṣṇo dyau-ssamavartata |\nPadbhyā-mbhūmirdiśa-śśrotrāttathā lokā.ṇa2 || akalpayann || 13 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "यत्पुरु॑षेण ह॒विषा॑ दे॒वा य॒ज्ञमत॑न्वत ।\nव॒स॒न्तो॒-ऽस्यासी॒दाज्यं॑ ग्री॒ष्म इ॒ध्म-श्श॒रद्ध॒विः ॥ 14॥",
+      "translit": "Yatpuruṣeṇa haviṣā devā yajñamatanvata |\nVasanto-’syāsīdājyaṁ grīṣma idhma-śśaraddhaviḥ || 14 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "स॒प्तास्या॑सन्परि॒धय॒स्त्रिस्स॒प्त स॒मिधः॑ कृ॒ताः ।\nदे॒वा यद्य॒ज्ञ-न्त॑न्वा॒ना अब॑ध्न॒-न्पुरु॑ष-म्प॒शुम् ॥ 15॥",
+      "translit": "Saptāsyāsanparidhayastrissapta samidhaḥ kṛtāḥ |\nDevā yadyajña-ntanvānā abadhna-npuruṣa-mpaśum || 15 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "य॒ज्ञेन॑ य॒ज्ञम॑यजन्त दे॒वास्तानि॒ धर्मा॑णि प्रथ॒मान्या॑सन्न् ।\nते ह॒ नाकं॑ महि॒मानः॑ सचन्त॒ यत्र॒ पूर्वे॑ सा॒ध्या-स्सन्ति॑ दे॒वाः ॥ 16॥",
+      "translit": "Yajñena yajñamayajanta devāstāni dharmāṇi prathamānyāsann |\nTe ha nākaṁ mahimānaḥ sacanta yatra pūrve sādhyā-ssanti devāḥ || 16 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "अ॒द्भ्य-स्सम्भृ॑तः पृथिव्यै॒ रसा॑च्च वि॒श्वक॑र्मण॒-स्सम॑वर्त॒ताग्रे॑ ।\nतस्य॒ त्वष्टा॑ वि॒दध॑द्रू॒पमे॑ति॒ तन्मर्त्य॑स्य देव॒त्वमा॒जान॒मग्रे॑ ॥ 17॥",
+      "translit": "Adbhya-ssambhṛtaḥ pṛthivyai rasācca viśvakarmaṇa-ssamavartatāgre |\nTasya tvaṣṭā vidadhadrūpameti tanmartyasya devatvamājānamagre || 17 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "वेदा॒हमे॒त-म्पुरु॑ष-म्म॒हान्त॑मादि॒त्यव॑र्णं॒ तम॑सः प॒रस्ता॑त् ।\nतमे॒व वि॑दि॒त्वा-ऽति॑ मृ॒त्युमे॑ति॒ नान्यः पन्था॑ विद्य॒ते-ऽय॑नाय ॥ 18॥",
+      "translit": "Vedāhameta-mpuruṣa-mmahāntamādityavarṇaṁ tamasaḥ parastāt |\nTameva viditvā-’ti mṛtyumeti nānyaḥ panthā vidyate-’yanāya || 18 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "प्र॒जाप॑तिश्च॒रति॒ गर्भे॑ अ॒न्तरजा॑यमानो बहु॒धा वि जा॑यते ।\nतस्य॒ योनिं॒ परि॑पश्यन्ति॒ धीरा॒स्तस्मि॑न्ह तस्थु॒र्भुव॑नानि॒ विश्वा॑ ॥ 19॥",
+      "translit": "Prajāpatiścarati garbhe antarajāyamāno bahudhā vi jāyate |\nTasya yoniṁ paripaśyanti dhīrāstasminha tasthurbhuvanāni viśvā || 19 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "यो दे॒वेभ्य॑ आ॒तप॑ति॒ यो दे॒वानां॑ पु॒रोहि॑तः ।\nपूर्वो॒ यो दे॒वेभ्यो॑ जा॒तो नमो॑ रु॒चाय॒ ब्राह्म॑ये ॥ 20॥",
+      "translit": "Yo devebhya ātapati yo devānāṁ purohitaḥ |\nPūrvo yo devebhyo jāto namo rucāya brāhmaye || 20 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "रु॒च-म्ब्रा॒ह्म्य-ञ्ज॒नय॑न्तो दे॒वा अग्रे॒ तद॑ब्रुवन्न् ।\nयस्त्वै॒व-म्ब्रा॑ह्म॒णो वि॒द्यात्तस्य॑ दे॒वा अ॑स॒न्वशे॑ ॥ 21॥",
+      "translit": "Ruca-mbrāhmya-ñjanayanto devā agre tadabruvann |\nYastvaiva-mbrāhmaṇo vidyāttasya devā asanvaśe || 21 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "श्रीश्च॑ ते ल॒क्ष्मीश्च॒ पत्न्या॑वहोरा॒त्रे पा॒र्​श्वे नक्ष॑त्राणि रू॒पम॒श्विनौ॒ व्यात्त॑म् ।\nइ॒ष्णन्नि॑षाणा॒मु-म्म॑ इषाण सर्वलो॒क-म्म॑ इषाण ॥ 22॥",
+      "translit": "Śrīśca te lakṣmīśca patnyāvahorātre pārśve nakṣatrāṇi rūpamaśvinau vyāttam |\nIṣṇanniṣāṇāmu-mma iṣāṇa sarvaloka-mma iṣāṇa || 22 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "इति रुद्रे द्वितीयो-ऽध्यायः ॥ 2॥",
+      "translit": "Iti rudre dvitīyo-’dhyāyaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "4. तृतीयोऽध्यायः - अप्रतिरथ सूक्तम्",
+      "translit": "4. tṛtīyo’dhyāyaḥ - apratiratha sūktam"
+    },
+    {
+      "label": "Passage 42",
+      "text": "हरि॑ ॐ\nआ॒शु-श्शिशा॑नो वृष॒भो न भी॒मो घ॑नाघ॒नः, क्षोभ॑णश्चर्​षणी॒नाम् ।\nस॒ङ्क्रन्द॑नो-ऽनिमि॒ष ए॑कवी॒र-श्श॒तग्ं सेना॑ अजयत्सा॒कमिन्द्रः॑ ॥ 1॥",
+      "translit": "Hari oṁ\nĀśu-śśiśāno vṛṣabho na bhīmo ghanāghanaḥ, kṣobhaṇaścarṣaṇīnām |\nSaṅkrandano-’nimiṣa ekavīra-śśatagṁ senā ajayatsākamindraḥ || 1 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "स॒ङ्क्रन्द॑नेना-ऽनिमि॒षेण॑ जि॒ष्णुना॑ युत्का॒रेण॑ दुश्च्यव॒नेन॑ धृ॒ष्णुना॑ ।\nतदिन्द्रे॑ण जयत॒ तत्स॑हध्वं॒ युधो॑ नर॒ इषु॑हस्तेन॒ वृष्णा॑ ॥ 2॥",
+      "translit": "Saṅkrandanenā-’nimiṣeṇa jiṣṇunā yutkāreṇa duścyavanena dhṛṣṇunā |\nTadindreṇa jayata tatsahadhvaṁ yudho nara iṣuhastena vṛṣṇā || 2 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "स इषु॑हस्तैः॒ स नि॑ष॒ङ्गिभि॑र्व॒शी सग्ंस्र॑ष्टा॒ स युध॒ इन्द्रो॑ ग॒णेन॑ ।\nस॒ग्ंसृष्ट॒जित्सो॑म॒पा बा॑हुश॒र्ध्युग्रध॑न्वा॒ प्रति॑हिताभि॒रस्ता॑ ॥ 3॥",
+      "translit": "Sa iṣuhastaiḥ sa niṣaṅgibhirvaśī sagṁsraṣṭā sa yudha indro gaṇena |\nSagṁsṛṣṭajitsomapā bāhuśardhyugradhanvā pratihitābhirastā || 3 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "बृह॑स्पते॒ परि॑दीया॒ रथे॑न रक्षो॒हामित्रा॑.ण2 अप॒बाध॑मानः ।\nप्र॒भ॒ञ्जन्त्सेनाः॑ प्रमृ॒णो यु॒धा जय॑न्न॒स्माक॑मेध्यवि॒ता रथा॑नाम् ॥ 4॥",
+      "translit": "Bṛhaspate paridīyā rathena rakṣohāmitrā.ṇa2 apabādhamānaḥ |\nPrabhañjantsenāḥ pramṛṇo yudhā jayannasmākamedhyavitā rathānām || 4 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "ब॒ल॒वि॒ज्ञा॒य-स्स्थवि॑रः॒ प्रवी॑र॒-स्सह॑स्वान्वा॒जी सह॑मान उ॒ग्रः ।\nअ॒भिवी॑रो अ॒भिस॑त्वा सहो॒जा जै॑त्रमिन्द्र॒ रथ॒माति॑ष्ठ गो॒वित् ॥ 5॥",
+      "translit": "Balavijñāya-ssthaviraḥ pravīra-ssahasvānvājī sahamāna ugraḥ |\nAbhivīro abhisatvā sahojā jaitramindra rathamātiṣṭha govit || 5 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "गो॒त्र॒भिदं॑ गो॒विदं॒ वज्र॑बाहुं॒ जय॑न्त॒मज्म॑ प्रमृ॒णन्त॒मोज॑सा ।\nइ॒मग्ं स॑जाता॒ अनु॑ वीरयध्व॒मिन्द्र॑ग्ं सखायो॒ अनु॒ सग्ंर॑भध्वम् ॥ 6॥",
+      "translit": "Gotrabhidaṁ govidaṁ vajrabāhuṁ jayantamajma pramṛṇantamojasā |\nImagṁ sajātā anu vīrayadhvamindragṁ sakhāyo anu sagṁrabhadhvam || 6 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "अ॒भि गो॒त्राणि॒ सह॑सा॒ गाह॑मानो-ऽद॒यो वी॒र-श्श॒तम॑न्यु॒रिन्द्रः॑ ।\nदु॒श्च्य॒व॒नः पृ॑तना॒षाड॑यु॒ध्यो-ऽस्माक॒ग्ं सेना॑ अवतु॒ प्र यु॒त्सु ॥ 7॥",
+      "translit": "Abhi gotrāṇi sahasā gāhamāno-’dayo vīra-śśatamanyurindraḥ |\nDuścyavanaḥ pṛtanāṣāḍayudhyo-’smākagṁ senā avatu pra yutsu || 7 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "इन्द्र॑ आसा-न्ने॒ता बृह॒स्पति॒र्दक्षि॑णा य॒ज्ञः पु॒र ए॑तु॒ सोमः॑ ।\nदे॒व॒से॒नाना॑मभिभञ्जती॒ना-ञ्जय॑न्तीना-म्म॒रुतो॑ य॒न्त्वग्र॑म् ॥ 8॥",
+      "translit": "Indra āsā-nnetā bṛhaspatirdakṣiṇā yajñaḥ pura etu somaḥ |\nDevasenānāmabhibhañjatīnā-ñjayantīnā-mmaruto yantvagram || 8 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "इन्द्र॑स्य॒ वृष्णो॒ वरु॑णस्य॒ राज्ञ॑ आदि॒त्यानां॑ म॒रुता॒ग्ं शर्ध॑ उ॒ग्रम् ।\nम॒हाम॑नसा-म्भुवनच्य॒वानां॒ घोषो॑ दे॒वानां॒ जय॑ता॒मुद॑स्थात् ॥ 9॥",
+      "translit": "Indrasya vṛṣṇo varuṇasya rājña ādityānāṁ marutāgṁ śardha ugram |\nMahāmanasā-mbhuvanacyavānāṁ ghoṣo devānāṁ jayatāmudasthāt || 9 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "उद्ध॑र्​षय मघव॒न्नायु॑धा॒न्युत्सत्व॑ना-म्माम॒कानां॒ मना॑ग्ंसि ।\nउद्वृ॑त्रहन्वा॒जिनां॒ वाजि॑ना॒न्युद्रथा॑नां॒ जय॑तां-यँन्तु॒ घोषाः॑ ॥ 10॥",
+      "translit": "Uddharṣaya maghavannāyudhānyutsatvanā-mmāmakānāṁ manāgṁsi |\nUdvṛtrahanvājināṁ vājinānyudrathānāṁ jayatāṁ-yam̐ntu ghoṣāḥ || 10 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "अ॒स्माक॒मिन्द्र॒-स्समृ॑तेषु ध्व॒जेष्व॒स्माकं॒ या इष॑व॒स्ता ज॑यन्तु ।\nअ॒स्माकं॑ वी॒रा उत्त॑रे भवन्त्व॒स्मा.ण2 उ॑ देवा अवता॒ हवे॑षु ॥ 11॥",
+      "translit": "Asmākamindra-ssamṛteṣu dhvajeṣvasmākaṁ yā iṣavastā jayantu |\nAsmākaṁ vīrā uttare bhavantvasmā.ṇa2 u devā avatā haveṣu || 11 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "अ॒मीषां॑ चि॒त्त-म्प्र॑तिलो॒भय॑न्ती गृहा॒णाङ्गा॑न्यप्वे॒ परे॑हि ।\nअ॒भि प्रेहि॒ निर्द॑ह हृ॒त्सु शोकै॑र॒न्धेना॒मित्रा॒स्तम॑सा सचन्ताम् ॥ 12॥",
+      "translit": "Amīṣāṁ citta-mpratilobhayantī gṛhāṇāṅgānyapve parehi |\nAbhi prehi nirdaha hṛtsu śokairandhenāmitrāstamasā sacantām || 12 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "अव॑सृष्टा॒ परा॑पत॒ शर॑व्ये॒ ब्रह्म॑सग्ंशिते ।\nगच्छा॒मित्रा॒न्प्रप॑द्यस्व॒ मामीषाङ्कञ्चनोच्छि॑षः ॥ 13॥",
+      "translit": "Avasṛṣṭā parāpata śaravye brahmasagṁśite |\nGacchāmitrānprapadyasva māmīṣāṅkañcanocchiṣaḥ || 13 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "प्रेता॒ जय॑ता नर॒ इन्द्रो॑ व॒-श्शर्म॑ यच्छतु ।\nउ॒ग्रा वः॑ सन्तु बा॒हवो॑-ऽनाधृ॒ष्या यथास॑थ ॥ 14॥",
+      "translit": "Pretā jayatā nara indro va-śśarma yacchatu |\nUgrā vaḥ santu bāhavo-’nādhṛṣyā yathāsatha || 14 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "असौ॒ या सेना॑ मरुतः॒ परे॑षाम॒भ्यैति॑ न॒ ओज॑सा॒ स्पर्ध॑माना ।\nता-ङ्गू॑हत॒ तम॒सा-ऽप॑व्रतेन॒ यथा॒मी अ॒न्यो अ॒न्य-न्न जा॒नन्न् ॥ 15॥",
+      "translit": "Asau yā senā marutaḥ pareṣāmabhyaiti na ojasā spardhamānā |\nTā-ṅgūhata tamasā-’pavratena yathāmī anyo anya-nna jānann || 15 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "यत्र॑ बा॒णा-स्स॒म्पत॑न्ति कुमा॒रा वि॑शि॒खा इ॑व ।\nतन्न॒ इन्द्रो॒ बृह॒स्पति॒रदि॑ति॒-श्शर्म॑ यच्छतु वि॒श्वाहा॒ शर्म॑ यच्छतु ॥ 16॥",
+      "translit": "Yatra bāṇā-ssampatanti kumārā viśikhā iva |\nTanna indro bṛhaspatiraditi-śśarma yacchatu viśvāhā śarma yacchatu || 16 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "मर्मा॑णि ते॒ वर्म॑णा छादयामि॒ सोम॑स्त्वा॒ राजा॒-ऽमृते॒नानु॑वस्ताम् ।\nउ॒रोर्वरी॑यो॒ वरु॑णस्ते कृणोतु॒ जय॑न्तं॒ त्वानु॑ दे॒वा म॑दन्तु ॥ 17॥",
+      "translit": "Marmāṇi te varmaṇā chādayāmi somastvā rājā-’mṛtenānuvastām |\nUrorvarīyo varuṇaste kṛṇotu jayantaṁ tvānu devā madantu || 17 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "इति रुद्रे तृतीयो-ऽध्यायः ॥ 3॥",
+      "translit": "Iti rudre tṛtīyo-’dhyāyaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "5. चतुर्थोऽध्यायः - सौर सूक्तम्, मैत्र सूक्तम्",
+      "translit": "5. caturtho’dhyāyaḥ - saura sūktam, maitra sūktam"
+    },
+    {
+      "label": "Passage 61",
+      "text": "हरिः॑ ॐ\nवि॒भ्राड्बृ॒हत्पि॑बतु सो॒म्य-म्मध्वायु॒र्दध॑द्य॒ज्ञप॑ता॒ववि॑ह्रुतम् ।\nवात॑जूतो॒ यो अ॑भि॒रक्ष॑ति॒ त्मना॑ प्र॒जाः पु॑पोष पुरु॒धा वि रा॑जति ॥ 1॥",
+      "translit": "Hariḥ oṁ\nVibhrāḍbṛhatpibatu somya-mmadhvāyurdadhadyajñapatāvavihrutam |\nVātajūto yo abhirakṣati tmanā prajāḥ pupoṣa purudhā vi rājati || 1 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "उदु॒ त्य-ञ्जा॒तवे॑दस-न्दे॒वं-वँ॑हन्ति के॒तवः॑ ।\nदृ॒शे विश्वा॑य॒ सूर्य॑म् ॥ 2॥",
+      "translit": "Udu tya-ñjātavedasa-ndevaṁ-vam̐hanti ketavaḥ |\nDṛśe viśvāya sūryam || 2 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "येना॑ पावक॒ चक्ष॑सा भुर॒ण्यन्तं॒ जना.ङ्​2 ॥ अनु॑ ।\nत्वं-वँ॑रुण॒ पश्य॑सि ॥ 3॥",
+      "translit": "Yenā pāvaka cakṣasā bhuraṇyantaṁ janā.ṅ2 || anu |\nTvaṁ-vam̐ruṇa paśyasi || 3 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "दैव्या॑वध्वर्यू॒ आग॑त॒ग्ं रथे॑न॒ सूर्य॑त्वचा . मध्वा॑ य॒ज्ञग्ं सम॑ञ्जाथे ।\nत-म्प्र॒त्नथा॒-ऽयं-वेँ॒नश्चि॒त्र-न्दे॒वाना॑म् ॥ 4॥",
+      "translit": "Daivyāvadhvaryū āgatagṁ rathena sūryatvacā . madhvā yajñagṁ samañjāthe |\nTa-mpratnathā-’yaṁ-vem̐naścitra-ndevānām || 4 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "त-म्प्र॒त्नथा॑ पू॒र्वथा॑ वि॒श्वथे॒मथा॑ ज्ये॒ष्ठता॑ति-म्बर्​हि॒षद॑ग्ंस्व॒र्विद॑म् ।\nप्र॒ती॒ची॒नं-वृँ॒जनं॑ दोहसे॒ धुनि॑मा॒शु-ञ्जय॑न्त॒मनु॒ यासु॒ वर्ध॑से ॥ 5॥",
+      "translit": "Ta-mpratnathā pūrvathā viśvathemathā jyeṣṭhatāti-mbarhiṣadagṁsvarvidam |\nPratīcīnaṁ-vṛm̐janaṁ dohase dhunimāśu-ñjayantamanu yāsu vardhase || 5 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "अ॒यं-वेँ॒नश्चो॑दय॒त्पृश्नि॑गर्भा॒ ज्योति॑र्जरायू॒ रज॑सो वि॒माने॑ ।\nइ॒मम॒पाग्ंस॑ङ्ग॒मे सूर्य॑स्य॒ शिशु॒न्न विप्रा॑ म॒तिभी॑ रिहन्ति ॥ 6॥",
+      "translit": "Ayaṁ-vem̐naścodayatpṛśnigarbhā jyotirjarāyū rajaso vimāne |\nImamapāgṁsaṅgame sūryasya śiśunna viprā matibhī rihanti || 6 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "चि॒त्र-न्दे॒वाना॒मुद॑गा॒दनी॑कं॒ चक्षु॑र्मि॒त्रस्य॒ वरु॑णस्या॒ग्नेः ।\nआप्रा॒ द्यावा॑पृथि॒वी अ॒न्तरि॑क्षग्ं सूर्य॑ आ॒त्मा जग॑तस्त॒स्थुष॑श्च ॥ 7॥",
+      "translit": "Citra-ndevānāmudagādanīkaṁ cakṣurmitrasya varuṇasyāgneḥ |\nĀprā dyāvāpṛthivī antarikṣagṁ sūrya ātmā jagatastasthuṣaśca || 7 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "आ न॒ इडा॑भिर्वि॒दथे॑ सुश॒स्ति वि॒श्वान॑र-स्सवि॒ता दे॒व ए॑तु ।\nअपि॒ यथा॑ युवानो॒ मत्स॑था नो॒ विश्वं॒ जग॑दभिपि॒त्वे म॑नी॒षा ॥ 8॥",
+      "translit": "Ā na iḍābhirvidathe suśasti viśvānara-ssavitā deva etu |\nApi yathā yuvāno matsathā no viśvaṁ jagadabhipitve manīṣā || 8 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "यद॒द्य कच्च॑ वृत्रहन्नु॒दगा॑ अ॒भि सू॑र्य ।\nसर्वं॒ तदि॑न्द्र ते॒ वशे॑ ॥ 9॥",
+      "translit": "Yadadya kacca vṛtrahannudagā abhi sūrya |\nSarvaṁ tadindra te vaśe || 9 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "त॒रणि॑र्वि॒श्वद॑र्​शतो ज्योति॒ष्कृद॑सि सूर्य ।\nविश्व॒मा भा॑सि रोच॒नम् ॥ 10॥",
+      "translit": "Taraṇirviśvadarśato jyotiṣkṛdasi sūrya |\nViśvamā bhāsi rocanam || 10 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "तत्सूर्य॑स्य देव॒त्व-न्तन्म॑हि॒त्व-म्म॒ध्या कर्तो॒र्वित॑त॒ग्ं स-ञ्ज॑भार ।\nय॒देदयु॑क्त ह॒रितः॑ स॒धस्था॒दाद्रात्री॒ वास॑स्तनुते सि॒मस्मै॑ ॥ 11॥",
+      "translit": "Tatsūryasya devatva-ntanmahitva-mmadhyā kartorvitatagṁ sa-ñjabhāra |\nYadedayukta haritaḥ sadhasthādādrātrī vāsastanute simasmai || 11 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "तन्मि॒त्रस्य॒ वरु॑णस्याभि॒चक्षे॒ सूर्यो॑ रू॒प-ङ्कृ॑णुते॒ द्योरु॒पस्थे॑ ।\nअ॒न॒न्तम॒न्यद्रुश॑दस्य॒ पाजः॑ कृ॒ष्णम॒न्यद्ध॒रित॒-स्स-म्भ॑रन्ति ॥ 12॥",
+      "translit": "Tanmitrasya varuṇasyābhicakṣe sūryo rūpa-ṅkṛṇute dyorupasthe |\nAnantamanyadruśadasya pājaḥ kṛṣṇamanyaddharita-ssa-mbharanti || 12 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "बण्म॒हा.ण2 ॥ अ॑सि सूर्य॒ बडा॑दित्य म॒हा.ण2 ॥ अ॑सि ।\nम॒हस्ते॑ स॒तो म॑हि॒मा प॑नस्यते॒-ऽद्धा दे॑व म॒हा.ण2 ॥ अ॑सि ॥ 13॥",
+      "translit": "Baṇmahā.ṇa2 || asi sūrya baḍāditya mahā.ṇa2 || asi |\nMahaste sato mahimā panasyate-’ddhā deva mahā.ṇa2 || asi || 13 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "बट् सू॑र्य॒ श्रव॑सा म॒हा.ण2 ॥ अ॑सि . स॒त्रा दे॑व म॒हा.ण2 ॥ अ॑सि ।\nम॒ह्ना दे॒वाना॑मसु॒र्यः॒ पु॒रोहि॑तो वि॒भु ज्योति॒रदा॑भ्यम् ॥ 14॥",
+      "translit": "Baṭ sūrya śravasā mahā.ṇa2 || asi . satrā deva mahā.ṇa2 || asi |\nMahnā devānāmasuryaḥ purohito vibhu jyotiradābhyam || 14 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "श्राय॑न्त इव॒ सूर्यं॒ विश्वेदिन्द्र॑स्य भक्षत ।\nवसू॑नि जा॒ते जन॑मान॒ ओज॑सा॒ प्रति॑ भा॒ग-न्न दी॑धिम ॥ 15॥",
+      "translit": "Śrāyanta iva sūryaṁ viśvedindrasya bhakṣata |\nVasūni jāte janamāna ojasā prati bhāga-nna dīdhima || 15 ||"
+    },
+    {
+      "label": "Passage 76",
+      "text": "अ॒द्या दे॑वा॒ उदि॑ता॒ सूर्य॑स्य॒ निरग्ंह॑सः पिपृ॒ता निर॑व॒द्यात् ।\nतन्नो॑ मि॒त्रो वरु॑णो मामहन्ता॒मदि॑ति॒-स्सिन्धुः॑ पृथि॒वी उ॒त द्यौः ॥ 16॥",
+      "translit": "Adyā devā uditā sūryasya niragṁhasaḥ pipṛtā niravadyāt |\nTanno mitro varuṇo māmahantāmaditi-ssindhuḥ pṛthivī uta dyauḥ || 16 ||"
+    },
+    {
+      "label": "Passage 77",
+      "text": "आ कृ॒ष्णेन॒ रज॑सा॒ वर्त॑मानो निवे॒शय॑न्न॒मृतं॒ मर्त्यं॑ च ।\nहि॒र॒ण्यये॑न सवि॒ता रथे॒ना दे॒वो या॑ति॒ भुव॑नानि॒ पश्य॑न् ॥ 17॥",
+      "translit": "Ā kṛṣṇena rajasā vartamāno niveśayannamṛtaṁ martyaṁ ca |\nHiraṇyayena savitā rathenā devo yāti bhuvanāni paśyan || 17 ||"
+    },
+    {
+      "label": "Passage 78",
+      "text": "इति रुद्रे चतुर्थो-ऽध्यायः ॥ 4॥",
+      "translit": "Iti rudre caturtho-’dhyāyaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 79",
+      "text": "6. पञ्चमोऽध्यायः - रुद्र सूक्तम् (नील सूक्तम्)",
+      "translit": "6. pañcamo’dhyāyaḥ - rudra sūktam (nīla sūktam)"
+    },
+    {
+      "label": "Passage 80",
+      "text": "हरिः॑ ॐ\nनम॑स्ते रुद्र म॒न्यव॑ उ॒तो त॒ इष॑वे॒ नमः॑ ।\nबा॒हुभ्या॑मु॒त ते॒ नमः॑ ॥ 1॥",
+      "translit": "Hariḥ oṁ\nNamaste rudra manyava uto ta iṣave namaḥ |\nBāhubhyāmuta te namaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 81",
+      "text": "या ते॑ रुद्र शि॒वा त॒नूरघो॒रा-ऽपा॑पकाशिनी ।\nतया॑ नस्त॒न्वा शन्त॑मया॒ गिरि॑शन्ता॒भि चा॑कशीहि ॥ 2॥",
+      "translit": "Yā te rudra śivā tanūraghorā-’pāpakāśinī |\nTayā nastanvā śantamayā giriśantābhi cākaśīhi || 2 ||"
+    },
+    {
+      "label": "Passage 82",
+      "text": "यामिषुं॑ गिरिशन्त॒ हस्ते॑ बि॒भर्​ष्यस्त॑वे ।\nशि॒वा-ङ्गि॑रित्र॒ ता-ङ्कु॑रु॒ मा हि॑ग्ंसीः॒ पुरु॑षं॒ जग॑त् ॥ 3॥",
+      "translit": "Yāmiṣuṁ giriśanta haste bibharṣyastave |\nŚivā-ṅgiritra tā-ṅkuru mā higṁsīḥ puruṣaṁ jagat || 3 ||"
+    },
+    {
+      "label": "Passage 83",
+      "text": "शि॒वेन॒ वच॑सा त्वा गिरि॒शा-ऽच्छा॑वदामसि ।\nयथा॑ न॒-स्सर्व॒मिज्जग॑दय॒क्ष्मग्ं सु॒मना॒ अस॑त् ॥ 4॥",
+      "translit": "Śivena vacasā tvā giriśā-’cchāvadāmasi |\nYathā na-ssarvamijjagadayakṣmagṁ sumanā asat || 4 ||"
+    },
+    {
+      "label": "Passage 84",
+      "text": "अध्य॑वोचदधिव॒क्ता प्र॑थ॒मो दैव्यो॑ भि॒षक् ।\nअही॑ग्ंश्च॒ सर्वा॑ञ्ज॒म्भय॒न्त्सर्वा॑श्च यातुधा॒न्यो॒-ऽध॒राचीः॒ परा॑सुव ॥ 5॥",
+      "translit": "Adhyavocadadhivaktā prathamo daivyo bhiṣak |\nAhīgṁśca sarvāñjambhayantsarvāśca yātudhānyo-’dharācīḥ parāsuva || 5 ||"
+    },
+    {
+      "label": "Passage 85",
+      "text": "असौ॒ यस्ता॒म्रो अ॑रु॒ण उ॒त ब॒भ्रु-स्सु॑म॒ङ्गलः॑ ।\nये चै॑नग्ं रु॒द्रा अ॒भितो॑ दि॒क्षु श्रि॒ता-स्स॑हस्र॒शो-ऽवै॑षा॒ग्ं हेड॑ ईमहे ॥ 6॥",
+      "translit": "Asau yastāmro aruṇa uta babhru-ssumaṅgalaḥ |\nYe cainagṁ rudrā abhito dikṣu śritā-ssahasraśo-’vaiṣāgṁ heḍa īmahe || 6 ||"
+    },
+    {
+      "label": "Passage 86",
+      "text": "असौ॒ यो॑-ऽव॒सर्प॑ति॒ नील॑ग्रीवो॒ विलो॑हितः ।\nउ॒तैनं॑ गो॒पा अ॑दृश्र॒न्नदृ॑श्रन्नुदहा॒र्य-स्स दृ॒ष्टो मृ॑डयाति नः ॥ 7॥",
+      "translit": "Asau yo-’vasarpati nīlagrīvo vilohitaḥ |\nUtainaṁ gopā adṛśrannadṛśrannudahārya-ssa dṛṣṭo mṛḍayāti naḥ || 7 ||"
+    },
+    {
+      "label": "Passage 87",
+      "text": "नमो॑-ऽस्तु॒ नील॑ग्रीवाय सहस्रा॒क्षाय॑ मी॒ढुषे॑ ।\nअथो॒ ये अ॑स्य॒ सत्वा॑नो॒-ऽह-न्तेभ्यो॑-ऽकरं॒ नमः॑ ॥ 8॥",
+      "translit": "Namo-’stu nīlagrīvāya sahasrākṣāya mīḍhuṣe |\nAtho ye asya satvāno-’ha-ntebhyo-’karaṁ namaḥ || 8 ||"
+    },
+    {
+      "label": "Passage 88",
+      "text": "प्रमु॑ञ्च॒ धन्व॑न॒स्त्वमु॒भयो॒रार्त्न्यो॒र्ज्याम् ।\nयाश्च॑ ते॒ हस्त॒ इष॑वः॒ परा॒ ता भ॑गवो वप ॥ 9॥",
+      "translit": "Pramuñca dhanvanastvamubhayorārtnyorjyām |\nYāśca te hasta iṣavaḥ parā tā bhagavo vapa || 9 ||"
+    },
+    {
+      "label": "Passage 89",
+      "text": "विज्यं॒ धनुः॑ कप॒र्दिनो॒ विश॑ल्यो॒ बाण॑वा.ण2 ॥ उ॒त ।\nअने॑शन्नस्य॒ या इष॑व आ॒भुर॑स्य निषङ्ग॒धिः ॥ 10॥",
+      "translit": "Vijyaṁ dhanuḥ kapardino viśalyo bāṇavā.ṇa2 || uta |\nAneśannasya yā iṣava ābhurasya niṣaṅgadhiḥ || 10 ||"
+    },
+    {
+      "label": "Passage 90",
+      "text": "या ते॑ हे॒तिर्मी॑ढुष्टम॒ हस्ते॑ ब॒भूव॑ ते॒ धनुः॑ ।\nतया॒स्मान्वि॒श्वत॒स्त्वम॑य॒क्ष्मया॒ परि॑भुज ॥ 11॥",
+      "translit": "Yā te hetirmīḍhuṣṭama haste babhūva te dhanuḥ |\nTayāsmānviśvatastvamayakṣmayā paribhuja || 11 ||"
+    },
+    {
+      "label": "Passage 91",
+      "text": "परि॑ ते॒ धन्व॑नो हे॒तिर॒स्मान्वृ॑णक्तु वि॒श्वतः॑ ।\nअथो॒ य इ॑षु॒धिस्तवा॒रे अ॒स्मन्निधे॑हि॒ तम् ॥ 12॥",
+      "translit": "Pari te dhanvano hetirasmānvṛṇaktu viśvataḥ |\nAtho ya iṣudhistavāre asmannidhehi tam || 12 ||"
+    },
+    {
+      "label": "Passage 92",
+      "text": "अ॒व॒तत्य॒ धनु॒ष्ट्वग्ं सह॑स्राक्ष॒ शते॑षुधे ।\nनि॒शीर्य॑ श॒ल्यानां॒ मुखा॑ शि॒वो नः॑ सु॒मना॑ भव ॥ 13॥",
+      "translit": "Avatatya dhanuṣṭvagṁ sahasrākṣa śateṣudhe |\nNiśīrya śalyānāṁ mukhā śivo naḥ sumanā bhava || 13 ||"
+    },
+    {
+      "label": "Passage 93",
+      "text": "नम॑स्त॒ आयु॑धा॒याना॑तताय धृ॒ष्णवे॑ ।\nउ॒भाभ्या॑मु॒त ते॒ नमो॑ बा॒हुभ्यां॒ तव॒ धन्व॑ने ॥ 14॥",
+      "translit": "Namasta āyudhāyānātatāya dhṛṣṇave |\nUbhābhyāmuta te namo bāhubhyāṁ tava dhanvane || 14 ||"
+    },
+    {
+      "label": "Passage 94",
+      "text": "मा नो॑ म॒हान्त॑मु॒त मा नो॑ अर्भ॒क-म्मा न॒ उक्ष॑न्तमु॒त मा न॑ उक्षि॒तम् ।\nमा नो॑ वधीः पि॒तरं॒ मोत॑ मा॒तरं॒ मा नः॑ प्रि॒यास्त॒न्वो॒ रुद्र रीरिषः ॥ 15॥",
+      "translit": "Mā no mahāntamuta mā no arbhaka-mmā na ukṣantamuta mā na ukṣitam |\nMā no vadhīḥ pitaraṁ mota mātaraṁ mā naḥ priyāstanvo rudra rīriṣaḥ || 15 ||"
+    },
+    {
+      "label": "Passage 95",
+      "text": "मा न॑स्तो॒के तन॑ये॒ मा न॒ आयु॑षि॒ मा नो॒ गोषु॒ मा नो॒ अश्वे॑षु रीरिषः ।\nमा नो॑ वी॒रा-न्रु॑द्र भा॒मिनो॑ वधीर्​ह॒विष्म॑न्त॒-स्सद॒मित्त्वा॑ हवामहे ॥ 16॥",
+      "translit": "Mā nastoke tanaye mā na āyuṣi mā no goṣu mā no aśveṣu rīriṣaḥ |\nMā no vīrā-nrudra bhāmino vadhīrhaviṣmanta-ssadamittvā havāmahe || 16 ||"
+    },
+    {
+      "label": "Passage 96",
+      "text": "नमो॒ हिर॑ण्यबाहवे सेना॒न्ये॒ दि॒शा-ञ्च॒ पत॑ये॒ नमो॒\nनमो॑ वृ॒क्षेभ्यो॒ हरि॑केशेभ्यः पशू॒ना-म्पत॑ये॒ नमो॒\nनमः॑ श॒ष्पिञ्ज॑राय॒ त्विषी॑मते पथी॒ना-म्पत॑ये॒ नमो॒\nनमो॒ हरि॑केशायोपवी॒तिने॑ पु॒ष्टानां॒ पत॑ये॒ नमः॑ ॥ 17॥",
+      "translit": "Namo hiraṇyabāhave senānye diśā-ñca pataye namo\nNamo vṛkṣebhyo harikeśebhyaḥ paśūnā-mpataye namo\nNamaḥ śaṣpiñjarāya tviṣīmate pathīnā-mpataye namo\nNamo harikeśāyopavītine puṣṭānāṁ pataye namaḥ || 17 ||"
+    },
+    {
+      "label": "Passage 97",
+      "text": "नमो॑ बभ्लु॒शाय॑ व्या॒धिने-ऽन्ना॑नां॒ पत॑ये॒ नमो॒\nनमो॑ भ॒वस्य॑ हेत्यै॒ जग॑तां॒ पत॑ये॒ नमो॒\nनमो॑ रु॒द्राया॑तता॒यिने॒ क्षेत्रा॑णां॒ पत॑ये॒ नमो॒\nनमः॑ सू॒तायाह॑न्त्यै॒ वना॑नां॒ पत॑ये॒ नमः॑ ॥ 18॥",
+      "translit": "Namo babhluśāya vyādhine-’nnānāṁ pataye namo\nNamo bhavasya hetyai jagatāṁ pataye namo\nNamo rudrāyātatāyine kṣetrāṇāṁ pataye namo\nNamaḥ sūtāyāhantyai vanānāṁ pataye namaḥ || 18 ||"
+    },
+    {
+      "label": "Passage 98",
+      "text": "नमो॒ रोहि॑ताय स्थ॒पत॑ये वृ॒क्षाणां॒ पत॑ये॒ नमो॒\nनमो॑ भुव॒न्तये॑ वारिवस्कृ॒तायौष॑धीनां॒ पत॑ये॒ नमो॒\nनमो॑ म॒न्त्रिणे॑ वाणि॒जाय॒ कक्षा॑णां॒ पत॑ये॒ नमो॒\nनम॑ उ॒च्चैर्घो॑षायाक्र॒न्दय॑ते पत्ती॒ना-म्पत॑ये॒ नमः॑ ॥ 19॥",
+      "translit": "Namo rohitāya sthapataye vṛkṣāṇāṁ pataye namo\nNamo bhuvantaye vārivaskṛtāyauṣadhīnāṁ pataye namo\nNamo mantriṇe vāṇijāya kakṣāṇāṁ pataye namo\nNama uccairghoṣāyākrandayate pattīnā-mpataye namaḥ || 19 ||"
+    },
+    {
+      "label": "Passage 99",
+      "text": "नमः॑ कृत्स्नाय॒तया॒ धाव॑ते॒ सत्व॑नां॒ पत॑ये॒ नमो॒\nनम॒-स्सह॑मानाय निव्या॒धिन॑ आव्या॒धिनी॑नां॒ पत॑ये॒ नमो॒\nनमो॑ निष॒ङ्गिणे॑ ककु॒भाय॑ स्ते॒नानां॒ पत॑ये॒ नमो॒\nनमो॑ निचे॒रवे॑ परिच॒रायार॑ण्यानां॒ पत॑ये॒ नमः॑ ॥ 20॥",
+      "translit": "Namaḥ kṛtsnāyatayā dhāvate satvanāṁ pataye namo\nNama-ssahamānāya nivyādhina āvyādhinīnāṁ pataye namo\nNamo niṣaṅgiṇe kakubhāya stenānāṁ pataye namo\nNamo nicerave paricarāyāraṇyānāṁ pataye namaḥ || 20 ||"
+    },
+    {
+      "label": "Passage 100",
+      "text": "नमो॒ वञ्च॑ते परि॒वञ्च॑ते स्तायू॒ना-म्पत॑ये॒ नमो॒\nनमो॑ निष॒ङ्गिण॑ इषुधि॒मते॒ तस्क॑राणां॒ पत॑ये॒ नमो॒\nनमः॑ सृका॒यिभ्यो॒ जिघा॑ग्ंसद्भ्यो मुष्ण॒ता-म्पत॑ये॒ नमो॒\nनमो॑-ऽसि॒मद्भ्यो॒ नक्त॒ञ्चर॑द्भ्यो विकृ॒न्तानां॒ पत॑ये॒ नमः॑ ॥ 21॥",
+      "translit": "Namo vañcate parivañcate stāyūnā-mpataye namo\nNamo niṣaṅgiṇa iṣudhimate taskarāṇāṁ pataye namo\nNamaḥ sṛkāyibhyo jighāgṁsadbhyo muṣṇatā-mpataye namo\nNamo-’simadbhyo naktañcaradbhyo vikṛntānāṁ pataye namaḥ || 21 ||"
+    },
+    {
+      "label": "Passage 101",
+      "text": "नम॑ उष्णी॒षिणे॑ गिरिच॒राय॑ कुलु॒ञ्चानां॒ पत॑ये॒ नमो॒\nनम॑ इषु॒मद्भ्यो॑ धन्वा॒यिभ्य॑श्च वो॒ नमो॒\nनम॑ आतन्वा॒नेभ्यः॑ प्रति॒दधा॑नेभ्यश्च वो॒ नमो॒\nनम॑ आ॒यच्छ॒द्भ्यो-ऽस्य॑द्भ्यश्च वो॒ नमः॑ ॥ 22॥",
+      "translit": "Nama uṣṇīṣiṇe giricarāya kuluñcānāṁ pataye namo\nNama iṣumadbhyo dhanvāyibhyaśca vo namo\nNama ātanvānebhyaḥ pratidadhānebhyaśca vo namo\nNama āyacchadbhyo-’syadbhyaśca vo namaḥ || 22 ||"
+    },
+    {
+      "label": "Passage 102",
+      "text": "नमो॑ विसृ॒जद्भ्यो॒ विध्य॑द्भ्यश्च वो॒ नमो॒\nनमः॑ स्व॒पद्भ्यो॒ जाग्र॑द्भ्यश्च वो॒ नमो॒\nनम॒-श्शया॑नेभ्य॒ आसी॑नेभ्यश्च वो॒ नमो॒\nनम॒स्तिष्ठ॑द्भ्यो॒ धाव॑द्भ्यश्च वो॒ नमः॑ ॥ 23॥",
+      "translit": "Namo visṛjadbhyo vidhyadbhyaśca vo namo\nNamaḥ svapadbhyo jāgradbhyaśca vo namo\nNama-śśayānebhya āsīnebhyaśca vo namo\nNamastiṣṭhadbhyo dhāvadbhyaśca vo namaḥ || 23 ||"
+    },
+    {
+      "label": "Passage 103",
+      "text": "नमः॑ स॒भाभ्यः॑ स॒भाप॑तिभ्यश्च वो॒ नमो॒\nनमो-ऽश्वे॒भ्यो-ऽश्व॑पतिभ्यश्च वो॒ नमो॒\nनम॑ आव्या॒धिनी॑भ्यो वि॒विध्य॑न्तीभ्यश्च वो॒ नमो॒\nनम॒ उग॑णाभ्यस्तृग्ंह॒तीभ्य॑श्च वो॒ नमः॑ ॥ 24॥",
+      "translit": "Namaḥ sabhābhyaḥ sabhāpatibhyaśca vo namo\nNamo-’śvebhyo-’śvapatibhyaśca vo namo\nNama āvyādhinībhyo vividhyantībhyaśca vo namo\nNama ugaṇābhyastṛgṁhatībhyaśca vo namaḥ || 24 ||"
+    },
+    {
+      "label": "Passage 104",
+      "text": "नमो॑ ग॒णेभ्यो॑ ग॒णप॑तिभ्यश्च वो॒ नमो॒\nनमो॒ व्राते॑भ्यो॒ व्रात॑पतिभ्यश्च वो॒ नमो॒\nनमो॒ गृत्से॑भ्यो॒ गृत्स॑पतिभ्यश्च वो॒ नमो॒\nनमो॒ विरू॑पेभ्यो वि॒श्वरू॑पेभ्यश्च वो॒ नमः॑ ॥ 25॥",
+      "translit": "Namo gaṇebhyo gaṇapatibhyaśca vo namo\nNamo vrātebhyo vrātapatibhyaśca vo namo\nNamo gṛtsebhyo gṛtsapatibhyaśca vo namo\nNamo virūpebhyo viśvarūpebhyaśca vo namaḥ || 25 ||"
+    },
+    {
+      "label": "Passage 105",
+      "text": "नम॒-स्सेना॑भ्य-स्सेना॒निभ्य॑श्च वो॒ नमो॒\nनमो॑ र॒थिभ्यो॑ अर॒थेभ्य॑श्च वो॒ नमो॒\nनमः॑ क्ष॒त्तृभ्यः॑ सङ्ग्रही॒तृभ्य॑श्च वो॒ नमो॒\nनमो॑ म॒हद्भ्यो॑ अर्भ॒केभ्य॑श्च वो॒ नमः॑ ॥ 26॥",
+      "translit": "Nama-ssenābhya-ssenānibhyaśca vo namo\nNamo rathibhyo arathebhyaśca vo namo\nNamaḥ kṣattṛbhyaḥ saṅgrahītṛbhyaśca vo namo\nNamo mahadbhyo arbhakebhyaśca vo namaḥ || 26 ||"
+    },
+    {
+      "label": "Passage 106",
+      "text": "नम॒स्तक्ष॑भ्यो रथका॒रेभ्य॑श्च वो॒ नमो॒\nनमः॒ कुला॑लेभ्यः क॒र्मारे॑भ्यश्च वो॒ नमो॒\nनमो॑ निषा॒देभ्यः॑ पु॒ञ्जिष्टे॑भ्यश्च वो॒ नमो॒\nनमः॑ श्व॒निभ्यो॑ मृग॒युभ्य॑श्च वो॒ नमः॑ ॥ 27॥",
+      "translit": "Namastakṣabhyo rathakārebhyaśca vo namo\nNamaḥ kulālebhyaḥ karmārebhyaśca vo namo\nNamo niṣādebhyaḥ puñjiṣṭebhyaśca vo namo\nNamaḥ śvanibhyo mṛgayubhyaśca vo namaḥ || 27 ||"
+    },
+    {
+      "label": "Passage 107",
+      "text": "नम॒-श्श्वभ्य॒-श्श्वप॑तिभ्यश्च वो॒ नमो॒\nनमो॑ भ॒वाय॑ च रु॒द्राय॑ च॒\nनमः॑ श॒र्वाय॑ च पशु॒पत॑ये च॒\nनमो॒ नील॑ग्रीवाय च शिति॒कण्ठा॑य च ॥ 28॥",
+      "translit": "Nama-śśvabhya-śśvapatibhyaśca vo namo\nNamo bhavāya ca rudrāya ca\nNamaḥ śarvāya ca paśupataye ca\nNamo nīlagrīvāya ca śitikaṇṭhāya ca || 28 ||"
+    },
+    {
+      "label": "Passage 108",
+      "text": "नमः॑ कप॒र्दिने॑ च॒ व्यु॒प्तकेशाय च॒\nनमः॑ सहस्रा॒क्षाय॑ च श॒तध॑न्वने च॒\nनमो॑ गिरिश॒याय॑ च शिपिवि॒ष्टाय॑ च॒\nनमो॑ मी॒ढुष्ट॑माय॒ चेषु॑मते च ॥ 29॥",
+      "translit": "Namaḥ kapardine ca vyuptakeśāya ca\nNamaḥ sahasrākṣāya ca śatadhanvane ca\nNamo giriśayāya ca śipiviṣṭāya ca\nNamo mīḍhuṣṭamāya ceṣumate ca || 29 ||"
+    },
+    {
+      "label": "Passage 109",
+      "text": "नमो॑ ह्र॒स्वाय॑ च वाम॒नाय॑ च॒\nनमो॑ बृह॒ते च॒ वर्​षी॑यसे च॒\nनमो॑ वृ॒द्धाय॑ च स॒वृधे॑ च॒\nनमो-ऽग्र्या॑य च प्रथ॒माय॑ च ॥ 30॥",
+      "translit": "Namo hrasvāya ca vāmanāya ca\nNamo bṛhate ca varṣīyase ca\nNamo vṛddhāya ca savṛdhe ca\nNamo-’gryāya ca prathamāya ca || 30 ||"
+    },
+    {
+      "label": "Passage 110",
+      "text": "नम॑ आ॒शवे॑ चाजि॒राय॑ च॒\nनम॒-श्शीघ्र्या॑य च॒ शीभ्या॑य च॒\nनम॒ ऊर्म्या॑य चावस्व॒न्या॒य च॒\nनमो॑ नादे॒याय॑ च॒ द्वीप्या॑य च ॥ 31॥",
+      "translit": "Nama āśave cājirāya ca\nNama-śśīghryāya ca śībhyāya ca\nNama ūrmyāya cāvasvanyāya ca\nNamo nādeyāya ca dvīpyāya ca || 31 ||"
+    },
+    {
+      "label": "Passage 111",
+      "text": "नमो॑ ज्ये॒ष्ठाय॑ च कनि॒ष्ठाय॑ च॒\nनमः॑ पूर्व॒जाय॑ चापर॒जाय॑ च॒\nनमो॑ मध्य॒माय॑ चापग॒ल्भाय॑ च॒\nनमो॑ जघ॒न्या॒य च बु॒ध्न्या॒य च ॥ 32॥",
+      "translit": "Namo jyeṣṭhāya ca kaniṣṭhāya ca\nNamaḥ pūrvajāya cāparajāya ca\nNamo madhyamāya cāpagalbhāya ca\nNamo jaghanyāya ca budhnyāya ca || 32 ||"
+    },
+    {
+      "label": "Passage 112",
+      "text": "नम॒-स्सोभ्या॑य च प्रतिस॒र्या॒य च॒\nनमो॒ याम्या॑य च॒ क्षेम्या॑य च॒\nनम॒-श्श्लोक्या॑य चावसा॒न्या॒य च॒\nनम॑ उर्व॒र्या॒य च॒ खल्या॑य च ॥ 33॥",
+      "translit": "Nama-ssobhyāya ca pratisaryāya ca\nNamo yāmyāya ca kṣemyāya ca\nNama-śślokyāya cāvasānyāya ca\nNama urvaryāya ca khalyāya ca || 33 ||"
+    },
+    {
+      "label": "Passage 113",
+      "text": "नमो॒ वन्या॑य च॒ कक्ष्या॑य च॒\nनमः॑ श्र॒वाय॑ च प्रतिश्र॒वाय॑ च॒\nनम॑ आ॒शुषे॑णाय चा॒शुर॑थाय च॒\nनम॒-श्शूरा॑य चावभे॒दिने॑ च ॥ 34॥",
+      "translit": "Namo vanyāya ca kakṣyāya ca\nNamaḥ śravāya ca pratiśravāya ca\nNama āśuṣeṇāya cāśurathāya ca\nNama-śśūrāya cāvabhedine ca || 34 ||"
+    },
+    {
+      "label": "Passage 114",
+      "text": "नमो॑ बि॒ल्मिने॑ च कव॒चिने॑ च॒\nनमो॑ व॒र्मिणे॑ च वरू॒थिने॑ च॒\nनमः॑ श्रु॒ताय॑ च श्रुतसे॒नाय॑ च॒\nनमो॑ दुन्दु॒भ्या॒य चाहन॒न्या॒य च ॥ 35॥",
+      "translit": "Namo bilmine ca kavacine ca\nNamo varmiṇe ca varūthine ca\nNamaḥ śrutāya ca śrutasenāya ca\nNamo dundubhyāya cāhananyāya ca || 35 ||"
+    },
+    {
+      "label": "Passage 115",
+      "text": "नमो॑ धृ॒ष्णवे॑ च प्रमृ॒शाय॑ च॒\nनमो॑ निष॒ङ्गिणे॑ चेषुधि॒मते॑ च॒\nनम॑स्ती॒क्ष्णेष॑वे चायु॒धिने॑ च॒\nनमः॑ स्वायु॒धाय॑ च सु॒धन्व॑ने च ॥ 36॥",
+      "translit": "Namo dhṛṣṇave ca pramṛśāya ca\nNamo niṣaṅgiṇe ceṣudhimate ca\nNamastīkṣṇeṣave cāyudhine ca\nNamaḥ svāyudhāya ca sudhanvane ca || 36 ||"
+    },
+    {
+      "label": "Passage 116",
+      "text": "नम॒-स्स्रुत्या॑य च॒ पथ्या॑य च॒\nनमः॒ काट्या॑य च॒ नीप्या॑य च॒\nनमः॒ कुल्या॑य च सर॒स्या॒य च॒\nनमो॑ नादे॒याय॑ च वैश॒न्ताय॑ च ॥ 37॥",
+      "translit": "Nama-ssrutyāya ca pathyāya ca\nNamaḥ kāṭyāya ca nīpyāya ca\nNamaḥ kulyāya ca sarasyāya ca\nNamo nādeyāya ca vaiśantāya ca || 37 ||"
+    },
+    {
+      "label": "Passage 117",
+      "text": "नमः॒ कूप्या॑य चाव॒ट्या॑य च॒\nनमो॒ वीध्र्या॑य चात॒प्या॒य च॒\nनमो॒ मेघ्या॑य च विद्यु॒त्या॒य च॒\nनमो॒ वर्​ष्या॑य चाव॒र्​ष्याय॑ च ॥ 38॥",
+      "translit": "Namaḥ kūpyāya cāvaṭyāya ca\nNamo vīdhryāya cātapyāya ca\nNamo meghyāya ca vidyutyāya ca\nNamo varṣyāya cāvarṣyāya ca || 38 ||"
+    },
+    {
+      "label": "Passage 118",
+      "text": "नमो॒ वात्या॑य च॒ रेष्म्या॑य च॒\nनमो॑ वास्त॒व्या॒य च वास्तु॒पाय॑ च॒\nनम॒-स्सोमा॑य च रु॒द्राय॑ च॒\nनम॑स्ता॒म्राय॑ चारु॒णाय॑ च ॥ 39॥",
+      "translit": "Namo vātyāya ca reṣmyāya ca\nNamo vāstavyāya ca vāstupāya ca\nNama-ssomāya ca rudrāya ca\nNamastāmrāya cāruṇāya ca || 39 ||"
+    },
+    {
+      "label": "Passage 119",
+      "text": "नमः॑ श॒ङ्गवे॑ च पशु॒पत॑ये च॒\nनम॑ उ॒ग्राय॑ च भी॒माय॑ च॒\nनमो॑-ऽग्रेव॒धाय॑ च दूरेव॒धाय॑ च॒\nनमो॑ ह॒न्त्रे च॒ हनी॑यसे च॒\nनमो॑ वृ॒क्षेभ्यो॒ हरि॑केशेभ्यो॒ नम॑स्ता॒राय॑ ॥ 40॥",
+      "translit": "Namaḥ śaṅgave ca paśupataye ca\nNama ugrāya ca bhīmāya ca\nNamo-’grevadhāya ca dūrevadhāya ca\nNamo hantre ca hanīyase ca\nNamo vṛkṣebhyo harikeśebhyo namastārāya || 40 ||"
+    },
+    {
+      "label": "Passage 120",
+      "text": "नमः॑ शम्भ॒वाय॑ च मयोभ॒वाय॑ च॒\nनमः॑ शङ्क॒राय॑ च मयस्क॒राय॑ च॒\nनमः॑ शि॒वाय॑ च शि॒वत॑राय च ॥ 41॥",
+      "translit": "Namaḥ śambhavāya ca mayobhavāya ca\nNamaḥ śaṅkarāya ca mayaskarāya ca\nNamaḥ śivāya ca śivatarāya ca || 41 ||"
+    },
+    {
+      "label": "Passage 121",
+      "text": "नमः॒ पार्या॑य चावा॒र्या॒य च॒\nनमः॑ प्र॒तर॑णाय चो॒त्तर॑णाय च॒\nनम॒स्तीर्थ्या॑य च॒ कूल्या॑य च॒\nनम॒-श्शष्प्या॑य च॒ फेन्या॑य च ॥ 42॥",
+      "translit": "Namaḥ pāryāya cāvāryāya ca\nNamaḥ prataraṇāya cottaraṇāya ca\nNamastīrthyāya ca kūlyāya ca\nNama-śśaṣpyāya ca phenyāya ca || 42 ||"
+    },
+    {
+      "label": "Passage 122",
+      "text": "नमः॑ सिक॒त्या॒य च प्रवा॒ह्या॒य च॒\nनमः॑ किग्ंशि॒लाय॑ च क्षय॒णाय॑ च॒\nनमः॑ कप॒र्दिने॑ च पुल॒स्तये॑ च॒\nनम॑ इरि॒ण्या॒य च प्रप॒थ्या॒य च ॥ 43॥",
+      "translit": "Namaḥ sikatyāya ca pravāhyāya ca\nNamaḥ kigṁśilāya ca kṣayaṇāya ca\nNamaḥ kapardine ca pulastaye ca\nNama iriṇyāya ca prapathyāya ca || 43 ||"
+    },
+    {
+      "label": "Passage 123",
+      "text": "नमो॒ व्रज्या॑य च॒ गोष्ठ्या॑य च॒\nनम॒स्तल्प्या॑य च॒ गेह्या॑य च॒\nनमो॑ हृद॒य्या॒य च निवे॒ष्प्या॒य च॒\nनमः॒ काट्या॑य च गह्वरे॒ष्ठाय॑ च ॥ 44॥",
+      "translit": "Namo vrajyāya ca goṣṭhyāya ca\nNamastalpyāya ca gehyāya ca\nNamo hṛdayyāya ca niveṣpyāya ca\nNamaḥ kāṭyāya ca gahvareṣṭhāya ca || 44 ||"
+    },
+    {
+      "label": "Passage 124",
+      "text": "नम॒-श्शुष्क्या॑य च हरि॒त्या॒य च॒\nनमः॑ पाग्ंस॒व्या॒य च रज॒स्या॒य च॒\nनमो॒ लोप्या॑य चोल॒प्या॒य च॒\nनम॒ ऊर्व्या॑य च॒ सूर्व्या॑य च ॥ 45॥",
+      "translit": "Nama-śśuṣkyāya ca harityāya ca\nNamaḥ pāgṁsavyāya ca rajasyāya ca\nNamo lopyāya colapyāya ca\nNama ūrvyāya ca sūrvyāya ca || 45 ||"
+    },
+    {
+      "label": "Passage 125",
+      "text": "नमः॑ प॒र्णाय॑ च पर्णश॒दाय॑ च॒\nनम॑ उद्गु॒रमा॑णाय चाभिघ्न॒ते च॒\nनम॑ आखिद॒ते च॑ प्रखिद॒ते च॒\nनमः॑ इषु॒कृद्भ्यो॑ धनु॒ष्कृद्भ्य॑श्च वो॒ नमो॒\nनमो॑ वः किरि॒केभ्यो॑ दे॒वाना॒ग्ं हृद॑येभ्यो॒ नमो॑\nविचिन्व॒त्केभ्यो॒ नमो॑ विक्षिण॒त्केभ्यो॒ नम॑ आनिर्​ह॒तेभ्यः॑ ॥ 46॥",
+      "translit": "Namaḥ parṇāya ca parṇaśadāya ca\nNama udguramāṇāya cābhighnate ca\nNama ākhidate ca prakhidate ca\nNamaḥ iṣukṛdbhyo dhanuṣkṛdbhyaśca vo namo\nNamo vaḥ kirikebhyo devānāgṁ hṛdayebhyo namo\nVicinvatkebhyo namo vikṣiṇatkebhyo nama ānirhatebhyaḥ || 46 ||"
+    },
+    {
+      "label": "Passage 126",
+      "text": "द्रापे॒ अन्ध॑सस्पते॒ दरि॑द्रं॒ नील॑लोहित ।\nआ॒सा-म्प्र॒जाना॑मे॒षा-म्प॑शू॒ना-म्मा भे॒र्मा रोङ्भो च॑ नः॒ किञ्च॒नाम॑मत् ॥ 47॥",
+      "translit": "Drāpe andhasaspate daridraṁ nīlalohita |\nĀsā-mprajānāmeṣā-mpaśūnā-mmā bhermā roṅbho ca naḥ kiñcanāmamat || 47 ||"
+    },
+    {
+      "label": "Passage 127",
+      "text": "इ॒मा रु॒द्राय॑ त॒वसे॑ कप॒र्दिने॑ क्ष॒यद्वी॑राय॒ प्रभ॑रामहे म॒तीः ।\nयथा॒ शमस॑द्द्वि॒पदे॒ चतु॑ष्पदे॒ विश्वं॑ पु॒ष्ट-ङ्ग्रामे॑ अ॒स्मिन्न॑नातु॒रम् ॥ 48॥",
+      "translit": "Imā rudrāya tavase kapardine kṣayadvīrāya prabharāmahe matīḥ |\nYathā śamasaddvipade catuṣpade viśvaṁ puṣṭa-ṅgrāme asminnanāturam || 48 ||"
+    },
+    {
+      "label": "Passage 128",
+      "text": "या ते॑ रुद्र शि॒वा त॒नू-श्शि॒वा वि॒श्वाहा॑ भेष॒जी ।\nशि॒वा रु॒तस्य॑ भेष॒जी तया॑ नो मृड जी॒वसे॑ ॥ 49॥",
+      "translit": "Yā te rudra śivā tanū-śśivā viśvāhā bheṣajī |\nŚivā rutasya bheṣajī tayā no mṛḍa jīvase || 49 ||"
+    },
+    {
+      "label": "Passage 129",
+      "text": "परि॑ नो रु॒द्रस्य॑ हे॒तिर्वृ॑णक्तु॒ परि॑ त्वे॒षस्य॑ दुर्म॒तिर॑घा॒योः ।\nअव॑ स्थि॒रा म॒घव॑द्भ्यस्तनुष्व॒ मीढ्व॑स्तो॒काय॒ तन॑याय मृड ॥ 50॥",
+      "translit": "Pari no rudrasya hetirvṛṇaktu pari tveṣasya durmatiraghāyoḥ |\nAva sthirā maghavadbhyastanuṣva mīḍhvastokāya tanayāya mṛḍa || 50 ||"
+    },
+    {
+      "label": "Passage 130",
+      "text": "मीढु॑ष्टम॒ शिव॑तम शि॒वो नः॑ सु॒मना॑ भव ।\nप॒र॒मे वृ॒क्ष आयु॑ध-न्नि॒धाय॒ कृत्तिं॒ वसा॑न॒ आच॑र॒ पिना॑कं॒ बिभ्र॒दाग॑हि ॥ 51॥",
+      "translit": "Mīḍhuṣṭama śivatama śivo naḥ sumanā bhava |\nParame vṛkṣa āyudha-nnidhāya kṛttiṁ vasāna ācara pinākaṁ bibhradāgahi || 51 ||"
+    },
+    {
+      "label": "Passage 131",
+      "text": "विकि॑रिद्र॒ विलो॑हित॒ नम॑स्ते अस्तु भगवः ।\nयास्ते॑ स॒हस्र॑ग्ं हे॒तयो॒-ऽन्यम॒स्मन्निव॑पन्तु॒ ताः ॥ 52॥",
+      "translit": "Vikiridra vilohita namaste astu bhagavaḥ |\nYāste sahasragṁ hetayo-’nyamasmannivapantu tāḥ || 52 ||"
+    },
+    {
+      "label": "Passage 132",
+      "text": "स॒हस्रा॑णि सहस्र॒शो बा॒ह्वोस्तव॑ हे॒तयः॑ ।\nतासा॒मीशा॑नो भगवः परा॒चीना॒ मुखा॑ कृधि ॥ 53॥",
+      "translit": "Sahasrāṇi sahasraśo bāhvostava hetayaḥ |\nTāsāmīśāno bhagavaḥ parācīnā mukhā kṛdhi || 53 ||"
+    },
+    {
+      "label": "Passage 133",
+      "text": "असं॑ख्याता स॒हस्रा॑णि॒ ये रु॒द्रा अधि॒ भूम्या॑म् ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 54॥",
+      "translit": "Asaṁkhyātā sahasrāṇi ye rudrā adhi bhūmyām |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 54 ||"
+    },
+    {
+      "label": "Passage 134",
+      "text": "अ॒स्मिन्म॑ह॒त्य॒र्ण॒वे-ऽन्तरि॑क्षे भ॒वा अधि॑ ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 55॥",
+      "translit": "Asminmahatyarṇave-’ntarikṣe bhavā adhi |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 55 ||"
+    },
+    {
+      "label": "Passage 135",
+      "text": "नील॑ग्रीवा-श्शिति॒कण्ठा॒ दिव॑ग्ं रु॒द्रा उप॑श्रिताः ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 56॥",
+      "translit": "Nīlagrīvā-śśitikaṇṭhā divagṁ rudrā upaśritāḥ |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 56 ||"
+    },
+    {
+      "label": "Passage 136",
+      "text": "नील॑ग्रीवा-श्शिति॒कण्ठाः॑ श॒र्वा अ॒धः, क्ष॑माच॒राः ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 57॥",
+      "translit": "Nīlagrīvā-śśitikaṇṭhāḥ śarvā adhaḥ, kṣamācarāḥ |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 57 ||"
+    },
+    {
+      "label": "Passage 137",
+      "text": "ये वृ॒क्षेषु॑ श॒ष्पिञ्ज॑रा॒ नील॑ग्रीवा॒ विलो॑हिताः ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 58॥",
+      "translit": "Ye vṛkṣeṣu śaṣpiñjarā nīlagrīvā vilohitāḥ |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 58 ||"
+    },
+    {
+      "label": "Passage 138",
+      "text": "ये भू॒ताना॒मधि॑पतयो विशि॒खासः॑ कप॒र्दिनः॑ ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 59॥",
+      "translit": "Ye bhūtānāmadhipatayo viśikhāsaḥ kapardinaḥ |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 59 ||"
+    },
+    {
+      "label": "Passage 139",
+      "text": "ये प॒था-म्प॑थि॒रक्ष॑य ऐलबृ॒दा आ॑यु॒र्युधः॑ ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 60॥",
+      "translit": "Ye pathā-mpathirakṣaya ailabṛdā āyuryudhaḥ |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 60 ||"
+    },
+    {
+      "label": "Passage 140",
+      "text": "ये ती॒र्थानि॑ प्र॒चर॑न्ति सृ॒काह॑स्ता निष॒ङ्गिणः॑ ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 61॥",
+      "translit": "Ye tīrthāni pracaranti sṛkāhastā niṣaṅgiṇaḥ |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 61 ||"
+    },
+    {
+      "label": "Passage 141",
+      "text": "ये-ऽन्ने॑षु वि॒विध्य॑न्ति॒ पात्रे॑षु॒ पिब॑तो॒ जना॑न् ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 62॥",
+      "translit": "Ye-’nneṣu vividhyanti pātreṣu pibato janān |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 62 ||"
+    },
+    {
+      "label": "Passage 142",
+      "text": "य ए॒ताव॑न्तश्च॒ भूया॑ग्ंसश्च॒ दिशो॑ रु॒द्रा वि॑तस्थि॒रे ।\nतेषा॑ग्ं सहस्रयोज॒ने-ऽव॒ धन्वा॑नि तन्मसि ॥ 63॥",
+      "translit": "Ya etāvantaśca bhūyāgṁsaśca diśo rudrā vitasthire |\nTeṣāgṁ sahasrayojane-’va dhanvāni tanmasi || 63 ||"
+    },
+    {
+      "label": "Passage 143",
+      "text": "नमो॑-ऽस्तु रु॒द्रेभ्यो॒ ये दि॒वि येषां॑ व॒र्​षमिष॑वस्तेभ्यो॒\nदश॒ प्राची॒र्दश॑ दक्षि॒णा दश॑ प्र॒तीची॒र्दशोदी॑ची॒र्दशो॒र्ध्वास्तेभ्यो॒\nनमो॑ अस्तु॒ ते नो॑-ऽवन्तु॒ ते नो॑ मृडयन्तु॒ ते यं\nद्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षां॒ जम्भे॑ दध्मः ॥ 64॥",
+      "translit": "Namo-’stu rudrebhyo ye divi yeṣāṁ varṣamiṣavastebhyo\nDaśa prācīrdaśa dakṣiṇā daśa pratīcīrdaśodīcīrdaśordhvāstebhyo\nNamo astu te no-’vantu te no mṛḍayantu te yaṁ\nDviṣmo yaśca no dveṣṭi tameṣāṁ jambhe dadhmaḥ || 64 ||"
+    },
+    {
+      "label": "Passage 144",
+      "text": "नमो॑-ऽस्तु रु॒द्रेभ्यो॒ ये-ऽन्तरि॑क्षे॒ येषां॒ वात॒ इष॑वस्तेभ्यो॒\nदश॒ प्राची॒र्दश॑ दक्षि॒णा दश॑ प्र॒तीची॒र्दशोदी॑ची॒र्दशो॒र्ध्वास्तेभ्यो॒\nनमो॑ अस्तु॒ ते नो॑-ऽवन्तु॒ ते नो॑ मृडयन्तु॒ ते यं\nद्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षां॒ जम्भे॑ दध्मः ॥ 65॥",
+      "translit": "Namo-’stu rudrebhyo ye-’ntarikṣe yeṣāṁ vāta iṣavastebhyo\nDaśa prācīrdaśa dakṣiṇā daśa pratīcīrdaśodīcīrdaśordhvāstebhyo\nNamo astu te no-’vantu te no mṛḍayantu te yaṁ\nDviṣmo yaśca no dveṣṭi tameṣāṁ jambhe dadhmaḥ || 65 ||"
+    },
+    {
+      "label": "Passage 145",
+      "text": "नमो॑-ऽस्तु रु॒द्रेभ्यो॒ ये पृ॑थि॒व्यां-येँषा॒मन्न॒मिष॑वस्तेभ्यो॒\nदश॒ प्राची॒र्दश॑ दक्षि॒णा दश॑ प्र॒तीची॒र्दशोदी॑ची॒र्दशो॒र्ध्वास्तेभ्यो॒\nनमो॑ अस्तु॒ ते नो॑-ऽवन्तु॒ ते नो॑ मृडयन्तु॒ ते यं\nद्वि॒ष्मो यश्च॑ नो॒ द्वेष्टि॒ तमे॑षां॒ जम्भे॑ दध्मः ॥ 66॥",
+      "translit": "Namo-’stu rudrebhyo ye pṛthivyāṁ-yem̐ṣāmannamiṣavastebhyo\nDaśa prācīrdaśa dakṣiṇā daśa pratīcīrdaśodīcīrdaśordhvāstebhyo\nNamo astu te no-’vantu te no mṛḍayantu te yaṁ\nDviṣmo yaśca no dveṣṭi tameṣāṁ jambhe dadhmaḥ || 66 ||"
+    },
+    {
+      "label": "Passage 146",
+      "text": "इति रुद्रे पञ्चमो-ऽध्यायः ॥ 5॥",
+      "translit": "Iti rudre pañcamo-’dhyāyaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 147",
+      "text": "7. षष्ठोऽध्यायः - महच्छिर, सोम स्तवन, त्र्यम्बक यजनम्",
+      "translit": "7. ṣaṣṭho’dhyāyaḥ - mahacchira, soma stavana, tryambaka yajanam"
+    },
+    {
+      "label": "Passage 148",
+      "text": "हरिः॑ ॐ\nव॒यग्ंसो॑म व्र॒ते तव॒ मन॑स्त॒नूषु॒ बिभ्र॑तः ।\nप्र॒जाव॑न्त-स्सचेमहि ॥ 1॥",
+      "translit": "Hariḥ oṁ\nVayagṁsoma vrate tava manastanūṣu bibhrataḥ |\nPrajāvanta-ssacemahi || 1 ||"
+    },
+    {
+      "label": "Passage 149",
+      "text": "ए॒ष ते॑ रुद्र भा॒ग-स्स॒ह स्वस्रा-ऽम्बि॑कया॒ त-ञ्जु॑षस्व॒ स्वाहै॒ष ते॑ रुद्र भा॒ग आ॒खुस्ते॑ प॒शुः ॥ 2॥",
+      "translit": "Eṣa te rudra bhāga-ssaha svasrā-’mbikayā ta-ñjuṣasva svāhaiṣa te rudra bhāga ākhuste paśuḥ || 2 ||"
+    },
+    {
+      "label": "Passage 150",
+      "text": "अव॑ रु॒द्रम॑दीम॒ह्यव॑ दे॒व-न्त्र्य॑म्बकम् ।\nयथा॑ नो॒ वस्य॑स॒स्कर॒द्यथा॑ न॒-श्श्रेय॑स॒स्कर॒द्यथा॑ नो व्यवसा॒यया॑त् ॥ 3॥",
+      "translit": "Ava rudramadīmahyava deva-ntryambakam |\nYathā no vasyasaskaradyathā na-śśreyasaskaradyathā no vyavasāyayāt || 3 ||"
+    },
+    {
+      "label": "Passage 151",
+      "text": "भे॒ष॒जम॑सि भेष॒ज-ङ्गवे-ऽश्वा॑य॒ पुरु॑षाय भेष॒जम् ।\nसु॒ख-म्मे॒षाय॑ मेष्यै ॥ 4॥",
+      "translit": "Bheṣajamasi bheṣaja-ṅgave-’śvāya puruṣāya bheṣajam |\nSukha-mmeṣāya meṣyai || 4 ||"
+    },
+    {
+      "label": "Passage 152",
+      "text": "त्र्य॑म्बकं-यँजामहे सुग॒न्धि-म्पु॑ष्टि॒वर्ध॑नम् ।\nउ॒र्वा॒रु॒कमि॑व॒ बन्ध॑नान्मृ॒त्योर्मु॑क्षीय॒ मा-ऽमृता॑त् ।\nत्र्य॑म्बकं-यँजामहे सुग॒न्धि-म्प॑ति॒वेद॑नम् ।\nउ॒र्वा॒रु॒कमि॑व॒ बन्ध॑नादि॒तो मु॑क्षीय॒ मामुतः॑ ॥ 5॥",
+      "translit": "Tryambakaṁ-yam̐jāmahe sugandhi-mpuṣṭivardhanam |\nUrvārukamiva bandhanānmṛtyormukṣīya mā-’mṛtāt |\nTryambakaṁ-yam̐jāmahe sugandhi-mpativedanam |\nUrvārukamiva bandhanādito mukṣīya māmutaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 153",
+      "text": "ए॒तत्ते॑ रुद्राव॒स-न्तेन॑ प॒रो मूज॑व॒तो-ऽती॑हि ।\nअव॑ततधन्वा॒ पिना॑कावसः॒ कृत्ति॑वासा॒ अहि॑ग्ंसन्न-श्शि॒वो-ऽती॑हि ॥ 6॥",
+      "translit": "Etatte rudrāvasa-ntena paro mūjavato-’tīhi |\nAvatatadhanvā pinākāvasaḥ kṛttivāsā ahigṁsanna-śśivo-’tīhi || 6 ||"
+    },
+    {
+      "label": "Passage 154",
+      "text": "त्र्या॑यु॒ष-ञ्ज॒मद॑ग्नेः क॒श्यप॑स्य त्र्यायु॒षम् ।\nयद्दे॒वेषु॑ त्र्यायु॒ष-न्तन्नो॑ अस्तु त्र्यायु॒षम् ॥ 7॥",
+      "translit": "Tryāyuṣa-ñjamadagneḥ kaśyapasya tryāyuṣam |\nYaddeveṣu tryāyuṣa-ntanno astu tryāyuṣam || 7 ||"
+    },
+    {
+      "label": "Passage 155",
+      "text": "शि॒वो नामा॑सि॒ स्वधि॑तिस्ते पि॒ता नम॑स्ते अस्तु॒ मा मा॑ हिग्ंसीः ।\nनिव॑र्तयाम्यायु॑षे॒-ऽन्नाद्या॑य॒ प्रजन॑नाय रा॒यस्पोषा॑य सुप्रजा॒स्त्वाय॑ सु॒वीर्या॑य ॥ 8॥",
+      "translit": "Śivo nāmāsi svadhitiste pitā namaste astu mā mā higṁsīḥ |\nNivartayāmyāyuṣe-’nnādyāya prajananāya rāyaspoṣāya suprajāstvāya suvīryāya || 8 ||"
+    },
+    {
+      "label": "Passage 156",
+      "text": "इति रुद्रे षष्ठो-ऽध्यायः ॥ 6॥",
+      "translit": "Iti rudre ṣaṣṭho-’dhyāyaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 157",
+      "text": "8. सप्तमोऽध्यायः - जटाऽध्यायः",
+      "translit": "8. saptamo’dhyāyaḥ - jaṭā’dhyāyaḥ"
+    },
+    {
+      "label": "Passage 158",
+      "text": "हरिः॑ ॐ\nउ॒ग्रश्च॑ भी॒मश्च॒ ध्वा॒न्तश्च॒ धुनि॑श्च ।\nसा॒स॒ह्वांश्चा॑भियु॒ग्वा च॑ वि॒क्षिप॒-स्स्वाहा॑ ॥ 1॥",
+      "translit": "Hariḥ oṁ\nUgraśca bhīmaśca dhvāntaśca dhuniśca |\nSāsahvāṁścābhiyugvā ca vikṣipa-ssvāhā || 1 ||"
+    },
+    {
+      "label": "Passage 159",
+      "text": "अ॒ग्निग्ं हृद॑येना॒शनि॑ग्ं हृदया॒ग्रेण॑ पशु॒पतिं॑ कृत्स्न॒हृद॑येन भ॒वं-यँ॒क्ना ।\nश॒र्व-म्मत॑स्नाभ्या॒मीशा॑न-म्म॒न्युना॑ महादे॒वम॑न्तः पर्​श॒व्येनो॒ग्रं\nदे॒वं-वँ॑नि॒ष्ठुना॑ वसिष्ठ॒हनुः॒ शिङ्गी॑नि को॒श्याभ्या॑म् ॥ 2॥",
+      "translit": "Agnigṁ hṛdayenāśanigṁ hṛdayāgreṇa paśupatiṁ kṛtsnahṛdayena bhavaṁ-yam̐knā |\nŚarva-mmatasnābhyāmīśāna-mmanyunā mahādevamantaḥ parśavyenograṁ\nDevaṁ-vam̐niṣṭhunā vasiṣṭhahanuḥ śiṅgīni kośyābhyām || 2 ||"
+    },
+    {
+      "label": "Passage 160",
+      "text": "उ॒ग्रं-ल्लोँहि॑तेन मि॒त्रग्ं सौ॑व्रत्येन रु॒द्र-न्दौर्व्र॑त्ये॒नेन्द्रं॑ प्रक्री॒डेन॑ म॒रुतो॒ बले॑न सा॒ध्यान्प्र॒मुदा॑ ।\nभ॒वस्य॒ कण्ठ्य॑ग्ं रु॒द्रस्या॑न्तः पा॒र्​श्व्य-म्म॑हादे॒वस्य॒ यकृ॑च्छ॒र्वस्य॑ वनि॒ष्ठुः प॑शु॒पतेः॑ पुरी॒तत् ॥ 3॥",
+      "translit": "Ugraṁ-llom̐hitena mitragṁ sauvratyena rudra-ndaurvratyenendraṁ prakrīḍena maruto balena sādhyānpramudā |\nBhavasya kaṇṭhyagṁ rudrasyāntaḥ pārśvya-mmahādevasya yakṛccharvasya vaniṣṭhuḥ paśupateḥ purītat || 3 ||"
+    },
+    {
+      "label": "Passage 161",
+      "text": "लोम॑भ्य॒-स्स्वाहा॒ लोम॑भ्य॒-स्स्वाहा॑ त्व॒चे स्वाहा॑ त्व॒चे स्वाहा॒\nलोहि॑ताय॒ स्वाहा॒ लोहि॑ताय॒ स्वाहा॒ मेदो॑भ्य॒-स्स्वाहा॒ मेदो॑भ्य॒-स्स्वाहा॑ ।\nमा॒ग्ंसेभ्य॒-स्स्वाहा॑ मा॒ग्ंसेभ्य॒-स्स्वाहा॒ स्नाव॑भ्य॒-स्स्वाहा॒ स्नाव॑भ्य॒-स्स्वाहा॒\nअस्थभ्य॒-स्स्वाहा॒ अस्थभ्य॒-स्स्वाहा॑ म॒ज्जभ्य॒-स्स्वाहा॑ म॒ज्जभ्य॒-स्स्वाहा॑ ।\nरेत॑से॒ स्वाहा॑ पा॒यवे॒ स्वाहा॑ ॥ 4॥",
+      "translit": "Lomabhya-ssvāhā lomabhya-ssvāhā tvace svāhā tvace svāhā\nLohitāya svāhā lohitāya svāhā medobhya-ssvāhā medobhya-ssvāhā |\nMāgṁsebhya-ssvāhā māgṁsebhya-ssvāhā snāvabhya-ssvāhā snāvabhya-ssvāhā\nAsthabhya-ssvāhā asthabhya-ssvāhā majjabhya-ssvāhā majjabhya-ssvāhā |\nRetase svāhā pāyave svāhā || 4 ||"
+    },
+    {
+      "label": "Passage 162",
+      "text": "आ॒या॒साय॒ स्वाहा॑ प्राया॒साय॒ स्वाहा॑ सं​याँ॒साय॒ स्वाहा॑ विया॒साय॒ स्वाहो॑द्या॒साय॒ स्वाहा॑ ।\nशु॒चे स्वाहा॒ शोच॑ते॒ स्वाहा॒ शोच॑मानाय॒ स्वाहा॒ शोका॑य॒ स्वाहा॑ ॥ 5॥",
+      "translit": "Āyāsāya svāhā prāyāsāya svāhā saṁyām̐sāya svāhā viyāsāya svāhodyāsāya svāhā |\nŚuce svāhā śocate svāhā śocamānāya svāhā śokāya svāhā || 5 ||"
+    },
+    {
+      "label": "Passage 163",
+      "text": "तप॑से॒ स्वाहा॒ तप्य॑ते॒ स्वाहा॒ तप्य॑मानाय॒ स्वाहा॑ त॒प्ताय॒ स्वाहा॑ घ॒र्माय॒ स्वाहा॑ ।\nनिष्कृ॑त्यै॒ स्वाहा॒ प्राय॑श्चित्त्यै॒ स्वाहा॑ भेष॒जाय॒ स्वाहा॑ ॥ 6॥",
+      "translit": "Tapase svāhā tapyate svāhā tapyamānāya svāhā taptāya svāhā gharmāya svāhā |\nNiṣkṛtyai svāhā prāyaścittyai svāhā bheṣajāya svāhā || 6 ||"
+    },
+    {
+      "label": "Passage 164",
+      "text": "य॒माय॒ स्वाहान्त॑काय॒ स्वाहा॑ मृ॒त्यवे॒ स्वाहा॒ ब्रह्म॑णे॒ स्वाहा॑ ब्रह्मह॒त्यायै॒ स्वाहा॒ ।\nविश्वे॑भ्यो दे॒वेभ्य॒-स्स्वाहा॒ द्यावा॑पृथि॒वीभ्या॒ग्ं स्वाहा॑ ॥ 7॥",
+      "translit": "Yamāya svāhāntakāya svāhā mṛtyave svāhā brahmaṇe svāhā brahmahatyāyai svāhā |\nViśvebhyo devebhya-ssvāhā dyāvāpṛthivībhyāgṁ svāhā || 7 ||"
+    },
+    {
+      "label": "Passage 165",
+      "text": "इति रुद्रे सप्तमो-ऽध्यायः ॥ 7॥",
+      "translit": "Iti rudre saptamo-’dhyāyaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 166",
+      "text": "9. अष्टमोऽध्यायः - चमक प्रश्नः",
+      "translit": "9. aṣṭamo’dhyāyaḥ - camaka praśnaḥ"
+    },
+    {
+      "label": "Passage 167",
+      "text": "(चमकप्रश्नः ।)\nहरिः॑ ॐ\nवाज॑श्च मे प्रस॒वश्च॑ मे॒ प्रय॑तिश्च मे॒ प्रसि॑तिश्च मे\nधी॒तिश्च॑ मे॒ क्रतु॑श्च मे॒ स्वर॑श्च मे॒ श्लोक॑श्च मे\nश्र॒वश्च॑ मे॒ श्रुति॑श्च मे॒ ज्योति॑श्च मे॒ स्व॒श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 1॥",
+      "translit": "(camakapraśnaḥ |)\nHariḥ oṁ\nVājaśca me prasavaśca me prayatiśca me prasitiśca me\nDhītiśca me kratuśca me svaraśca me ślokaśca me\nŚravaśca me śrutiśca me jyotiśca me svaśca me\nYajñena kalpantām || 1 ||"
+    },
+    {
+      "label": "Passage 168",
+      "text": "प्रा॒णश्च॑ मे-ऽपा॒नश्च॑ मे व्या॒नश्च॒ मे-ऽसु॑श्च मे\nचि॒त्त-ञ्च॑ म॒ आधी॑त-ञ्च मे॒ वाक्च॑ मे॒ मन॑श्च मे॒\nचक्षु॑श्च मे॒ श्रोत्रं॑ च मे॒ दक्ष॑श्च मे॒ बलं॑ च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 2॥",
+      "translit": "Prāṇaśca me-’pānaśca me vyānaśca me-’suśca me\nCitta-ñca ma ādhīta-ñca me vākca me manaśca me\nCakṣuśca me śrotraṁ ca me dakṣaśca me balaṁ ca me\nYajñena kalpantām || 2 ||"
+    },
+    {
+      "label": "Passage 169",
+      "text": "ओज॑श्च मे॒ सह॑श्च म आ॒त्मा च॑ मे त॒नूश्च॑ मे॒\nशर्म॑ च मे॒ वर्म॑ च॒ मे-ऽङ्गा॑नि च॒ मे-ऽस्थी॑नि च मे॒\nपरू॑ग्ंषि च मे॒ शरी॑राणि च म॒ आयु॑श्च मे ज॒रा च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 3॥",
+      "translit": "Ojaśca me sahaśca ma ātmā ca me tanūśca me\nŚarma ca me varma ca me-’ṅgāni ca me-’sthīni ca me\nParūgṁṣi ca me śarīrāṇi ca ma āyuśca me jarā ca me\nYajñena kalpantām || 3 ||"
+    },
+    {
+      "label": "Passage 170",
+      "text": "ज्यै॑ष्ठ्य-ञ्च म आधि॑पत्य-ञ्च मे म॒न्युश्च॑ मे॒ भाम॑श्च॒ मे-ऽम॑श्च॒ मे-ऽम्भ॑श्च मे\nजे॒मा च॑ मे महि॒मा च॑ मे वरि॒मा च॑ मे प्रथि॒मा च॑ मे\nवर्​षि॒मा च॑ मे द्राघि॒मा च॑ मे वृ॒द्ध-ञ्च॑ मे॒ वृद्धि॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 4॥",
+      "translit": "Jyaiṣṭhya-ñca ma ādhipatya-ñca me manyuśca me bhāmaśca me-’maśca me-’mbhaśca me\nJemā ca me mahimā ca me varimā ca me prathimā ca me\nVarṣimā ca me drāghimā ca me vṛddha-ñca me vṛddhiśca me\nYajñena kalpantām || 4 ||"
+    },
+    {
+      "label": "Passage 171",
+      "text": "स॒त्य-ञ्च॑ मे श्र॒द्धा च॑ मे॒ जग॑च्च मे॒ धनं॑ च मे॒\nविश्वं॑ च मे॒ मह॑श्च मे क्री॒डा च॑ मे॒ मोद॑श्च मे\nजा॒त-ञ्च॑ मे जनि॒ष्यमा॑ण-ञ्च मे सू॒क्त-ञ्च॑ मे सुकृ॒त-ञ्च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 5॥",
+      "translit": "Satya-ñca me śraddhā ca me jagacca me dhanaṁ ca me\nViśvaṁ ca me mahaśca me krīḍā ca me modaśca me\nJāta-ñca me janiṣyamāṇa-ñca me sūkta-ñca me sukṛta-ñca me\nYajñena kalpantām || 5 ||"
+    },
+    {
+      "label": "Passage 172",
+      "text": "ऋ॒त-ञ्च॑ मे-ऽमृतं॑ च मे-ऽय॒क्ष्म-ञ्च॒ मे-ऽना॑मयच्च मे\nजी॒वातु॑श्च मे दीर्घायु॒त्व-ञ्च॑ मे-ऽनमि॒त्र-ञ्च॒ मे-ऽभ॑य-ञ्च मे\nसु॒ख-ञ्च॑ मे॒ शय॑न-ञ्च मे सू॒षाश्च॑ मे सु॒दिनं॑ च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 6॥",
+      "translit": "Ṛta-ñca me-’mṛtaṁ ca me-’yakṣma-ñca me-’nāmayacca me\nJīvātuśca me dīrghāyutva-ñca me-’namitra-ñca me-’bhaya-ñca me\nSukha-ñca me śayana-ñca me sūṣāśca me sudinaṁ ca me\nYajñena kalpantām || 6 ||"
+    },
+    {
+      "label": "Passage 173",
+      "text": "य॒न्ता च॑ मे ध॒र्ता च॑ मे॒ क्षेम॑श्च मे॒ धृति॑श्च मे॒\nविश्वं॑ च मे॒ मह॑श्च मे सं॒विच्च॑ मे॒ ज्ञात्रं॑ च मे॒\nसूश्च॑ मे प्र॒सूशच॒॑ मे॒ सीरं॑ च मे॒ लय॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 7॥",
+      "translit": "Yantā ca me dhartā ca me kṣemaśca me dhṛtiśca me\nViśvaṁ ca me mahaśca me saṁvicca me jñātraṁ ca me\nSūśca me prasūśaca me sīraṁ ca me layaśca me\nYajñena kalpantām || 7 ||"
+    },
+    {
+      "label": "Passage 174",
+      "text": "श-ञ्च॑ मे॒ मय॑श्च मे प्रि॒य-ञ्च॑ मे-ऽनुका॒मश्च॑ मे॒\nकाम॑श्च मे सौमन॒सश्च॑ मे॒ भग॑श्च मे॒ द्रवि॑ण-ञ्च मे\nभ॒द्र-ञ्च॑ मे॒ श्रेय॑श्च मे॒ वसी॑यश्च मे॒ यश॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 8॥",
+      "translit": "Śa-ñca me mayaśca me priya-ñca me-’nukāmaśca me\nKāmaśca me saumanasaśca me bhagaśca me draviṇa-ñca me\nBhadra-ñca me śreyaśca me vasīyaśca me yaśaśca me\nYajñena kalpantām || 8 ||"
+    },
+    {
+      "label": "Passage 175",
+      "text": "ऊर्क्च॑ मे सू॒नृता॑ च मे॒ पय॑श्च मे॒ रस॑श्च मे\nघृ॒त-ञ्च॑ मे॒ मधु॑ च मे॒ सग्धि॑श्च मे॒ सपी॑तिश्च मे\nकृ॒षिश्च॑ मे॒ वृष्टि॑श्च मे॒ जैत्रं॑ च म॒ औद्भि॑द्य-ञ्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 9॥",
+      "translit": "Ūrkca me sūnṛtā ca me payaśca me rasaśca me\nGhṛta-ñca me madhu ca me sagdhiśca me sapītiśca me\nKṛṣiśca me vṛṣṭiśca me jaitraṁ ca ma audbhidya-ñca me\nYajñena kalpantām || 9 ||"
+    },
+    {
+      "label": "Passage 176",
+      "text": "र॒यिश्च॑ मे॒ राय॑श्च मे पु॒ष्ट-ञ्च॑ मे॒ पुष्टि॑श्च मे\nवि॒भु च॑ मे प्र॒भु च॑ मे पू॒र्ण-ञ्च॑ मे पू॒र्णत॑र-ञ्च मे॒\nकुय॑व-ञ्च॒ मे-ऽक्षि॑त-ञ्च॒ मे-ऽन्नं॑ च॒ मे-ऽक्षु॑च्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 10॥",
+      "translit": "Rayiśca me rāyaśca me puṣṭa-ñca me puṣṭiśca me\nVibhu ca me prabhu ca me pūrṇa-ñca me pūrṇatara-ñca me\nKuyava-ñca me-’kṣita-ñca me-’nnaṁ ca me-’kṣucca me\nYajñena kalpantām || 10 ||"
+    },
+    {
+      "label": "Passage 177",
+      "text": "वि॒त्त-ञ्च॑ मे॒ वेद्यं॑ च मे भू॒त-ञ्च॑ मे भवि॒ष्यच्च॑ मे\nसु॒ग-ञ्च॑ मे सुप॒थ्यं॒ च म ऋ॒द्ध-ञ्च॑ म॒ ऋद्धि॑श्च मे\nक्लृ॒प्त-ञ्च॑ मे॒ क्लृप्ति॑श्च मे म॒तिश्च॑ मे सुम॒तिश्च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 11॥",
+      "translit": "Vitta-ñca me vedyaṁ ca me bhūta-ñca me bhaviṣyacca me\nSuga-ñca me supathyaṁ ca ma ṛddha-ñca ma ṛddhiśca me\nKlṛpta-ñca me klṛptiśca me matiśca me sumatiśca me\nYajñena kalpantām || 11 ||"
+    },
+    {
+      "label": "Passage 178",
+      "text": "व्री॒हय॑श्च मे॒ यवा॑श्च मे॒ माषा॑श्च मे॒ तिला॑श्च मे\nमु॒द्राश्च॑ मे॒ खल्वा॑श्च मे प्रि॒यङ्ग॑वश्च॒ मे-ऽण॑वश्च मे\nश्या॒माका॑श्च मे नी॒वारा॑श्च मे गो॒धूमा॑श्च मे म॒सूरा॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 12॥",
+      "translit": "Vrīhayaśca me yavāśca me māṣāśca me tilāśca me\nMudrāśca me khalvāśca me priyaṅgavaśca me-’ṇavaśca me\nŚyāmākāśca me nīvārāśca me godhūmāśca me masūrāśca me\nYajñena kalpantām || 12 ||"
+    },
+    {
+      "label": "Passage 179",
+      "text": "अश्मा॑ च मे॒ मृत्ति॑का च मे गि॒रय॑श्च मे॒ पर्व॑ताश्च मे॒\nसिक॑ताश्च मे॒ वन॒स्पत॑यश्च मे॒ हिर॑ण्य-ञ्च॒ मे-ऽय॑श्च मे\nश्या॒म-ञ्च॑ मे लो॒ह-ञ्च॑ मे॒ सीसं॑ च मे॒ त्रपु॑ च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 13॥",
+      "translit": "Aśmā ca me mṛttikā ca me girayaśca me parvatāśca me\nSikatāśca me vanaspatayaśca me hiraṇya-ñca me-’yaśca me\nŚyāma-ñca me loha-ñca me sīsaṁ ca me trapu ca me\nYajñena kalpantām || 13 ||"
+    },
+    {
+      "label": "Passage 180",
+      "text": "अ॒ग्निश्च॑ म॒ आप॑श्च मे वी॒रुध॑श्च म॒ ओष॑धयश्च मे\nकृष्टप॒च्याश्च॑ मे-ऽकृष्टप॒च्याश्च॑ मे ग्रा॒म्याश्च॑ मे प॒शव॑ आर॒ण्याश्च॑ मे\nवि॒त्त-ञ्च॑ मे॒ वित्ति॑श्च मे भू॒त-ञ्च॑ मे॒ भूति॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 14॥",
+      "translit": "Agniśca ma āpaśca me vīrudhaśca ma oṣadhayaśca me\nKṛṣṭapacyāśca me-’kṛṣṭapacyāśca me grāmyāśca me paśava āraṇyāśca me\nVitta-ñca me vittiśca me bhūta-ñca me bhūtiśca me\nYajñena kalpantām || 14 ||"
+    },
+    {
+      "label": "Passage 181",
+      "text": "वसु॑ च मे वस॒तिश्च॑ मे॒ कर्म॑ च मे॒\nशक्ति॑श्च॒ मे-ऽर्थ॑श्च म॒ एम॑श्च म इ॒त्या च॑ मे॒ गति॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 15॥",
+      "translit": "Vasu ca me vasatiśca me karma ca me\nŚaktiśca me-’rthaśca ma emaśca ma ityā ca me gatiśca me\nYajñena kalpantām || 15 ||"
+    },
+    {
+      "label": "Passage 182",
+      "text": "अ॒ग्निश्च॑ म॒ इन्द्र॑श्च मे॒ सोम॑श्च म॒ इन्द्र॑श्च मे\nसवि॒ता च॑ म॒ इन्द्र॑श्च मे॒ सर॑स्वती च म॒ इन्द्र॑श्च मे\nपू॒षा च॑ म॒ इन्द्र॑श्च मे॒ बृह॒स्पति॑श्च म॒ इन्द्र॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 16॥",
+      "translit": "Agniśca ma indraśca me somaśca ma indraśca me\nSavitā ca ma indraśca me sarasvatī ca ma indraśca me\nPūṣā ca ma indraśca me bṛhaspatiśca ma indraśca me\nYajñena kalpantām || 16 ||"
+    },
+    {
+      "label": "Passage 183",
+      "text": "मि॒त्रश्च॑ म॒ इन्द्र॑श्च मे॒ वरु॑णश्च म॒ इन्द्र॑श्च मे\nधा॒ता च॑ म॒ इन्द्र॑श्च मे॒ त्वष्टा॑ च म॒ इन्द्र॑श्च मे\nम॒रुत॑श्च म॒ इन्द्र॑श्च मे॒ विश्वे॑ च मे दे॒वा इन्द्र॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 17॥",
+      "translit": "Mitraśca ma indraśca me varuṇaśca ma indraśca me\nDhātā ca ma indraśca me tvaṣṭā ca ma indraśca me\nMarutaśca ma indraśca me viśve ca me devā indraśca me\nYajñena kalpantām || 17 ||"
+    },
+    {
+      "label": "Passage 184",
+      "text": "पृ॒थि॒वी च॑ म॒ इन्द्र॑श्च॒ मे-ऽन्तरि॑क्ष-ञ्च म॒ इन्द्र॑श्च मे॒\nद्यौश्च॑ म॒ इन्द्र॑श्च मे॒ समा॑श्च म॒ इन्द्र॑श्च मे॒\nनक्ष॑त्राणि च म॒ इन्द्र॑श्च मे॒ दिश॑श्च म॒ इन्द्र॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 18॥",
+      "translit": "Pṛthivī ca ma indraśca me-’ntarikṣa-ñca ma indraśca me\nDyauśca ma indraśca me samāśca ma indraśca me\nNakṣatrāṇi ca ma indraśca me diśaśca ma indraśca me\nYajñena kalpantām || 18 ||"
+    },
+    {
+      "label": "Passage 185",
+      "text": "अ॒ग्ंशुश्च॑ मे र॒श्मिश्च॒ मे-ऽदा॑भ्यश्च॒ मे-ऽधि॑पतिश्च म उपा॒ग्ंशुश्च॑ मे-ऽन्तर्या॒मश्च॑ म ऐन्द्रवाय॒वश्च॑ मे\nमैत्रावरु॒णश्च॑ म आश्वि॒नश्च॑ मे प्रतिप्र॒स्थान॑श्च मे शु॒क्रश्च॑ मे म॒न्थी च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 19॥",
+      "translit": "Agṁśuśca me raśmiśca me-’dābhyaśca me-’dhipatiśca ma upāgṁśuśca me-’ntaryāmaśca ma aindravāyavaśca me\nMaitrāvaruṇaśca ma āśvinaśca me pratiprasthānaśca me śukraśca me manthī ca me\nYajñena kalpantām || 19 ||"
+    },
+    {
+      "label": "Passage 186",
+      "text": "आ॒ग्र॒या॒णश्च॑ मे वैश्वदे॒वश्च॑ मे ध्रु॒वश्च॑ मे\nवैश्वान॒रश्च॑ म ऐन्द्रा॒ग्नश्च॑ मे\nम॒हावै॑श्वदेश्च मे मरुत्व॒तीया॑श्च मे॒ निष्के॑वल्यश्च मे\nसावि॒त्रश्च॑ मे सारस्व॒तश्च॑ मे पात्नीव॒तश्च॑ मे हारियोज॒नश्च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 20॥",
+      "translit": "Āgrayāṇaśca me vaiśvadevaśca me dhruvaśca me\nVaiśvānaraśca ma aindrāgnaśca me\nMahāvaiśvadeśca me marutvatīyāśca me niṣkevalyaśca me\nSāvitraśca me sārasvataśca me pātnīvataśca me hāriyojanaśca me\nYajñena kalpantām || 20 ||"
+    },
+    {
+      "label": "Passage 187",
+      "text": "स्रुच॑श्च मे चम॒साश्च॑ मे वाय॒व्या॒नि च मे द्रोणकल॒शश्च॑ मे॒\nग्रावा॑णश्च मे-ऽधि॒षव॑णे च मे पूत॒भृच्च॑ म आधव॒नीय॑श्च मे॒\nवेदि॑श्च मे ब॒र्​हिश्च॑ मे-ऽवभृ॒तश्च॑ मे स्वगाका॒रश्च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 21॥",
+      "translit": "Srucaśca me camasāśca me vāyavyāni ca me droṇakalaśaśca me\nGrāvāṇaśca me-’dhiṣavaṇe ca me pūtabhṛcca ma ādhavanīyaśca me\nVediśca me barhiśca me-’vabhṛtaśca me svagākāraśca me\nYajñena kalpantām || 21 ||"
+    },
+    {
+      "label": "Passage 188",
+      "text": "अ॒ग्निश्च॑ मे घ॒र्मश्च॑ मे॒-ऽर्कश्च॑ मे॒ सूर्य॑श्च मे\nप्रा॒णश्च॑ मे-ऽश्वमे॒धश्च॑ मे पृथि॒वी च॒ मे-ऽदि॑तिश्च मे॒\nदिति॑श्च मे॒ द्यौश्च॑ मे॒-ऽङ्गुल॑य॒: शक्व॑रयो॒ दिश॑श्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 22॥",
+      "translit": "Agniśca me gharmaśca me-’rkaśca me sūryaśca me\nPrāṇaśca me-’śvamedhaśca me pṛthivī ca me-’ditiśca me\nDitiśca me dyauśca me-’ṅgulaya: śakvarayo diśaśca me\nYajñena kalpantām || 22 ||"
+    },
+    {
+      "label": "Passage 189",
+      "text": "व्र॒त-ञ्च॑ म ऋ॒तव॑श्च मे॒ तप॑श्च मे सं​वँत्स॒रश्च॑ मे\nअहोरा॒त्रे ऊ॑र्वष्ठी॒वे बृ॑हद्रथन्त॒रे च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 23॥",
+      "translit": "Vrata-ñca ma ṛtavaśca me tapaśca me saṁvam̐tsaraśca me\nAhorātre ūrvaṣṭhīve bṛhadrathantare ca me\nYajñena kalpantām || 23 ||"
+    },
+    {
+      "label": "Passage 190",
+      "text": "एका॑ च मे ति॒स्रश्च॑ मे ति॒स्रश्च॑ मे॒ पञ्च॑ च मे॒ पञ्च॑ च मे\nस॒प्त च॑ मे स॒प्त च॑ मे॒ नव॑ च मे॒ नव॑ च म॒ एका॑दश च म॒ एका॑दश च मे॒\nत्रयो॑दश च मे॒ त्रयो॑दश च मे॒ पञ्च॑दश च मे॒ पञ्च॑दश च मे स॒प्तद॑श च मे स॒प्तद॑श च मे॒\nनव॑दश च मे॒ नव॑दश च म॒ एक॑विग्ंशतिश्च म॒ एक॑विग्ंशतिश्च मे॒ त्रयो॑विग्ंशतिश्च मे॒ त्रयो॑विग्ंशतिश्च मे॒\nपञ्च॑विग्ंशतिश्च मे॒ पञ्च॑विग्ंशतिश्च मे स॒प्तवि॑ग्ंशतिश्च मे प्तवि॑ग्ंशतिश्च मे॒\nनव॑विग्ंशतिश्च मे॒ नव॑विग्ंशतिश्च म॒ एक॑त्रिग्ंशच्च म॒ एक॑त्रिग्ंशच्च मे॒ त्रय॑स्त्रिग्ंशच्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 24॥",
+      "translit": "Ekā ca me tisraśca me tisraśca me pañca ca me pañca ca me\nSapta ca me sapta ca me nava ca me nava ca ma ekādaśa ca ma ekādaśa ca me\nTrayodaśa ca me trayodaśa ca me pañcadaśa ca me pañcadaśa ca me saptadaśa ca me saptadaśa ca me\nNavadaśa ca me navadaśa ca ma ekavigṁśatiśca ma ekavigṁśatiśca me trayovigṁśatiśca me trayovigṁśatiśca me\nPañcavigṁśatiśca me pañcavigṁśatiśca me saptavigṁśatiśca me ptavigṁśatiśca me\nNavavigṁśatiśca me navavigṁśatiśca ma ekatrigṁśacca ma ekatrigṁśacca me trayastrigṁśacca me\nYajñena kalpantām || 24 ||"
+    },
+    {
+      "label": "Passage 191",
+      "text": "चत॑स्रश्च मे॒-ऽष्टौ च॑ मे॒-ऽष्टौ च॑ मे॒ द्वाद॑श च मे॒ द्वाद॑श च मे॒\nषोड॑श च मे॒ षोड॑श च मे विग्ंश॒तिश्च॑ मे विग्ंशतिश्च॑ मे॒\nचतु॑र्विग्ंशतिश्च मे॒ चतु॑र्विग्ंश॒तिश्च॑ मे॒-ऽष्टावि॑ग्ंशतिश्च मे॒-ऽष्टावि॑ग्ंशतिश्च मे॒\nद्वात्रि॑ग्ंशच्च मे॒ द्वात्रि॑ग्ंशच्च मे॒ षट्त्रि॑ग्ंशच्च मे॒ षट्त्रि॑ग्ंशच्च मे\nचत्वारि॒ग्ंशच्च॑ मे चत्वारि॒ग्ंशच्च॑ मे॒ चतु॑श्चत्वारिग्ंशच्च मे॒ चतु॑श्चत्वारिग्ंशच्च मे॒-ऽष्टाच॑त्वारिग्ंशच्च मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 25॥",
+      "translit": "Catasraśca me-’ṣṭau ca me-’ṣṭau ca me dvādaśa ca me dvādaśa ca me\nṢoḍaśa ca me ṣoḍaśa ca me vigṁśatiśca me vigṁśatiśca me\nCaturvigṁśatiśca me caturvigṁśatiśca me-’ṣṭāvigṁśatiśca me-’ṣṭāvigṁśatiśca me\nDvātrigṁśacca me dvātrigṁśacca me ṣaṭtrigṁśacca me ṣaṭtrigṁśacca me\nCatvārigṁśacca me catvārigṁśacca me catuścatvārigṁśacca me catuścatvārigṁśacca me-’ṣṭācatvārigṁśacca me\nYajñena kalpantām || 25 ||"
+    },
+    {
+      "label": "Passage 192",
+      "text": "त्र्यवि॑श्च मे त्र्य॒वी च॑ मे दित्य॒वाट् च॑ मे दित्यौ॒ही च॑ मे\nपञ्चा॒विश्च॑ मे पञ्चा॒वी च॑ मे त्रिव॒त्सश्च॑ मे त्रिव॒त्सा च॑ मे\nतुर्य॒वाट् च॑ मे तुर्यौ॒ही च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 26॥",
+      "translit": "Tryaviśca me tryavī ca me dityavāṭ ca me dityauhī ca me\nPañcāviśca me pañcāvī ca me trivatsaśca me trivatsā ca me\nTuryavāṭ ca me turyauhī ca me\nYajñena kalpantām || 26 ||"
+    },
+    {
+      "label": "Passage 193",
+      "text": "प॒ष्ठ॒वाट् च॑ मे पष्ठौ॒ही च॑ म उ॒क्षा च॑ मे व॒शा च॑ म ऋष॒भश्च॑ मे\nवे॒हच्च॑ मे-ऽन॒ड्वांश्च॑ मे धे॒नुश्च॑ मे\nय॒ज्ञेन॑ कल्पन्ताम् ॥ 27॥",
+      "translit": "Paṣṭhavāṭ ca me paṣṭhauhī ca ma ukṣā ca me vaśā ca ma ṛṣabhaśca me\nVehacca me-’naḍvāṁśca me dhenuśca me\nYajñena kalpantām || 27 ||"
+    },
+    {
+      "label": "Passage 194",
+      "text": "वाजा॑य॒ स्वाहा॑ प्रस॒वाय॒ स्वाहा॑-ऽपि॒जाय॒ स्वाहा॒ क्रत॑वे॒ स्वाहा॒ वस॑वे॒ स्वाहा॑-ऽह॒र्पत॑ये॒ स्वाहाह्ने॑\nमु॒ग्धाय॒ स्वाहा॑ मु॒ग्धाय॑ वैनग्ंशि॒नाय॒ स्वाहा॑ विन॒शिन॑ आन्त्याय॒नाय॒ स्वाहान्त्या॑य\nभौव॒नाय॒ स्वाहा॒ भुव॑नस्य॒ पत॑ये॒ स्वाहाधि॑पतये॒ स्वाहा॑ प्र॒जाप॑तये॒ स्वाहा॑ ।\nइ॒य-न्ते॒ राण्मि॒त्राय॑ य॒न्ता-ऽसि॒ यम॑न ऊ॒र्जे त्वा॒ वृष्ट्यै॑ त्वा प्र॒जानां॒ त्वाधि॑पत्याय ॥ 28॥",
+      "translit": "Vājāya svāhā prasavāya svāhā-’pijāya svāhā kratave svāhā vasave svāhā-’harpataye svāhāhne\nMugdhāya svāhā mugdhāya vainagṁśināya svāhā vinaśina āntyāyanāya svāhāntyāya\nBhauvanāya svāhā bhuvanasya pataye svāhādhipataye svāhā prajāpataye svāhā |\nIya-nte rāṇmitrāya yantā-’si yamana ūrje tvā vṛṣṭyai tvā prajānāṁ tvādhipatyāya || 28 ||"
+    },
+    {
+      "label": "Passage 195",
+      "text": "आयु॑र्य॒ज्ञेन॑ कल्पता-म्प्रा॒णो य॒ज्ञेन॑ कल्पतां॒ चक्षु॑र्य॒ज्ञेन॑ कल्पता॒ग्ंश्रोत्रं॑ य॒ज्ञेन॑ कल्पतां॒\nवाग्य॒ज्ञेन॑ कल्पतां॒ मनो॑ य॒ज्ञेन॑ कल्पतामा॒त्मा य॒ज्ञेन॑ कल्पता-म्ब्र॒ह्मा य॒ज्ञेन॑ कल्पतां॒\nज्योति॑र्य॒ज्ञेन॑ कल्पतां॒ स्व॒र्य॒ज्ञेन॑ कल्पता-म्पृ॒ष्ठं-यँ॒ज्ञेन॑ कल्पतां-यँ॒ज्ञो य॒ज्ञेन॑ कल्पताम् ।\nस्तोम॑श्च यजु॑श्च॒ ऋक्च॒ साम॑ च बृ॒हच्च॑ रथन्त॒र-ञ्च॑ ।\nस्व॑र्देवा अगन्मा॒मृता॑ अभूम प्र॒जाप॑तेः प्र॒जा अ॑भूम॒ वेट् स्वाहा॑ ॥ 29॥",
+      "translit": "Āyuryajñena kalpatā-mprāṇo yajñena kalpatāṁ cakṣuryajñena kalpatāgṁśrotraṁ yajñena kalpatāṁ\nVāgyajñena kalpatāṁ mano yajñena kalpatāmātmā yajñena kalpatā-mbrahmā yajñena kalpatāṁ\nJyotiryajñena kalpatāṁ svaryajñena kalpatā-mpṛṣṭhaṁ-yam̐jñena kalpatāṁ-yam̐jño yajñena kalpatām |\nStomaśca yajuśca ṛkca sāma ca bṛhacca rathantara-ñca |\nSvardevā aganmāmṛtā abhūma prajāpateḥ prajā abhūma veṭ svāhā || 29 ||"
+    },
+    {
+      "label": "Passage 196",
+      "text": "इति रुद्रे-ऽष्टमो-ऽध्यायः ॥ 8॥",
+      "translit": "Iti rudre-’ṣṭamo-’dhyāyaḥ || 8 ||"
+    },
+    {
+      "label": "Passage 197",
+      "text": "10. शान्त्यध्यायः",
+      "translit": "10. śāntyadhyāyaḥ"
+    },
+    {
+      "label": "Passage 198",
+      "text": "हरिः॑ ॐ\nऋचं॒ वाचं॒ प्रप॑द्ये॒ मनो॒ यजुः॒ प्रप॑द्ये॒ साम॑ प्रा॒ण-म्प्रप॑द्ये॒ चक्षु॒-श्श्रोत्रं॒ प्रप॑द्ये ।\nवागोजः॑ स॒हौजो॒ मयि॑ प्राणापा॒नौ ॥ 1॥",
+      "translit": "Hariḥ oṁ\nṚcaṁ vācaṁ prapadye mano yajuḥ prapadye sāma prāṇa-mprapadye cakṣu-śśrotraṁ prapadye |\nVāgojaḥ sahaujo mayi prāṇāpānau || 1 ||"
+    },
+    {
+      "label": "Passage 199",
+      "text": "यन्मे॑ छि॒द्र-ञ्चक्षु॑षो॒ हृद॑यस्य॒ मन॑सो॒ वाति॑तृण्णं॒ बृह॒स्पति॑र्मे॒ तद्द॑धातु ।\nश-न्नो॑ भवतु॒ भुव॑नस्य॒ यस्पतिः॑ ॥ 2॥",
+      "translit": "Yanme chidra-ñcakṣuṣo hṛdayasya manaso vātitṛṇṇaṁ bṛhaspatirme taddadhātu |\nŚa-nno bhavatu bhuvanasya yaspatiḥ || 2 ||"
+    },
+    {
+      "label": "Passage 200",
+      "text": "भूर्भुव॒-स्स्वः॒ तत्स॑वि॒तुर्वरे॑ण्यं॒ भर्गो॑ दे॒वस्य॑ धीमहि ।\nधियो॒ यो नः॑ प्रचो॒दया॑त् ॥ 3॥",
+      "translit": "Bhūrbhuva-ssvaḥ tatsaviturvareṇyaṁ bhargo devasya dhīmahi |\nDhiyo yo naḥ pracodayāt || 3 ||"
+    },
+    {
+      "label": "Passage 201",
+      "text": "कया॑ नश्चि॒त्र आभु॑वदू॒ती स॒दावृ॑ध॒-स्सखा॑ ।\nकया॒ शचि॑ष्ठया वृ॒ता ॥ 4॥",
+      "translit": "Kayā naścitra ābhuvadūtī sadāvṛdha-ssakhā |\nKayā śaciṣṭhayā vṛtā || 4 ||"
+    },
+    {
+      "label": "Passage 202",
+      "text": "कस्त्वा॑ स॒त्यो मदा॑नां॒ मग्ंहि॑ष्ठो मत्स॒दन्ध॑सः ।\nदृ॒ढा चि॑दा॒रुजे॒ वसु॑ ॥ 5॥",
+      "translit": "Kastvā satyo madānāṁ magṁhiṣṭho matsadandhasaḥ |\nDṛḍhā cidāruje vasu || 5 ||"
+    },
+    {
+      "label": "Passage 203",
+      "text": "अ॒भी षु ण॒-स्सखी॑नामवि॒ता ज॑रितॄ॒णाम् ।\nश॒त-म्भ॑वास्यू॒तिभिः॑ ॥ 6॥",
+      "translit": "Abhī ṣu ṇa-ssakhīnāmavitā jaritṝṇām |\nŚata-mbhavāsyūtibhiḥ || 6 ||"
+    },
+    {
+      "label": "Passage 204",
+      "text": "कया॒ त्व-न्न ऊ॒त्याभि प्रम॑न्दसे वृषन्न् ।\nकया॑ स्तो॒तृभ्य॒ आभ॑र ॥ 7॥",
+      "translit": "Kayā tva-nna ūtyābhi pramandase vṛṣann |\nKayā stotṛbhya ābhara || 7 ||"
+    },
+    {
+      "label": "Passage 205",
+      "text": "इन्द्रो॒ विश्व॑स्य राजति ।\nश-न्नो॑ अस्तु द्वि॒पदे॒ श-ञ्चतु॑ष्पदे ॥ 8॥",
+      "translit": "Indro viśvasya rājati |\nŚa-nno astu dvipade śa-ñcatuṣpade || 8 ||"
+    },
+    {
+      "label": "Passage 206",
+      "text": "श-न्नो॑ मि॒त्र: शं-वँरु॑ण॒-श्श-न्नो॑ भवत्वर्य॒मा ।\nश-न्न॒ इन्द्रो॒ बृह॒स्पति॒-श्श-न्नो॒ विष्णु॑रुरुक्र॒मः ॥ 9॥",
+      "translit": "Śa-nno mitra: śaṁ-vam̐ruṇa-śśa-nno bhavatvaryamā |\nŚa-nna indro bṛhaspati-śśa-nno viṣṇururukramaḥ || 9 ||"
+    },
+    {
+      "label": "Passage 207",
+      "text": "श-न्नो॒ वातः॑ पवता॒ग्ं श-न्न॑स्तपतु॒ सूर्यः॑ ।\nश-न्नः॒ कनि॑क्रदद्दे॒वः प॒र्जन्यो॑ अ॒भिव॑र्​षतु ॥ 10॥",
+      "translit": "Śa-nno vātaḥ pavatāgṁ śa-nnastapatu sūryaḥ |\nŚa-nnaḥ kanikradaddevaḥ parjanyo abhivarṣatu || 10 ||"
+    },
+    {
+      "label": "Passage 208",
+      "text": "अहा॑नि॒ श-म्भव॑न्तु न॒-श्शग्ं रात्रीः॒ प्रति॑धीयताम् ।\nश-न्न॑ इन्द्रा॒ग्नी भ॑वता॒मवो॑भि॒-श्श-न्न॒ इन्द्रा॒वरु॑णा रा॒तह॑व्या ।\nश-न्न॑ इन्द्रापू॒षणा॒ वाज॑सातौ॒ शमिन्द्रा॒सोमा॑ सुवि॒ताय॒ शं-योः ँ॥ 11॥",
+      "translit": "Ahāni śa-mbhavantu na-śśagṁ rātrīḥ pratidhīyatām |\nŚa-nna indrāgnī bhavatāmavobhi-śśa-nna indrāvaruṇā rātahavyā |\nŚa-nna indrāpūṣaṇā vājasātau śamindrāsomā suvitāya śaṁ-yoḥ m̐ || 11 ||"
+    },
+    {
+      "label": "Passage 209",
+      "text": "श-न्नो॑ दे॒वीर॒भिष्ट॑य॒ आपो॑ भवन्तु पी॒तये॑ ।\nशं-योँर॒भिस्र॑वन्तु नः ॥ 12॥",
+      "translit": "Śa-nno devīrabhiṣṭaya āpo bhavantu pītaye |\nŚaṁ-yom̐rabhisravantu naḥ || 12 ||"
+    },
+    {
+      "label": "Passage 210",
+      "text": "स्यो॒ना पृ॑थिवि नो भवानृक्ष॒रा नि॒वेश॑नी ।\nयच्छा॑ न॒-श्शर्म॑ स॒प्रथाः॑ ॥ 13॥",
+      "translit": "Syonā pṛthivi no bhavānṛkṣarā niveśanī |\nYacchā na-śśarma saprathāḥ || 13 ||"
+    },
+    {
+      "label": "Passage 211",
+      "text": "आपो॒ हि ष्ठा म॑यो॒भुव॒स्ता न॑ ऊ॒र्जे द॑धातन ।\nम॒हे रणा॑य॒ चक्ष॑से ॥ 14॥",
+      "translit": "Āpo hi ṣṭhā mayobhuvastā na ūrje dadhātana |\nMahe raṇāya cakṣase || 14 ||"
+    },
+    {
+      "label": "Passage 212",
+      "text": "यो वः॑ शि॒वत॑मो॒ रस॒स्तस्य॑ भाजयते॒ह नः॑ ।\nउ॒श॒तीरि॑व मा॒तरः॑ ॥ 15॥",
+      "translit": "Yo vaḥ śivatamo rasastasya bhājayateha naḥ |\nUśatīriva mātaraḥ || 15 ||"
+    },
+    {
+      "label": "Passage 213",
+      "text": "तस्मा॒ अरं॑ गमाम वो॒ यस्य॒ क्षया॑य॒ जिन्व॑थ ।\nआपो॑ ज॒नय॑था च नः ॥ 16॥",
+      "translit": "Tasmā araṁ gamāma vo yasya kṣayāya jinvatha |\nĀpo janayathā ca naḥ || 16 ||"
+    },
+    {
+      "label": "Passage 214",
+      "text": "द्यौ: शान्ति॑र॒न्तरि॑क्ष॒ग्ं शान्तिः॑ पृथि॒वी शान्ति॒राप॒-श्शान्ति॒रोष॑धय॒-श्शान्तिः॑ ।\nवन॒स्पत॑य॒-श्शान्ति॒र्विश्वे॑ दे॒वा-श्शान्ति॒र्ब्रह्म॒ शान्ति॒-स्सर्व॒ग्ं शान्तिः॒\nशान्ति॑रे॒व शान्ति॒-स्सा मा॒ शान्ति॑रेधि ॥ 17॥",
+      "translit": "Dyau: śāntirantarikṣagṁ śāntiḥ pṛthivī śāntirāpa-śśāntiroṣadhaya-śśāntiḥ |\nVanaspataya-śśāntirviśve devā-śśāntirbrahma śānti-ssarvagṁ śāntiḥ\nŚāntireva śānti-ssā mā śāntiredhi || 17 ||"
+    },
+    {
+      "label": "Passage 215",
+      "text": "दृते॒ दृग्ंह॑ मा मि॒त्रस्य॑ मा॒ चक्षु॑षा॒ सर्वा॑णि भू॒तानि॒ समी॑क्षन्ताम् ।\nमि॒त्रस्या॒ह-ञ्चक्षु॑षा॒ सर्वा॑णि भू॒तानि॒ समी॑क्षे ।\nमि॒त्रस्य॒ चक्षु॑षा॒ समी॑क्षामहे ॥ 18॥",
+      "translit": "Dṛte dṛgṁha mā mitrasya mā cakṣuṣā sarvāṇi bhūtāni samīkṣantām |\nMitrasyāha-ñcakṣuṣā sarvāṇi bhūtāni samīkṣe |\nMitrasya cakṣuṣā samīkṣāmahe || 18 ||"
+    },
+    {
+      "label": "Passage 216",
+      "text": "दृते॒ दृग्ंह॑ मा मि॒त्रस्य॑ मा॒ चक्षु॑षा॒ सर्वा॑णि भू॒तानि॒ समी॑क्षन्ताम् ।\nज्योक्ते॑ स॒न्दृशि॑ जीव्यासं॒ ज्योक्ते॑ स॒न्दृशि॑ जीव्यासम् ॥ 19॥",
+      "translit": "Dṛte dṛgṁha mā mitrasya mā cakṣuṣā sarvāṇi bhūtāni samīkṣantām |\nJyokte sandṛśi jīvyāsaṁ jyokte sandṛśi jīvyāsam || 19 ||"
+    },
+    {
+      "label": "Passage 217",
+      "text": "नम॑स्ते॒ हर॑से शो॒चिषे॒ नम॑स्ते अस्त्व॒र्चिषे॑ ।\nअ॒न्या.ण्स्ते॑ अ॒स्मत्त॑पन्तु हे॒तयः॑ पाव॒को अ॒स्मभ्य॑ग्ं शि॒वो भ॑व ॥ 20॥",
+      "translit": "Namaste harase śociṣe namaste astvarciṣe |\nAnyā.ṇste asmattapantu hetayaḥ pāvako asmabhyagṁ śivo bhava || 20 ||"
+    },
+    {
+      "label": "Passage 218",
+      "text": "नम॑स्ते अस्तु वि॒द्युते॒ नम॑स्ते स्तनयि॒त्नवे॑ ।\nनम॑स्ते भगवन्नस्तु॒ यत॒-स्स्वः॒ स॒मीह॑से ॥ 21॥",
+      "translit": "Namaste astu vidyute namaste stanayitnave |\nNamaste bhagavannastu yata-ssvaḥ samīhase || 21 ||"
+    },
+    {
+      "label": "Passage 219",
+      "text": "यतो॑ यत-स्स॒मीह॑से॒ ततो॑ नो॒ अभ॑य-ङ्कुरु ।\nश-न्नः॑ कुरु प्र॒जाभ्यो-ऽभ॑य-न्नः प॒शुभ्यः॑ ॥ 22॥",
+      "translit": "Yato yata-ssamīhase tato no abhaya-ṅkuru |\nŚa-nnaḥ kuru prajābhyo-’bhaya-nnaḥ paśubhyaḥ || 22 ||"
+    },
+    {
+      "label": "Passage 220",
+      "text": "सु॒मि॒त्रि॒या न॒ आप॒ ओष॑धय-स्सन्तु दुर्मित्रि॒यास्तस्मै॑ सन्तु॒यो॒-ऽस्मा-न्द्वेष्टि॒ य-ञ्च॑ व॒य-न्द्वि॒ष्मः ॥ 23॥",
+      "translit": "Sumitriyā na āpa oṣadhaya-ssantu durmitriyāstasmai santuyo-’smā-ndveṣṭi ya-ñca vaya-ndviṣmaḥ || 23 ||"
+    },
+    {
+      "label": "Passage 221",
+      "text": "तच्चक्षु॑र्दे॒वहि॑त-म्पु॒रस्ता॑च्छु॒क्रमुच्च॑रत् ।\nपश्ये॑म श॒रदः॑ श॒त-ञ्जीवे॑म श॒रदः॑ श॒तग्ं शृणु॑याम श॒रदः॑ श॒तं\nप्रब्र॑वाम श॒रदः॑ श॒तमदी॑ना-स्स्याम श॒रदः॑ श॒त-म्भूय॑श्च श॒रदः॑ श॒तात् ॥ 24॥",
+      "translit": "Taccakṣurdevahita-mpurastācchukramuccarat |\nPaśyema śaradaḥ śata-ñjīvema śaradaḥ śatagṁ śṛṇuyāma śaradaḥ śataṁ\nPrabravāma śaradaḥ śatamadīnā-ssyāma śaradaḥ śata-mbhūyaśca śaradaḥ śatāt || 24 ||"
+    },
+    {
+      "label": "Passage 222",
+      "text": "इति रुद्रे शान्त्यध्यायः ॥ 9॥",
+      "translit": "Iti rudre śāntyadhyāyaḥ || 9 ||"
+    },
+    {
+      "label": "Passage 223",
+      "text": "11. स्वस्ति प्रार्थना मन्त्राः",
+      "translit": "11. svasti prārthanā mantrāḥ"
+    },
+    {
+      "label": "Passage 224",
+      "text": "हरिः॑ ॐ\nॐ\nस्व॒स्ति न॒ इन्द्रो॑ वृ॒द्धश्र॑वाः ।\nस्व॒स्ति नः॑ पू॒षा वि॒श्ववे॑दाः ।\nस्व॒स्ति न॒स्तार्क्ष्यो॒ अरि॑ष्टनेमिः ।\nस्व॒स्ति नो॒ बृह॒स्पति॑र्दधातु ॥ 1॥",
+      "translit": "Hariḥ oṁ\nOṁ\nSvasti na indro vṛddhaśravāḥ |\nSvasti naḥ pūṣā viśvavedāḥ |\nSvasti nastārkṣyo ariṣṭanemiḥ |\nSvasti no bṛhaspatirdadhātu || 1 ||"
+    },
+    {
+      "label": "Passage 225",
+      "text": "ॐ\nपयः॑ पृथि॒व्या-म्पय॒ ओष॑धीषु॒ पयो॑ दि॒व्यन्तरि॑क्षे॒ पयो॑ धाः ।\nपय॑स्वतीः प्र॒दिशः॑ सन्तु॒ मह्य॑म् ॥ 2॥",
+      "translit": "Oṁ\nPayaḥ pṛthivyā-mpaya oṣadhīṣu payo divyantarikṣe payo dhāḥ |\nPayasvatīḥ pradiśaḥ santu mahyam || 2 ||"
+    },
+    {
+      "label": "Passage 226",
+      "text": "ॐ\nविष्णो॑ र॒राट॑मसि॒ विष्णो॒-श्श्नप्त्रे॑ स्थो विष्णो॒-स्स्यूर॑सि॒ विष्णो॑र्ध्रु॒वो॒-ऽसि ।\nवै॒ष्ण॒वम॑सि॒ विष्ण॑वे त्वा ॥ 3॥",
+      "translit": "Oṁ\nViṣṇo rarāṭamasi viṣṇo-śśnaptre stho viṣṇo-ssyūrasi viṣṇordhruvo-’si |\nVaiṣṇavamasi viṣṇave tvā || 3 ||"
+    },
+    {
+      "label": "Passage 227",
+      "text": "ॐ\nअ॒ग्निर्दे॒वता॒ वातो॑ दे॒वता॒ सूर्यो॑ दे॒वता॑ च॒न्द्रमा॑ दे॒वता॒ वस॑वो दे॒वता॑\nरु॒द्रा दे॒वता॑दि॒त्या दे॒वता॑ म॒रुतो॑ दे॒वता॒ विश्वे॑दे॒वा देवता॒\nबृह॒स्पति॑र्दे॒वतेन्द्रो॑ दे॒वता॒ वरु॑णो दे॒वता॑ ॥ 4॥",
+      "translit": "Oṁ\nAgnirdevatā vāto devatā sūryo devatā candramā devatā vasavo devatā\nRudrā devatādityā devatā maruto devatā viśvedevā devatā\nBṛhaspatirdevatendro devatā varuṇo devatā || 4 ||"
+    },
+    {
+      "label": "Passage 228",
+      "text": "ॐ\nस॒द्योजा॒त-म्प्र॑पद्या॒मि॒ स॒द्योजा॒ताय॒ वै नमो॒ नमः॑ ।\nभ॒वे भ॑वे॒ नाति॑भवे भवस्व॒ माम् ।\nभ॒वोद्भ॑वाय॒ नमः॑ ॥ 5॥",
+      "translit": "Oṁ\nSadyojāta-mprapadyāmi sadyojātāya vai namo namaḥ |\nBhave bhave nātibhave bhavasva mām |\nBhavodbhavāya namaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 229",
+      "text": "वा॒म॒दे॒वाय॒ नमो॑ ज्ये॒ष्ठाय॒ नमः॑ श्रे॒ष्ठाय॒ नमो॑ रु॒द्राय॒ नमः॒\nकाला॑य नमः॒ कल॑विकरणाय॒ नमो॒ बल॑विकरणाय॒ नमो॒\nबला॑य॒ नमो॒ बल॑प्रमथनाय॒ नमः॒ सर्व॑भूतदमनाय॒ नमो॑\nम॒नोन्म॑नाय॒ नमः॒ ॥ 6॥",
+      "translit": "Vāmadevāya namo jyeṣṭhāya namaḥ śreṣṭhāya namo rudrāya namaḥ\nKālāya namaḥ kalavikaraṇāya namo balavikaraṇāya namo\nBalāya namo balapramathanāya namaḥ sarvabhūtadamanāya namo\nManonmanāya namaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 230",
+      "text": "अ॒घोरे॑भ्यो-ऽथ॒ घोरे॑भ्यो॒ घोर॒घोर॑तरेभ्यः ।\nस॒र्वेभ्य-स्सर्व॒ श॑र्वेभ्यो॒ नम॑स्ते-ऽस्तु रु॒द्ररू॑पेभ्यः ॥ 7॥",
+      "translit": "Aghorebhyo-’tha ghorebhyo ghoraghoratarebhyaḥ |\nSarvebhya-ssarva śarvebhyo namaste-’stu rudrarūpebhyaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 231",
+      "text": "(स॒र्वतः॑ शर्व॒ सर्वे॑भ्यो॒)",
+      "translit": "(sarvataḥ śarva sarvebhyo)"
+    },
+    {
+      "label": "Passage 232",
+      "text": "तत्पुरु॑षाय वि॒द्महे॑ महादे॒वाय॑ धीमहि ।\nतन्नो॑ रुद्रः प्रचो॒दया॑त् ॥ 8॥",
+      "translit": "Tatpuruṣāya vidmahe mahādevāya dhīmahi |\nTanno rudraḥ pracodayāt || 8 ||"
+    },
+    {
+      "label": "Passage 233",
+      "text": "ईशानस्सर्व॑विद्या॒ना॒मीश्वर-स्सर्व॑भूता॒नां॒ ।\nब्रह्माधि॑पति॒र्ब्रह्म॒णो-ऽधि॑पति॒र्ब्रह्मा॑ शि॒वो मे॑-ऽस्तु सदाशि॒वोम् ॥ 9॥",
+      "translit": "Īśānassarvavidyānāmīśvara-ssarvabhūtānāṁ |\nBrahmādhipatirbrahmaṇo-’dhipatirbrahmā śivo me-’stu sadāśivom || 9 ||"
+    },
+    {
+      "label": "Passage 234",
+      "text": "ॐ\nशि॒वो नामा॑सि॒ स्वधि॑तिस्ते पि॒ता नम॑स्ते अस्तु॒ मा मा॑ हिग्ंसीः ।\nनिव॑र्तयाम्यायु॑षे॒-ऽन्नाद्या॑य॒ प्रजन॑नाय रा॒यस्पोषा॑य सुप्रजा॒स्त्वाय॑ सु॒वीर्या॑य ॥ 10॥",
+      "translit": "Oṁ\nŚivo nāmāsi svadhitiste pitā namaste astu mā mā higṁsīḥ |\nNivartayāmyāyuṣe-’nnādyāya prajananāya rāyaspoṣāya suprajāstvāya suvīryāya || 10 ||"
+    },
+    {
+      "label": "Passage 235",
+      "text": "ॐ\nविश्वा॑नि देव सवितर्दुरि॒तानि॒ परासुव ।\nयद्भ॒द्र-न्तन्न॒ आसुव ॥ 11॥",
+      "translit": "Oṁ\nViśvāni deva savitarduritāni parāsuva |\nYadbhadra-ntanna āsuva || 11 ||"
+    },
+    {
+      "label": "Passage 236",
+      "text": "ॐ\nद्यौ-श्शान्ति॑र॒न्तरि॑क्ष॒ग्ं शान्तिः॑ पृथि॒वी शान्ति॒राप॒-श्शान्ति॒रोष॑धय॒-श्शान्तिः॑ ।\nवन॒स्पत॑य॒-श्शान्ति॒र्विश्वे॑दे॒वा-श्शान्ति॒र्ब्रह्म॒ शान्ति॒-स्सर्व॒ग्ं शान्ति॒-श्शान्ति॑रे॒व शान्ति॒-स्सा मा॒ शान्ति॑रेधि ॥ 12॥",
+      "translit": "Oṁ\nDyau-śśāntirantarikṣagṁ śāntiḥ pṛthivī śāntirāpa-śśāntiroṣadhaya-śśāntiḥ |\nVanaspataya-śśāntirviśvedevā-śśāntirbrahma śānti-ssarvagṁ śānti-śśāntireva śānti-ssā mā śāntiredhi || 12 ||"
+    },
+    {
+      "label": "Passage 237",
+      "text": "ॐ\nसर्वेषां-वाँ एष वेदानाग्ंरसो यत्सामः ।\nसर्वेषामेवैनमेतद् वेदानाग्ं रसेनाभिषिञ्चति ॥ 13॥",
+      "translit": "Oṁ\nSarveṣāṁ-vām̐ eṣa vedānāgṁraso yatsāmaḥ |\nSarveṣāmevainametad vedānāgṁ rasenābhiṣiñcati || 13 ||"
+    },
+    {
+      "label": "Passage 238",
+      "text": "ॐ\nशान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥\nअनेन श्री रुद्राभिषेककर्मणा श्री भवानीशङ्कर महारुद्राः प्रीयता-न्न मम ।",
+      "translit": "Oṁ\nŚānti-śśānti-śśāntiḥ ||\nAnena śrī rudrābhiṣekakarmaṇā śrī bhavānīśaṅkara mahārudrāḥ prīyatā-nna mama |"
+    },
+    {
+      "label": "Passage 239",
+      "text": "इति श्रीशुक्लयजुर्वेदीय रुद्राष्टाध्यायी समाप्ता ।\n॥ ॐ साम्ब सदाशिवार्पणमस्तु ॥",
+      "translit": "Iti śrīśuklayajurvedīya rudrāṣṭādhyāyī samāptā |\n|| oṁ sāmba sadāśivārpaṇamastu ||"
+    }
+  ]
+}

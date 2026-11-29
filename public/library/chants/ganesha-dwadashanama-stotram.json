@@ -1,0 +1,51 @@
+{
+  "id": "ganesha-dwadashanama-stotram",
+  "slug": "ganesha-dwadashanama-stotram",
+  "title": "Ganesha Dwadashanama Stotram",
+  "sanskritTitle": "गणेश द्वादशनाम स्तोत्रम्",
+  "deity": "Lord Ganesha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम् ।\nप्रसन्नवदनं ध्यायेत्सर्वविघ्नोपशान्तयेः ॥ 1 ॥",
+      "translit": "Śuklāmbaradharaṁ viṣṇuṁ śaśivarṇaṁ caturbhujam |\nPrasannavadanaṁ dhyāyetsarvavighnopaśāntayeḥ || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अभीप्सितार्थ सिध्यर्थं पूजितो यः सुरासुरैः ।\nसर्वविघ्नहरस्तस्मै गणाधिपतये नमः ॥ 2 ॥",
+      "translit": "Abhīpsitārtha sidhyarthaṁ pūjito yaḥ surāsuraiḥ |\nSarvavighnaharastasmai gaṇādhipataye namaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "गणानामधिपश्चण्डो गजवक्त्रस्त्रिलोचनः ।\nप्रसन्नो भव मे नित्यं वरदातर्विनायक ॥ 3 ॥",
+      "translit": "Gaṇānāmadhipaścaṇḍo gajavaktrastrilocanaḥ |\nPrasanno bhava me nityaṁ varadātarvināyaka || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सुमुखश्चैकदन्तश्च कपिलो गजकर्णकः ।\nलम्बोदरश्च विकटो विघ्ननाशो विनायकः ॥ 4 ॥",
+      "translit": "Sumukhaścaikadantaśca kapilo gajakarṇakaḥ |\nLambodaraśca vikaṭo vighnanāśo vināyakaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "धूम्रकेतुर्गणाध्यक्षो फालचन्द्रो गजाननः ।\nद्वादशैतानि नामानि गणेशस्य तु यः पठेत् ॥ 5 ॥",
+      "translit": "Dhūmraketurgaṇādhyakṣo phālacandro gajānanaḥ |\nDvādaśaitāni nāmāni gaṇeśasya tu yaḥ paṭhet || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "विद्यार्थी लभते विद्यां धनार्थी विपुलं धनम् ।\nइष्टकामं तु कामार्थी धर्मार्थी मोक्षमक्षयम् ॥ 6 ॥",
+      "translit": "Vidyārthī labhate vidyāṁ dhanārthī vipulaṁ dhanam |\nIṣṭakāmaṁ tu kāmārthī dharmārthī mokṣamakṣayam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "विध्यारम्भे विवाहे च प्रवेशे निर्गमे तथा ।\nसङ्ग्रामे सङ्कटे चैव विघ्नस्तस्य न जायते ॥ 7 ॥",
+      "translit": "Vidhyārambhe vivāhe ca praveśe nirgame tathā |\nSaṅgrāme saṅkaṭe caiva vighnastasya na jāyate || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "॥ इति मुद्गलपुराणोक्तं श्रीगणेशद्वादशनामस्तोत्रं सम्पूर्णम् ॥",
+      "translit": "|| iti mudgalapurāṇoktaṁ śrīgaṇeśadvādaśanāmastotraṁ sampūrṇam ||"
+    }
+  ]
+}

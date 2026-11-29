@@ -1,0 +1,156 @@
+{
+  "slug": "ashtavakra-gita",
+  "number": 9,
+  "sanskritLabel": "प्रकरण 9",
+  "subtitle": "Indifference",
+  "title": "Nirveda — Indifference",
+  "slokaRange": "Verses 1–8",
+  "summary": "He further affirms that knowledge dawns only when the pairs of opposites are renounced and that destruction of vasanas (desires etc) is the destruction of samsara (world) and that alone is the true state of being.",
+  "audioUrl": "https://archive.org/download/ashtaavakra-gita/ASHTAAVAKRA%20GITA%201%20to%2017.mp3",
+  "audioDurationSec": 2362,
+  "chapterStartSec": 1110,
+  "chapterEndSec": 1233.8,
+  "hindiAudioUrl": "https://archive.org/download/AshtavakraGitaHindiAudiobook/Adhyaay%2004%20to%2009.mp3",
+  "hindiAudioDurationSec": 648,
+  "hindiStartSec": 486.9,
+  "hindiEndSec": 647.7,
+  "hindiLabel": "Adhyaay 9",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "अष्टावक्र उवाच ",
+        "कृताकृते च द्वन्द्वानि",
+        "कदा शान्तानि कस्य वा।",
+        "एवं ज्ञात्वेह निर्वेदाद् भव",
+        "त्यागपरोऽव्रती॥"
+      ],
+      "iast": [
+        "asht'aavakra uvaacha ",
+        "kritaakrite cha dvandvaani",
+        "kadaa shaantaani kasya vaa.",
+        "evam jnyaatveha nirvedaad bhava",
+        "tyaagaparo'vratee.."
+      ],
+      "translation": "Ashtavakra said: Knowing when the dualism of things done and undone has been put to rest, or the person for whom they occur has, then you can here and now go beyond renunciation and obligations by indifference to such things.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "कस्यापि तात धन्यस्य लोकचेष्टावलोकनात्।",
+        "जीवितेच्छा बुभुक्षा च",
+        "बुभुत्सोपशमं गताः॥"
+      ],
+      "iast": [
+        "kasyaapi taata dhanyasya lokachesht'aavalokanaat.",
+        "yeevitechchhaa bubhukshaa cha",
+        "bubhutsopashamam gataah.."
+      ],
+      "translation": "Rare indeed, my son, is the lucky man whose observation of the world’s behaviour has led to the extinction of his thirst for living, thirst for pleasure, and thirst for knowledge.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "अनित्यं सर्वमेवेदं",
+        "तापत्रयदूषितं।",
+        "असारं निन्दितं हेयमि-",
+        "ति निश्चित्य शाम्यति॥"
+      ],
+      "iast": [
+        "anityam sarvamevedam",
+        "taapatrayadooshitam.",
+        "asaaram ninditam heyami-",
+        "ti nishchitya shaamyati.."
+      ],
+      "translation": "All this is transient and spoiled by the three sorts of pain. Knowing it to be insubstantial, ignoble, and fit only for rejection, one attains peace.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "कोऽसौ कालो वयः किं वा",
+        "यत्र द्वन्द्वानि नो नृणां।",
+        "तान्युपेक्ष्य यथाप्राप्तवर्ती",
+        "सिद्धिमवाप्नुयात्॥"
+      ],
+      "iast": [
+        "ko'sau kaalo vayah kim vaa",
+        "yatra dvandvaani no nrinaam.",
+        "taanyupekshya yathaapraaptavartee",
+        "siddhimavaapnuyaat.."
+      ],
+      "translation": "When was that age or time of life when the dualism of extremes did not exist for men? Abandoning them, a person who is happy to take whatever comes attains perfection.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 5,
+      "devanagari": [
+        "नाना मतं महर्षीणां",
+        "साधूनां योगिनां तथा।",
+        "दृष्ट्वा निर्वेदमापन्नः",
+        "को न शाम्यति मानवः॥"
+      ],
+      "iast": [
+        "naanaa matam maharsheenaam",
+        "saadhoonaam yoginaam tathaa.",
+        "drisht'vaa nirvedamaapannah",
+        "ko na shaamyati maanavah.."
+      ],
+      "translation": "Who does not end up with indifference to such things and attain peace when he has seen the differences of opinions among the great sages, saints, and yogis?",
+      "translator": "John Richards"
+    },
+    {
+      "n": 6,
+      "devanagari": [
+        "कृत्वा मूर्तिपरिज्ञानं",
+        "चैतन्यस्य न किं गुरुः।",
+        "निर्वेदसमतायुक्त्या",
+        "यस्तारयति संसृतेः॥"
+      ],
+      "iast": [
+        "kritvaa moortiparijnyaanam",
+        "chaitanyasya na kim guruh.",
+        "nirvedasamataayuktyaa",
+        "yastaarayati samsriteh.."
+      ],
+      "translation": "Is he not a guru who, endowed with dispassion and equanimity, achieves full knowledge of the nature of consciousness, and leads others out of samsara?",
+      "translator": "John Richards"
+    },
+    {
+      "n": 7,
+      "devanagari": [
+        "पश्य भूतविकारांस्त्वं",
+        "भूतमात्रान् यथार्थतः।",
+        "तत्क्षणाद् बन्धनिर्मुक्तः",
+        "स्वरूपस्थो भविष्यसि॥"
+      ],
+      "iast": [
+        "pashya bhootavikaaraamstvam",
+        "bhootamaatraan yathaarthatah.",
+        "tatkshanaad bandhanirmuktah",
+        "svaroopastho bhavishyasi.."
+      ],
+      "translation": "If you would just see the transformations of the elements as nothing more than the elements, then you would immediately be freed from all bonds and established in your own nature.",
+      "translator": "John Richards"
+    },
+    {
+      "n": 8,
+      "devanagari": [
+        "वासना एव संसार इति",
+        "सर्वा विमुंच ताः।",
+        "तत्त्यागो वासनात्यागा-",
+        "त्स्थितिरद्य यथा तथा॥"
+      ],
+      "iast": [
+        "vaasanaa eva samsaara iti",
+        "sarvaa vimuncha taah.",
+        "tattyaago vaasanaatyaagaa-",
+        "tsthitiradya yathaa tathaa.."
+      ],
+      "translation": "One’s desires are samsara. Knowing this, abandon them. The renunciation of them is the renunciation of it. Now you can remain as you are.",
+      "translator": "John Richards"
+    }
+  ]
+}

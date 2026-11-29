@@ -1,0 +1,61 @@
+{
+  "id": "ratri-suktam",
+  "slug": "ratri-suktam",
+  "title": "Ratri Suktam",
+  "sanskritTitle": "रात्रि सूक्तम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(ऋ.10.127)",
+      "translit": "(ṛ.10.127)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अस्य श्री रात्रीति सूक्तस्य कुशिक ऋषिः रात्रिर्देवता, गायत्रीच्छन्दः,\nश्रीजगदम्बा प्रीत्यर्थे सप्तशतीपाठादौ जपे विनियोगः ।",
+      "translit": "Asya śrī rātrīti sūktasya kuśika ṛṣiḥ rātrirdevatā, gāyatrīcchandaḥ,\nŚrījagadambā prītyarthe saptaśatīpāṭhādau jape viniyogaḥ |"
+    },
+    {
+      "label": "Passage 3",
+      "text": "रात्री॒ व्य॑ख्यदाय॒ती पु॑रु॒त्रा दे॒व्य॒1॑क्षभिः॑ ।\nविश्वा॒ अधि॒ श्रियो॑-ऽधित ॥ 1",
+      "translit": "Rātrī vyakhyadāyatī purutrā devya1kṣabhiḥ |\nViśvā adhi śriyo-’dhita || 1"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ओर्व॑प्रा॒ अम॑र्त्या नि॒वतो॑ दे॒व्यु॒1॑द्वतः॑ ।\nज्योति॑षा बाधते॒ तमः॑ ॥ 2",
+      "translit": "Orvaprā amartyā nivato devyu1dvataḥ |\nJyotiṣā bādhate tamaḥ || 2"
+    },
+    {
+      "label": "Passage 5",
+      "text": "निरु॒ स्वसा॑रमस्कृतो॒षस॑-न्दे॒व्या॑य॒ती ।\nअपेदु॑ हासते॒ तमः॑ ॥ 3",
+      "translit": "Niru svasāramaskṛtoṣasa-ndevyāyatī |\nApedu hāsate tamaḥ || 3"
+    },
+    {
+      "label": "Passage 6",
+      "text": "सा नो॑ अ॒द्य यस्या॑ व॒य-न्नि ते॒ याम॒न्नवि॑क्ष्महि ।\nवृ॒क्षे न व॑स॒तिं-वँयः॑ ॥ 4",
+      "translit": "Sā no adya yasyā vaya-nni te yāmannavikṣmahi |\nVṛkṣe na vasatiṁ-vam̐yaḥ || 4"
+    },
+    {
+      "label": "Passage 7",
+      "text": "नि ग्रामा॑सो अविक्षत॒ नि प॒द्वन्तो॒ नि प॒क्षिणः॑ ।\nनि श्ये॒नास॑श्चिद॒र्थिनः॑ ॥ 5",
+      "translit": "Ni grāmāso avikṣata ni padvanto ni pakṣiṇaḥ |\nNi śyenāsaścidarthinaḥ || 5"
+    },
+    {
+      "label": "Passage 8",
+      "text": "या॒वया॑ वृ॒क्यं॒1॑ वृकं॑-यँ॒वय॑ स्ते॒नमू॑र्म्ये ।\nअथा॑ न-स्सु॒तरा॑ भव ॥ 6",
+      "translit": "Yāvayā vṛkyaṁ1 vṛkaṁ-yam̐vaya stenamūrmye |\nAthā na-ssutarā bhava || 6"
+    },
+    {
+      "label": "Passage 9",
+      "text": "उप॑ मा॒ पेपि॑श॒त्तमः॑ कृ॒ष्णं-व्यँ॑क्तमस्थित ।\nउष॑ ऋ॒णेव॑ यातय ॥ 7",
+      "translit": "Upa mā pepiśattamaḥ kṛṣṇaṁ-vyam̐ktamasthita |\nUṣa ṛṇeva yātaya || 7"
+    },
+    {
+      "label": "Passage 10",
+      "text": "उप॑ ते॒ गा इ॒वाक॑रं-वृँणी॒ष्व दु॑हितर्दिवः ।\nरात्रि॒ स्तोम॒-न्न जि॒ग्युषे॑ ॥ 8",
+      "translit": "Upa te gā ivākaraṁ-vṛm̐ṇīṣva duhitardivaḥ |\nRātri stoma-nna jigyuṣe || 8"
+    }
+  ]
+}

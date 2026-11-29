@@ -1,0 +1,56 @@
+{
+  "id": "rahu-kavacham",
+  "slug": "rahu-kavacham",
+  "title": "Rahu Kavacham",
+  "sanskritTitle": "राहु कवचम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ध्यानम्\nप्रणमामि सदा राहुं शूर्पाकारं किरीटिनम् ।\nसैंहिकेयं करालास्यं लोकानामभयप्रदम् ॥ 1॥",
+      "translit": "Dhyānam\nPraṇamāmi sadā rāhuṁ śūrpākāraṁ kirīṭinam |\nSaiṁhikeyaṁ karālāsyaṁ lokānāmabhayapradam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "। अथ राहु कवचम् ।",
+      "translit": "| atha rāhu kavacam |"
+    },
+    {
+      "label": "Passage 3",
+      "text": "नीलाम्बरः शिरः पातु ललाटं लोकवन्दितः ।\nचक्षुषी पातु मे राहुः श्रोत्रे त्वर्धशरिरवान् ॥ 2॥",
+      "translit": "Nīlāmbaraḥ śiraḥ pātu lalāṭaṁ lokavanditaḥ |\nCakṣuṣī pātu me rāhuḥ śrotre tvardhaśariravān || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "नासिकां मे धूम्रवर्णः शूलपाणिर्मुखं मम ।\nजिह्वां मे सिंहिकासूनुः कण्ठं मे कठिनाङ्घ्रिकः ॥ 3॥",
+      "translit": "Nāsikāṁ me dhūmravarṇaḥ śūlapāṇirmukhaṁ mama |\nJihvāṁ me siṁhikāsūnuḥ kaṇṭhaṁ me kaṭhināṅghrikaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "भुजङ्गेशो भुजौ पातु नीलमाल्याम्बरः करौ ।\nपातु वक्षःस्थलं मन्त्री पातु कुक्षिं विधुन्तुदः ॥ 4॥",
+      "translit": "Bhujaṅgeśo bhujau pātu nīlamālyāmbaraḥ karau |\nPātu vakṣaḥsthalaṁ mantrī pātu kukṣiṁ vidhuntudaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "कटिं मे विकटः पातु ऊरू मे सुरपूजितः ।\nस्वर्भानुर्जानुनी पातु जङ्घे मे पातु जाड्यहा ॥ 5॥",
+      "translit": "Kaṭiṁ me vikaṭaḥ pātu ūrū me surapūjitaḥ |\nSvarbhānurjānunī pātu jaṅghe me pātu jāḍyahā || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "गुल्फौ ग्रहपतिः पातु पादौ मे भीषणाकृतिः ।\nसर्वाण्यङ्गानि मे पातु नीलचन्दनभूषणः ॥ 6॥",
+      "translit": "Gulphau grahapatiḥ pātu pādau me bhīṣaṇākṛtiḥ |\nSarvāṇyaṅgāni me pātu nīlacandanabhūṣaṇaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "फलश्रुतिः\nराहोरिदं कवचमृद्धिदवस्तुदं यो\nभक्त्या पठत्यनुदिनं नियतः शुचिः सन् ।\nप्राप्नोति कीर्तिमतुलां श्रियमृद्धि-\nमायुरारोग्यमात्मविजयं च हि तत्प्रसादात् ॥ 7॥",
+      "translit": "Phalaśrutiḥ\nRāhoridaṁ kavacamṛddhidavastudaṁ yo\nBhaktyā paṭhatyanudinaṁ niyataḥ śuciḥ san |\nPrāpnoti kīrtimatulāṁ śriyamṛddhi-\nMāyurārogyamātmavijayaṁ ca hi tatprasādāt || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "॥ इति श्रीमहाभारते धृतराष्ट्रसञ्जयसंवादे द्रोणपर्वणि राहुकवचं सम्पूर्णम् ॥",
+      "translit": "|| iti śrīmahābhārate dhṛtarāṣṭrasañjayasaṁvāde droṇaparvaṇi rāhukavacaṁ sampūrṇam ||"
+    }
+  ]
+}

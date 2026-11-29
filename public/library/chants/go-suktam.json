@@ -1,0 +1,61 @@
+{
+  "id": "go-suktam",
+  "slug": "go-suktam",
+  "title": "Go Suktam",
+  "sanskritTitle": "गो सूक्तम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(ऋ.6.28.1)",
+      "translit": "(ṛ.6.28.1)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "आ गावो॑ अग्मन्नु॒त भ॒द्रम॑क्र॒न्त्सीद॑न्तु गो॒ष्ठे र॒णय॑न्त्व॒स्मे ।\nप्र॒जाव॑तीः पुरु॒रुपा॑ इ॒ह स्यु॒रिन्द्रा॑य पू॒र्वीरु॒षसो॒ दुहा॑नाः ॥ 1",
+      "translit": "Ā gāvo agmannuta bhadramakrantsīdantu goṣṭhe raṇayantvasme |\nPrajāvatīḥ pururupā iha syurindrāya pūrvīruṣaso duhānāḥ || 1"
+    },
+    {
+      "label": "Passage 3",
+      "text": "इन्द्रो॒ यज्व॑ने पृण॒ते च॑ शिक्ष॒त्युपेद्द॑दाति॒ न स्व-म्मा॑षुयति ।\nभूयो॑भूयो र॒यिमिद॑स्य व॒र्धय॒न्नभि॑न्ने खि॒ल्ये नि द॑धाति देव॒युम् ॥ 2",
+      "translit": "Indro yajvane pṛṇate ca śikṣatyupeddadāti na sva-mmāṣuyati |\nBhūyobhūyo rayimidasya vardhayannabhinne khilye ni dadhāti devayum || 2"
+    },
+    {
+      "label": "Passage 4",
+      "text": "न ता न॑शन्ति॒ न द॑भाति॒ तस्क॑रो॒ नासा॑मामि॒त्रो व्यथि॒रा द॑धर्​षति ।\nदे॒वांश्च॒ याभि॒र्यज॑ते॒ ददा॑ति च॒ ज्योगित्ताभिः॑ सचते॒ गोप॑ति-स्स॒ह ॥ 3",
+      "translit": "Na tā naśanti na dabhāti taskaro nāsāmāmitro vyathirā dadharṣati |\nDevāṁśca yābhiryajate dadāti ca jyogittābhiḥ sacate gopati-ssaha || 3"
+    },
+    {
+      "label": "Passage 5",
+      "text": "न ता अर्वा॑ रे॒णुक॑काटो अश्नुते॒ न सं॑स्कृत॒त्रमुप॑ यन्ति॒ ता अ॒भि ।\nउ॒रु॒गा॒यमभ॑य॒-न्तस्य॒ ता अनु॒ गावो॒ मर्त॑स्य॒ वि च॑रन्ति॒ यज्व॑नः ॥ 4",
+      "translit": "Na tā arvā reṇukakāṭo aśnute na saṁskṛtatramupa yanti tā abhi |\nUrugāyamabhaya-ntasya tā anu gāvo martasya vi caranti yajvanaḥ || 4"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गावो॒ भगो॒ गाव॒ इन्द्रो॑ म अच्छा॒-न्गाव॒-स्सोम॑स्य प्रथ॒मस्य॑ भ॒क्षः ।\nइ॒मा या गाव॒-स्स ज॑नास॒ इन्द्र॑ इ॒च्छामीद्धृ॒दा मन॑सा चि॒दिन्द्र॑म् ॥ 5",
+      "translit": "Gāvo bhago gāva indro ma acchā-ngāva-ssomasya prathamasya bhakṣaḥ |\nImā yā gāva-ssa janāsa indra icchāmīddhṛdā manasā cidindram || 5"
+    },
+    {
+      "label": "Passage 7",
+      "text": "यू॒य-ङ्गा॑वो मेदयथा कृ॒श-ञ्चि॑दश्री॒र-ञ्चि॑त्कृणुथा सु॒प्रती॑कम् ।\nभ॒द्र-ङ्गृ॒ह-ङ्कृ॑णुथ भद्रवाचो बृ॒हद्वो॒ वय॑ उच्यते स॒भासु॑ ॥ 6",
+      "translit": "Yūya-ṅgāvo medayathā kṛśa-ñcidaśrīra-ñcitkṛṇuthā supratīkam |\nBhadra-ṅgṛha-ṅkṛṇutha bhadravāco bṛhadvo vaya ucyate sabhāsu || 6"
+    },
+    {
+      "label": "Passage 8",
+      "text": "प्र॒जाव॑ती-स्सू॒यव॑सं रि॒शन्तीः॑ शु॒द्धा अ॒प-स्सु॑प्रपा॒णे पिब॑न्तीः ।\nमा वः॑ स्ते॒न ई॑शत॒ माघशं॑सः॒ परि॑ वो हे॒ति रु॒द्रस्य॑ वृज्याः ॥ 7",
+      "translit": "Prajāvatī-ssūyavasaṁ riśantīḥ śuddhā apa-ssuprapāṇe pibantīḥ |\nMā vaḥ stena īśata māghaśaṁsaḥ pari vo heti rudrasya vṛjyāḥ || 7"
+    },
+    {
+      "label": "Passage 9",
+      "text": "उपे॒दमु॑प॒पर्च॑नमा॒सु गोषूप॑ पृच्यताम् ।\nउप॑ ऋष॒भस्य॒ रेत॒स्युपे॑न्द्र॒ तव॑ वी॒र्ये॑ ॥ 8",
+      "translit": "Upedamupaparcanamāsu goṣūpa pṛcyatām |\nUpa ṛṣabhasya retasyupendra tava vīrye || 8"
+    },
+    {
+      "label": "Passage 10",
+      "text": "ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ ||"
+    }
+  ]
+}

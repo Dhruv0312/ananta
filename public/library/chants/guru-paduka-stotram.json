@@ -1,0 +1,56 @@
+{
+  "id": "guru-paduka-stotram",
+  "slug": "guru-paduka-stotram",
+  "title": "Guru Paduka Stotram",
+  "sanskritTitle": "गुरु पादुका स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अनन्तसंसार-समुद्रतार-\nनौकायिताभ्यां गुरुभक्तिदाभ्याम् ।\nवैराग्यसाम्राज्यद-पूजनाभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 1 ॥",
+      "translit": "Anantasaṁsāra-samudratāra-\nNaukāyitābhyāṁ gurubhaktidābhyām |\nVairāgyasāmrājyada-pūjanābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "कवित्ववाराशि-निशाकराभ्यां\nदौर्भाग्य-दावाम्बुद-मालिकाभ्याम् ।\nदूरीकृतानम्र-विपत्तिताभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 2 ॥",
+      "translit": "Kavitvavārāśi-niśākarābhyāṁ\nDaurbhāgya-dāvāmbuda-mālikābhyām |\nDūrīkṛtānamra-vipattitābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "नता ययोः श्रीपतितां समीयुः\nकदाचिदप्याशु दरिद्रवर्याः ।\nमूकाश्च वाचस्पतितां हि ताभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 3 ॥",
+      "translit": "Natā yayoḥ śrīpatitāṁ samīyuḥ\nKadācidapyāśu daridravaryāḥ |\nMūkāśca vācaspatitāṁ hi tābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "नालीकनीकाश-पदाहृताभ्यां\nनानाविमोहादि-निवारिकाभ्याम् ।\nनमज्जनाभीष्ट-ततिप्रदाभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 4 ॥",
+      "translit": "Nālīkanīkāśa-padāhṛtābhyāṁ\nNānāvimohādi-nivārikābhyām |\nNamajjanābhīṣṭa-tatipradābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "नृपालिमौलि-व्रजरत्नकान्ति-\nसरिद्विराजज्झष-कन्यकाभ्याम् ।\nनृपत्वदाभ्यां नतलोकपङ्क्तेः\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 5 ॥",
+      "translit": "Nṛpālimauli-vrajaratnakānti-\nSaridvirājajjhaṣa-kanyakābhyām |\nNṛpatvadābhyāṁ natalokapaṅkteḥ\nNamo namaḥ śrīgurupādukābhyām || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "पापान्धकारार्क-परम्पराभ्यां\nतापत्रयाहीन्द्र-खगेश्वराभ्याम् ।\nजाड्याब्धि-संशोषण-वाडवाभ्याम्\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 6 ॥",
+      "translit": "Pāpāndhakārārka-paramparābhyāṁ\nTāpatrayāhīndra-khageśvarābhyām |\nJāḍyābdhi-saṁśoṣaṇa-vāḍavābhyām\nNamo namaḥ śrīgurupādukābhyām || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "शमादिषट्कप्रद-वैभवाभ्यां\nसमाधिदान-व्रतदीक्षिताभ्याम् ।\nरमाधवाङ्घ्रि-स्थिरभक्तिदाभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 7 ॥",
+      "translit": "Śamādiṣaṭkaprada-vaibhavābhyāṁ\nSamādhidāna-vratadīkṣitābhyām |\nRamādhavāṅghri-sthirabhaktidābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "स्वार्चापराणा-मखिलेष्टदाभ्यां\nस्वाहासहायाक्ष-धुरन्धराभ्याम् ।\nस्वान्ताच्छभाव-प्रदपूजनाभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 8 ॥",
+      "translit": "Svārcāparāṇā-makhileṣṭadābhyāṁ\nSvāhāsahāyākṣa-dhurandharābhyām |\nSvāntācchabhāva-pradapūjanābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "कामादिसर्प-व्रजगारुडाभ्यां\nविवेकवैराग्य-निधिप्रदाभ्याम् ।\nबोधप्रदाभ्यां द्रुतमोक्षदाभ्यां\nनमो नमः श्रीगुरुपादुकाभ्याम् ॥ 9 ॥",
+      "translit": "Kāmādisarpa-vrajagāruḍābhyāṁ\nVivekavairāgya-nidhipradābhyām |\nBodhapradābhyāṁ drutamokṣadābhyāṁ\nNamo namaḥ śrīgurupādukābhyām || 9 ||"
+    }
+  ]
+}

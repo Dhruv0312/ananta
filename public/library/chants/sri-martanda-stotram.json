@@ -1,0 +1,41 @@
+{
+  "id": "sri-martanda-stotram",
+  "slug": "sri-martanda-stotram",
+  "title": "Sri Martanda Stotram",
+  "sanskritTitle": "श्री मार्ताण्ड स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "गाढान्धकारहरणाय जगद्धिताय\nज्योतिर्मयाय परमेश्वरलोचनाय ।\nमन्देहदैत्यभुजगर्वविभञ्जनाय\nसूर्याय तीव्रकिरणाय नमो नमस्ते ॥ 1 ॥",
+      "translit": "Gāḍhāndhakāraharaṇāya jagaddhitāya\nJyotirmayāya parameśvaralocanāya |\nMandehadaityabhujagarvavibhañjanāya\nSūryāya tīvrakiraṇāya namo namaste || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "छायाप्रियाय मणिकुण्डलमण्डिताय\nसुरोत्तमाय सरसीरुहबान्धवाय ।\nसौवर्णरत्नमकुटाय विकर्तनाय\nसूर्याय तीव्रकिरणाय नमो नमस्ते ॥ 2 ॥",
+      "translit": "Chāyāpriyāya maṇikuṇḍalamaṇḍitāya\nSurottamāya sarasīruhabāndhavāya |\nSauvarṇaratnamakuṭāya vikartanāya\nSūryāya tīvrakiraṇāya namo namaste || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सञ्ज्ञावधूहृदयपङ्कजषट्पदाय\nगौरीशपङ्कजभवाच्युतविग्रहाय ।\nलोकेक्षणाय तपनाय दिवाकराय\nसूर्याय तीव्रकिरणाय नमो नमस्ते ॥ 3 ॥",
+      "translit": "Sañjñāvadhūhṛdayapaṅkajaṣaṭpadāya\nGaurīśapaṅkajabhavācyutavigrahāya |\nLokekṣaṇāya tapanāya divākarāya\nSūryāya tīvrakiraṇāya namo namaste || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सप्ताश्वबद्धशकटाय ग्रहाधिपाय\nरक्ताम्बराय शरणागतवत्सलाय ।\nजाम्बूनदाम्बुजकराय दिनेश्वराय\nसूर्याय तीव्रकिरणाय नमो नमस्ते ॥ 4 ॥",
+      "translit": "Saptāśvabaddhaśakaṭāya grahādhipāya\nRaktāmbarāya śaraṇāgatavatsalāya |\nJāmbūnadāmbujakarāya dineśvarāya\nSūryāya tīvrakiraṇāya namo namaste || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "आम्नायभारभरणाय जलप्रदाय\nतोयापहाय करुणामृतसागराय ।\nनारायणाय विविधामरवन्दिताय\nसूर्याय तीव्रकिरणाय नमो नमस्ते ॥ 5 ॥",
+      "translit": "Āmnāyabhārabharaṇāya jalapradāya\nToyāpahāya karuṇāmṛtasāgarāya |\nNārāyaṇāya vividhāmaravanditāya\nSūryāya tīvrakiraṇāya namo namaste || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "इति श्री मार्ताण्ड स्तोत्रम् ॥",
+      "translit": "Iti śrī mārtāṇḍa stotram ||"
+    }
+  ]
+}

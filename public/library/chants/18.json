@@ -1,0 +1,16 @@
+{
+  "id": "18",
+  "slug": "shanti-mantra-asato-ma-sadgamaya",
+  "title": "Shanti Mantra (Asato Ma Sadgamaya)",
+  "deity": "Universal Peace",
+  "tradition": "Vedic",
+  "sourceBadge": "Brihadaranyaka Upanishad",
+  "stanzas": [
+    {
+      "label": "Mūla Mantra",
+      "text": "ॐ असतो मा सद्गमय। तमसो मा ज्योतिर्गमय। मृत्योर्मामृतं गमय। ॐ शान्तिः शान्तिः शान्तिः॥",
+      "translit": "Om Asato Ma Sadgamaya | Tamaso Ma Jyotirgamaya | Mrityorma Amritam Gamaya | Om Shantih Shantih Shantih ||",
+      "meaning": "Lead us from the unreal to the Real; from darkness to Light; from mortality to Immortality. Peace, peace, peace."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "sri-hayagriva-sampada-stotram",
+  "slug": "sri-hayagriva-sampada-stotram",
+  "title": "Sri Hayagriva Sampada Stotram",
+  "sanskritTitle": "श्री हयग्रीव सम्पदा स्तोत्रम्",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ज्ञानानन्दमयं देवं निर्मलस्फटिकाकृतिं\nआधारं सर्वविद्यानां हयग्रीवमुपास्महे ॥1॥",
+      "translit": "Jñānānandamayaṁ devaṁ nirmalasphaṭikākṛtiṁ\nĀdhāraṁ sarvavidyānāṁ hayagrīvamupāsmahe || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "हयग्रीव हयग्रीव हयग्रीवेति वादिनम् ।\nनरं मुञ्चन्ति पापानि दरिद्रमिव योषितः ॥ 1॥",
+      "translit": "Hayagrīva hayagrīva hayagrīveti vādinam |\nNaraṁ muñcanti pāpāni daridramiva yoṣitaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "हयग्रीव हयग्रीव हयग्रीवेति यो वदेत् ।\nतस्य निस्सरते वाणी जह्नुकन्या प्रवाहवत् ॥ 2॥",
+      "translit": "Hayagrīva hayagrīva hayagrīveti yo vadet |\nTasya nissarate vāṇī jahnukanyā pravāhavat || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "हयग्रीव हयग्रीव हयग्रीवेति यो ध्वनिः ।\nविशोभते स वैकुण्ठ कवाटोद्घाटनक्षमः ॥ 3॥",
+      "translit": "Hayagrīva hayagrīva hayagrīveti yo dhvaniḥ |\nViśobhate sa vaikuṇṭha kavāṭodghāṭanakṣamaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "श्लोकत्रयमिदं पुण्यं हयग्रीवपदाङ्कितम्\nवादिराजयतिप्रोक्तं पठतां सम्पदां पदम् ॥ 4॥",
+      "translit": "Ślokatrayamidaṁ puṇyaṁ hayagrīvapadāṅkitam\nVādirājayatiproktaṁ paṭhatāṁ sampadāṁ padam || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "॥ इति श्रीमद्वादिराजपूज्यचरणविरचितं हयग्रीवसम्पदास्तोत्रं सम्पूर्णम् ॥",
+      "translit": "|| iti śrīmadvādirājapūjyacaraṇaviracitaṁ hayagrīvasampadāstotraṁ sampūrṇam ||"
+    }
+  ]
+}

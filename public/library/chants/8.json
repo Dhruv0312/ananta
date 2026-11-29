@@ -1,0 +1,1233 @@
+{
+  "id": "8",
+  "slug": "vishnu-sahasranamam",
+  "title": "Vishnu Sahasranamam",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Mahabharata",
+  "stanzas": [
+    {
+      "text": "शुक्लाम्बरधरं विष्णुं शशिवर्णं चतुर्भुजम्।\nप्रसन्नवदनं ध्यायेत् सर्वविघ्नोपशान्तये॥१॥",
+      "translit": "Śuklāmbaradharaṁ viṣṇuṁ śaśivarṇaṁ caturbhujam |\nPrasannavadanaṁ dhyāyet sarvavighnopaśāntaye || 1 ||",
+      "label": "Dhyānam 1 · Śuklāmbaradharam",
+      "section": "I · Dhyānam & Pūrvapīṭhikā",
+      "meaning": "Meditate upon all-pervading Vishnu, clad in pure white radiance, luminous as the moon, four-armed and serene of countenance, for the pacification of all obstacles."
+    },
+    {
+      "text": "यस्य द्विरदवक्त्राद्याः पारिषद्याः परः शतम्।\nविघ्नं निघ्नन्ति सततं विष्वक्सेनं तमाश्रये॥२॥",
+      "translit": "Yasya dviradavaktrādyāḥ pāriṣadyāḥ paraḥ śatam |\nVighnaṁ nighnanti satataṁ viṣvaksenaṁ tamāśraye || 2 ||",
+      "label": "Pūrvapīṭhikā 2",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "व्यासं वसिष्ठनप्तारं शक्तेः पौत्रमकल्मषम्।\nपराशरात्मजं वन्दे शुकतातं तपोनिधिम्॥३॥",
+      "translit": "Vyāsaṁ vasiṣṭhanaptāraṁ śakteḥ pautramakalmaṣam |\nParāśarātmajaṁ vande śukatātaṁ taponidhim || 3 ||",
+      "label": "Pūrvapīṭhikā 3",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "व्यासाय विष्णुरूपाय व्यासरूपाय विष्णवे।\nनमो वै ब्रह्मनिधये वासिष्ठाय नमो नमः॥४॥",
+      "translit": "Vyāsāya viṣṇurūpāya vyāsarūpāya viṣṇave |\nNamo vai brahmanidhaye vāsiṣṭhāya namo namaḥ || 4 ||",
+      "label": "Pūrvapīṭhikā 4",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "अविकाराय शुद्धाय नित्याय परमात्मने।\nसदैकरूपरूपाय विष्णवे सर्वजिष्णवे॥५॥",
+      "translit": "Avikārāya śuddhāya nityāya paramātmane |\nSadaikarūparūpāya viṣṇave sarvajiṣṇave || 5 ||",
+      "label": "Pūrvapīṭhikā 5",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "यस्य स्मरणमात्रेण जन्मसंसारबन्धनात्।\nविमुच्यते नमस्तस्मै विष्णवे प्रभविष्णवे॥६॥",
+      "translit": "Yasya smaraṇamātreṇa janmasaṁsārabandhanāt |\nVimucyate namastasmai viṣṇave prabhaviṣṇave || 6 ||",
+      "label": "Pūrvapīṭhikā 6",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "ॐ नमो विष्णवे प्रभविष्णवे।\nश्रीवैशम्पायन उवाच —\nश्रुत्वा धर्मानशेषेण पावनानि च सर्वशः।\nयुधिष्ठिरः शान्तनवं पुनरेवाभ्यभाषत॥७॥",
+      "translit": "Oṁ namo viṣṇave prabhaviṣṇave |\nŚrīvaiśampāyana uvāca —\nŚrutvā dharmānaśeṣeṇa pāvanāni ca sarvaśaḥ |\nYudhiṣṭhiraḥ śāntanavaṁ punarevābhyabhāṣata || 7 ||",
+      "label": "Pūrvapīṭhikā 7",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "युधिष्ठिर उवाच —\nकिमेकं दैवतं लोके किं वाप्येकं परायणम्।\nस्तुवन्तः कं कमर्चन्तः प्राप्नुयुर्मानवाः शुभम्॥८॥",
+      "translit": "Yudhiṣṭhira uvāca —\nKimekaṁ daivataṁ loke kiṁ vāpyekaṁ parāyaṇam |\nStuvantaḥ kaṁ kamarcantaḥ prāpnuyurmānavāḥ śubham || 8 ||",
+      "label": "Pūrvapīṭhikā 8",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "को धर्मः सर्वधर्माणां भवतः परमो मतः।\nकिं जपन्मुच्यते जन्तुर्जन्मसंसारबन्धनात्॥९॥",
+      "translit": "Ko dharmaḥ sarvadharmāṇāṁ bhavataḥ paramo mataḥ |\nKiṁ japanmucyate janturjanmasaṁsārabandhanāt || 9 ||",
+      "label": "Pūrvapīṭhikā 9",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "भीष्म उवाच —\nजगत्प्रभुं देवदेवमनन्तं पुरुषोत्तमम्।\nस्तुवन् नामसहस्रेण पुरुषः सततोत्थितः॥१०॥",
+      "translit": "Bhīṣma uvāca —\nJagatprabhuṁ devadevamanantaṁ puruṣottamam |\nStuvan nāmasahasreṇa puruṣaḥ satatotthitaḥ || 10 ||",
+      "label": "Pūrvapīṭhikā 10",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "तमेव चार्चयन्नित्यं भक्त्या पुरुषमव्ययम्।\nध्यायन् स्तुवन् नमस्यंश्च यजमानस्तमेव च॥११॥",
+      "translit": "Tameva cārcayannityaṁ bhaktyā puruṣamavyayam |\nDhyāyan stuvan namasyaṁśca yajamānastameva ca || 11 ||",
+      "label": "Pūrvapīṭhikā 11",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "अनादिनिधनं विष्णुं सर्वलोकमहेश्वरम्।\nलोकाध्यक्षं स्तुवन्नित्यं सर्वदुःखातिगो भवेत्॥१२॥",
+      "translit": "Anādinidhanaṁ viṣṇuṁ sarvalokamaheśvaram |\nLokādhyakṣaṁ stuvannityaṁ sarvaduḥkhātigo bhavet || 12 ||",
+      "label": "Pūrvapīṭhikā 12",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "ब्रह्मण्यं सर्वधर्मज्ञं लोकानां कीर्तिवर्धनम्।\nलोकनाथं महद्भूतं सर्वभूतभवोद्भवम्॥१३॥",
+      "translit": "Brahmaṇyaṁ sarvadharmajñaṁ lokānāṁ kīrtivardhanam |\nLokanāthaṁ mahadbhūtaṁ sarvabhūtabhavodbhavam || 13 ||",
+      "label": "Pūrvapīṭhikā 13",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "एष मे सर्वधर्माणां धर्मोऽधिकतमो मतः।\nयद्भक्त्या पुण्डरीकाक्षं स्तवैरर्चेन्नरः सदा॥१४॥",
+      "translit": "Eṣa me sarvadharmāṇāṁ dharmo’dhikatamo mataḥ |\nYadbhaktyā puṇḍarīkākṣaṁ stavairarcennaraḥ sadā || 14 ||",
+      "label": "Pūrvapīṭhikā 14",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "परमं यो महत्तेजः परमं यो महत्तपः।\nपरमं यो महद्ब्रह्म परमं यः परायणम्॥१५॥",
+      "translit": "Paramaṁ yo mahattejaḥ paramaṁ yo mahattapaḥ |\nParamaṁ yo mahadbrahma paramaṁ yaḥ parāyaṇam || 15 ||",
+      "label": "Pūrvapīṭhikā 15",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "पवित्राणां पवित्रं यो मङ्गलानां च मङ्गलम्।\nदैवतं दैवतानां च भूतानां योऽव्ययः पिता॥१६॥",
+      "translit": "Pavitrāṇāṁ pavitraṁ yo maṅgalānāṁ ca maṅgalam |\nDaivataṁ daivatānāṁ ca bhūtānāṁ yo’vyayaḥ pitā || 16 ||",
+      "label": "Pūrvapīṭhikā 16",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "यतः सर्वाणि भूतानि भवन्त्यादियुगागमे।\nयस्मिंश्च प्रलयं यान्ति पुनरेव युगक्षये॥१७॥",
+      "translit": "Yataḥ sarvāṇi bhūtāni bhavantyādiyugāgame |\nYasmiṁśca pralayaṁ yānti punareva yugakṣaye || 17 ||",
+      "label": "Pūrvapīṭhikā 17",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "तस्य लोकप्रधानस्य जगन्नाथस्य भूपते।\nविष्णोर्नामसहस्रं मे शृणु पापभयापहम्॥१८॥",
+      "translit": "Tasya lokapradhānasya jagannāthasya bhūpate |\nViṣṇornāmasahasraṁ me śṛṇu pāpabhayāpaham || 18 ||",
+      "label": "Pūrvapīṭhikā 18",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "यानि नामानि गौणानि विख्यातानि महात्मनः।\nऋषिभिः परिगीतानि तानि वक्ष्यामि भूतये॥१९॥",
+      "translit": "Yāni nāmāni gauṇāni vikhyātāni mahātmanaḥ |\nṚṣibhiḥ parigītāni tāni vakṣyāmi bhūtaye || 19 ||",
+      "label": "Pūrvapīṭhikā 19",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "ऋषिर्नाम्नां सहस्रस्य वेदव्यासो महामुनिः।\nछन्दोऽनुष्टुप् तथा देवो भगवान् देवकीसुतः॥२०॥",
+      "translit": "Ṛṣirnāmnāṁ sahasrasya vedavyāso mahāmuniḥ |\nChando’nuṣṭup tathā devo bhagavān devakīsutaḥ || 20 ||",
+      "label": "Pūrvapīṭhikā 20",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "अमृतांशूद्भवो बीजं शक्तिर्देवकिनन्दनः।\nत्रिसामा हृदयं तस्य शान्त्यर्थे विनियोज्यते॥२१॥",
+      "translit": "Amṛtāṁśūdbhavo bījaṁ śaktirdevakinandanaḥ |\nTrisāmā hṛdayaṁ tasya śāntyarthe viniyojyate || 21 ||",
+      "label": "Pūrvapīṭhikā 21",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "विष्णुं जिष्णुं महाविष्णुं प्रभविष्णुं महेश्वरम्।\nअनेकरूपदैत्यान्तं नमामि पुरुषोत्तमम् ॥ २२ ॥",
+      "translit": "Viṣṇuṁ jiṣṇuṁ mahāviṣṇuṁ prabhaviṣṇuṁ maheśvaram |\nAnekarūpadaityāntaṁ namāmi puruṣottamam || 22 ||",
+      "label": "Pūrvapīṭhikā 22",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "पूर्वन्यासः\nश्रीवेदव्यास उवाच ---\nॐ अस्य श्रीविष्णोर्दिव्यसहस्रनामस्तोत्रमहामन्त्रस्य॥",
+      "translit": "Pūrvanyāsaḥ\nŚrīvedavyāsa uvāca ---\nOṁ asya śrīviṣṇordivyasahasranāmastotramahāmantrasya ||",
+      "label": "Pūrvapīṭhikā 23",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "श्रीवेदव्यासो भगवानृषिः।\nअनुष्टुप् छन्दः।\nश्रीमहाविष्णुः परमात्मा श्रीमन्नारायणो देवता।\nअमृतांशूद्भवो भानुरिति बीजम्।\nदेवकीनन्दनः स्रष्टेति शक्तिः।\nउद्भवः क्षोभणो देव इति परमो मन्त्रः।\nशङ्खभृन्नन्दकी चक्रीति कीलकम्।\nशार्ङ्गधन्वा गदाधर इत्यस्त्रम्।\nरथाङ्गपाणिरक्षोभ्य इति नेत्रम्।\nत्रिसामा सामगः सामेति कवचम्।\nआनन्दं परब्रह्मेति योनिः।\nऋतुः सुदर्शनः काल इति दिग्बन्धः॥",
+      "translit": "Śrīvedavyāso bhagavānṛṣiḥ |\nAnuṣṭup chandaḥ |\nŚrīmahāviṣṇuḥ paramātmā śrīmannārāyaṇo devatā |\nAmṛtāṁśūdbhavo bhānuriti bījam |\nDevakīnandanaḥ sraṣṭeti śaktiḥ |\nUdbhavaḥ kṣobhaṇo deva iti paramo mantraḥ |\nŚaṅkhabhṛnnandakī cakrīti kīlakam |\nŚārṅgadhanvā gadādhara ityastram |\nRathāṅgapāṇirakṣobhya iti netram |\nTrisāmā sāmagaḥ sāmeti kavacam |\nĀnandaṁ parabrahmeti yoniḥ |\nṚtuḥ sudarśanaḥ kāla iti digbandhaḥ ||",
+      "label": "Pūrvapīṭhikā 24",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "श्रीविश्वरूप इति ध्यानम्।\nश्रीमहाविष्णुप्रीत्यर्थं सहस्रनामजपे विनियोगः॥",
+      "translit": "Śrīviśvarūpa iti dhyānam |\nŚrīmahāviṣṇuprītyarthaṁ sahasranāmajape viniyogaḥ ||",
+      "label": "Pūrvapīṭhikā 25",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "अथ न्यासः\nॐ शिरसि वेदव्यासर्षये नमः।\nमुखे अनुष्टुप्छन्दसे नमः।\nहृदि श्रीकृष्णपरमात्मदेवतायै नमः।\nगुह्ये अमृतांशूद्भवो भानुरिति बीजाय नमः।\nपादयोर्देवकीनन्दनः स्रष्टेति शक्तये नमः।\nसर्वाङ्गे शङ्खभृन्नन्दकी चक्रीति कीलकाय नमः।\nकरसंपूटे मम श्रीकृष्णप्रीत्यर्थे जपे विनियोगः॥",
+      "translit": "Atha nyāsaḥ\nOṁ śirasi vedavyāsarṣaye namaḥ |\nMukhe anuṣṭupchandase namaḥ |\nHṛdi śrīkṛṣṇaparamātmadevatāyai namaḥ |\nGuhye amṛtāṁśūdbhavo bhānuriti bījāya namaḥ |\nPādayordevakīnandanaḥ sraṣṭeti śaktaye namaḥ |\nSarvāṅge śaṅkhabhṛnnandakī cakrīti kīlakāya namaḥ |\nKarasaṁpūṭe mama śrīkṛṣṇaprītyarthe jape viniyogaḥ ||",
+      "label": "Pūrvapīṭhikā 26",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "अथ करन्यासः\nॐ विश्वं विष्णुर्वषट्कार इत्यङ्गुष्ठाभ्यां नमः।\nअमृतांशूद्भवो भानुरिति तर्जनीभ्यां नमः।\nब्रह्मण्यो ब्रह्मकृद्ब्रह्मेति मध्यमाभ्यां नमः।\nसुवर्णबिन्दुरक्षोभ्य इत्यनामिकाभ्यां नमः।\nनिमिषोऽनिमिषः स्रग्वीति कनिष्ठिकाभ्यां नमः।\nरथाङ्गपाणिरक्षोभ्य इति करतलकरपृष्ठाभ्यां नमः।\nइति करन्यासः॥",
+      "translit": "Atha karanyāsaḥ\nOṁ viśvaṁ viṣṇurvaṣaṭkāra ityaṅguṣṭhābhyāṁ namaḥ |\nAmṛtāṁśūdbhavo bhānuriti tarjanībhyāṁ namaḥ |\nBrahmaṇyo brahmakṛdbrahmeti madhyamābhyāṁ namaḥ |\nSuvarṇabindurakṣobhya ityanāmikābhyāṁ namaḥ |\nNimiṣo’nimiṣaḥ sragvīti kaniṣṭhikābhyāṁ namaḥ |\nRathāṅgapāṇirakṣobhya iti karatalakarapṛṣṭhābhyāṁ namaḥ |\nIti karanyāsaḥ ||",
+      "label": "Pūrvapīṭhikā 27",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "अथ षडङ्गन्यासः\nॐ विश्वं विष्णुर्वषट्कार इति हृदयाय नमः।\nअमृतांशूद्भवो भानुरिति शिरसे स्वाहा।\nब्रह्मण्यो ब्रह्मकृद्ब्रह्मेति शिखायै वषट्।\nसुवर्णबिन्दुरक्षोभ्य इति कवचाय हुम्।\nनिमिषोऽनिमिषः स्रग्वीति नेत्रत्रयाय वौषट्।\nरथाङ्गपाणिरक्षोभ्य इत्यस्त्राय फट्।\nइति षडङ्गन्यासः॥",
+      "translit": "Atha ṣaḍaṅganyāsaḥ\nOṁ viśvaṁ viṣṇurvaṣaṭkāra iti hṛdayāya namaḥ |\nAmṛtāṁśūdbhavo bhānuriti śirase svāhā |\nBrahmaṇyo brahmakṛdbrahmeti śikhāyai vaṣaṭ |\nSuvarṇabindurakṣobhya iti kavacāya hum |\nNimiṣo’nimiṣaḥ sragvīti netratrayāya vauṣaṭ |\nRathāṅgapāṇirakṣobhya ityastrāya phaṭ |\nIti ṣaḍaṅganyāsaḥ ||",
+      "label": "Pūrvapīṭhikā 28",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "श्रीकृष्णप्रीत्यर्थे विष्णोर्दिव्यसहस्रनामजपमहं करिष्ये इति सङ्कल्पः।\nअथ ध्यानम्\nक्षीरोदन्वत्प्रदेशे शुचिमणिविलसत्सैकते मौक्तिकानां\nमालाकॢप्तासनस्थः स्फटिकमणिनिभैर्मौक्तिकैर्मण्डिताङ्गः।\nशुभ्रैरभ्रैरदभ्रैरुपरिविरचितैर्मुक्तपीयूषवर्षैरानन्दी\nनः पुनीयादरिनलिनगदाशङ्खपाणिर्मुकुन्दः॥१॥",
+      "translit": "Śrīkṛṣṇaprītyarthe viṣṇordivyasahasranāmajapamahaṁ kariṣye iti saṅkalpaḥ |\nAtha dhyānam\nKṣīrodanvatpradeśe śucimaṇivilasatsaikate mauktikānāṁ\nMālākḷptāsanasthaḥ sphaṭikamaṇinibhairmauktikairmaṇḍitāṅgaḥ |\nŚubhrairabhrairadabhrairupariviracitairmuktapīyūṣavarṣairānandī\nNaḥ punīyādarinalinagadāśaṅkhapāṇirmukundaḥ || 1 ||",
+      "label": "Pūrvapīṭhikā 29",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "भूः पादौ यस्य नाभिर्वियदसुरनिलश्चन्द्रसूर्यौ च नेत्रे\nकर्णावाशाः शिरो द्यौर्मुखमपि दहनो यस्य वास्तेयमब्धिः।\nअन्तःस्थं यस्य विश्वं सुरनरखगगोभोगिगन्धर्वदैत्यैः\nचित्रं रंरम्यते तं त्रिभुवनवपुषं विष्णुमीशं नमामि॥२॥",
+      "translit": "Bhūḥ pādau yasya nābhirviyadasuranilaścandrasūryau ca netre\nKarṇāvāśāḥ śiro dyaurmukhamapi dahano yasya vāsteyamabdhiḥ |\nAntaḥsthaṁ yasya viśvaṁ suranarakhagagobhogigandharvadaityaiḥ\nCitraṁ raṁramyate taṁ tribhuvanavapuṣaṁ viṣṇumīśaṁ namāmi || 2 ||",
+      "label": "Pūrvapīṭhikā 30",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "ॐ शान्ताकारं भुजगशयनं पद्मनाभं सुरेशं\nविश्वाधारं गगनसदृशं मेघवर्णं शुभाङ्गम्।\nलक्ष्मीकान्तं कमलनयनं योगिभिर्ध्यानगम्यं\nवन्दे विष्णुं भवभयहरं सर्वलोकैकनाथम्॥३॥",
+      "translit": "Oṁ śāntākāraṁ bhujagaśayanaṁ padmanābhaṁ sureśaṁ\nViśvādhāraṁ gaganasadṛśaṁ meghavarṇaṁ śubhāṅgam |\nLakṣmīkāntaṁ kamalanayanaṁ yogibhirdhyānagamyaṁ\nVande viṣṇuṁ bhavabhayaharaṁ sarvalokaikanātham || 3 ||",
+      "label": "Dhyānam · Śāntākāram",
+      "section": "I · Dhyānam & Pūrvapīṭhikā",
+      "meaning": "Embodiment of peace resting upon the cosmic serpent, lotus-naveled Lord of Lords, support of the universe, cloud-hued and lotus-eyed—I bow to Vishnu, Lord of all worlds, remover of fear of birth and death."
+    },
+    {
+      "text": "मेघश्यामं पीतकौशेयवासं\nश्रीवत्साङ्कं कौस्तुभोद्भासिताङ्गम्।\nपुण्योपेतं पुण्डरीकायताक्षं\nविष्णुं वन्दे सर्वलोकैकनाथम्॥४॥",
+      "translit": "Meghaśyāmaṁ pītakauśeyavāsaṁ\nŚrīvatsāṅkaṁ kaustubhodbhāsitāṅgam |\nPuṇyopetaṁ puṇḍarīkāyatākṣaṁ\nViṣṇuṁ vande sarvalokaikanātham || 4 ||",
+      "label": "Pūrvapīṭhikā 32",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "नमः समस्तभूतानामादिभूताय भूभृते।\nअनेकरूपरूपाय विष्णवे प्रभविष्णवे॥५॥",
+      "translit": "Namaḥ samastabhūtānāmādibhūtāya bhūbhṛte |\nAnekarūparūpāya viṣṇave prabhaviṣṇave || 5 ||",
+      "label": "Pūrvapīṭhikā 33",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "सशङ्खचक्रं सकिरीटकुण्डलं\nसपीतवस्त्रं सरसीरुहेक्षणम् ।\nसहारवक्षःस्थलकौस्तुभश्रियं\nनमामि विष्णुं शिरसा चतुर्भुजम्॥६॥",
+      "translit": "Saśaṅkhacakraṁ sakirīṭakuṇḍalaṁ\nSapītavastraṁ sarasīruhekṣaṇam |\nSahāravakṣaḥsthalakaustubhaśriyaṁ\nNamāmi viṣṇuṁ śirasā caturbhujam || 6 ||",
+      "label": "Pūrvapīṭhikā 34",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "छायायां पारिजातस्य हेमसिंहासनोपरि\nआसीनमम्बुदश्याममायताक्षमलंकृतम् ।\nचन्द्राननं चतुर्बाहुं श्रीवत्साङ्कितवक्षसं\nरुक्मिणीसत्यभामाभ्यां सहितं कृष्णमाश्रये॥७॥",
+      "translit": "Chāyāyāṁ pārijātasya hemasiṁhāsanopari\nĀsīnamambudaśyāmamāyatākṣamalaṁkṛtam |\nCandrānanaṁ caturbāhuṁ śrīvatsāṅkitavakṣasaṁ\nRukmiṇīsatyabhāmābhyāṁ sahitaṁ kṛṣṇamāśraye || 7 ||",
+      "label": "Pūrvapīṭhikā 35",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "स्तोत्रम्\n॥ हरिः ॐ ॥",
+      "translit": "Stotram\n|| hariḥ oṁ ||",
+      "label": "Pūrvapīṭhikā 36",
+      "section": "I · Dhyānam & Pūrvapīṭhikā"
+    },
+    {
+      "text": "विश्वं विष्णुर्वषट्कारो भूतभव्यभवत्प्रभुः।\nभूतकृद्भूतभृद्भावो भूतात्मा भूतभावनः॥१॥",
+      "translit": "Viśvaṁ viṣṇurvaṣaṭkāro bhūtabhavyabhavatprabhuḥ |\nBhūtakṛdbhūtabhṛdbhāvo bhūtātmā bhūtabhāvanaḥ || 1 ||",
+      "label": "Śloka 1",
+      "section": "II · 1,000 Names (108 Ślokas)",
+      "meaning": "The Universe itself, the All-Pervading One, the sacred offering, Lord of past, present, and future; Creator and Sustainer of beings, pure Existence, Soul and Nourisher of all living beings."
+    },
+    {
+      "text": "पूतात्मा परमात्मा च मुक्तानां परमा गतिः।\nअव्ययः पुरुषः साक्षी क्षेत्रज्ञोऽक्षर एव च॥२॥",
+      "translit": "Pūtātmā paramātmā ca muktānāṁ paramā gatiḥ |\nAvyayaḥ puruṣaḥ sākṣī kṣetrajño’kṣara eva ca || 2 ||",
+      "label": "Śloka 2",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "योगो योगविदां नेता प्रधानपुरुषेश्वरः।\nनारसिंहवपुः श्रीमान् केशवः पुरुषोत्तमः॥३॥",
+      "translit": "Yogo yogavidāṁ netā pradhānapuruṣeśvaraḥ |\nNārasiṁhavapuḥ śrīmān keśavaḥ puruṣottamaḥ || 3 ||",
+      "label": "Śloka 3",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सर्वः शर्वः शिवः स्थाणुर्भूतादिर्निधिरव्ययः।\nसंभवो भावनो भर्ता प्रभवः प्रभुरीश्वरः॥४॥",
+      "translit": "Sarvaḥ śarvaḥ śivaḥ sthāṇurbhūtādirnidhiravyayaḥ |\nSaṁbhavo bhāvano bhartā prabhavaḥ prabhurīśvaraḥ || 4 ||",
+      "label": "Śloka 4",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "स्वयंभूः शम्भुरादित्यः पुष्कराक्षो महास्वनः।\nअनादिनिधनो धाता विधाता धातुरुत्तमः॥५॥",
+      "translit": "Svayaṁbhūḥ śambhurādityaḥ puṣkarākṣo mahāsvanaḥ |\nAnādinidhano dhātā vidhātā dhāturuttamaḥ || 5 ||",
+      "label": "Śloka 5",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अप्रमेयो हृषीकेशः पद्मनाभोऽमरप्रभुः।\nविश्वकर्मा मनुस्त्वष्टा स्थविष्ठः स्थविरो ध्रुवः॥६॥",
+      "translit": "Aprameyo hṛṣīkeśaḥ padmanābho’maraprabhuḥ |\nViśvakarmā manustvaṣṭā sthaviṣṭhaḥ sthaviro dhruvaḥ || 6 ||",
+      "label": "Śloka 6",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अग्राह्यः शाश्वतः कृष्णो लोहिताक्षः प्रतर्दनः।\nप्रभूतस्त्रिककुब्धाम पवित्रं मङ्गलं परम्॥७॥",
+      "translit": "Agrāhyaḥ śāśvataḥ kṛṣṇo lohitākṣaḥ pratardanaḥ |\nPrabhūtastrikakubdhāma pavitraṁ maṅgalaṁ param || 7 ||",
+      "label": "Śloka 7",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "ईशानः प्राणदः प्राणो ज्येष्ठः श्रेष्ठः प्रजापतिः।\nहिरण्यगर्भो भूगर्भो माधवो मधुसूदनः॥८॥",
+      "translit": "Īśānaḥ prāṇadaḥ prāṇo jyeṣṭhaḥ śreṣṭhaḥ prajāpatiḥ |\nHiraṇyagarbho bhūgarbho mādhavo madhusūdanaḥ || 8 ||",
+      "label": "Śloka 8",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "ईश्वरो विक्रमी धन्वी मेधावी विक्रमः क्रमः।\nअनुत्तमो दुराधर्षः कृतज्ञः कृतिरात्मवान्॥९॥",
+      "translit": "Īśvaro vikramī dhanvī medhāvī vikramaḥ kramaḥ |\nAnuttamo durādharṣaḥ kṛtajñaḥ kṛtirātmavān || 9 ||",
+      "label": "Śloka 9",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुरेशः शरणं शर्म विश्वरेताः प्रजाभवः।\nअहः संवत्सरो व्यालः प्रत्ययः सर्वदर्शनः॥१०॥",
+      "translit": "Sureśaḥ śaraṇaṁ śarma viśvaretāḥ prajābhavaḥ |\nAhaḥ saṁvatsaro vyālaḥ pratyayaḥ sarvadarśanaḥ || 10 ||",
+      "label": "Śloka 10",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अजः सर्वेश्वरः सिद्धः सिद्धिः सर्वादिरच्युतः।\nवृषाकपिरमेयात्मा सर्वयोगविनिःसृतः॥११॥",
+      "translit": "Ajaḥ sarveśvaraḥ siddhaḥ siddhiḥ sarvādiracyutaḥ |\nVṛṣākapirameyātmā sarvayogaviniḥsṛtaḥ || 11 ||",
+      "label": "Śloka 11",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "वसुर्वसुमनाः सत्यः समात्माऽसम्मितः समः।\nअमोघः पुण्डरीकाक्षो वृषकर्मा वृषाकृतिः॥१२॥",
+      "translit": "Vasurvasumanāḥ satyaḥ samātmā’sammitaḥ samaḥ |\nAmoghaḥ puṇḍarīkākṣo vṛṣakarmā vṛṣākṛtiḥ || 12 ||",
+      "label": "Śloka 12",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "रुद्रो बहुशिरा बभ्रुर्विश्वयोनिः शुचिश्रवाः।\nअमृतः शाश्वतः स्थाणुर्वरारोहो महातपाः॥१३॥",
+      "translit": "Rudro bahuśirā babhrurviśvayoniḥ śuciśravāḥ |\nAmṛtaḥ śāśvataḥ sthāṇurvarāroho mahātapāḥ || 13 ||",
+      "label": "Śloka 13",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सर्वगः सर्वविद्भानुर्विष्वक्सेनो जनार्दनः।\nवेदो वेदविदव्यङ्गो वेदाङ्गो वेदवित् कविः॥१४॥",
+      "translit": "Sarvagaḥ sarvavidbhānurviṣvakseno janārdanaḥ |\nVedo vedavidavyaṅgo vedāṅgo vedavit kaviḥ || 14 ||",
+      "label": "Śloka 14",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "लोकाध्यक्षः सुराध्यक्षो धर्माध्यक्षः कृताकृतः।\nचतुरात्मा चतुर्व्यूहश्चतुर्दंष्ट्रश्चतुर्भुजः॥१५॥",
+      "translit": "Lokādhyakṣaḥ surādhyakṣo dharmādhyakṣaḥ kṛtākṛtaḥ |\nCaturātmā caturvyūhaścaturdaṁṣṭraścaturbhujaḥ || 15 ||",
+      "label": "Śloka 15",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "भ्राजिष्णुर्भोजनं भोक्ता सहिष्णुर्जगदादिजः।\nअनघो विजयो जेता विश्वयोनिः पुनर्वसुः॥१६॥",
+      "translit": "Bhrājiṣṇurbhojanaṁ bhoktā sahiṣṇurjagadādijaḥ |\nAnagho vijayo jetā viśvayoniḥ punarvasuḥ || 16 ||",
+      "label": "Śloka 16",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "उपेन्द्रो वामनः प्रांशुरमोघः शुचिरूर्जितः।\nअतीन्द्रः संग्रहः सर्गो धृतात्मा नियमो यमः॥१७॥",
+      "translit": "Upendro vāmanaḥ prāṁśuramoghaḥ śucirūrjitaḥ |\nAtīndraḥ saṁgrahaḥ sargo dhṛtātmā niyamo yamaḥ || 17 ||",
+      "label": "Śloka 17",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "वेद्यो वैद्यः सदायोगी वीरहा माधवो मधुः।\nअतीन्द्रियो महामायो महोत्साहो महाबलः॥१८॥",
+      "translit": "Vedyo vaidyaḥ sadāyogī vīrahā mādhavo madhuḥ |\nAtīndriyo mahāmāyo mahotsāho mahābalaḥ || 18 ||",
+      "label": "Śloka 18",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "महाबुद्धिर्महावीर्यो महाशक्तिर्महाद्युतिः।\nअनिर्देश्यवपुः श्रीमानमेयात्मा महाद्रिधृक्॥१९॥",
+      "translit": "Mahābuddhirmahāvīryo mahāśaktirmahādyutiḥ |\nAnirdeśyavapuḥ śrīmānameyātmā mahādridhṛk || 19 ||",
+      "label": "Śloka 19",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "महेष्वासो महीभर्ता श्रीनिवासः सतां गतिः।\nअनिरुद्धः सुरानन्दो गोविन्दो गोविदां पतिः॥२०॥",
+      "translit": "Maheṣvāso mahībhartā śrīnivāsaḥ satāṁ gatiḥ |\nAniruddhaḥ surānando govindo govidāṁ patiḥ || 20 ||",
+      "label": "Śloka 20",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "मरीचिर्दमनो हंसः सुपर्णो भुजगोत्तमः।\nहिरण्यनाभः सुतपाः पद्मनाभः प्रजापतिः॥२१॥",
+      "translit": "Marīcirdamano haṁsaḥ suparṇo bhujagottamaḥ |\nHiraṇyanābhaḥ sutapāḥ padmanābhaḥ prajāpatiḥ || 21 ||",
+      "label": "Śloka 21",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अमृत्युः सर्वदृक् सिंहः सन्धाता सन्धिमान् स्थिरः।\nअजो दुर्मर्षणः शास्ता विश्रुतात्मा सुरारिहा॥२२॥",
+      "translit": "Amṛtyuḥ sarvadṛk siṁhaḥ sandhātā sandhimān sthiraḥ |\nAjo durmarṣaṇaḥ śāstā viśrutātmā surārihā || 22 ||",
+      "label": "Śloka 22",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "गुरुर्गुरुतमो धाम सत्यः सत्यपराक्रमः।\nनिमिषोऽनिमिषः स्रग्वी वाचस्पतिरुदारधीः॥२३॥",
+      "translit": "Gururgurutamo dhāma satyaḥ satyaparākramaḥ |\nNimiṣo’nimiṣaḥ sragvī vācaspatirudāradhīḥ || 23 ||",
+      "label": "Śloka 23",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अग्रणीर्ग्रामणीः श्रीमान् न्यायो नेता समीरणः।\nसहस्रमूर्धा विश्वात्मा सहस्राक्षः सहस्रपात्॥२४॥",
+      "translit": "Agraṇīrgrāmaṇīḥ śrīmān nyāyo netā samīraṇaḥ |\nSahasramūrdhā viśvātmā sahasrākṣaḥ sahasrapāt || 24 ||",
+      "label": "Śloka 24",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "आवर्तनो निवृत्तात्मा संवृतः संप्रमर्दनः।\nअहः संवर्तको वह्निरनिलो धरणीधरः॥२५॥",
+      "translit": "Āvartano nivṛttātmā saṁvṛtaḥ saṁpramardanaḥ |\nAhaḥ saṁvartako vahniranilo dharaṇīdharaḥ || 25 ||",
+      "label": "Śloka 25",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुप्रसादः प्रसन्नात्मा विश्वधृग्विश्वभुग्विभुः।\nसत्कर्ता सत्कृतः साधुर्जह्नुर्नारायणो नरः॥२६॥",
+      "translit": "Suprasādaḥ prasannātmā viśvadhṛgviśvabhugvibhuḥ |\nSatkartā satkṛtaḥ sādhurjahnurnārāyaṇo naraḥ || 26 ||",
+      "label": "Śloka 26",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "असंख्येयोऽप्रमेयात्मा विशिष्टः शिष्टकृच्छुचिः।\nसिद्धार्थः सिद्धसंकल्पः सिद्धिदः सिद्धिसाधनः॥२७॥",
+      "translit": "Asaṁkhyeyo’prameyātmā viśiṣṭaḥ śiṣṭakṛcchuciḥ |\nSiddhārthaḥ siddhasaṁkalpaḥ siddhidaḥ siddhisādhanaḥ || 27 ||",
+      "label": "Śloka 27",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "वृषाही वृषभो विष्णुर्वृषपर्वा वृषोदरः।\nवर्धनो वर्धमानश्च विविक्तः श्रुतिसागरः॥२८॥",
+      "translit": "Vṛṣāhī vṛṣabho viṣṇurvṛṣaparvā vṛṣodaraḥ |\nVardhano vardhamānaśca viviktaḥ śrutisāgaraḥ || 28 ||",
+      "label": "Śloka 28",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुभुजो दुर्धरो वाग्मी महेन्द्रो वसुदो वसुः।\nनैकरूपो बृहद्रूपः शिपिविष्टः प्रकाशनः॥२९॥",
+      "translit": "Subhujo durdharo vāgmī mahendro vasudo vasuḥ |\nNaikarūpo bṛhadrūpaḥ śipiviṣṭaḥ prakāśanaḥ || 29 ||",
+      "label": "Śloka 29",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "ओजस्तेजोद्युतिधरः प्रकाशात्मा प्रतापनः।\nऋद्धः स्पष्टाक्षरो मन्त्रश्चन्द्रांशुर्भास्करद्युतिः॥३०॥",
+      "translit": "Ojastejodyutidharaḥ prakāśātmā pratāpanaḥ |\nṚddhaḥ spaṣṭākṣaro mantraścandrāṁśurbhāskaradyutiḥ || 30 ||",
+      "label": "Śloka 30",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अमृतांशूद्भवो भानुः शशबिन्दुः सुरेश्वरः।\nऔषधं जगतः सेतुः सत्यधर्मपराक्रमः॥३१॥",
+      "translit": "Amṛtāṁśūdbhavo bhānuḥ śaśabinduḥ sureśvaraḥ |\nAuṣadhaṁ jagataḥ setuḥ satyadharmaparākramaḥ || 31 ||",
+      "label": "Śloka 31",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "भूतभव्यभवन्नाथः पवनः पावनोऽनलः।\nकामहा कामकृत्कान्तः कामः कामप्रदः प्रभुः॥३२॥",
+      "translit": "Bhūtabhavyabhavannāthaḥ pavanaḥ pāvano’nalaḥ |\nKāmahā kāmakṛtkāntaḥ kāmaḥ kāmapradaḥ prabhuḥ || 32 ||",
+      "label": "Śloka 32",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "युगादिकृद्युगावर्तो नैकमायो महाशनः।\nअदृश्यो व्यक्तरूपश्च सहस्रजिदनन्तजित्॥३३॥",
+      "translit": "Yugādikṛdyugāvarto naikamāyo mahāśanaḥ |\nAdṛśyo vyaktarūpaśca sahasrajidanantajit || 33 ||",
+      "label": "Śloka 33",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "इष्टोऽविशिष्टः शिष्टेष्टः शिखण्डी नहुषो वृषः।\nक्रोधहा क्रोधकृत्कर्ता विश्वबाहुर्महीधरः॥३४॥",
+      "translit": "Iṣṭo’viśiṣṭaḥ śiṣṭeṣṭaḥ śikhaṇḍī nahuṣo vṛṣaḥ |\nKrodhahā krodhakṛtkartā viśvabāhurmahīdharaḥ || 34 ||",
+      "label": "Śloka 34",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अच्युतः प्रथितः प्राणः प्राणदो वासवानुजः।\nअपांनिधिरधिष्ठानमप्रमत्तः प्रतिष्ठितः॥३५॥",
+      "translit": "Acyutaḥ prathitaḥ prāṇaḥ prāṇado vāsavānujaḥ |\nApāṁnidhiradhiṣṭhānamapramattaḥ pratiṣṭhitaḥ || 35 ||",
+      "label": "Śloka 35",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "स्कन्दः स्कन्दधरो धुर्यो वरदो वायुवाहनः।\nवासुदेवो बृहद्भानुरादिदेवः पुरन्दरः॥३६॥",
+      "translit": "Skandaḥ skandadharo dhuryo varado vāyuvāhanaḥ |\nVāsudevo bṛhadbhānurādidevaḥ purandaraḥ || 36 ||",
+      "label": "Śloka 36",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अशोकस्तारणस्तारः शूरः शौरिर्जनेश्वरः।\nअनुकूलः शतावर्तः पद्मी पद्मनिभेक्षणः॥३७॥",
+      "translit": "Aśokastāraṇastāraḥ śūraḥ śaurirjaneśvaraḥ |\nAnukūlaḥ śatāvartaḥ padmī padmanibhekṣaṇaḥ || 37 ||",
+      "label": "Śloka 37",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "पद्मनाभोऽरविन्दाक्षः पद्मगर्भः शरीरभृत्।\nमहर्द्धिरृद्धो वृद्धात्मा महाक्षो गरुडध्वजः॥३८॥",
+      "translit": "Padmanābho’ravindākṣaḥ padmagarbhaḥ śarīrabhṛt |\nMaharddhirṛddho vṛddhātmā mahākṣo garuḍadhvajaḥ || 38 ||",
+      "label": "Śloka 38",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अतुलः शरभो भीमः समयज्ञो हविर्हरिः।\nसर्वलक्षणलक्षण्यो लक्ष्मीवान् समितिञ्जयः॥३९॥",
+      "translit": "Atulaḥ śarabho bhīmaḥ samayajño havirhariḥ |\nSarvalakṣaṇalakṣaṇyo lakṣmīvān samitiñjayaḥ || 39 ||",
+      "label": "Śloka 39",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "विक्षरो रोहितो मार्गो हेतुर्दामोदरः सहः।\nमहीधरो महाभागो वेगवानमिताशनः॥४०॥",
+      "translit": "Vikṣaro rohito mārgo heturdāmodaraḥ sahaḥ |\nMahīdharo mahābhāgo vegavānamitāśanaḥ || 40 ||",
+      "label": "Śloka 40",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "उद्भवः क्षोभणो देवः श्रीगर्भः परमेश्वरः।\nकरणं कारणं कर्ता विकर्ता गहनो गुहः॥४१॥",
+      "translit": "Udbhavaḥ kṣobhaṇo devaḥ śrīgarbhaḥ parameśvaraḥ |\nKaraṇaṁ kāraṇaṁ kartā vikartā gahano guhaḥ || 41 ||",
+      "label": "Śloka 41",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "व्यवसायो व्यवस्थानः संस्थानः स्थानदो ध्रुवः।\nपरर्द्धिः परमस्पष्टस्तुष्टः पुष्टः शुभेक्षणः॥४२॥",
+      "translit": "Vyavasāyo vyavasthānaḥ saṁsthānaḥ sthānado dhruvaḥ |\nPararddhiḥ paramaspaṣṭastuṣṭaḥ puṣṭaḥ śubhekṣaṇaḥ || 42 ||",
+      "label": "Śloka 42",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "रामो विरामो विरजो (or विरतो) मार्गो नेयो नयोऽनयः।\nवीरः शक्तिमतां श्रेष्ठो धर्मो धर्मविदुत्तमः॥४३॥",
+      "translit": "Rāmo virāmo virajo (or virato) mārgo neyo nayo’nayaḥ |\nVīraḥ śaktimatāṁ śreṣṭho dharmo dharmaviduttamaḥ || 43 ||",
+      "label": "Śloka 43",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "वैकुण्ठः पुरुषः प्राणः प्राणदः प्रणवः पृथुः।\nहिरण्यगर्भः शत्रुघ्नो व्याप्तो वायुरधोक्षजः॥४४॥",
+      "translit": "Vaikuṇṭhaḥ puruṣaḥ prāṇaḥ prāṇadaḥ praṇavaḥ pṛthuḥ |\nHiraṇyagarbhaḥ śatrughno vyāpto vāyuradhokṣajaḥ || 44 ||",
+      "label": "Śloka 44",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "ऋतुः सुदर्शनः कालः परमेष्ठी परिग्रहः।\nउग्रः संवत्सरो दक्षो विश्रामो विश्वदक्षिणः॥४५॥",
+      "translit": "Ṛtuḥ sudarśanaḥ kālaḥ parameṣṭhī parigrahaḥ |\nUgraḥ saṁvatsaro dakṣo viśrāmo viśvadakṣiṇaḥ || 45 ||",
+      "label": "Śloka 45",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "विस्तारः स्थावरस्थाणुः प्रमाणं बीजमव्ययम्।\nअर्थोऽनर्थो महाकोशो महाभोगो महाधनः॥४६॥",
+      "translit": "Vistāraḥ sthāvarasthāṇuḥ pramāṇaṁ bījamavyayam |\nArtho’nartho mahākośo mahābhogo mahādhanaḥ || 46 ||",
+      "label": "Śloka 46",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अनिर्विण्णः स्थविष्ठोऽभूर्धर्मयूपो महामखः।\nनक्षत्रनेमिर्नक्षत्री क्षमः क्षामः समीहनः॥४७॥",
+      "translit": "Anirviṇṇaḥ sthaviṣṭho’bhūrdharmayūpo mahāmakhaḥ |\nNakṣatranemirnakṣatrī kṣamaḥ kṣāmaḥ samīhanaḥ || 47 ||",
+      "label": "Śloka 47",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "यज्ञ इज्यो महेज्यश्च क्रतुः सत्रं सतां गतिः।\nसर्वदर्शी विमुक्तात्मा सर्वज्ञो ज्ञानमुत्तमम्॥४८॥",
+      "translit": "Yajña ijyo mahejyaśca kratuḥ satraṁ satāṁ gatiḥ |\nSarvadarśī vimuktātmā sarvajño jñānamuttamam || 48 ||",
+      "label": "Śloka 48",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुव्रतः सुमुखः सूक्ष्मः सुघोषः सुखदः सुहृत्।\nमनोहरो जितक्रोधो वीरबाहुर्विदारणः॥४९॥",
+      "translit": "Suvrataḥ sumukhaḥ sūkṣmaḥ sughoṣaḥ sukhadaḥ suhṛt |\nManoharo jitakrodho vīrabāhurvidāraṇaḥ || 49 ||",
+      "label": "Śloka 49",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "स्वापनः स्ववशो व्यापी नैकात्मा नैककर्मकृत्।\nवत्सरो वत्सलो वत्सी रत्नगर्भो धनेश्वरः॥५०॥",
+      "translit": "Svāpanaḥ svavaśo vyāpī naikātmā naikakarmakṛt |\nVatsaro vatsalo vatsī ratnagarbho dhaneśvaraḥ || 50 ||",
+      "label": "Śloka 50",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "धर्मगुब्धर्मकृद्धर्मी सदसत्क्षरमक्षरम्।\nअविज्ञाता सहस्रांशुर्विधाता कृतलक्षणः॥५१॥",
+      "translit": "Dharmagubdharmakṛddharmī sadasatkṣaramakṣaram |\nAvijñātā sahasrāṁśurvidhātā kṛtalakṣaṇaḥ || 51 ||",
+      "label": "Śloka 51",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "गभस्तिनेमिः सत्त्वस्थः सिंहो भूतमहेश्वरः।\nआदिदेवो महादेवो देवेशो देवभृद्गुरुः॥५२॥",
+      "translit": "Gabhastinemiḥ sattvasthaḥ siṁho bhūtamaheśvaraḥ |\nĀdidevo mahādevo deveśo devabhṛdguruḥ || 52 ||",
+      "label": "Śloka 52",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "उत्तरो गोपतिर्गोप्ता ज्ञानगम्यः पुरातनः।\nशरीरभूतभृद्भोक्ता कपीन्द्रो भूरिदक्षिणः॥५३॥",
+      "translit": "Uttaro gopatirgoptā jñānagamyaḥ purātanaḥ |\nŚarīrabhūtabhṛdbhoktā kapīndro bhūridakṣiṇaḥ || 53 ||",
+      "label": "Śloka 53",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सोमपोऽमृतपः सोमः पुरुजित्पुरुसत्तमः।\nविनयो जयः सत्यसंधो दाशार्हः सात्त्वतांपतिः॥५४॥",
+      "translit": "Somapo’mṛtapaḥ somaḥ purujitpurusattamaḥ |\nVinayo jayaḥ satyasaṁdho dāśārhaḥ sāttvatāṁpatiḥ || 54 ||",
+      "label": "Śloka 54",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "जीवो विनयिता साक्षी मुकुन्दोऽमितविक्रमः।\nअम्भोनिधिरनन्तात्मा महोदधिशयोऽन्तकः॥५५॥",
+      "translit": "Jīvo vinayitā sākṣī mukundo’mitavikramaḥ |\nAmbhonidhiranantātmā mahodadhiśayo’ntakaḥ || 55 ||",
+      "label": "Śloka 55",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अजो महार्हः स्वाभाव्यो जितामित्रः प्रमोदनः।\nआनन्दो नन्दनो नन्दः सत्यधर्मा त्रिविक्रमः॥५६॥",
+      "translit": "Ajo mahārhaḥ svābhāvyo jitāmitraḥ pramodanaḥ |\nĀnando nandano nandaḥ satyadharmā trivikramaḥ || 56 ||",
+      "label": "Śloka 56",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "महर्षिः कपिलाचार्यः कृतज्ञो मेदिनीपतिः।\nत्रिपदस्त्रिदशाध्यक्षो महाशृङ्गः कृतान्तकृत्॥५७॥",
+      "translit": "Maharṣiḥ kapilācāryaḥ kṛtajño medinīpatiḥ |\nTripadastridaśādhyakṣo mahāśṛṅgaḥ kṛtāntakṛt || 57 ||",
+      "label": "Śloka 57",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "महावराहो गोविन्दः सुषेणः कनकाङ्गदी।\nगुह्यो गभीरो गहनो गुप्तश्चक्रगदाधरः॥५८॥",
+      "translit": "Mahāvarāho govindaḥ suṣeṇaḥ kanakāṅgadī |\nGuhyo gabhīro gahano guptaścakragadādharaḥ || 58 ||",
+      "label": "Śloka 58",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "वेधाः स्वाङ्गोऽजितः कृष्णो दृढः संकर्षणोऽच्युतः।\nवरुणो वारुणो वृक्षः पुष्कराक्षो महामनाः॥५९॥",
+      "translit": "Vedhāḥ svāṅgo’jitaḥ kṛṣṇo dṛḍhaḥ saṁkarṣaṇo’cyutaḥ |\nVaruṇo vāruṇo vṛkṣaḥ puṣkarākṣo mahāmanāḥ || 59 ||",
+      "label": "Śloka 59",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "भगवान् भगहाऽऽनन्दी वनमाली हलायुधः।\nआदित्यो ज्योतिरादित्यः सहिष्णुर्गतिसत्तमः॥६०॥",
+      "translit": "Bhagavān bhagahā’’nandī vanamālī halāyudhaḥ |\nĀdityo jyotirādityaḥ sahiṣṇurgatisattamaḥ || 60 ||",
+      "label": "Śloka 60",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुधन्वा खण्डपरशुर्दारुणो द्रविणप्रदः।\nदिवःस्पृक् सर्वदृग्व्यासो वाचस्पतिरयोनिजः॥६१॥",
+      "translit": "Sudhanvā khaṇḍaparaśurdāruṇo draviṇapradaḥ |\nDivaḥspṛk sarvadṛgvyāso vācaspatirayonijaḥ || 61 ||",
+      "label": "Śloka 61",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "त्रिसामा सामगः साम निर्वाणं भेषजं भिषक्।\nसंन्यासकृच्छमः शान्तो निष्ठा शान्तिः परायणम्॥६२॥",
+      "translit": "Trisāmā sāmagaḥ sāma nirvāṇaṁ bheṣajaṁ bhiṣak |\nSaṁnyāsakṛcchamaḥ śānto niṣṭhā śāntiḥ parāyaṇam || 62 ||",
+      "label": "Śloka 62",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "शुभाङ्गः शान्तिदः स्रष्टा कुमुदः कुवलेशयः।\nगोहितो गोपतिर्गोप्ता वृषभाक्षो वृषप्रियः॥६३॥",
+      "translit": "Śubhāṅgaḥ śāntidaḥ sraṣṭā kumudaḥ kuvaleśayaḥ |\nGohito gopatirgoptā vṛṣabhākṣo vṛṣapriyaḥ || 63 ||",
+      "label": "Śloka 63",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अनिवर्ती निवृत्तात्मा संक्षेप्ता क्षेमकृच्छिवः।\nश्रीवत्सवक्षाः श्रीवासः श्रीपतिः श्रीमतांवरः॥६४॥",
+      "translit": "Anivartī nivṛttātmā saṁkṣeptā kṣemakṛcchivaḥ |\nŚrīvatsavakṣāḥ śrīvāsaḥ śrīpatiḥ śrīmatāṁvaraḥ || 64 ||",
+      "label": "Śloka 64",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "श्रीदः श्रीशः श्रीनिवासः श्रीनिधिः श्रीविभावनः।\nश्रीधरः श्रीकरः श्रेयः श्रीमाँल्लोकत्रयाश्रयः॥६५॥",
+      "translit": "Śrīdaḥ śrīśaḥ śrīnivāsaḥ śrīnidhiḥ śrīvibhāvanaḥ |\nŚrīdharaḥ śrīkaraḥ śreyaḥ śrīmām̐llokatrayāśrayaḥ || 65 ||",
+      "label": "Śloka 65",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "स्वक्षः स्वङ्गः शतानन्दो नन्दिर्ज्योतिर्गणेश्वरः।\nविजितात्माऽविधेयात्मा सत्कीर्तिश्छिन्नसंशयः॥६६॥",
+      "translit": "Svakṣaḥ svaṅgaḥ śatānando nandirjyotirgaṇeśvaraḥ |\nVijitātmā’vidheyātmā satkīrtiśchinnasaṁśayaḥ || 66 ||",
+      "label": "Śloka 66",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "उदीर्णः सर्वतश्चक्षुरनीशः शाश्वतस्थिरः।\nभूशयो भूषणो भूतिर्विशोकः शोकनाशनः॥६७॥",
+      "translit": "Udīrṇaḥ sarvataścakṣuranīśaḥ śāśvatasthiraḥ |\nBhūśayo bhūṣaṇo bhūtirviśokaḥ śokanāśanaḥ || 67 ||",
+      "label": "Śloka 67",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अर्चिष्मानर्चितः कुम्भो विशुद्धात्मा विशोधनः।\nअनिरुद्धोऽप्रतिरथः प्रद्युम्नोऽमितविक्रमः॥६८॥",
+      "translit": "Arciṣmānarcitaḥ kumbho viśuddhātmā viśodhanaḥ |\nAniruddho’pratirathaḥ pradyumno’mitavikramaḥ || 68 ||",
+      "label": "Śloka 68",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "कालनेमिनिहा वीरः शौरिः शूरजनेश्वरः।\nत्रिलोकात्मा त्रिलोकेशः केशवः केशिहा हरिः॥६९॥",
+      "translit": "Kālaneminihā vīraḥ śauriḥ śūrajaneśvaraḥ |\nTrilokātmā trilokeśaḥ keśavaḥ keśihā hariḥ || 69 ||",
+      "label": "Śloka 69",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "कामदेवः कामपालः कामी कान्तः कृतागमः।\nअनिर्देश्यवपुर्विष्णुर्वीरोऽनन्तो धनंजयः॥७०॥",
+      "translit": "Kāmadevaḥ kāmapālaḥ kāmī kāntaḥ kṛtāgamaḥ |\nAnirdeśyavapurviṣṇurvīro’nanto dhanaṁjayaḥ || 70 ||",
+      "label": "Śloka 70",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "ब्रह्मण्यो ब्रह्मकृद् ब्रह्मा ब्रह्म ब्रह्मविवर्धनः।\nब्रह्मविद् ब्राह्मणो ब्रह्मी ब्रह्मज्ञो ब्राह्मणप्रियः॥७१॥",
+      "translit": "Brahmaṇyo brahmakṛd brahmā brahma brahmavivardhanaḥ |\nBrahmavid brāhmaṇo brahmī brahmajño brāhmaṇapriyaḥ || 71 ||",
+      "label": "Śloka 71",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "महाक्रमो महाकर्मा महातेजा महोरगः।\nमहाक्रतुर्महायज्वा महायज्ञो महाहविः॥७२॥",
+      "translit": "Mahākramo mahākarmā mahātejā mahoragaḥ |\nMahākraturmahāyajvā mahāyajño mahāhaviḥ || 72 ||",
+      "label": "Śloka 72",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "स्तव्यः स्तवप्रियः स्तोत्रं स्तुतिः स्तोता रणप्रियः।\nपूर्णः पूरयिता पुण्यः पुण्यकीर्तिरनामयः॥७३॥",
+      "translit": "Stavyaḥ stavapriyaḥ stotraṁ stutiḥ stotā raṇapriyaḥ |\nPūrṇaḥ pūrayitā puṇyaḥ puṇyakīrtiranāmayaḥ || 73 ||",
+      "label": "Śloka 73",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "मनोजवस्तीर्थकरो वसुरेता वसुप्रदः।\nवसुप्रदो वासुदेवो वसुर्वसुमना हविः॥७४॥",
+      "translit": "Manojavastīrthakaro vasuretā vasupradaḥ |\nVasuprado vāsudevo vasurvasumanā haviḥ || 74 ||",
+      "label": "Śloka 74",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सद्गतिः सत्कृतिः सत्ता सद्भूतिः सत्परायणः।\nशूरसेनो यदुश्रेष्ठः सन्निवासः सुयामुनः॥७५॥",
+      "translit": "Sadgatiḥ satkṛtiḥ sattā sadbhūtiḥ satparāyaṇaḥ |\nŚūraseno yaduśreṣṭhaḥ sannivāsaḥ suyāmunaḥ || 75 ||",
+      "label": "Śloka 75",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "भूतावासो वासुदेवः सर्वासुनिलयोऽनलः।\nदर्पहा दर्पदो दृप्तो दुर्धरोऽथापराजितः॥७६॥",
+      "translit": "Bhūtāvāso vāsudevaḥ sarvāsunilayo’nalaḥ |\nDarpahā darpado dṛpto durdharo’thāparājitaḥ || 76 ||",
+      "label": "Śloka 76",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "विश्वमूर्तिर्महामूर्तिर्दीप्तमूर्तिरमूर्तिमान्।\nअनेकमूर्तिरव्यक्तः शतमूर्तिः शताननः॥७७॥",
+      "translit": "Viśvamūrtirmahāmūrtirdīptamūrtiramūrtimān |\nAnekamūrtiravyaktaḥ śatamūrtiḥ śatānanaḥ || 77 ||",
+      "label": "Śloka 77",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "एको नैकः सवः कः किं यत् तत्पदमनुत्तमम्।\nलोकबन्धुर्लोकनाथो माधवो भक्तवत्सलः॥७८॥",
+      "translit": "Eko naikaḥ savaḥ kaḥ kiṁ yat tatpadamanuttamam |\nLokabandhurlokanātho mādhavo bhaktavatsalaḥ || 78 ||",
+      "label": "Śloka 78",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुवर्णवर्णो हेमाङ्गो वराङ्गश्चन्दनाङ्गदी।\nवीरहा विषमः शून्यो घृताशीरचलश्चलः॥७९॥",
+      "translit": "Suvarṇavarṇo hemāṅgo varāṅgaścandanāṅgadī |\nVīrahā viṣamaḥ śūnyo ghṛtāśīracalaścalaḥ || 79 ||",
+      "label": "Śloka 79",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अमानी मानदो मान्यो लोकस्वामी त्रिलोकधृक्।\nसुमेधा मेधजो धन्यः सत्यमेधा धराधरः॥८०॥",
+      "translit": "Amānī mānado mānyo lokasvāmī trilokadhṛk |\nSumedhā medhajo dhanyaḥ satyamedhā dharādharaḥ || 80 ||",
+      "label": "Śloka 80",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "तेजोवृषो द्युतिधरः सर्वशस्त्रभृतां वरः।\nप्रग्रहो निग्रहो व्यग्रो नैकशृङ्गो गदाग्रजः॥८१॥",
+      "translit": "Tejovṛṣo dyutidharaḥ sarvaśastrabhṛtāṁ varaḥ |\nPragraho nigraho vyagro naikaśṛṅgo gadāgrajaḥ || 81 ||",
+      "label": "Śloka 81",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "चतुर्मूर्तिश्चतुर्बाहुश्चतुर्व्यूहश्चतुर्गतिः।\nचतुरात्मा चतुर्भावश्चतुर्वेदविदेकपात्॥८२॥",
+      "translit": "Caturmūrtiścaturbāhuścaturvyūhaścaturgatiḥ |\nCaturātmā caturbhāvaścaturvedavidekapāt || 82 ||",
+      "label": "Śloka 82",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "समावर्तोऽनिवृत्तात्मा दुर्जयो दुरतिक्रमः।\nदुर्लभो दुर्गमो दुर्गो दुरावासो दुरारिहा॥८३॥",
+      "translit": "Samāvarto’nivṛttātmā durjayo duratikramaḥ |\nDurlabho durgamo durgo durāvāso durārihā || 83 ||",
+      "label": "Śloka 83",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "शुभाङ्गो लोकसारङ्गः सुतन्तुस्तन्तुवर्धनः।\nइन्द्रकर्मा महाकर्मा कृतकर्मा कृतागमः॥८४॥",
+      "translit": "Śubhāṅgo lokasāraṅgaḥ sutantustantuvardhanaḥ |\nIndrakarmā mahākarmā kṛtakarmā kṛtāgamaḥ || 84 ||",
+      "label": "Śloka 84",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "उद्भवः सुन्दरः सुन्दो रत्ननाभः सुलोचनः।\nअर्को वाजसनः शृङ्गी जयन्तः सर्वविज्जयी॥८५॥",
+      "translit": "Udbhavaḥ sundaraḥ sundo ratnanābhaḥ sulocanaḥ |\nArko vājasanaḥ śṛṅgī jayantaḥ sarvavijjayī || 85 ||",
+      "label": "Śloka 85",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुवर्णबिन्दुरक्षोभ्यः सर्ववागीश्वरेश्वरः।\nमहाह्रदो महागर्तो महाभूतो महानिधिः॥८६॥",
+      "translit": "Suvarṇabindurakṣobhyaḥ sarvavāgīśvareśvaraḥ |\nMahāhrado mahāgarto mahābhūto mahānidhiḥ || 86 ||",
+      "label": "Śloka 86",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "कुमुदः कुन्दरः कुन्दः पर्जन्यः पावनोऽनिलः।\nअमृतांशोऽमृतवपुः सर्वज्ञः सर्वतोमुखः॥८७॥",
+      "translit": "Kumudaḥ kundaraḥ kundaḥ parjanyaḥ pāvano’nilaḥ |\nAmṛtāṁśo’mṛtavapuḥ sarvajñaḥ sarvatomukhaḥ || 87 ||",
+      "label": "Śloka 87",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सुलभः सुव्रतः सिद्धः शत्रुजिच्छत्रुतापनः।\nन्यग्रोधोऽदुम्बरोऽश्वत्थश्चाणूरान्ध्रनिषूदनः॥८८॥",
+      "translit": "Sulabhaḥ suvrataḥ siddhaḥ śatrujicchatrutāpanaḥ |\nNyagrodho’dumbaro’śvatthaścāṇūrāndhraniṣūdanaḥ || 88 ||",
+      "label": "Śloka 88",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सहस्रार्चिः सप्तजिह्वः सप्तैधाः सप्तवाहनः।\nअमूर्तिरनघोऽचिन्त्यो भयकृद्भयनाशनः॥८९॥",
+      "translit": "Sahasrārciḥ saptajihvaḥ saptaidhāḥ saptavāhanaḥ |\nAmūrtiranagho’cintyo bhayakṛdbhayanāśanaḥ || 89 ||",
+      "label": "Śloka 89",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अणुर्बृहत्कृशः स्थूलो गुणभृन्निर्गुणो महान्।\nअधृतः स्वधृतः स्वास्यः प्राग्वंशो वंशवर्धनः॥९०॥",
+      "translit": "Aṇurbṛhatkṛśaḥ sthūlo guṇabhṛnnirguṇo mahān |\nAdhṛtaḥ svadhṛtaḥ svāsyaḥ prāgvaṁśo vaṁśavardhanaḥ || 90 ||",
+      "label": "Śloka 90",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "भारभृत् कथितो योगी योगीशः सर्वकामदः।\nआश्रमः श्रमणः क्षामः सुपर्णो वायुवाहनः॥९१॥",
+      "translit": "Bhārabhṛt kathito yogī yogīśaḥ sarvakāmadaḥ |\nĀśramaḥ śramaṇaḥ kṣāmaḥ suparṇo vāyuvāhanaḥ || 91 ||",
+      "label": "Śloka 91",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "धनुर्धरो धनुर्वेदो दण्डो दमयिता दमः।\nअपराजितः सर्वसहो नियन्ताऽनियमोऽयमः॥९२॥",
+      "translit": "Dhanurdharo dhanurvedo daṇḍo damayitā damaḥ |\nAparājitaḥ sarvasaho niyantā’niyamo’yamaḥ || 92 ||",
+      "label": "Śloka 92",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सत्त्ववान् सात्त्विकः सत्यः सत्यधर्मपरायणः।\nअभिप्रायः प्रियार्होऽर्हः प्रियकृत् प्रीतिवर्धनः॥९३॥",
+      "translit": "Sattvavān sāttvikaḥ satyaḥ satyadharmaparāyaṇaḥ |\nAbhiprāyaḥ priyārho’rhaḥ priyakṛt prītivardhanaḥ || 93 ||",
+      "label": "Śloka 93",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "विहायसगतिर्ज्योतिः सुरुचिर्हुतभुग्विभुः।\nरविर्विरोचनः सूर्यः सविता रविलोचनः॥९४॥",
+      "translit": "Vihāyasagatirjyotiḥ surucirhutabhugvibhuḥ |\nRavirvirocanaḥ sūryaḥ savitā ravilocanaḥ || 94 ||",
+      "label": "Śloka 94",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अनन्तो हुतभुग्भोक्ता सुखदो नैकजोऽग्रजः।\nअनिर्विण्णः सदामर्षी लोकाधिष्ठानमद्भुतः॥९५॥",
+      "translit": "Ananto hutabhugbhoktā sukhado naikajo’grajaḥ |\nAnirviṇṇaḥ sadāmarṣī lokādhiṣṭhānamadbhutaḥ || 95 ||",
+      "label": "Śloka 95",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सनात्सनातनतमः कपिलः कपिरव्ययः।\nस्वस्तिदः स्वस्तिकृत्स्वस्ति स्वस्तिभुक्स्वस्तिदक्षिणः॥९६॥",
+      "translit": "Sanātsanātanatamaḥ kapilaḥ kapiravyayaḥ |\nSvastidaḥ svastikṛtsvasti svastibhuksvastidakṣiṇaḥ || 96 ||",
+      "label": "Śloka 96",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अरौद्रः कुण्डली चक्री विक्रम्यूर्जितशासनः।\nशब्दातिगः शब्दसहः शिशिरः शर्वरीकरः॥९७॥",
+      "translit": "Araudraḥ kuṇḍalī cakrī vikramyūrjitaśāsanaḥ |\nŚabdātigaḥ śabdasahaḥ śiśiraḥ śarvarīkaraḥ || 97 ||",
+      "label": "Śloka 97",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अक्रूरः पेशलो दक्षो दक्षिणः क्षमिणांवरः।\nविद्वत्तमो वीतभयः पुण्यश्रवणकीर्तनः॥९८॥",
+      "translit": "Akrūraḥ peśalo dakṣo dakṣiṇaḥ kṣamiṇāṁvaraḥ |\nVidvattamo vītabhayaḥ puṇyaśravaṇakīrtanaḥ || 98 ||",
+      "label": "Śloka 98",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "उत्तारणो दुष्कृतिहा पुण्यो दुःस्वप्ननाशनः।\nवीरहा रक्षणः सन्तो जीवनः पर्यवस्थितः॥९९॥",
+      "translit": "Uttāraṇo duṣkṛtihā puṇyo duḥsvapnanāśanaḥ |\nVīrahā rakṣaṇaḥ santo jīvanaḥ paryavasthitaḥ || 99 ||",
+      "label": "Śloka 99",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अनन्तरूपोऽनन्तश्रीर्जितमन्युर्भयापहः।\nचतुरश्रो गभीरात्मा विदिशो व्यादिशो दिशः॥१००॥",
+      "translit": "Anantarūpo’nantaśrīrjitamanyurbhayāpahaḥ |\nCaturaśro gabhīrātmā vidiśo vyādiśo diśaḥ || 100 ||",
+      "label": "Śloka 100",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "अनादिर्भूर्भुवो लक्ष्मीः सुवीरो रुचिराङ्गदः।\nजननो जनजन्मादिर्भीमो भीमपराक्रमः॥१०१॥",
+      "translit": "Anādirbhūrbhuvo lakṣmīḥ suvīro rucirāṅgadaḥ |\nJanano janajanmādirbhīmo bhīmaparākramaḥ || 101 ||",
+      "label": "Śloka 101",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "आधारनिलयोऽधाता पुष्पहासः प्रजागरः।\nऊर्ध्वगः सत्पथाचारः प्राणदः प्रणवः पणः॥१०२॥",
+      "translit": "Ādhāranilayo’dhātā puṣpahāsaḥ prajāgaraḥ |\nŪrdhvagaḥ satpathācāraḥ prāṇadaḥ praṇavaḥ paṇaḥ || 102 ||",
+      "label": "Śloka 102",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "प्रमाणं प्राणनिलयः प्राणभृत्प्राणजीवनः।\nतत्त्वं तत्त्वविदेकात्मा जन्ममृत्युजरातिगः॥१०३॥",
+      "translit": "Pramāṇaṁ prāṇanilayaḥ prāṇabhṛtprāṇajīvanaḥ |\nTattvaṁ tattvavidekātmā janmamṛtyujarātigaḥ || 103 ||",
+      "label": "Śloka 103",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "भूर्भुवःस्वस्तरुस्तारः सविता प्रपितामहः।\nयज्ञो यज्ञपतिर्यज्वा यज्ञाङ्गो यज्ञवाहनः॥१०४॥",
+      "translit": "Bhūrbhuvaḥsvastarustāraḥ savitā prapitāmahaḥ |\nYajño yajñapatiryajvā yajñāṅgo yajñavāhanaḥ || 104 ||",
+      "label": "Śloka 104",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "यज्ञभृद् यज्ञकृद् यज्ञी यज्ञभुक् यज्ञसाधनः।\nयज्ञान्तकृद् यज्ञगुह्यमन्नमन्नाद एव च॥१०५॥",
+      "translit": "Yajñabhṛd yajñakṛd yajñī yajñabhuk yajñasādhanaḥ |\nYajñāntakṛd yajñaguhyamannamannāda eva ca || 105 ||",
+      "label": "Śloka 105",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "आत्मयोनिः स्वयंजातो वैखानः सामगायनः।\nदेवकीनन्दनः स्रष्टा क्षितीशः पापनाशनः॥१०६॥",
+      "translit": "Ātmayoniḥ svayaṁjāto vaikhānaḥ sāmagāyanaḥ |\nDevakīnandanaḥ sraṣṭā kṣitīśaḥ pāpanāśanaḥ || 106 ||",
+      "label": "Śloka 106",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "शङ्खभृन्नन्दकी चक्री शार्ङ्गधन्वा गदाधरः।\nरथाङ्गपाणिरक्षोभ्यः सर्वप्रहरणायुधः॥१०७॥",
+      "translit": "Śaṅkhabhṛnnandakī cakrī śārṅgadhanvā gadādharaḥ |\nRathāṅgapāṇirakṣobhyaḥ sarvapraharaṇāyudhaḥ || 107 ||",
+      "label": "Śloka 107",
+      "section": "II · 1,000 Names (108 Ślokas)"
+    },
+    {
+      "text": "सर्वप्रहरणायुध ॐ नम इति।\nवनमाली गदी शार्ङ्गी शङ्खी चक्री च नन्दकी।\nश्रीमान् नारायणो विष्णुर्वासुदेवोऽभिरक्षतु॥१०८॥",
+      "translit": "Sarvapraharaṇāyudha oṁ nama iti |\nVanamālī gadī śārṅgī śaṅkhī cakrī ca nandakī |\nŚrīmān nārāyaṇo viṣṇurvāsudevo’bhirakṣatu || 108 ||",
+      "label": "Śloka 108",
+      "section": "II · 1,000 Names (108 Ślokas)",
+      "meaning": "Adorned with the forest garland, bearing mace, bow, conch, discus, and sword of wisdom—may resplendent Narayana, Vishnu, all-indwelling Vasudeva, ever protect us."
+    },
+    {
+      "text": "श्रीवासुदेवोऽभिरक्षतु ॐ नम इति।\nउत्तरन्यासः\nभीष्म उवाच ---\nइतीदं कीर्तनीयस्य केशवस्य महात्मनः।\nनाम्नां सहस्रं दिव्यानामशेषेण प्रकीर्तितम्॥१॥",
+      "translit": "Śrīvāsudevo’bhirakṣatu oṁ nama iti |\nUttaranyāsaḥ\nBhīṣma uvāca ---\nItīdaṁ kīrtanīyasya keśavasya mahātmanaḥ |\nNāmnāṁ sahasraṁ divyānāmaśeṣeṇa prakīrtitam || 1 ||",
+      "label": "Phalaśruti 1",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "य इदं शृणुयान्नित्यं यश्चापि परिकीर्तयेत्।\nनाशुभं प्राप्नुयात्किंचित्सोऽमुत्रेह च मानवः॥२॥",
+      "translit": "Ya idaṁ śṛṇuyānnityaṁ yaścāpi parikīrtayet |\nNāśubhaṁ prāpnuyātkiṁcitso’mutreha ca mānavaḥ || 2 ||",
+      "label": "Phalaśruti 2",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "वेदान्तगो ब्राह्मणः स्यात्क्षत्रियो विजयी भवेत्।\nवैश्यो धनसमृद्धः स्याच्छूद्रः सुखमवाप्नुयात्॥३॥",
+      "translit": "Vedāntago brāhmaṇaḥ syātkṣatriyo vijayī bhavet |\nVaiśyo dhanasamṛddhaḥ syācchūdraḥ sukhamavāpnuyāt || 3 ||",
+      "label": "Phalaśruti 3",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "धर्मार्थी प्राप्नुयाद्धर्ममर्थार्थी चार्थमाप्नुयात्।\nकामानवाप्नुयात्कामी प्रजार्थी चाप्नुयात्प्रजाम्॥४॥",
+      "translit": "Dharmārthī prāpnuyāddharmamarthārthī cārthamāpnuyāt |\nKāmānavāpnuyātkāmī prajārthī cāpnuyātprajām || 4 ||",
+      "label": "Phalaśruti 4",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "भक्तिमान् यः सदोत्थाय शुचिस्तद्गतमानसः।\nसहस्रं वासुदेवस्य नाम्नामेतत्प्रकीर्तयेत्॥५॥",
+      "translit": "Bhaktimān yaḥ sadotthāya śucistadgatamānasaḥ |\nSahasraṁ vāsudevasya nāmnāmetatprakīrtayet || 5 ||",
+      "label": "Phalaśruti 5",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "यशः प्राप्नोति विपुलं ज्ञातिप्राधान्यमेव च।\nअचलां श्रियमाप्नोति श्रेयः प्राप्नोत्यनुत्तमम्॥६॥",
+      "translit": "Yaśaḥ prāpnoti vipulaṁ jñātiprādhānyameva ca |\nAcalāṁ śriyamāpnoti śreyaḥ prāpnotyanuttamam || 6 ||",
+      "label": "Phalaśruti 6",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "न भयं क्वचिदाप्नोति वीर्यं तेजश्च विन्दति।\nभवत्यरोगो द्युतिमान्बलरूपगुणान्वितः॥७॥",
+      "translit": "Na bhayaṁ kvacidāpnoti vīryaṁ tejaśca vindati |\nBhavatyarogo dyutimānbalarūpaguṇānvitaḥ || 7 ||",
+      "label": "Phalaśruti 7",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "रोगार्तो मुच्यते रोगाद्बद्धो मुच्येत बन्धनात्।\nभयान्मुच्येत भीतस्तु मुच्येतापन्न आपदः॥८॥",
+      "translit": "Rogārto mucyate rogādbaddho mucyeta bandhanāt |\nBhayānmucyeta bhītastu mucyetāpanna āpadaḥ || 8 ||",
+      "label": "Phalaśruti 8",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "दुर्गाण्यतितरत्याशु पुरुषः पुरुषोत्तमम्।\nस्तुवन्नामसहस्रेण नित्यं भक्तिसमन्वितः॥९॥",
+      "translit": "Durgāṇyatitaratyāśu puruṣaḥ puruṣottamam |\nStuvannāmasahasreṇa nityaṁ bhaktisamanvitaḥ || 9 ||",
+      "label": "Phalaśruti 9",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "वासुदेवाश्रयो मर्त्यो वासुदेवपरायणः।\nसर्वपापविशुद्धात्मा याति ब्रह्म सनातनम्॥१०॥",
+      "translit": "Vāsudevāśrayo martyo vāsudevaparāyaṇaḥ |\nSarvapāpaviśuddhātmā yāti brahma sanātanam || 10 ||",
+      "label": "Phalaśruti 10",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "न वासुदेवभक्तानामशुभं विद्यते क्वचित्।\nजन्ममृत्युजराव्याधिभयं नैवोपजायते॥११॥",
+      "translit": "Na vāsudevabhaktānāmaśubhaṁ vidyate kvacit |\nJanmamṛtyujarāvyādhibhayaṁ naivopajāyate || 11 ||",
+      "label": "Phalaśruti 11",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "इमं स्तवमधीयानः श्रद्धाभक्तिसमन्वितः।\nयुज्येतात्मसुखक्षान्तिश्रीधृतिस्मृतिकीर्तिभिः॥१२॥",
+      "translit": "Imaṁ stavamadhīyānaḥ śraddhābhaktisamanvitaḥ |\nYujyetātmasukhakṣāntiśrīdhṛtismṛtikīrtibhiḥ || 12 ||",
+      "label": "Phalaśruti 12",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "न क्रोधो न च मात्सर्यं न लोभो नाशुभा मतिः।\nभवन्ति कृतपुण्यानां भक्तानां पुरुषोत्तमे॥१३॥",
+      "translit": "Na krodho na ca mātsaryaṁ na lobho nāśubhā matiḥ |\nBhavanti kṛtapuṇyānāṁ bhaktānāṁ puruṣottame || 13 ||",
+      "label": "Phalaśruti 13",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "द्यौः सचन्द्रार्कनक्षत्रा खं दिशो भूर्महोदधिः।\nवासुदेवस्य वीर्येण विधृतानि महात्मनः॥१४॥",
+      "translit": "Dyauḥ sacandrārkanakṣatrā khaṁ diśo bhūrmahodadhiḥ |\nVāsudevasya vīryeṇa vidhṛtāni mahātmanaḥ || 14 ||",
+      "label": "Phalaśruti 14",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "ससुरासुरगन्धर्वं सयक्षोरगराक्षसम्।\nजगद्वशे वर्ततेदं कृष्णस्य सचराचरम्॥१५॥",
+      "translit": "Sasurāsuragandharvaṁ sayakṣoragarākṣasam |\nJagadvaśe vartatedaṁ kṛṣṇasya sacarācaram || 15 ||",
+      "label": "Phalaśruti 15",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "इन्द्रियाणि मनो बुद्धिः सत्त्वं तेजो बलं धृतिः।\nवासुदेवात्मकान्याहुः क्षेत्रं क्षेत्रज्ञ एव च॥१६॥",
+      "translit": "Indriyāṇi mano buddhiḥ sattvaṁ tejo balaṁ dhṛtiḥ |\nVāsudevātmakānyāhuḥ kṣetraṁ kṣetrajña eva ca || 16 ||",
+      "label": "Phalaśruti 16",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "सर्वागमानामाचारः प्रथमं परिकल्प्यते।\nआचारप्रभवो धर्मो धर्मस्य प्रभुरच्युतः॥१७॥",
+      "translit": "Sarvāgamānāmācāraḥ prathamaṁ parikalpyate |\nĀcāraprabhavo dharmo dharmasya prabhuracyutaḥ || 17 ||",
+      "label": "Phalaśruti 17",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "ऋषयः पितरो देवा महाभूतानि धातवः।\nजङ्गमाजङ्गमं चेदं जगन्नारायणोद्भवम्॥१८॥",
+      "translit": "Ṛṣayaḥ pitaro devā mahābhūtāni dhātavaḥ |\nJaṅgamājaṅgamaṁ cedaṁ jagannārāyaṇodbhavam || 18 ||",
+      "label": "Phalaśruti 18",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "योगो ज्ञानं तथा सांख्यं विद्याः शिल्पादिकर्म च।\nवेदाः शास्त्राणि विज्ञानमेतत्सर्वं जनार्दनात्॥१९॥",
+      "translit": "Yogo jñānaṁ tathā sāṁkhyaṁ vidyāḥ śilpādikarma ca |\nVedāḥ śāstrāṇi vijñānametatsarvaṁ janārdanāt || 19 ||",
+      "label": "Phalaśruti 19",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "एको विष्णुर्महद्भूतं पृथग्भूतान्यनेकशः।\nत्रींल्लोकान्व्याप्य भूतात्मा भुङ्क्ते विश्वभुगव्ययः॥२०॥",
+      "translit": "Eko viṣṇurmahadbhūtaṁ pṛthagbhūtānyanekaśaḥ |\nTrīṁllokānvyāpya bhūtātmā bhuṅkte viśvabhugavyayaḥ || 20 ||",
+      "label": "Phalaśruti 20",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "इमं स्तवं भगवतो विष्णोर्व्यासेन कीर्तितम्।\nपठेद्य इच्छेत्पुरुषः श्रेयः प्राप्तुं सुखानि च॥२१॥",
+      "translit": "Imaṁ stavaṁ bhagavato viṣṇorvyāsena kīrtitam |\nPaṭhedya icchetpuruṣaḥ śreyaḥ prāptuṁ sukhāni ca || 21 ||",
+      "label": "Phalaśruti 21",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "विश्वेश्वरमजं देवं जगतः प्रभुमव्ययम्।\nभजन्ति ये पुष्कराक्षं न ते यान्ति पराभवम्॥२२॥",
+      "translit": "Viśveśvaramajaṁ devaṁ jagataḥ prabhumavyayam |\nBhajanti ye puṣkarākṣaṁ na te yānti parābhavam || 22 ||",
+      "label": "Phalaśruti 22",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "न ते यान्ति पराभवम् ॐ नम इति।\nअर्जुन उवाच।\nपद्मपत्रविशालाक्ष पद्मनाभ सुरोत्तम।\nभक्तानामनुरक्तानां त्राता भव जनार्दन॥२३॥",
+      "translit": "Na te yānti parābhavam oṁ nama iti |\nArjuna uvāca |\nPadmapatraviśālākṣa padmanābha surottama |\nBhaktānāmanuraktānāṁ trātā bhava janārdana || 23 ||",
+      "label": "Phalaśruti 23",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "श्रीभगवानुवाच।\nयो मां नामसहस्रेण स्तोतुमिच्छति पाण्डव।\nसोऽहमेकेन श्लोकेन स्तुत एव न संशयः॥२४॥",
+      "translit": "Śrībhagavānuvāca |\nYo māṁ nāmasahasreṇa stotumicchati pāṇḍava |\nSo’hamekena ślokena stuta eva na saṁśayaḥ || 24 ||",
+      "label": "Phalaśruti 24",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "स्तुत एव न संशय ॐ नम इति।\nव्यास उवाच।\nवासनाद्वासुदेवस्य वासितं भुवनत्रयम्।\nसर्वभूतनिवासोऽसि वासुदेव नमोऽस्तु ते॥२५॥",
+      "translit": "Stuta eva na saṁśaya oṁ nama iti |\nVyāsa uvāca |\nVāsanādvāsudevasya vāsitaṁ bhuvanatrayam |\nSarvabhūtanivāso’si vāsudeva namo’stu te || 25 ||",
+      "label": "Phalaśruti 25",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "श्रीवासुदेव नमोऽस्तु त ॐ नम इति।\nपार्वत्युवाच।\nकेनोपायेन लघुना विष्णोर्नामसहस्रकम्।\nपठ्यते पण्डितैर्नित्यं श्रोतुमिच्छाम्यहं प्रभो॥२६॥",
+      "translit": "Śrīvāsudeva namo’stu ta oṁ nama iti |\nPārvatyuvāca |\nKenopāyena laghunā viṣṇornāmasahasrakam |\nPaṭhyate paṇḍitairnityaṁ śrotumicchāmyahaṁ prabho || 26 ||",
+      "label": "Phalaśruti 26",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "ईश्वर उवाच।\nरामरामेति रामेति रमे रामे मनोरमे ।\nसहस्रनामतत्तुल्यं रामनाम वरानने॥२७॥",
+      "translit": "Īśvara uvāca |\nRāmarāmeti rāmeti rame rāme manorame |\nSahasranāmatattulyaṁ rāmanāma varānane || 27 ||",
+      "label": "Phalaśruti 27",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "श्रीरामनाम वरानन ॐ नम इति।\nब्रह्मोवाच।\nनमोऽस्त्वनन्ताय सहस्रमूर्तये\nसहस्रपादाक्षिशिरोरुबाहवे।\nसहस्रनाम्ने पुरुषाय शाश्वते\nसहस्रकोटियुगधारिणे नमः॥२८॥",
+      "translit": "Śrīrāmanāma varānana oṁ nama iti |\nBrahmovāca |\nNamo’stvanantāya sahasramūrtaye\nSahasrapādākṣiśirorubāhave |\nSahasranāmne puruṣāya śāśvate\nSahasrakoṭiyugadhāriṇe namaḥ || 28 ||",
+      "label": "Phalaśruti 28",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "सहस्रकोटियुगधारिणे नम ॐ नम इति।\nसञ्जय उवाच ---\nयत्र योगेश्वरः कृष्णो यत्र पार्थो धनुर्धरः।\nतत्र श्रीर्विजयो भूतिर्ध्रुवा नीतिर्मतिर्मम॥२९॥",
+      "translit": "Sahasrakoṭiyugadhāriṇe nama oṁ nama iti |\nSañjaya uvāca ---\nYatra yogeśvaraḥ kṛṣṇo yatra pārtho dhanurdharaḥ |\nTatra śrīrvijayo bhūtirdhruvā nītirmatirmama || 29 ||",
+      "label": "Phalaśruti 29",
+      "section": "III · Phalaśruti",
+      "meaning": "Wherever dwells Sri Krishna, Lord of Yoga, and wherever stands Partha, wielder of the bow, there abide unfailing splendor, victory, inner wealth, and steadfast dharma."
+    },
+    {
+      "text": "श्रीभगवानुवाच ---\nअनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।\nतेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्॥३०॥",
+      "translit": "Śrībhagavānuvāca ---\nAnanyāścintayanto māṁ ye janāḥ paryupāsate |\nTeṣāṁ nityābhiyuktānāṁ yogakṣemaṁ vahāmyaham || 30 ||",
+      "label": "Phalaśruti 30",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "परित्राणाय साधूनां विनाशाय च दुष्कृताम्।\nधर्मसंस्थापनार्थाय संभवामि युगे युगे॥३१॥",
+      "translit": "Paritrāṇāya sādhūnāṁ vināśāya ca duṣkṛtām |\nDharmasaṁsthāpanārthāya saṁbhavāmi yuge yuge || 31 ||",
+      "label": "Phalaśruti 31",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "आर्ता विषण्णाः शिथिलाश्च भीता घोरेषु च व्याधिषु वर्तमानाः।\nसंकीर्त्य नारायणशब्दमात्रं विमुक्तदुःखाः सुखिनो भवन्तु॥३२॥",
+      "translit": "Ārtā viṣaṇṇāḥ śithilāśca bhītā ghoreṣu ca vyādhiṣu vartamānāḥ |\nSaṁkīrtya nārāyaṇaśabdamātraṁ vimuktaduḥkhāḥ sukhino bhavantu || 32 ||",
+      "label": "Phalaśruti 32",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "कायेन वाचा मनसेन्द्रियैर्वा बुद्ध्यात्मना वा प्रकृतिस्वभावात्।\nकरोमि यद्यत्सकलं परस्मै नारायणायेति समर्पयामि॥३३॥",
+      "translit": "Kāyena vācā manasendriyairvā buddhyātmanā vā prakṛtisvabhāvāt |\nKaromi yadyatsakalaṁ parasmai nārāyaṇāyeti samarpayāmi || 33 ||",
+      "label": "Phalaśruti 33",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "इति श्रीविष्णोर्दिव्यसहस्रनामस्तोत्रं सम्पूर्णम् ॥",
+      "translit": "Iti śrīviṣṇordivyasahasranāmastotraṁ sampūrṇam ||",
+      "label": "Phalaśruti 34",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "उपसंहारश्लोकाः\nॐ आपदामपहर्तारं दातारं सर्वसम्पदाम्।\nलोकाभिरामं श्रीरामं भूयो भूयो नमाम्यहम्॥",
+      "translit": "Upasaṁhāraślokāḥ\nOṁ āpadāmapahartāraṁ dātāraṁ sarvasampadām |\nLokābhirāmaṁ śrīrāmaṁ bhūyo bhūyo namāmyaham ||",
+      "label": "Phalaśruti 35",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "आर्तानामार्तिहन्तारं भीतानां भीतिनाशनम्।\nद्विषतां कालदण्डं तं रामचन्द्रं नमाम्यहम्॥",
+      "translit": "Ārtānāmārtihantāraṁ bhītānāṁ bhītināśanam |\nDviṣatāṁ kāladaṇḍaṁ taṁ rāmacandraṁ namāmyaham ||",
+      "label": "Phalaśruti 36",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "नमः कोदण्डहस्ताय सन्धीकृतशराय च।\nखण्डिताखिलदैत्याय रामायापन्निवारिणे॥",
+      "translit": "Namaḥ kodaṇḍahastāya sandhīkṛtaśarāya ca |\nKhaṇḍitākhiladaityāya rāmāyāpannivāriṇe ||",
+      "label": "Phalaśruti 37",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "रामाय रामभद्राय रामचन्द्राय वेधसे।\nरघुनाथाय नाथाय सीतायाः पतये नमः॥",
+      "translit": "Rāmāya rāmabhadrāya rāmacandrāya vedhase |\nRaghunāthāya nāthāya sītāyāḥ pataye namaḥ ||",
+      "label": "Phalaśruti 38",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "अग्रतः पृष्ठतश्चैव पार्श्वतश्च महाबलौ।\nआकर्णपूर्णधन्वानौ रक्षेतां रामलक्ष्मणौ॥",
+      "translit": "Agrataḥ pṛṣṭhataścaiva pārśvataśca mahābalau |\nĀkarṇapūrṇadhanvānau rakṣetāṁ rāmalakṣmaṇau ||",
+      "label": "Phalaśruti 39",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "सन्नद्धः कवची खड्गी चापबाणधरो युवा।\nगच्छन्ममाग्रतो नित्यं रामः पातु सलक्ष्मणः॥",
+      "translit": "Sannaddhaḥ kavacī khaḍgī cāpabāṇadharo yuvā |\nGacchanmamāgrato nityaṁ rāmaḥ pātu salakṣmaṇaḥ ||",
+      "label": "Phalaśruti 40",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "अच्युतानन्तगोविन्दनामोच्चारणभेषजात्।\nनश्यन्ति सकला रोगास्सत्यं सत्यं वदाम्यहम्॥",
+      "translit": "Acyutānantagovindanāmoccāraṇabheṣajāt |\nNaśyanti sakalā rogāssatyaṁ satyaṁ vadāmyaham ||",
+      "label": "Phalaśruti 41",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "सत्यं सत्यं पुनस्सत्यमुद्धृत्य भुजमुच्यते।\nवेदाच्छास्त्रं परं नास्ति न देवः केशवात्परः ॥",
+      "translit": "Satyaṁ satyaṁ punassatyamuddhṛtya bhujamucyate |\nVedācchāstraṁ paraṁ nāsti na devaḥ keśavātparaḥ ||",
+      "label": "Phalaśruti 42",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "शरीरे जर्ज्जरीभूते व्याधिग्रस्ते कलेवरे।\nऔषधं जाह्नवीतोयं वैद्यो नारायणो हरिः॥",
+      "translit": "Śarīre jarjjarībhūte vyādhigraste kalevare |\nAuṣadhaṁ jāhnavītoyaṁ vaidyo nārāyaṇo hariḥ ||",
+      "label": "Phalaśruti 43",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "आलोड्य सर्वशास्त्राणि विचार्य च पुनः पुनः।\nइदमेकं सुनिष्पन्नं ध्येयो नारायणो हरिः ॥",
+      "translit": "Āloḍya sarvaśāstrāṇi vicārya ca punaḥ punaḥ |\nIdamekaṁ suniṣpannaṁ dhyeyo nārāyaṇo hariḥ ||",
+      "label": "Phalaśruti 44",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "यदक्षरपदभ्रष्टं मात्राहीनं तु यद्भवेत्।\nतत्सर्व क्षम्यतां देव नारायण नमोऽस्तु ते ॥",
+      "translit": "Yadakṣarapadabhraṣṭaṁ mātrāhīnaṁ tu yadbhavet |\nTatsarva kṣamyatāṁ deva nārāyaṇa namo’stu te ||",
+      "label": "Phalaśruti 45",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "विसर्गबिन्दुमात्राणि पदपादाक्षराणि च।\nन्यूनानि चातिरिक्तानि क्षमस्व पुरुषोत्तम ॥",
+      "translit": "Visargabindumātrāṇi padapādākṣarāṇi ca |\nNyūnāni cātiriktāni kṣamasva puruṣottama ||",
+      "label": "Phalaśruti 46",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "पर्यायोपसंहारश्लोकाः\nनमः कमलनाभाय नमस्ते जलशायिने।\nनमस्ते केशवानन्त वासुदेव नमोऽस्तुते॥",
+      "translit": "Paryāyopasaṁhāraślokāḥ\nNamaḥ kamalanābhāya namaste jalaśāyine |\nNamaste keśavānanta vāsudeva namo’stute ||",
+      "label": "Phalaśruti 47",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "नमो ब्रह्मण्यदेवाय गोब्राह्मणहिताय च।\nजगद्धिताय कृष्णाय गोविंदाय नमो नमः॥",
+      "translit": "Namo brahmaṇyadevāya gobrāhmaṇahitāya ca |\nJagaddhitāya kṛṣṇāya goviṁdāya namo namaḥ ||",
+      "label": "Phalaśruti 48",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "आकाशात्पतितं तोयं यथा गच्छति सागरम्।\nसर्वदेवनमस्कारः केशवं प्रति गच्छति॥",
+      "translit": "Ākāśātpatitaṁ toyaṁ yathā gacchati sāgaram |\nSarvadevanamaskāraḥ keśavaṁ prati gacchati ||",
+      "label": "Phalaśruti 49",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "एष निष्कण्टकः पन्था यत्र संपूज्यते हरिः।\nकुपथं तं विजानीयाद् गोविन्दरहितागमम्॥",
+      "translit": "Eṣa niṣkaṇṭakaḥ panthā yatra saṁpūjyate hariḥ |\nKupathaṁ taṁ vijānīyād govindarahitāgamam ||",
+      "label": "Phalaśruti 50",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "सर्ववेदेषु यत्पुण्यं सर्वतीर्थेषु यत्फलम्।\nतत्फलं समवाप्नोति स्तुत्वा देवं जनार्दनम्॥",
+      "translit": "Sarvavedeṣu yatpuṇyaṁ sarvatīrtheṣu yatphalam |\nTatphalaṁ samavāpnoti stutvā devaṁ janārdanam ||",
+      "label": "Phalaśruti 51",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "यो नरः पठते नित्यं त्रिकालं केशवालये।\nद्विकालमेककालं वा क्रूरं सर्वं व्यपोहति॥",
+      "translit": "Yo naraḥ paṭhate nityaṁ trikālaṁ keśavālaye |\nDvikālamekakālaṁ vā krūraṁ sarvaṁ vyapohati ||",
+      "label": "Phalaśruti 52",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "दह्यन्ते रिपवस्तस्य सौम्याः सर्वे सदा ग्रहाः।\nविलीयन्ते च पापानि स्तवे ह्यस्मिन् प्रकीर्तिते॥",
+      "translit": "Dahyante ripavastasya saumyāḥ sarve sadā grahāḥ |\nVilīyante ca pāpāni stave hyasmin prakīrtite ||",
+      "label": "Phalaśruti 53",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "येन ध्यातः श्रुतो येन येनायं पठ्यते स्तवः।\nदत्तानि सर्वदानानि सुराः सर्वे समर्चिताः॥",
+      "translit": "Yena dhyātaḥ śruto yena yenāyaṁ paṭhyate stavaḥ |\nDattāni sarvadānāni surāḥ sarve samarcitāḥ ||",
+      "label": "Phalaśruti 54",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "इह लोके परे वापि न भयं विद्यते क्वचित्।\nनाम्नां सहस्रं योऽधीते द्वादश्यां मम सन्निधौ॥",
+      "translit": "Iha loke pare vāpi na bhayaṁ vidyate kvacit |\nNāmnāṁ sahasraṁ yo’dhīte dvādaśyāṁ mama sannidhau ||",
+      "label": "Phalaśruti 55",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "शनैर्दहन्ति पापानि कल्पकोटिशतानि च।\nअश्वत्थसन्निधौ पार्थ ध्यात्वा मनसि केशवम्॥",
+      "translit": "Śanairdahanti pāpāni kalpakoṭiśatāni ca |\nAśvatthasannidhau pārtha dhyātvā manasi keśavam ||",
+      "label": "Phalaśruti 56",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "पठेन्नामसहस्रं तु गवां कोटिफलं लभेत्।\nशिवालये पठेनित्यं तुलसीवनसंस्थितः॥",
+      "translit": "Paṭhennāmasahasraṁ tu gavāṁ koṭiphalaṁ labhet |\nŚivālaye paṭhenityaṁ tulasīvanasaṁsthitaḥ ||",
+      "label": "Phalaśruti 57",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "नरो मुक्तिमवाप्नोति चक्रपाणेर्वचो यथा।\nब्रह्महत्यादिकं घोरं सर्वपापं विनश्यति॥",
+      "translit": "Naro muktimavāpnoti cakrapāṇervaco yathā |\nBrahmahatyādikaṁ ghoraṁ sarvapāpaṁ vinaśyati ||",
+      "label": "Phalaśruti 58",
+      "section": "III · Phalaśruti"
+    },
+    {
+      "text": "विलयं यान्ति पापानि चान्यपापस्य का कथा।\nसर्वपापविनिर्मुक्तो विष्णुलोकं स गच्छति॥",
+      "translit": "Vilayaṁ yānti pāpāni cānyapāpasya kā kathā |\nSarvapāpavinirmukto viṣṇulokaṁ sa gacchati ||",
+      "label": "Phalaśruti 59",
+      "section": "III · Phalaśruti"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "durga-aarti",
+  "slug": "durga-aarti",
+  "title": "Durga Aarti",
+  "deity": "Devi & Shakti",
+  "tradition": "Bhajan",
+  "sourceBadge": "Stotra Ratnavali",
+  "stanzas": [
+    {
+      "label": "Verse 1",
+      "text": "जय अम्बे गौरी, मैया जय श्यामा गौरीतुमको निशिदिन ध्यावत, हरि ब्रह्मा शिवरीॐ जय अम्बे गौरी ||1||",
+      "translit": "Jaya ambe gaurī, maiyā jaya śyāmā gaurītumako niśidina dhyāvata, hari brahmā śivarīoṁ jaya ambe gaurī || 1 ||",
+      "meaning": "Jai Ambe Gauri, Maiya Jai Shyama Gauri Tumako Nishadin Dhyavat, Hari Bramha Shivari Victory to you, O Mother Gauri - Brahma, Vishnu and Shiva -"
+    },
+    {
+      "label": "Verse 2",
+      "text": "जय अम्बे गौरी, मैया जय श्यामा गौरीतुमको निशिदिन ध्यावत, हरि ब्रह्मा शिवरीॐ जय अम्बे गौरी ||2||",
+      "translit": "Jaya ambe gaurī, maiyā jaya śyāmā gaurītumako niśidina dhyāvata, hari brahmā śivarīoṁ jaya ambe gaurī || 2 ||",
+      "meaning": "Jai Ambe Gauri, Maiya Jai Shyama Gauri. Tumako Nishadin Dhyavat, Hari Bramha Shivari Victory to you, O Mother Gauri - Brahma, Vishnu and Shiva -"
+    },
+    {
+      "label": "Verse 3",
+      "text": "मांग सिंदूर विराजत, टीको मृगमद को\nउज्ज्वल से दोउ नैना, चंद्रवदन नीको,\nॐ जय अम्बे गौरी ||3||",
+      "translit": "Māṁga siṁdūra virājata, ṭīko mṛgamada ko\nUjjvala se dou nainā, caṁdravadana nīko,\nOṁ jaya ambe gaurī || 3 ||",
+      "meaning": "Mang Sindur Virajat, Tiko Mrigamad Ko. Ujjval Se Dou Naina, Chandravadan Niko. Victory to you, O Mother Gauri - The bright sindur adorns your forehead, and the tilak on forehead has fragrance of the musk."
+    },
+    {
+      "label": "Verse 4",
+      "text": "कनक समान कलेवर, रक्ताम्बर राजैरक्तपुष्प गल माला, कंठन पर साजैॐ जय अम्बे गौरी ||4||",
+      "translit": "Kanaka samāna kalevara, raktāmbara rājairaktapuṣpa gala mālā, kaṁṭhana para sājaioṁ jaya ambe gaurī || 4 ||",
+      "meaning": "Kanak Saman Kalevar, Raktambar Raje, Raktpushp Gal Mala, Kanthan Par Saje. Victory to you, O Mother Gauri - Your body has brightness of gold, your cloth is of red colour"
+    },
+    {
+      "label": "Verse 5",
+      "text": "केहरि वाहन राजत, खड्ग खप्पर धारी\nसुर नर मुनिजन सेवत, तिनके दुखहारीॐ जय अम्बे गौरी ||5||",
+      "translit": "Kehari vāhana rājata, khaḍga khappara dhārī\nSura nara munijana sevata, tinake dukhahārīoṁ jaya ambe gaurī || 5 ||",
+      "meaning": "Kehari Vahan Rajat, Khadag Khappar Dhari, Victory to you, O Mother Gauri - You are seated on lion, you are holding skull and sword in your hands you are praised by devata, humans,"
+    },
+    {
+      "label": "Verse 6",
+      "text": "कानन कुण्डल शोभित, नासाग्रे मोतीकोटिक चंद्र दिवाकर, सम राजत ज्योतीॐ जय अम्बे गौरी ||6||",
+      "translit": "Kānana kuṇḍala śobhita, nāsāgre motīkoṭika caṁdra divākara, sama rājata jyotīoṁ jaya ambe gaurī || 6 ||",
+      "meaning": "Kaanan Kundal Shobhit, Nasagre Moti, Kotik Chandr Divakar, Rajat Sam Jyoti. Victory to you, O Mother Gauri- Earrings and nose ring looks good on you as if"
+    },
+    {
+      "label": "Verse 7",
+      "text": "शुंभ निशुंभ बिदारे, महिषासुर घातीधूम्र विलोचन नैना, निशदिन मदमातीॐ जय अम्बे गौरी ||7||",
+      "translit": "Śuṁbha niśuṁbha bidāre, mahiṣāsura ghātīdhūmra vilocana nainā, niśadina madamātīoṁ jaya ambe gaurī || 7 ||",
+      "meaning": "Dhumr Vilochan Naina, Nishadin Madamati. Victory to you Mother Gauri - You are destroyer of demons Sumbh, Nisumbh and Mahishasur"
+    },
+    {
+      "label": "Verse 8",
+      "text": "चण्ड-मुण्ड संहारे, शोणित बीज हरेमधु कैटभ दोउ मारे, सुर भयहिन करेॐ जय अम्बे गौरी ||8||",
+      "translit": "Caṇḍa-muṇḍa saṁhāre, śoṇita bīja haremadhu kaiṭabha dou māre, sura bhayahina kareoṁ jaya ambe gaurī || 8 ||",
+      "meaning": "Victory to you Mother Gauri- You are (also) destroyer of demons Chanda, Munda and Rakthabeej you also killed the (demon brothers) Madhu and Kaithabha."
+    },
+    {
+      "label": "Verse 9",
+      "text": "ब्रहमाणी रुद्राणी, तुम कमला रानीअगम निगम बखानी, तुम शिव पटरानीॐ जय अम्बे गौरी ||9||",
+      "translit": "Brahamāṇī rudrāṇī, tuma kamalā rānīagama nigama bakhānī, tuma śiva paṭarānīoṁ jaya ambe gaurī || 9 ||",
+      "meaning": "Brahmani, Rudrani, Tum Kamala Rani Agam Nigam Bakhani, Tum Shiv Patarani Victory to you Mother Gauri- You alone are Saraswati, Parvati and Laxmi. Agamas and Nigamas(Scriptures) sing praises of you."
+    },
+    {
+      "label": "Verse 10",
+      "text": "चौंसठ योगिनी गावत, नृत्य करत भैरोंबाजत ताल मृदंगा, ओर बाजत डमरूॐ जय अम्बे गौरी ||10||",
+      "translit": "Cauṁsaṭha yoginī gāvata, nṛtya karata bhairoṁbājata tāla mṛdaṁgā, ora bājata ḍamarūoṁ jaya ambe gaurī || 10 ||",
+      "meaning": "Chausath Yogini Mangal Gavat,Nritya Karat Bhairu, Bajat Tal Mridanga,Aru Baajat Damaru. Victory to you Mother Gauri- Sixty Four Yoginis Sings (your glories) and Bhairava Dances"
+    },
+    {
+      "label": "Verse 11",
+      "text": "तुम ही जग की माता, तुम ही हो भरताभक्तन की दुख हरता, सुख संपति करताॐ जय अम्बे गौरी ||11||",
+      "translit": "Tuma hī jaga kī mātā, tuma hī ho bharatābhaktana kī dukha haratā, sukha saṁpati karatāoṁ jaya ambe gaurī || 11 ||",
+      "meaning": "Tum Hi Jag Ki Mata, Tum Hi Ho Bharata, Bhaktan Ki Dukh Harta, Sukh Sampati Karta. Victory to you Mother Gauri- You are the mother of whole universe, you are the sustainer you take away all the sufferings"
+    },
+    {
+      "label": "Verse 12",
+      "text": "भुजा चार अति शोभित, वर-मुद्रा धारीमनवांछित फल पावत, सेवत नर नारीॐ जय अम्बे गौरी ||12||",
+      "translit": "Bhujā cāra ati śobhita, vara-mudrā dhārīmanavāṁchita phala pāvata, sevata nara nārīoṁ jaya ambe gaurī || 12 ||",
+      "meaning": "Bhuja Char Ati Shobhi,Varamudra Dhari, Manvanchhit Fal Pavat,Sevat Nar Nari. Victory to you Mother Gauri- Your look good in your four hand form while giving boon (to your devotees). Those Men and Women who worship you,"
+    },
+    {
+      "label": "Verse 13",
+      "text": "कंचन थाल विराजत, अगर कपूर बातीश्रीमालकेतु में राजत, कोटि रतन ज्योतीॐ जय अम्बे गौरी ||13||",
+      "translit": "Kaṁcana thāla virājata, agara kapūra bātīśrīmālaketu meṁ rājata, koṭi ratana jyotīoṁ jaya ambe gaurī || 13 ||",
+      "meaning": "Kanchan Thal Virajat, Agar Kapur Bati, Shrimalaketu Mein Rajat, Koti Ratan Jyoti . Victory to you Mother Gauri- Your aarti is done with lighting incense sticks, kapoor(camphor). (Aarti items) are kept on golden plate and you shine brighter than crores of gem"
+    },
+    {
+      "label": "Verse 14",
+      "text": "श्री अम्बे जी की आरती, जो कोई नर गावेकहते शिवानंद स्वामी, सुख सम्पति पावेॐ जय अम्बे गौरी ||14||",
+      "translit": "Śrī ambe jī kī āratī, jo koī nara gāvekahate śivānaṁda svāmī, sukha sampati pāveoṁ jaya ambe gaurī || 14 ||",
+      "meaning": "Shri Ambeji Ki Arati, Jo Koi Nar Gave, Victory to you Mother Gauri- Shri Shivanand Swami Says, whoever sings Aarti of"
+    },
+    {
+      "label": "Verse 15",
+      "text": "जय अम्बे गौरी, मैया जय श्यामा गौरीतुमको निशिदिन ध्यावत, हरि ब्रह्मा शिवरीॐ जय अम्बे गौरी ||15||",
+      "translit": "Jaya ambe gaurī, maiyā jaya śyāmā gaurītumako niśidina dhyāvata, hari brahmā śivarīoṁ jaya ambe gaurī || 15 ||",
+      "meaning": "Jai Ambe Gauri, Maiya Jai Shyama Gauri. Tumako Nishadin Dhyavat, Hari Bramha Shivari. Victory to you, O Mother Gauri - Brahma, Vishnu and Shiva -"
+    }
+  ]
+}

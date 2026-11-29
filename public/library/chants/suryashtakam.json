@@ -1,0 +1,71 @@
+{
+  "id": "suryashtakam",
+  "slug": "suryashtakam",
+  "title": "Suryashtakam",
+  "sanskritTitle": "सूर्याष्टकम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "शाम्ब उवाच\nआदिदेव नमस्तुभ्यं प्रसीद मम भास्कर ।\nदिवाकर नमस्तुभ्यं प्रभाकर नमोऽस्तुते ॥ 1 ॥",
+      "translit": "Śāmba uvāca\nĀdideva namastubhyaṁ prasīda mama bhāskara |\nDivākara namastubhyaṁ prabhākara namo’stute || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सप्ताश्व रथ मारूढं प्रचण्डं कश्यपात्मजम् ।\nश्वेत पद्मधरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 2॥",
+      "translit": "Saptāśva ratha mārūḍhaṁ pracaṇḍaṁ kaśyapātmajam |\nŚveta padmadharaṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "लोहितं रथमारूढं सर्व लोक पितामहम् ।\nमहा पाप हरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 3॥",
+      "translit": "Lohitaṁ rathamārūḍhaṁ sarva loka pitāmaham |\nMahā pāpa haraṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "त्रैगुण्यं च महाशूरं ब्रह्म विष्णु महेश्वरम् ।\nमहा पाप हरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 4 ॥",
+      "translit": "Traiguṇyaṁ ca mahāśūraṁ brahma viṣṇu maheśvaram |\nMahā pāpa haraṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "बृंहितं तेजसां पुञ्जं [तेजपूज्यं च] वायु माकाश मेव च ।\nप्रभुं च सर्वलोकानां तं सूर्यं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Bṛṁhitaṁ tejasāṁ puñjaṁ [tejapūjyaṁ ca] vāyu mākāśa meva ca |\nPrabhuṁ ca sarvalokānāṁ taṁ sūryaṁ praṇamāmyaham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "बन्धूक पुष्पसङ्काशं हार कुण्डल भूषितम् ।\nएक चक्रधरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 6 ॥",
+      "translit": "Bandhūka puṣpasaṅkāśaṁ hāra kuṇḍala bhūṣitam |\nEka cakradharaṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "विश्वेशं विश्व कर्तारं महातेजः प्रदीपनम् ।\nमहा पाप हरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 7 ॥",
+      "translit": "Viśveśaṁ viśva kartāraṁ mahātejaḥ pradīpanam |\nMahā pāpa haraṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "तं सूर्यं जगतां नाथं ज्ञान विज्ञान मोक्षदम् ।\nमहा पाप हरं देवं तं सूर्यं प्रणमाम्यहम् ॥ 8 ॥",
+      "translit": "Taṁ sūryaṁ jagatāṁ nāthaṁ jñāna vijñāna mokṣadam |\nMahā pāpa haraṁ devaṁ taṁ sūryaṁ praṇamāmyaham || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "फलशृति\nसूर्याष्टकं पठेन्नित्यं ग्रहपीडा प्रणाशनम् ।\nअपुत्रो लभते पुत्रं दरिद्रो धनवान् भवेत् ॥",
+      "translit": "Phalaśṛti\nSūryāṣṭakaṁ paṭhennityaṁ grahapīḍā praṇāśanam |\nAputro labhate putraṁ daridro dhanavān bhavet ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "आमिषं मधुपानं च यः करोति रवेर्धिने ।\nसप्त जन्म भवेद्रोगी जन्म कर्म दरिद्रता ॥",
+      "translit": "Āmiṣaṁ madhupānaṁ ca yaḥ karoti raverdhine |\nSapta janma bhavedrogī janma karma daridratā ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "स्त्री तैल मधु मांसानि ये त्यजन्ति रवेर्दिने ।\nन व्याधि शोक दारिद्र्यं सूर्यलोकं स गच्छति ॥",
+      "translit": "Strī taila madhu māṁsāni ye tyajanti raverdine |\nNa vyādhi śoka dāridryaṁ sūryalokaṁ sa gacchati ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "इति श्री शिवप्रोक्तं श्री सूर्याष्टकं सम्पूर्णम् ॥",
+      "translit": "Iti śrī śivaproktaṁ śrī sūryāṣṭakaṁ sampūrṇam ||"
+    }
+  ]
+}

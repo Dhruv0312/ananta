@@ -1,0 +1,41 @@
+{
+  "id": "vande-mataram",
+  "slug": "vande-mataram",
+  "title": "Vande Mataram",
+  "sanskritTitle": "वन्दे मातरम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "वन्देमातरं\nसुजलां सुफलां मलयज शीतलां\nसस्य श्यामलां मातरं   ॥वन्दे॥",
+      "translit": "Vandemātaraṁ\nSujalāṁ suphalāṁ malayaja śītalāṁ\nSasya śyāmalāṁ mātaraṁ ||vande ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "शुभ्रज्योत्स्ना पुलकितयामिनीं\nपुल्लकुसुमित द्रुमदल शोभिनीं\nसुहासिनीं सुमधुर भाषिणीं\nसुखदां वरदां मातरं  ॥ वन्दे ॥",
+      "translit": "Śubhrajyotsnā pulakitayāminīṁ\nPullakusumita drumadala śobhinīṁ\nSuhāsinīṁ sumadhura bhāṣiṇīṁ\nSukhadāṁ varadāṁ mātaraṁ || vande ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कोटिकोटि कण्ठ कलकल निनाद-कराले\nकोटि कोटि भुजैर्धृत-खर-करवाले\nअबला केयनो मा एतो बले\nबहुबल धारिणीं नमामि तारिणीं\nरिपुदल-वारिणीं मातराम् ॥ वन्दे ॥",
+      "translit": "Koṭikoṭi kaṇṭha kalakala nināda-karāle\nKoṭi koṭi bhujairdhṛta-khara-karavāle\nAbalā keyano mā eto bale\nBahubala dhāriṇīṁ namāmi tāriṇīṁ\nRipudala-vāriṇīṁ mātarām || vande ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "तुमि विद्या तुमि धर्म तुमि हृदि तुमि मर्म\nत्वं हि प्राणाः शरीरे\nबाहुते तुमि मा शक्ति\nहृदये तुमि मा भक्ति\nतो मारयि प्रतिमा गडि मन्दिरे मन्दिरे ॥ वन्दे ॥",
+      "translit": "Tumi vidyā tumi dharma tumi hṛdi tumi marma\nTvaṁ hi prāṇāḥ śarīre\nBāhute tumi mā śakti\nHṛdaye tumi mā bhakti\nTo mārayi pratimā gaḍi mandire mandire || vande ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "त्वं हि दुर्गा दश-प्रहरण-धारिणी\nकमला कमलदल-विहारिणी\nवाणी विद्यादायिनी\nनमामि त्वां\nनमामि कमलां अमलां अतुलां\nसुजलां सुफलां मातरम् ॥ वन्दे ॥",
+      "translit": "Tvaṁ hi durgā daśa-praharaṇa-dhāriṇī\nKamalā kamaladala-vihāriṇī\nVāṇī vidyādāyinī\nNamāmi tvāṁ\nNamāmi kamalāṁ amalāṁ atulāṁ\nSujalāṁ suphalāṁ mātaram || vande ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "श्यामलां सरलां सुस्मितां भूषितां\nधरणीं भरणीं मातरम् ॥",
+      "translit": "Śyāmalāṁ saralāṁ susmitāṁ bhūṣitāṁ\nDharaṇīṁ bharaṇīṁ mātaram ||"
+    }
+  ]
+}

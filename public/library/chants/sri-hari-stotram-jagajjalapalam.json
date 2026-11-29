@@ -1,0 +1,61 @@
+{
+  "id": "sri-hari-stotram-jagajjalapalam",
+  "slug": "sri-hari-stotram-jagajjalapalam",
+  "title": "Sri Hari Stotram (Jagajjalapalam)",
+  "sanskritTitle": "श्री हरि स्तोत्रम् (जगज्जालपालम्)",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "जगज्जालपालं कनत्कण्ठमालं\nशरच्चन्द्रफालं महादैत्यकालम् ।\nनभोनीलकायं दुरावारमायं\nसुपद्मासहायं भजेऽहं भजेऽहम् ॥ 1 ॥",
+      "translit": "Jagajjālapālaṁ kanatkaṇṭhamālaṁ\nŚaraccandraphālaṁ mahādaityakālam |\nNabhonīlakāyaṁ durāvāramāyaṁ\nSupadmāsahāyaṁ bhaje’haṁ bhaje’ham || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सदाम्भोधिवासं गलत्पुष्पहासं\nजगत्सन्निवासं शतादित्यभासम् ।\nगदाचक्रशस्त्रं लसत्पीतवस्त्रं\nहसच्चारुवक्त्रं भजेऽहं भजेऽहम् ॥ 2 ॥",
+      "translit": "Sadāmbhodhivāsaṁ galatpuṣpahāsaṁ\nJagatsannivāsaṁ śatādityabhāsam |\nGadācakraśastraṁ lasatpītavastraṁ\nHasaccāruvaktraṁ bhaje’haṁ bhaje’ham || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "रमाकण्ठहारं श्रुतिव्रातसारं\nजलान्तर्विहारं धराभारहारम् ।\nचिदानन्दरूपं मनोज्ञस्वरूपं\nधृतानेकरूपं भजेऽहं भजेऽहम् ॥ 3 ॥",
+      "translit": "Ramākaṇṭhahāraṁ śrutivrātasāraṁ\nJalāntarvihāraṁ dharābhārahāram |\nCidānandarūpaṁ manojñasvarūpaṁ\nDhṛtānekarūpaṁ bhaje’haṁ bhaje’ham || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "जराजन्महीनं परानन्दपीनं\nसमाधानलीनं सदैवानवीनम् ।\nजगज्जन्महेतुं सुरानीककेतुं\nत्रिलोकैकसेतुं भजेऽहं भजेऽहम् ॥ 4 ॥",
+      "translit": "Jarājanmahīnaṁ parānandapīnaṁ\nSamādhānalīnaṁ sadaivānavīnam |\nJagajjanmahetuṁ surānīkaketuṁ\nTrilokaikasetuṁ bhaje’haṁ bhaje’ham || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "कृताम्नायगानं खगाधीशयानं\nविमुक्तेर्निदानं हरारातिमानम् ।\nस्वभक्तानुकूलं जगद्वृक्षमूलं\nनिरस्तार्तशूलं भजेऽहं भजेऽहम् ॥ 5 ॥",
+      "translit": "Kṛtāmnāyagānaṁ khagādhīśayānaṁ\nVimukternidānaṁ harārātimānam |\nSvabhaktānukūlaṁ jagadvṛkṣamūlaṁ\nNirastārtaśūlaṁ bhaje’haṁ bhaje’ham || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "समस्तामरेशं द्विरेफाभकेशं\nजगद्बिम्बलेशं हृदाकाशवेशम् ।\nसदा दिव्यदेहं विमुक्ताखिलेहं\nसुवैकुण्ठगेहं भजेऽहं भजेऽहम् ॥ 6 ॥",
+      "translit": "Samastāmareśaṁ dvirephābhakeśaṁ\nJagadbimbaleśaṁ hṛdākāśaveśam |\nSadā divyadehaṁ vimuktākhilehaṁ\nSuvaikuṇṭhagehaṁ bhaje’haṁ bhaje’ham || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "सुरालीबलिष्ठं त्रिलोकीवरिष्ठं\nगुरूणां गरिष्ठं स्वरूपैकनिष्ठम् ।\nसदा युद्धधीरं महावीरवीरं\nभवाम्भोधितीरं भजेऽहं भजेऽहम् ॥ 7 ॥",
+      "translit": "Surālībaliṣṭhaṁ trilokīvariṣṭhaṁ\nGurūṇāṁ gariṣṭhaṁ svarūpaikaniṣṭham |\nSadā yuddhadhīraṁ mahāvīravīraṁ\nBhavāmbhodhitīraṁ bhaje’haṁ bhaje’ham || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "रमावामभागं तलालग्ननागं\nकृताधीनयागं गतारागरागम् ।\nमुनीन्द्रैस्सुगीतं सुरैस्सम्परीतं\nगुणौघैरतीतं भजेऽहं भजेऽहम् ॥ 8 ॥",
+      "translit": "Ramāvāmabhāgaṁ talālagnanāgaṁ\nKṛtādhīnayāgaṁ gatārāgarāgam |\nMunīndraissugītaṁ suraissamparītaṁ\nGuṇaughairatītaṁ bhaje’haṁ bhaje’ham || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "फलश्रुति ।\nइदं यस्तु नित्यं समाधाय चित्तं\nपठेदष्टकं कण्ठहारं मुरारेः ।\nस विष्णोर्विशोकं ध्रुवं याति लोकं\nजराजन्मशोकं पुनर्विन्दते नो ॥ 9 ॥",
+      "translit": "Phalaśruti |\nIdaṁ yastu nityaṁ samādhāya cittaṁ\nPaṭhedaṣṭakaṁ kaṇṭhahāraṁ murāreḥ |\nSa viṣṇorviśokaṁ dhruvaṁ yāti lokaṁ\nJarājanmaśokaṁ punarvindate no || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "इति श्री परमहंसस्वामि ब्रह्मानन्दविरचितं श्रीहरिस्तोत्रम् ॥",
+      "translit": "Iti śrī paramahaṁsasvāmi brahmānandaviracitaṁ śrīharistotram ||"
+    }
+  ]
+}

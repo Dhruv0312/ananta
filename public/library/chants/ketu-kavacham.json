@@ -1,0 +1,51 @@
+{
+  "id": "ketu-kavacham",
+  "slug": "ketu-kavacham",
+  "title": "Ketu Kavacham",
+  "sanskritTitle": "केतु कवचम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ध्यानं\nकेतुं करालवदनं चित्रवर्णं किरीटिनम् ।\nप्रणमामि सदा केतुं ध्वजाकारं ग्रहेश्वरम् ॥ 1 ॥",
+      "translit": "Dhyānaṁ\nKetuṁ karālavadanaṁ citravarṇaṁ kirīṭinam |\nPraṇamāmi sadā ketuṁ dhvajākāraṁ graheśvaram || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "। अथ केतु कवचम् ।",
+      "translit": "| atha ketu kavacam |"
+    },
+    {
+      "label": "Passage 3",
+      "text": "चित्रवर्णः शिरः पातु भालं धूम्रसमद्युतिः ।\nपातु नेत्रे पिङ्गलाक्षः श्रुती मे रक्तलोचनः ॥ 2 ॥",
+      "translit": "Citravarṇaḥ śiraḥ pātu bhālaṁ dhūmrasamadyutiḥ |\nPātu netre piṅgalākṣaḥ śrutī me raktalocanaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "घ्राणं पातु सुवर्णाभश्चिबुकं सिंहिकासुतः ।\nपातु कण्ठं च मे केतुः स्कन्धौ पातु ग्रहाधिपः ॥ 3 ॥",
+      "translit": "Ghrāṇaṁ pātu suvarṇābhaścibukaṁ siṁhikāsutaḥ |\nPātu kaṇṭhaṁ ca me ketuḥ skandhau pātu grahādhipaḥ || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "हस्तौ पातु सुरश्रेष्ठः कुक्षिं पातु महाग्रहः ।\nसिंहासनः कटिं पातु मध्यं पातु महासुरः ॥ 4 ॥",
+      "translit": "Hastau pātu suraśreṣṭhaḥ kukṣiṁ pātu mahāgrahaḥ |\nSiṁhāsanaḥ kaṭiṁ pātu madhyaṁ pātu mahāsuraḥ || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ऊरू पातु महाशीर्षो जानुनी मेऽतिकोपनः ।\nपातु पादौ च मे क्रूरः सर्वाङ्गं नरपिङ्गलः ॥ 5 ॥",
+      "translit": "Ūrū pātu mahāśīrṣo jānunī me’tikopanaḥ |\nPātu pādau ca me krūraḥ sarvāṅgaṁ narapiṅgalaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "फलश्रुतिः\nय इदं कवचं दिव्यं सर्वरोगविनाशनम् ।\nसर्वशत्रुविनाशं च धारणाद्विजयी भवेत् ॥ 6 ॥",
+      "translit": "Phalaśrutiḥ\nYa idaṁ kavacaṁ divyaṁ sarvarogavināśanam |\nSarvaśatruvināśaṁ ca dhāraṇādvijayī bhavet || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "॥ इति श्रीब्रह्माण्डपुराणे केतुकवचं सम्पूर्णम् ॥",
+      "translit": "|| iti śrībrahmāṇḍapurāṇe ketukavacaṁ sampūrṇam ||"
+    }
+  ]
+}

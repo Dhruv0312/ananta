@@ -1,0 +1,386 @@
+{
+  "id": "manidweepa-varnana-3-devi-bhagavatham",
+  "slug": "manidweepa-varnana-3-devi-bhagavatham",
+  "title": "Manidweepa Varnana - 3 (Devi Bhagavatham)",
+  "sanskritTitle": "मणिद्वीप वर्णन - 3 (देवी भागवतम्)",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(श्रीदेवीभागवतं, द्वादश स्कन्धं, द्वादशोऽध्यायः, मणिद्वीप वर्णन - 3)",
+      "translit": "(śrīdevībhāgavataṁ, dvādaśa skandhaṁ, dvādaśo’dhyāyaḥ, maṇidvīpa varṇana - 3)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "व्यास उवाच ।\nतदेव देवीसदनं मध्यभागे विराजते ।\nसहस्र स्तम्भसंयुक्ताश्चत्वारस्तेषु मण्डपाः ॥ 1 ॥",
+      "translit": "Vyāsa uvāca |\nTadeva devīsadanaṁ madhyabhāge virājate |\nSahasra stambhasaṁyuktāścatvārasteṣu maṇḍapāḥ || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "शृङ्गारमण्डपश्चैको मुक्तिमण्डप एव च ।\nज्ञानमण्डप सञ्ज्ञस्तु तृतीयः परिकीर्तितः ॥ 2 ॥",
+      "translit": "Śṛṅgāramaṇḍapaścaiko muktimaṇḍapa eva ca |\nJñānamaṇḍapa sañjñastu tṛtīyaḥ parikīrtitaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "एकान्तमण्डपश्चैव चतुर्थः परिकीर्तितः ।\nनाना वितानसंयुक्ता नाना धूपैस्तु धूपिताः ॥ 3 ॥",
+      "translit": "Ekāntamaṇḍapaścaiva caturthaḥ parikīrtitaḥ |\nNānā vitānasaṁyuktā nānā dhūpaistu dhūpitāḥ || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "कोटिसूर्यसमाः कान्त्या भ्राञ्जन्ते मण्डपाः शुभाः ।\nतन्मण्डपानां परितः काश्मीरवनिका स्मृता ॥ 4 ॥",
+      "translit": "Koṭisūryasamāḥ kāntyā bhrāñjante maṇḍapāḥ śubhāḥ |\nTanmaṇḍapānāṁ paritaḥ kāśmīravanikā smṛtā || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "मल्लिकाकुन्दवनिका यत्र पुष्कलकाः स्थिताः ।\nअसङ्ख्याता मृगमदैः पूरितास्तत्स्रवा नृप ॥ 5 ॥",
+      "translit": "Mallikākundavanikā yatra puṣkalakāḥ sthitāḥ |\nAsaṅkhyātā mṛgamadaiḥ pūritāstatsravā nṛpa || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "महापद्माटवी तद्वद्रत्नसोपाननिर्मिता ।\nसुधारसेनसम्पूर्णा गुञ्जन्मत्तमधुव्रता ॥ 6 ॥",
+      "translit": "Mahāpadmāṭavī tadvadratnasopānanirmitā |\nSudhārasenasampūrṇā guñjanmattamadhuvratā || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "हंसकारण्डवाकीर्णा गन्धपूरित दिक्तटा ।\nवनिकानां सुगन्धैस्तु मणिद्वीपं सुवासितम् ॥ 7 ॥",
+      "translit": "Haṁsakāraṇḍavākīrṇā gandhapūrita diktaṭā |\nVanikānāṁ sugandhaistu maṇidvīpaṁ suvāsitam || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "शृङ्गारमण्डपे देव्यो गायन्ति विविधैः स्वरैः ।\nसभासदो देववशा मध्ये श्रीजगदम्बिका ॥ 8 ॥",
+      "translit": "Śṛṅgāramaṇḍape devyo gāyanti vividhaiḥ svaraiḥ |\nSabhāsado devavaśā madhye śrījagadambikā || 8 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "मुक्तिमण्डपमध्ये तु मोचयत्यनिशं शिवा ।\nज्ञानोपदेशं कुरुते तृतीये नृप मण्डपे ॥ 9 ॥",
+      "translit": "Muktimaṇḍapamadhye tu mocayatyaniśaṁ śivā |\nJñānopadeśaṁ kurute tṛtīye nṛpa maṇḍape || 9 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "चतुर्थमण्डपे चैव जगद्रक्षा विचिन्तनम् ।\nमन्त्रिणी सहिता नित्यं करोति जगदम्बिका ॥ 10 ॥",
+      "translit": "Caturthamaṇḍape caiva jagadrakṣā vicintanam |\nMantriṇī sahitā nityaṁ karoti jagadambikā || 10 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "चिन्तामणिगृहे राजञ्छक्ति तत्त्वात्मकैः परैः ।\nसोपानैर्दशभिर्युक्तो मञ्चकोप्यधिराजते ॥ 11 ॥",
+      "translit": "Cintāmaṇigṛhe rājañchakti tattvātmakaiḥ paraiḥ |\nSopānairdaśabhiryukto mañcakopyadhirājate || 11 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "ब्रह्मा विष्णुश्च रुद्रश्च ईश्वरश्च सदाशिवः ।\nएते मञ्चखुराः प्रोक्ताः फलकस्तु सदाशिवः ॥ 12 ॥",
+      "translit": "Brahmā viṣṇuśca rudraśca īśvaraśca sadāśivaḥ |\nEte mañcakhurāḥ proktāḥ phalakastu sadāśivaḥ || 12 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "तस्योपरि महादेवो भुवनेशो विराजते ।\nया देवी निजलीलार्थं द्विधाभूता बभूवह ॥ 13 ॥",
+      "translit": "Tasyopari mahādevo bhuvaneśo virājate |\nYā devī nijalīlārthaṁ dvidhābhūtā babhūvaha || 13 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "सृष्ट्यादौ तु स एवायं तदर्धाङ्गो महेश्वरः ।\nकन्दर्प दर्पनाशोद्यत्कोटि कन्दर्पसुन्दरः ॥ 14 ॥",
+      "translit": "Sṛṣṭyādau tu sa evāyaṁ tadardhāṅgo maheśvaraḥ |\nKandarpa darpanāśodyatkoṭi kandarpasundaraḥ || 14 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "पञ्चवक्त्रस्त्रिनेत्रश्च मणिभूषण भूषितः ।\nहरिणाभीतिपरशून्वरं च निजबाहुभिः ॥ 15 ॥",
+      "translit": "Pañcavaktrastrinetraśca maṇibhūṣaṇa bhūṣitaḥ |\nHariṇābhītiparaśūnvaraṁ ca nijabāhubhiḥ || 15 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "दधानः षोडशाब्दोऽसौ देवः सर्वेश्वरो महान् ।\nकोटिसूर्य प्रतीकाशश्चन्द्रकोटि सुशीतलः ॥ 16 ॥",
+      "translit": "Dadhānaḥ ṣoḍaśābdo’sau devaḥ sarveśvaro mahān |\nKoṭisūrya pratīkāśaścandrakoṭi suśītalaḥ || 16 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "शुद्धस्फटिक सङ्काशस्त्रिनेत्रः शीतल द्युतिः ।\nवामाङ्के सन्निषण्णाऽस्य देवी श्रीभुवनेश्वरी ॥ 17 ॥",
+      "translit": "Śuddhasphaṭika saṅkāśastrinetraḥ śītala dyutiḥ |\nVāmāṅke sanniṣaṇṇā’sya devī śrībhuvaneśvarī || 17 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "नवरत्नगणाकीर्ण काञ्चीदाम विराजिता ।\nतप्तकाञ्चनसन्नद्ध वैदूर्याङ्गदभूषणा ॥ 18 ॥",
+      "translit": "Navaratnagaṇākīrṇa kāñcīdāma virājitā |\nTaptakāñcanasannaddha vaidūryāṅgadabhūṣaṇā || 18 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "कनच्छ्रीचक्रताटङ्क विटङ्क वदनाम्बुजा ।\nललाटकान्ति विभव विजितार्धसुधाकरा ॥ 19 ॥",
+      "translit": "Kanacchrīcakratāṭaṅka viṭaṅka vadanāmbujā |\nLalāṭakānti vibhava vijitārdhasudhākarā || 19 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "बिम्बकान्ति तिरस्कारिरदच्छद विराजिता ।\nलसत्कुङ्कुमकस्तूरीतिलकोद्भासितानना ॥ 20 ॥",
+      "translit": "Bimbakānti tiraskāriradacchada virājitā |\nLasatkuṅkumakastūrītilakodbhāsitānanā || 20 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "दिव्य चूडामणि स्फार चञ्चच्चन्द्रकसूर्यका ।\nउद्यत्कविसमस्वच्छ नासाभरण भासुरा ॥ 21 ॥",
+      "translit": "Divya cūḍāmaṇi sphāra cañcaccandrakasūryakā |\nUdyatkavisamasvaccha nāsābharaṇa bhāsurā || 21 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "चिन्ताकलम्बितस्वच्छ मुक्तागुच्छ विराजिता ।\nपाटीर पङ्क कर्पूर कुङ्कुमालङ्कृत स्तनी ॥ 22 ॥",
+      "translit": "Cintākalambitasvaccha muktāguccha virājitā |\nPāṭīra paṅka karpūra kuṅkumālaṅkṛta stanī || 22 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "विचित्र विविधा कल्पा कम्बुसङ्काश कन्धरा ।\nदाडिमीफलबीजाभ दन्तपङ्क्ति विराजिता ॥ 23 ॥",
+      "translit": "Vicitra vividhā kalpā kambusaṅkāśa kandharā |\nDāḍimīphalabījābha dantapaṅkti virājitā || 23 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "अनर्घ्य रत्नघटित मुकुटाञ्चित मस्तका ।\nमत्तालिमालाविलसदलकाढ्य मुखाम्बुजा ॥ 24 ॥",
+      "translit": "Anarghya ratnaghaṭita mukuṭāñcita mastakā |\nMattālimālāvilasadalakāḍhya mukhāmbujā || 24 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "कलङ्ककार्श्यनिर्मुक्त शरच्चन्द्रनिभानना ।\nजाह्नवीसलिलावर्त शोभिनाभिविभूषिता ॥ 25 ॥",
+      "translit": "Kalaṅkakārśyanirmukta śaraccandranibhānanā |\nJāhnavīsalilāvarta śobhinābhivibhūṣitā || 25 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "माणिक्य शकलाबद्ध मुद्रिकाङ्गुलिभूषिता ।\nपुण्डरीकदलाकार नयनत्रयसुन्दरी ॥ 26 ॥",
+      "translit": "Māṇikya śakalābaddha mudrikāṅgulibhūṣitā |\nPuṇḍarīkadalākāra nayanatrayasundarī || 26 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "कल्पिताच्छ महाराग पद्मरागोज्ज्वलप्रभा ।\nरत्नकिङ्किणिकायुक्त रत्नकङ्कणशोभिता ॥ 27 ॥",
+      "translit": "Kalpitāccha mahārāga padmarāgojjvalaprabhā |\nRatnakiṅkiṇikāyukta ratnakaṅkaṇaśobhitā || 27 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "मणिमुक्तासरापार लसत्पदकसन्ततिः ।\nरत्नाङ्गुलिप्रवितत प्रभाजाललसत्करा ॥ 28 ॥",
+      "translit": "Maṇimuktāsarāpāra lasatpadakasantatiḥ |\nRatnāṅgulipravitata prabhājālalasatkarā || 28 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "कञ्चुकीगुम्फितापार नाना रत्नततिद्युतिः ।\nमल्लिकामोदि धम्मिल्ल मल्लिकालिसरावृता ॥ 29 ॥",
+      "translit": "Kañcukīgumphitāpāra nānā ratnatatidyutiḥ |\nMallikāmodi dhammilla mallikālisarāvṛtā || 29 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "सुवृत्तनिबिडोत्तुङ्ग कुचभारालसा शिवा ।\nवरपाशाङ्कुशाभीति लसद्बाहु चतुष्टया ॥ 30 ॥",
+      "translit": "Suvṛttanibiḍottuṅga kucabhārālasā śivā |\nVarapāśāṅkuśābhīti lasadbāhu catuṣṭayā || 30 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "सर्वशृङ्गारवेषाढ्या सुकुमाराङ्गवल्लरी ।\nसौन्दर्यधारासर्वस्वा निर्व्याजकरुणामयी ॥ 31 ॥",
+      "translit": "Sarvaśṛṅgāraveṣāḍhyā sukumārāṅgavallarī |\nSaundaryadhārāsarvasvā nirvyājakaruṇāmayī || 31 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "निजसंलापमाधुर्य विनिर्भर्त्सितकच्छपी ।\nकोटिकोटिरवीन्दूनां कान्तिं या बिभ्रती परा ॥ 32 ॥",
+      "translit": "Nijasaṁlāpamādhurya vinirbhartsitakacchapī |\nKoṭikoṭiravīndūnāṁ kāntiṁ yā bibhratī parā || 32 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "नाना सखीभिर्दासीभिस्तथा देवाङ्गनादिभिः ।\nसर्वाभिर्देवताभिस्तु समन्तात्परिवेष्टिता ॥ 33 ॥",
+      "translit": "Nānā sakhībhirdāsībhistathā devāṅganādibhiḥ |\nSarvābhirdevatābhistu samantātpariveṣṭitā || 33 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "इच्छाशक्त्या ज्ञानशक्त्या क्रियाशक्त्या समन्विता ।\nलज्जा तुष्टिस्तथा पुष्टिः कीर्तिः कान्तिः क्षमा दया ॥ 34 ॥",
+      "translit": "Icchāśaktyā jñānaśaktyā kriyāśaktyā samanvitā |\nLajjā tuṣṭistathā puṣṭiḥ kīrtiḥ kāntiḥ kṣamā dayā || 34 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "बुद्धिर्मेधास्मृतिर्लक्ष्मीर्मूर्तिमत्योङ्गनाः स्मृताः ।\nजया च विजया चैवाप्यजिता चापराजिता ॥ 35 ॥",
+      "translit": "Buddhirmedhāsmṛtirlakṣmīrmūrtimatyoṅganāḥ smṛtāḥ |\nJayā ca vijayā caivāpyajitā cāparājitā || 35 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "नित्या विलासिनी दोग्ध्री त्वघोरा मङ्गला नवा ।\nपीठशक्तय एतास्तु सेवन्ते यां पराम्बिकाम् ॥ 36 ॥",
+      "translit": "Nityā vilāsinī dogdhrī tvaghorā maṅgalā navā |\nPīṭhaśaktaya etāstu sevante yāṁ parāmbikām || 36 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "यस्यास्तु पार्श्वभागेस्तोनिधीतौ शङ्खपद्मकौ ।\nनवरत्न वहानद्यस्तथा वै काञ्चनस्रवाः ॥ 37 ॥",
+      "translit": "Yasyāstu pārśvabhāgestonidhītau śaṅkhapadmakau |\nNavaratna vahānadyastathā vai kāñcanasravāḥ || 37 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "सप्तधातुवहानद्यो निधिभ्यां तु विनिर्गताः ।\nसुधासिन्ध्वन्तगामिन्यस्ताः सर्वा नृपसत्तम ॥ 38 ॥",
+      "translit": "Saptadhātuvahānadyo nidhibhyāṁ tu vinirgatāḥ |\nSudhāsindhvantagāminyastāḥ sarvā nṛpasattama || 38 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "सा देवी भुवनेशानी तद्वामाङ्के विराजते ।\nसर्वेश त्वं महेशस्य यत्सङ्गा देव नान्यथा ॥ 39 ॥",
+      "translit": "Sā devī bhuvaneśānī tadvāmāṅke virājate |\nSarveśa tvaṁ maheśasya yatsaṅgā deva nānyathā || 39 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "चिन्तामणि गृहस्याऽस्य प्रमाणं शृणु भूमिप ।\nसहस्रयोजनायामं महान्तस्तत्प्रचक्षते ॥ 40 ॥",
+      "translit": "Cintāmaṇi gṛhasyā’sya pramāṇaṁ śṛṇu bhūmipa |\nSahasrayojanāyāmaṁ mahāntastatpracakṣate || 40 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "तदुत्तरे महाशालाः पूर्वस्माद् द्विगुणाः स्मृताः ।\nअन्तरिक्षगतं त्वेतन्निराधारं विराजते ॥ 41 ॥",
+      "translit": "Taduttare mahāśālāḥ pūrvasmād dviguṇāḥ smṛtāḥ |\nAntarikṣagataṁ tvetannirādhāraṁ virājate || 41 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "सङ्कोचश्च विकाशश्च जायतेऽस्य निरन्तरम् ।\nपटवत्कार्यवशतः प्रलये सर्जने तथा ॥ 42 ॥",
+      "translit": "Saṅkocaśca vikāśaśca jāyate’sya nirantaram |\nPaṭavatkāryavaśataḥ pralaye sarjane tathā || 42 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "शालानां चैव सर्वेषां सर्वकान्तिपरावधि ।\nचिन्तामणिगृहं प्रोक्तं यत्र देवी महोमयी ॥ 43 ॥",
+      "translit": "Śālānāṁ caiva sarveṣāṁ sarvakāntiparāvadhi |\nCintāmaṇigṛhaṁ proktaṁ yatra devī mahomayī || 43 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "येये उपासकाः सन्ति प्रतिब्रह्माण्डवर्तिनः ।\nदेवेषु नागलोकेषु मनुष्येष्वितरेषु च ॥ 44 ॥",
+      "translit": "Yeye upāsakāḥ santi pratibrahmāṇḍavartinaḥ |\nDeveṣu nāgalokeṣu manuṣyeṣvitareṣu ca || 44 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "श्रीदेव्यास्ते च सर्वेपि व्रजन्त्यत्रैव भूमिप ।\nदेवीक्षेत्रे ये त्यजन्ति प्राणान्देव्यर्चने रताः ॥ 45 ॥",
+      "translit": "Śrīdevyāste ca sarvepi vrajantyatraiva bhūmipa |\nDevīkṣetre ye tyajanti prāṇāndevyarcane ratāḥ || 45 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "ते सर्वे यान्ति तत्रैव यत्र देवी महोत्सवा ।\nघृतकुल्या दुग्धकुल्या दधिकुल्या मधुस्रवाः ॥ 46 ॥",
+      "translit": "Te sarve yānti tatraiva yatra devī mahotsavā |\nGhṛtakulyā dugdhakulyā dadhikulyā madhusravāḥ || 46 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "स्यन्दन्ति सरितः सर्वास्तथामृतवहाः पराः ।\nद्राक्षारसवहाः काश्चिज्जम्बूरसवहाः पराः ॥ 47 ॥",
+      "translit": "Syandanti saritaḥ sarvāstathāmṛtavahāḥ parāḥ |\nDrākṣārasavahāḥ kāścijjambūrasavahāḥ parāḥ || 47 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "आम्रेक्षुरसवाहिन्यो नद्यस्तास्तु सहस्रशः ।\nमनोरथफलावृक्षावाप्यः कूपास्तथैव च ॥ 48 ॥",
+      "translit": "Āmrekṣurasavāhinyo nadyastāstu sahasraśaḥ |\nManorathaphalāvṛkṣāvāpyaḥ kūpāstathaiva ca || 48 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "यथेष्टपानफलदान न्यूनं किञ्चिदस्ति हि ।\nन रोगपलितं वापि जरा वापि कदाचन ॥ 49 ॥",
+      "translit": "Yatheṣṭapānaphaladāna nyūnaṁ kiñcidasti hi |\nNa rogapalitaṁ vāpi jarā vāpi kadācana || 49 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "न चिन्ता न च मात्सर्यं कामक्रोधादिकं तथा ।\nसर्वे युवानः सस्त्रीकाः सहस्रादित्यवर्चसः ॥ 50 ॥",
+      "translit": "Na cintā na ca mātsaryaṁ kāmakrodhādikaṁ tathā |\nSarve yuvānaḥ sastrīkāḥ sahasrādityavarcasaḥ || 50 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "भजन्ति सततं देवीं तत्र श्रीभुवनेश्वरीम् ।\nकेचित्सलोकतापन्नाः केचित्सामीप्यतां गताः ॥ 51 ॥",
+      "translit": "Bhajanti satataṁ devīṁ tatra śrībhuvaneśvarīm |\nKecitsalokatāpannāḥ kecitsāmīpyatāṁ gatāḥ || 51 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "सरूपतां गताः केचित्सार्ष्टितां च परेगताः ।\nयायास्तु देवतास्तत्र प्रतिब्रह्माण्डवर्तिनाम् ॥ 52 ॥",
+      "translit": "Sarūpatāṁ gatāḥ kecitsārṣṭitāṁ ca paregatāḥ |\nYāyāstu devatāstatra pratibrahmāṇḍavartinām || 52 ||"
+    },
+    {
+      "label": "Passage 54",
+      "text": "समष्टयः स्थितास्तास्तु सेवन्ते जगदीश्वरीम् ।\nसप्तकोटिमहामन्त्रा मूर्तिमन्त उपासते ॥ 53 ॥",
+      "translit": "Samaṣṭayaḥ sthitāstāstu sevante jagadīśvarīm |\nSaptakoṭimahāmantrā mūrtimanta upāsate || 53 ||"
+    },
+    {
+      "label": "Passage 55",
+      "text": "महाविद्याश्च सकलाः साम्यावस्थात्मिकां शिवाम् ।\nकारणब्रह्मरूपां तां माया शबलविग्रहाम् ॥ 54 ॥",
+      "translit": "Mahāvidyāśca sakalāḥ sāmyāvasthātmikāṁ śivām |\nKāraṇabrahmarūpāṁ tāṁ māyā śabalavigrahām || 54 ||"
+    },
+    {
+      "label": "Passage 56",
+      "text": "इत्थं राजन्मया प्रोक्तं मणिद्वीपं महत्तरम् ।\nन सूर्यचन्द्रौ नो विद्युत्कोटयोग्निस्तथैव च ॥ 55 ॥",
+      "translit": "Itthaṁ rājanmayā proktaṁ maṇidvīpaṁ mahattaram |\nNa sūryacandrau no vidyutkoṭayognistathaiva ca || 55 ||"
+    },
+    {
+      "label": "Passage 57",
+      "text": "एतस्य भासा कोट्यंश कोट्यंशो नापि ते समाः ।\nक्वचिद्विद्रुमसङ्काशं क्वचिन्मरकतच्छवि ॥ 56 ॥",
+      "translit": "Etasya bhāsā koṭyaṁśa koṭyaṁśo nāpi te samāḥ |\nKvacidvidrumasaṅkāśaṁ kvacinmarakatacchavi || 56 ||"
+    },
+    {
+      "label": "Passage 58",
+      "text": "विद्युद्भानुसमच्छायं मध्यसूर्यसमं क्वचित् ।\nविद्युत्कोटिमहाधारा सारकान्तिततं क्वचित् ॥ 57 ॥",
+      "translit": "Vidyudbhānusamacchāyaṁ madhyasūryasamaṁ kvacit |\nVidyutkoṭimahādhārā sārakāntitataṁ kvacit || 57 ||"
+    },
+    {
+      "label": "Passage 59",
+      "text": "क्वचित्सिन्दूर नीलेन्द्रं माणिक्य सदृशच्छवि ।\nहीरसार महागर्भ धगद्धगित दिक्तटम् ॥ 58 ॥",
+      "translit": "Kvacitsindūra nīlendraṁ māṇikya sadṛśacchavi |\nHīrasāra mahāgarbha dhagaddhagita diktaṭam || 58 ||"
+    },
+    {
+      "label": "Passage 60",
+      "text": "कान्त्या दावानलसमं तप्तकाञ्चन सन्निभम् ।\nक्वचिच्चन्द्रोपलोद्गारं सूर्योद्गारं च कुत्र चित् ॥ 59 ॥",
+      "translit": "Kāntyā dāvānalasamaṁ taptakāñcana sannibham |\nKvaciccandropalodgāraṁ sūryodgāraṁ ca kutra cit || 59 ||"
+    },
+    {
+      "label": "Passage 61",
+      "text": "रत्नशृङ्गि समायुक्तं रत्नप्राकार गोपुरम् ।\nरत्नपत्रै रत्नफलैर्वृक्षैश्च परिमण्डितम् ॥ 60 ॥",
+      "translit": "Ratnaśṛṅgi samāyuktaṁ ratnaprākāra gopuram |\nRatnapatrai ratnaphalairvṛkṣaiśca parimaṇḍitam || 60 ||"
+    },
+    {
+      "label": "Passage 62",
+      "text": "नृत्यन्मयूरसङ्घैश्च कपोतरणितोज्ज्वलम् ।\nकोकिलाकाकलीलापैः शुकलापैश्च शोभितम् ॥ 61 ॥",
+      "translit": "Nṛtyanmayūrasaṅghaiśca kapotaraṇitojjvalam |\nKokilākākalīlāpaiḥ śukalāpaiśca śobhitam || 61 ||"
+    },
+    {
+      "label": "Passage 63",
+      "text": "सुरम्य रमणीयाम्बु लक्षावधि सरोवृतम् ।\nतन्मध्यभाग विलसद्विकचद्रत्न पङ्कजैः ॥ 62 ॥",
+      "translit": "Suramya ramaṇīyāmbu lakṣāvadhi sarovṛtam |\nTanmadhyabhāga vilasadvikacadratna paṅkajaiḥ || 62 ||"
+    },
+    {
+      "label": "Passage 64",
+      "text": "सुगन्धिभिः समन्तात्तु वासितं शतयोजनम् ।\nमन्दमारुत सम्भिन्न चलद्द्रुम समाकुलम् ॥ 63 ॥",
+      "translit": "Sugandhibhiḥ samantāttu vāsitaṁ śatayojanam |\nMandamāruta sambhinna caladdruma samākulam || 63 ||"
+    },
+    {
+      "label": "Passage 65",
+      "text": "चिन्तामणि समूहानां ज्योतिषा वितताम्बरम् ।\nरत्नप्रभाभिरभितो धगद्धगित दिक्तटम् ॥ 64 ॥",
+      "translit": "Cintāmaṇi samūhānāṁ jyotiṣā vitatāmbaram |\nRatnaprabhābhirabhito dhagaddhagita diktaṭam || 64 ||"
+    },
+    {
+      "label": "Passage 66",
+      "text": "वृक्षव्रात महागन्धवातव्रात सुपूरितम् ।\nधूपधूपायितं राजन्मणिदीपायुतोज्ज्वलम् ॥ 65 ॥",
+      "translit": "Vṛkṣavrāta mahāgandhavātavrāta supūritam |\nDhūpadhūpāyitaṁ rājanmaṇidīpāyutojjvalam || 65 ||"
+    },
+    {
+      "label": "Passage 67",
+      "text": "मणिजालक सच्छिद्र तरलोदरकान्तिभिः ।\nदिङ्मोहजनकं चैतद्दर्पणोदर संयुतम् ॥ 66 ॥",
+      "translit": "Maṇijālaka sacchidra taralodarakāntibhiḥ |\nDiṅmohajanakaṁ caitaddarpaṇodara saṁyutam || 66 ||"
+    },
+    {
+      "label": "Passage 68",
+      "text": "ऐश्वर्यस्य समग्रस्य शृङ्गारस्याखिलस्य च ।\nसर्वज्ञतायाः सर्वायास्तेजसश्चाखिलस्य च ॥ 67 ॥",
+      "translit": "Aiśvaryasya samagrasya śṛṅgārasyākhilasya ca |\nSarvajñatāyāḥ sarvāyāstejasaścākhilasya ca || 67 ||"
+    },
+    {
+      "label": "Passage 69",
+      "text": "पराक्रमस्य सर्वस्य सर्वोत्तमगुणस्य च ।\nसकला या दयायाश्च समाप्तिरिह भूपते ॥ 68 ॥",
+      "translit": "Parākramasya sarvasya sarvottamaguṇasya ca |\nSakalā yā dayāyāśca samāptiriha bhūpate || 68 ||"
+    },
+    {
+      "label": "Passage 70",
+      "text": "राज्ञ आनन्दमारभ्य ब्रह्मलोकान्त भूमिषु ।\nआनन्दा ये स्थिताः सर्वे तेऽत्रैवान्तर्भवन्ति हि ॥ 69 ॥",
+      "translit": "Rājña ānandamārabhya brahmalokānta bhūmiṣu |\nĀnandā ye sthitāḥ sarve te’traivāntarbhavanti hi || 69 ||"
+    },
+    {
+      "label": "Passage 71",
+      "text": "इति ते वर्णितं राजन्मणिद्वीपं महत्तरम् ।\nमहादेव्याः परंस्थानं सर्वलोकोत्तमोत्तमम् ॥ 70 ॥",
+      "translit": "Iti te varṇitaṁ rājanmaṇidvīpaṁ mahattaram |\nMahādevyāḥ paraṁsthānaṁ sarvalokottamottamam || 70 ||"
+    },
+    {
+      "label": "Passage 72",
+      "text": "एतस्य स्मरणात्सद्यः सर्वपापं विनश्यति ।\nप्राणोत्क्रमणसन्धौ तु स्मृत्वा तत्रैव गच्छति ॥ 71 ॥",
+      "translit": "Etasya smaraṇātsadyaḥ sarvapāpaṁ vinaśyati |\nPrāṇotkramaṇasandhau tu smṛtvā tatraiva gacchati || 71 ||"
+    },
+    {
+      "label": "Passage 73",
+      "text": "अध्याय पञ्चकं त्वेतत्पठेन्नित्यं समाहितः ।\nभूतप्रेतपिशाचादि बाधा तत्र भवेन्न हि ॥ 72 ॥",
+      "translit": "Adhyāya pañcakaṁ tvetatpaṭhennityaṁ samāhitaḥ |\nBhūtapretapiśācādi bādhā tatra bhavenna hi || 72 ||"
+    },
+    {
+      "label": "Passage 74",
+      "text": "नवीन गृह निर्माणे वास्तुयागे तथैव च ।\nपठितव्यं प्रयत्नेन कल्याणं तेन जायते ॥ 73 ॥",
+      "translit": "Navīna gṛha nirmāṇe vāstuyāge tathaiva ca |\nPaṭhitavyaṁ prayatnena kalyāṇaṁ tena jāyate || 73 ||"
+    },
+    {
+      "label": "Passage 75",
+      "text": "इति श्रीदेवीभागवते महापुराणे द्वादशस्कन्धे द्वादशोध्यायः ॥",
+      "translit": "Iti śrīdevībhāgavate mahāpurāṇe dvādaśaskandhe dvādaśodhyāyaḥ ||"
+    }
+  ]
+}

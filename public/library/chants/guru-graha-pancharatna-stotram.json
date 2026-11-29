@@ -1,0 +1,36 @@
+{
+  "id": "guru-graha-pancharatna-stotram",
+  "slug": "guru-graha-pancharatna-stotram",
+  "title": "Guru Graha Pancharatna Stotram",
+  "sanskritTitle": "गुरु ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "देवानाञ्च ऋषीणाञ्च गुरुकाञ्चन सन्निभम् ।\nबुद्धि मन्तं त्रिलोकेशं तं नमामि बृहस्पतिम् ॥ 1 ॥",
+      "translit": "Devānāñca ṛṣīṇāñca gurukāñcana sannibham |\nBuddhi mantaṁ trilokeśaṁ taṁ namāmi bṛhaspatim || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वराक्षमालां दण्डं च कमण्डलधरं विभुम् ।\nपुष्यरागाङ्कितं पीतं वरदां भावयेत् गुरुम् ॥ 2 ॥",
+      "translit": "Varākṣamālāṁ daṇḍaṁ ca kamaṇḍaladharaṁ vibhum |\nPuṣyarāgāṅkitaṁ pītaṁ varadāṁ bhāvayet gurum || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अभीष्टवरदां देवं सर्वज्ञं सुरपूजितम् ।\nसर्वकार्यर्थ सिद्ध्यर्थं प्रणमामि बृहस्पतिं सदा ॥ 3 ॥",
+      "translit": "Abhīṣṭavaradāṁ devaṁ sarvajñaṁ surapūjitam |\nSarvakāryartha siddhyarthaṁ praṇamāmi bṛhaspatiṁ sadā || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "आङ्गीरसाब्दसञ्जात अङ्गीरस कुलोद्भवः ।\nइन्द्रादिदेवो देवेशो देवताभीष्टदायिकः ॥ 4 ॥",
+      "translit": "Āṅgīrasābdasañjāta aṅgīrasa kulodbhavaḥ |\nIndrādidevo deveśo devatābhīṣṭadāyikaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "ब्रह्मपुत्रो ब्राह्मणेशो ब्रह्मविद्याविशारदः ।\nचतुर्भुज समन्वितं देवं तं गुरुं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Brahmaputro brāhmaṇeśo brahmavidyāviśāradaḥ |\nCaturbhuja samanvitaṁ devaṁ taṁ guruṁ praṇamāmyaham || 5 ||"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "ayushya-suktam",
+  "slug": "ayushya-suktam",
+  "title": "Ayushya Suktam",
+  "sanskritTitle": "आयुष्य सूक्तम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "यो ब्रह्मा ब्रह्मण उ॑ज्जहा॒र प्रा॒णै-श्शि॒रः कृत्तिवासाः᳚ पिना॒की ।\nईशानो देव-स्स न आयु॑र्दधा॒तु॒ तस्मै जुहोमि हविषा॑ घृते॒न ॥ 1 ॥",
+      "translit": "Yo brahmā brahmaṇa ujjahāra prāṇai-śśiraḥ kṛttivāsāḥ᳚ pinākī |\nĪśāno deva-ssa na āyurdadhātu tasmai juhomi haviṣā ghṛtena || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "विभ्राजमान-स्सरिर॑स्य म॒ध्या॒-द्रो॒च॒मा॒नो घर्मरुचि॑र्य आ॒गात् ।\nस मृत्युपाशानपनु॑द्य घो॒रा॒नि॒हा॒यु॒षे॒णो घृतम॑त्तु दे॒वः ॥ 2 ॥",
+      "translit": "Vibhrājamāna-ssarirasya madhyā-drocamāno gharmarucirya āgāt |\nSa mṛtyupāśānapanudya ghorānihāyuṣeṇo ghṛtamattu devaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "ब्रह्मज्योति-र्ब्रह्म-पत्नी॑षु ग॒र्भं॒-यँ॒मा॒द॒धा-त्पुरुरूप॑-ञ्जय॒न्तम् ।\nसुवर्णरम्भग्रह-म॑र्कम॒र्च्य॒-न्त॒मा॒यु॒षे वर्धयामो॑ घृते॒न ॥ 3 ॥",
+      "translit": "Brahmajyoti-rbrahma-patnīṣu garbhaṁ-yam̐mādadhā-tpururūpa-ñjayantam |\nSuvarṇarambhagraha-markamarcya-ntamāyuṣe vardhayāmo ghṛtena || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "श्रियं-लँक्ष्मी-मौबला-मम्बिका॒-ङ्गां॒ ष॒ष्ठी-ञ्च या॒मिन्द्रसेने᳚त्युदा॒हुः ।\nतां-विँद्या-म्ब्रह्मयोनिग्ं॑ सरू॒पा॒मि॒हा॒यु॒षे तर्पयामो॑ घृते॒न ॥ 4 ॥",
+      "translit": "Śriyaṁ-lam̐kṣmī-maubalā-mambikā-ṅgāṁ ṣaṣṭhī-ñca yāmindrasene᳚tyudāhuḥ |\nTāṁ-vim̐dyā-mbrahmayonigṁ sarūpāmihāyuṣe tarpayāmo ghṛtena || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "दाक्षायण्य-स्सर्वयोन्यः॑ स यो॒न्य॒-स्स॒ह॒स्र॒शो विश्वरूपा॑ विरू॒पाः ।\nससूनव-स्सपतयः॑ सयू॒थ्या॒ आ॒यु॒षे॒णो घृतमिद॑-ञ्जुष॒न्ताम् ॥ 5 ॥",
+      "translit": "Dākṣāyaṇya-ssarvayonyaḥ sa yonya-ssahasraśo viśvarūpā virūpāḥ |\nSasūnava-ssapatayaḥ sayūthyā āyuṣeṇo ghṛtamida-ñjuṣantām || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "दिव्या गणा बहुरूपाः᳚ पुरा॒णा॒ आयुश्छिदो नः प्रमथ्न॑न्तु वी॒रान् ।\nतेभ्यो जुहोमि बहुधा॑ घृते॒न॒ मा॒ नः॒ प्र॒जाग्ं रीरिषो मो॑त वी॒रान् ॥ 6 ॥",
+      "translit": "Divyā gaṇā bahurūpāḥ᳚ purāṇā āyuśchido naḥ pramathnantu vīrān |\nTebhyo juhomi bahudhā ghṛtena mā naḥ prajāgṁ rīriṣo mota vīrān || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "ए॒कः॒ पु॒र॒स्तात् य इद॑-म्बभू॒व॒ यतो बभूव भुवन॑स्य गो॒पाः ।\nयमप्येति भुवनग्ं सा᳚म्परा॒ये॒ स नो हविर्घृत-मिहायुषे᳚त्तु दे॒वः ॥ 7 ॥",
+      "translit": "Ekaḥ purastāt ya ida-mbabhūva yato babhūva bhuvanasya gopāḥ |\nYamapyeti bhuvanagṁ sā᳚mparāye sa no havirghṛta-mihāyuṣe᳚ttu devaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "व॒सू॒-न्रुद्रा॑-नादि॒त्या-न्मरुतो॑-ऽथ सा॒ध्या॒न् ऋ॑भून् य॒क्षा॒-न्गन्धर्वाग्‍श्च पितॄग्‍श्च वि॒श्वान् ।\nभृगून् सर्पाग्‍श्चाङ्गिरसो॑-ऽथ स॒र्वा॒-न्घृ॒त॒ग्ं हु॒त्वा स्वायुष्या महया॑म श॒श्वत् ॥ 8 ॥",
+      "translit": "Vasū-nrudrā-nādityā-nmaruto-’tha sādhyān ṛbhūn yakṣā-ngandharvāgśca pitṝgśca viśvān |\nBhṛgūn sarpāgścāṅgiraso-’tha sarvā-nghṛtagṁ hutvā svāyuṣyā mahayāma śaśvat || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "विष्णो॒ त्व-न्नो॒ अन्त॑म॒श्शर्म॑यच्छ सहन्त्य ।\nप्रते॒धारा॑ मधु॒श्चुत॒ उथ्स॑-न्दुह्रते॒ अक्षि॑तम् ॥",
+      "translit": "Viṣṇo tva-nno antamaśśarmayaccha sahantya |\nPratedhārā madhuścuta uthsa-nduhrate akṣitam ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "॥ ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "|| oṁ śānti-śśānti-śśāntiḥ ||"
+    }
+  ]
+}

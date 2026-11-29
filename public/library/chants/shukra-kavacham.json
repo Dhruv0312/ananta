@@ -1,0 +1,51 @@
+{
+  "id": "shukra-kavacham",
+  "slug": "shukra-kavacham",
+  "title": "Shukra Kavacham",
+  "sanskritTitle": "शुक्र कवचम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ध्यानम्\nमृणालकुन्देन्दुपयोजसुप्रभं\nपीताम्बरं प्रसृतमक्षमालिनम् ।\nसमस्तशास्त्रार्थविधिं महान्तं\nध्यायेत्कविं वाञ्छितमर्थसिद्धये ॥ 1 ॥",
+      "translit": "Dhyānam\nMṛṇālakundendupayojasuprabhaṁ\nPītāmbaraṁ prasṛtamakṣamālinam |\nSamastaśāstrārthavidhiṁ mahāntaṁ\nDhyāyetkaviṁ vāñchitamarthasiddhaye || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अथ शुक्रकवचम्\nशिरो मे भार्गवः पातु भालं पातु ग्रहाधिपः ।\nनेत्रे दैत्यगुरुः पातु श्रोत्रे मे चन्दनद्युतिः ॥ 2 ॥",
+      "translit": "Atha śukrakavacam\nŚiro me bhārgavaḥ pātu bhālaṁ pātu grahādhipaḥ |\nNetre daityaguruḥ pātu śrotre me candanadyutiḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "पातु मे नासिकां काव्यो वदनं दैत्यवन्दितः ।\nवचनं चोशनाः पातु कण्ठं श्रीकण्ठभक्तिमान् ॥ 3 ॥",
+      "translit": "Pātu me nāsikāṁ kāvyo vadanaṁ daityavanditaḥ |\nVacanaṁ cośanāḥ pātu kaṇṭhaṁ śrīkaṇṭhabhaktimān || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "भुजौ तेजोनिधिः पातु कुक्षिं पातु मनोव्रजः ।\nनाभिं भृगुसुतः पातु मध्यं पातु महीप्रियः ॥ 4 ॥",
+      "translit": "Bhujau tejonidhiḥ pātu kukṣiṁ pātu manovrajaḥ |\nNābhiṁ bhṛgusutaḥ pātu madhyaṁ pātu mahīpriyaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "कटिं मे पातु विश्वात्मा उरू मे सुरपूजितः ।\nजानुं जाड्यहरः पातु जङ्घे ज्ञानवतां वरः ॥ 5 ॥",
+      "translit": "Kaṭiṁ me pātu viśvātmā urū me surapūjitaḥ |\nJānuṁ jāḍyaharaḥ pātu jaṅghe jñānavatāṁ varaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गुल्फौ गुणनिधिः पातु पातु पादौ वराम्बरः ।\nसर्वाण्यङ्गानि मे पातु स्वर्णमालापरिष्कृतः ॥ 6 ॥",
+      "translit": "Gulphau guṇanidhiḥ pātu pātu pādau varāmbaraḥ |\nSarvāṇyaṅgāni me pātu svarṇamālāpariṣkṛtaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "फलश्रुतिः\nय इदं कवचं दिव्यं पठति श्रद्धयान्वितः ।\nन तस्य जायते पीडा भार्गवस्य प्रसादतः ॥ 7 ॥",
+      "translit": "Phalaśrutiḥ\nYa idaṁ kavacaṁ divyaṁ paṭhati śraddhayānvitaḥ |\nNa tasya jāyate pīḍā bhārgavasya prasādataḥ || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "॥ इति श्रीब्रह्माण्डपुराणे शुक्रकवचं सम्पूर्णम् ॥",
+      "translit": "|| iti śrībrahmāṇḍapurāṇe śukrakavacaṁ sampūrṇam ||"
+    }
+  ]
+}

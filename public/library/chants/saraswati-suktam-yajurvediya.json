@@ -1,0 +1,56 @@
+{
+  "id": "saraswati-suktam-yajurvediya",
+  "slug": "saraswati-suktam-yajurvediya",
+  "title": "Saraswati Suktam (Yajurvediya)",
+  "sanskritTitle": "सरस्वती सूक्तम् (यजुर्वेदीय)",
+  "deity": "Goddess Saraswati",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ओम् ॥",
+      "translit": "Om ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "(तै.सं.1.8.22)\nप्र णो॑ दे॒वी सर॑स्वती॒ वाजे॑भिर्वा॒जिनी॑वती ।\nधी॒नाम॑वि॒त्र्य॑वतु ॥",
+      "translit": "(tai.saṁ.1.8.22)\nPra ṇo devī sarasvatī vājebhirvājinīvatī |\nDhīnāmavitryavatu ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "आ नो॑ दि॒वो बृ॑ह॒तः पर्व॑ता॒दा सर॑स्वती यज॒ता ग॑न्तु य॒ज्ञम् ।\nहव॑-न्दे॒वी जु॑जुषा॒णा घृ॒ताची॑ श॒ग्मा-न्नो॒ वाच॑मुश॒ती शृ॑णोतु ॥",
+      "translit": "Ā no divo bṛhataḥ parvatādā sarasvatī yajatā gantu yajñam |\nHava-ndevī jujuṣāṇā ghṛtācī śagmā-nno vācamuśatī śṛṇotu ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "(तै.सं.4.1.11)\nपावी॑रवी क॒न्या॑ चि॒त्रायु॒-स्सर॑स्वती वी॒रप॑त्नी॒ धिय॑-न्धात् ।\nग्नाभि॒रच्छि॑द्रग्ं शर॒णग्ं स॒जोषा॑ दुरा॒धर्​ष॑-ङ्गृण॒ते शर्म॑ यग्ंसत् ॥",
+      "translit": "(tai.saṁ.4.1.11)\nPāvīravī kanyā citrāyu-ssarasvatī vīrapatnī dhiya-ndhāt |\nGnābhiracchidragṁ śaraṇagṁ sajoṣā durādharṣa-ṅgṛṇate śarma yagṁsat ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "(ऋ.वे.7.95.5)\nइ॒मा जुह्वा᳚ना यु॒ष्मदा नमो᳚भिः॒ प्रति॒ स्तोमं᳚ सरस्वति जुषस्व ।\nतव॒ शर्म᳚न्प्रि॒यत॑मे॒ दधा᳚ना॒ उप॑ स्थेयाम शर॒ण-न्न वृ॒क्षम् ॥",
+      "translit": "(ṛ.ve.7.95.5)\nImā juhvā᳚nā yuṣmadā namo᳚bhiḥ prati stomaṁ᳚ sarasvati juṣasva |\nTava śarma᳚npriyatame dadhā᳚nā upa stheyāma śaraṇa-nna vṛkṣam ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "(ऋ.वे.1.164.49)\nयस्ते॒ स्तनः॑ शश॒यो यो म॑यो॒भूर्येन॒ विश्वा॒ पुष्य॑सि॒ वार्या॑णि ।\nयो र॑त्न॒धा व॑सु॒विद्य-स्सु॒दत्र॒-स्सर॑स्वति॒ तमि॒ह धात॑वे कः ॥",
+      "translit": "(ṛ.ve.1.164.49)\nYaste stanaḥ śaśayo yo mayobhūryena viśvā puṣyasi vāryāṇi |\nYo ratnadhā vasuvidya-ssudatra-ssarasvati tamiha dhātave kaḥ ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "(ऋ.वे.6.61.14)\nसर॑स्वत्य॒भि नो᳚ नेषि॒ वस्यो॒ माप॑ स्फरीः॒ पय॑सा॒ मा न॒ आ ध॑क् ।\nजु॒षस्व॑ न-स्स॒ख्या वे॒श्या᳚ च॒ मा त्व-त्क्षेत्रा॒ण्यर॑णानि गन्म ॥",
+      "translit": "(ṛ.ve.6.61.14)\nSarasvatyabhi no᳚ neṣi vasyo māpa spharīḥ payasā mā na ā dhak |\nJuṣasva na-ssakhyā veśyā᳚ ca mā tva-tkṣetrāṇyaraṇāni ganma ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "(ऋ.वे.6.61.2)\nइ॒यं शुष्मे᳚भिर्बिस॒खा इ॑वारुज॒त्सानु॑ गिरी॒णा-न्त॑वि॒षेभि॑रू॒र्मिभिः॑ ।\nपा॒रा॒व॒त॒घ्नीमव॑से सुवृ॒क्तिभि॑स्सर॑स्वती॒ मा वि॑वासेम धी॒तिभिः॑ ॥",
+      "translit": "(ṛ.ve.6.61.2)\nIyaṁ śuṣme᳚bhirbisakhā ivārujatsānu girīṇā-ntaviṣebhirūrmibhiḥ |\nPārāvataghnīmavase suvṛktibhissarasvatī mā vivāsema dhītibhiḥ ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "ॐ शान्ति॒-श्शान्ति॒-श्शान्तिः॑ ॥",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ ||"
+    }
+  ]
+}

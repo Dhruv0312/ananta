@@ -1,0 +1,36 @@
+{
+  "id": "saraswati-prarthana-ghanapatham",
+  "slug": "saraswati-prarthana-ghanapatham",
+  "title": "Saraswati Prarthana Ghanapatham",
+  "sanskritTitle": "सरस्वती प्रार्थन घनपाठः",
+  "deity": "Goddess Saraswati",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "प्रणो॑ नः॒ प्रप्रणो॑ दे॒वी दे॒वी नः॒ प्रप्रणो॑ दे॒वी । नो॒ दे॒वी दे॒वी नो॑नो दे॒वी सर॑स्वती॒ सर॑स्वती दे॒वी नो॑ नो दे॒वी सर॑स्वती ॥",
+      "translit": "Praṇo naḥ prapraṇo devī devī naḥ prapraṇo devī | no devī devī nono devī sarasvatī sarasvatī devī no no devī sarasvatī ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "दे॒वी सर॑स्वती॒ सर॑स्वती दे॒वी दे॒वी सर॑स्वती॒ वाजे॒भि॒र्वाजे॑भि॒ स्सर॑स्वती दे॒वी दे॒वी सर॒स्वती॒ वाजे॑भिः ॥",
+      "translit": "Devī sarasvatī sarasvatī devī devī sarasvatī vājebhirvājebhi ssarasvatī devī devī sarasvatī vājebhiḥ ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सर॑स्वती॒ वाजे॑भि॒ र्वाजे॑भि॒ स्सर॑स्वती॒ सर॑स्वती॒ वाजे॑भि र्वा॒जिनी॑वती वा॒हिनी॑वती॒ वाजे॑भि॒ स्सर॑स्वती॒ सर॑स्वती॒ वाजे॑भि र्वा॒जिनी॑वती ॥",
+      "translit": "Sarasvatī vājebhi rvājebhi ssarasvatī sarasvatī vājebhi rvājinīvatī vāhinīvatī vājebhi ssarasvatī sarasvatī vājebhi rvājinīvatī ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "वाजे॑भिर्वा॒जिनी॑वती वा॒जिनी॑वती॒ वाजे॑भि॒र्वाजे॑भिर्वा॒जिनी॑वती । वा॒जिनी॑व॒तीति॑ वा॒जिनी॑-व॒ती॒ ॥",
+      "translit": "Vājebhirvājinīvatī vājinīvatī vājebhirvājebhirvājinīvatī | vājinīvatīti vājinī-vatī ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "धी॒ना म॑वि॒त्र्य॑वि॒त्री धी॒ना-न्धी॒नाम॑वि॒त्र्य॑ वत्व वत्ववि॒त्री धी॒ना-न्धी॒नाम॑वि॒त्र्य॑वतु । अ॒वि॒त्र्य॑वत्वव त्ववि॒त्र्य॑वि॒ त्र्य॑वतु । अ॒व॒त्वित्य॑वतु ॥",
+      "translit": "Dhīnā mavitryavitrī dhīnā-ndhīnāmavitrya vatva vatvavitrī dhīnā-ndhīnāmavitryavatu | avitryavatvava tvavitryavi tryavatu | avatvityavatu ||"
+    }
+  ]
+}

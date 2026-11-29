@@ -1,0 +1,71 @@
+{
+  "id": "sri-hari-ashtakam-prahlada-krutam",
+  "slug": "sri-hari-ashtakam-prahlada-krutam",
+  "title": "Sri Hari Ashtakam (Prahlada Krutam)",
+  "sanskritTitle": "श्री हर्यष्टकम् (प्रह्लाद कृतम्)",
+  "deity": "Maha Vishnu",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "हरिर्हरति पापानि दुष्टचित्तैरपि स्मृतः ।\nअनिच्छयाऽपि संस्पृष्टो दहत्येव हि पावकः ॥ 1 ॥",
+      "translit": "Harirharati pāpāni duṣṭacittairapi smṛtaḥ |\nAnicchayā’pi saṁspṛṣṭo dahatyeva hi pāvakaḥ || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "स गङ्गा स गया सेतुः स काशी स च पुष्करम् ।\nजिह्वाग्रे वर्तते यस्य हरिरित्यक्षरद्वयम् ॥ 2 ॥",
+      "translit": "Sa gaṅgā sa gayā setuḥ sa kāśī sa ca puṣkaram |\nJihvāgre vartate yasya harirityakṣaradvayam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "वाराणस्यां कुरुक्षेत्रे नैमिशारण्य एव च ।\nयत्कृतं तेन येनोक्तं हरिरित्यक्षरद्वयम् ॥ 3 ॥",
+      "translit": "Vārāṇasyāṁ kurukṣetre naimiśāraṇya eva ca |\nYatkṛtaṁ tena yenoktaṁ harirityakṣaradvayam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पृथिव्यां यानि तीर्थानि पुण्यान्यायतनानि च ।\nतानि सर्वाण्यशेषाणि हरिरित्यक्षरद्वयम् ॥ 4 ॥",
+      "translit": "Pṛthivyāṁ yāni tīrthāni puṇyānyāyatanāni ca |\nTāni sarvāṇyaśeṣāṇi harirityakṣaradvayam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "गवां कोटिसहस्राणि हेमकन्यासहस्रकम् ।\nदत्तं स्यात्तेन येनोक्तं हरिरित्यक्षरद्वयम् ॥ 5 ॥",
+      "translit": "Gavāṁ koṭisahasrāṇi hemakanyāsahasrakam |\nDattaṁ syāttena yenoktaṁ harirityakṣaradvayam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "ऋग्वेदोऽथ यजुर्वेदः सामवेदोऽप्यथर्वणः ।\nअधीतस्तेन येनोक्तं हरिरित्यक्षरद्वयम् ॥ 6 ॥",
+      "translit": "Ṛgvedo’tha yajurvedaḥ sāmavedo’pyatharvaṇaḥ |\nAdhītastena yenoktaṁ harirityakṣaradvayam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "अश्वमेधैर्महायज्ञैर्नरमेधैस्तथैव च ।\nइष्टं स्यात्तेन येनोक्तं हरिरित्यक्षरद्वयम् ॥ 7 ॥",
+      "translit": "Aśvamedhairmahāyajñairnaramedhaistathaiva ca |\nIṣṭaṁ syāttena yenoktaṁ harirityakṣaradvayam || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "प्राणः प्रयाण पाथेयं संसारव्याधिनाशनम् ।\nदुःखात्यन्त परित्राणं हरिरित्यक्षरद्वयम् ॥ 8 ॥",
+      "translit": "Prāṇaḥ prayāṇa pātheyaṁ saṁsāravyādhināśanam |\nDuḥkhātyanta paritrāṇaṁ harirityakṣaradvayam || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "बद्धः परिकरस्तेन मोक्षाय गमनं प्रति ।\nसकृदुच्चारितं येन हरिरित्यक्षरद्वयम् ॥ 9 ॥",
+      "translit": "Baddhaḥ parikarastena mokṣāya gamanaṁ prati |\nSakṛduccāritaṁ yena harirityakṣaradvayam || 9 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "हर्यष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत् ।\nआयुष्यं बलमारोग्यं यशो वृद्धिः श्रियावहम् ॥ 10 ॥",
+      "translit": "Haryaṣṭakamidaṁ puṇyaṁ prātarutthāya yaḥ paṭhet |\nĀyuṣyaṁ balamārogyaṁ yaśo vṛddhiḥ śriyāvaham || 10 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "प्रह्लादेन कृतं स्तोत्रं दुःखसागरशोषणम् ।\nयः पठेत्स नरो याति तद्विष्णोः परमं पदम् ॥ 11 ॥",
+      "translit": "Prahlādena kṛtaṁ stotraṁ duḥkhasāgaraśoṣaṇam |\nYaḥ paṭhetsa naro yāti tadviṣṇoḥ paramaṁ padam || 11 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "इति प्रह्लादकृत श्री हर्यष्टकम् ।",
+      "translit": "Iti prahlādakṛta śrī haryaṣṭakam |"
+    }
+  ]
+}

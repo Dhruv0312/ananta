@@ -1,0 +1,51 @@
+{
+  "id": "adigo-bhadradri",
+  "slug": "adigo-bhadradri",
+  "title": "Adigo Bhadradri",
+  "sanskritTitle": "अदिगो भद्राद्रि",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: वरालि\nतालं: आदि",
+      "translit": "Rāgaṁ: varāli\nTālaṁ: ādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अदिगो भद्राद्रि गौतमि इदिगो चूडण्डि ॥ अदिगो ॥",
+      "translit": "Adigo bhadrādri gautami idigo cūḍaṇḍi || adigo ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "मुदमुतो सीत मुदित लक्ष्मणुडु\nकदसि कॊलुवगा कलडदॆ रघुपति ॥ 1 ॥ अदिगो ॥",
+      "translit": "Mudamuto sīta mudita lakṣmaṇuḍu\nKadasi kaॊluvagā kalaḍadaॆ raghupati || 1 || adigo ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चारु स्वर्ण प्राकार गोपुर\nद्वारमुलतो सुन्दरमै युण्डॆडि ॥ 2 ॥ अदिगो ॥",
+      "translit": "Cāru svarṇa prākāra gopura\nDvāramulato sundaramai yuṇḍaॆḍi || 2 || adigo ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अनुपमानमै अतिसुन्दरमै\nतनरु चक्रमदि धग धग मॆरिसॆडि ॥ 3 ॥ अदिगो ॥",
+      "translit": "Anupamānamai atisundaramai\nTanaru cakramadi dhaga dhaga maॆrisaॆḍi || 3 || adigo ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "कलियुगमन्दुन निल वैकुण्ठमु\nनलरुचुनुन्नदि नयमुग म्रॊक्कुडि ॥ 4 ॥ अदिगो ॥",
+      "translit": "Kaliyugamanduna nila vaikuṇṭhamu\nNalarucununnadi nayamuga mraॊkkuḍi || 4 || adigo ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "पॊन्नल पॊगडल पूपॊद रिण्ड्लतॊ\nचॆन्नु मीरगनु चॆलगुचुनुन्नदि ॥ 5 ॥ अदिगो ॥",
+      "translit": "Paॊnnala paॊgaḍala pūpaॊda riṇḍlataॊ\nCaॆnnu mīraganu caॆlagucununnadi || 5 || adigo ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "श्रीकरमुग श्रीरामदासुनि\nप्राकटमुग ब्रोचे प्रभुवासमु ॥ 6 ॥ अदिगो ॥",
+      "translit": "Śrīkaramuga śrīrāmadāsuni\nPrākaṭamuga broce prabhuvāsamu || 6 || adigo ||"
+    }
+  ]
+}

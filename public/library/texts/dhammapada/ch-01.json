@@ -1,0 +1,281 @@
+{
+  "slug": "dhammapada",
+  "number": 1,
+  "sanskritLabel": "वग्ग 1",
+  "subtitle": "DHP1-20",
+  "title": "Vagga 1",
+  "slokaRange": "20 Verses",
+  "audioUrl": "https://archive.org/download/dhammapada_2105_librivox/dhammapada_01_unknown.mp3",
+  "audioDurationSec": 337,
+  "audioLabel": "English Audiobook",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [],
+      "iast": [
+        "Khuddakanikāya",
+        "Dhammapada",
+        "Yamakavagga",
+        "Cakkhupālattheravatthu",
+        "Manopubbaṅgamā dhammā,",
+        "manoseṭṭhā manomayā;",
+        "Manasā ce paduṭṭhena,",
+        "bhāsati vā karoti vā;",
+        "Tato naṁ dukkhamanveti,",
+        "cakkaṁva vahato padaṁ."
+      ],
+      "translation": "Minor Collection Sayings of the Dhamma 1–20 1. Pairs Intention is the leader of things; intention is first, they’re made by intention. If with corrupt intent you speak or act, suffering follows you, like a wheel, the ox’s foot.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 2,
+      "devanagari": [],
+      "iast": [
+        "Maṭṭhakuṇḍalīvatthu",
+        "Manopubbaṅgamā dhammā,",
+        "manoseṭṭhā manomayā;",
+        "Manasā ce pasannena,",
+        "bhāsati vā karoti vā;",
+        "Tato naṁ sukhamanveti,",
+        "chāyāva anapāyinī."
+      ],
+      "translation": "Intention is the leader of things; intention is first, they’re made by intention. If with pure intent you speak or act, happiness follows you like a shadow that never leaves.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 3,
+      "devanagari": [],
+      "iast": [
+        "Tissattheravatthu",
+        "Akkocchi maṁ avadhi maṁ,",
+        "ajini maṁ ahāsi me;",
+        "Ye ca taṁ upanayhanti,",
+        "veraṁ tesaṁ na sammati."
+      ],
+      "translation": "“They abused me, they hit me! They beat me, they robbed me!” For those who bear such a grudge, hatred is never laid to rest.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 4,
+      "devanagari": [],
+      "iast": [
+        "Akkocchi maṁ avadhi maṁ,",
+        "ajini maṁ ahāsi me;",
+        "Ye ca taṁ nupanayhanti,",
+        "veraṁ tesūpasammati."
+      ],
+      "translation": "“They abused me, they hit me! They beat me, they robbed me!” For those who bear no such grudge, hatred is laid to rest.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 5,
+      "devanagari": [],
+      "iast": [
+        "Kāḷayakkhinīvatthu",
+        "Na hi verena verāni,",
+        "sammantīdha kudācanaṁ;",
+        "Averena ca sammanti,",
+        "esa dhammo sanantano."
+      ],
+      "translation": "For never is hatred laid to rest by hate, it’s laid to rest by love: this is an ancient teaching.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 6,
+      "devanagari": [],
+      "iast": [
+        "Kosambakavatthu",
+        "Pare ca na vijānanti,",
+        "mayamettha yamāmase;",
+        "Ye ca tattha vijānanti,",
+        "tato sammanti medhagā."
+      ],
+      "translation": "When others do not understand, let us, who do understand this, restrain ourselves in this regard; for that is how conflicts are laid to rest.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 7,
+      "devanagari": [],
+      "iast": [
+        "Mahākāḷattheravatthu",
+        "Subhānupassiṁ viharantaṁ,",
+        "indriyesu asaṁvutaṁ;",
+        "Bhojanamhi cāmattaññuṁ,",
+        "kusītaṁ hīnavīriyaṁ;",
+        "Taṁ ve pasahati māro,",
+        "vāto rukkhaṁva dubbalaṁ."
+      ],
+      "translation": "Those who contemplate the beautiful, their faculties unrestrained, immoderate in eating, lazy, lacking energy: Māra strikes them down like the wind, a feeble tree.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 8,
+      "devanagari": [],
+      "iast": [
+        "Asubhānupassiṁ viharantaṁ,",
+        "Indriyesu susaṁvutaṁ;",
+        "Bhojanamhi ca mattaññuṁ,",
+        "Saddhaṁ āraddhavīriyaṁ;",
+        "Taṁ ve nappasahati māro,",
+        "Vāto selaṁva pabbataṁ."
+      ],
+      "translation": "Those who contemplate the ugly, their faculties well-restrained, eating in moderation, faithful and energetic: Māra cannot strike them down, like the wind, a rocky mountain.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 9,
+      "devanagari": [],
+      "iast": [
+        "Devadattavatthu",
+        "Anikkasāvo kāsāvaṁ,",
+        "yo vatthaṁ paridahissati;",
+        "Apeto damasaccena,",
+        "na so kāsāvamarahati."
+      ],
+      "translation": "One who, not free of stains themselves, would wear the robe stained in ocher, bereft of self-control and truth: they are not worthy of the ocher robe.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 10,
+      "devanagari": [],
+      "iast": [
+        "Yo ca vantakasāvassa,",
+        "sīlesu susamāhito;",
+        "Upeto damasaccena,",
+        "sa ve kāsāvamarahati."
+      ],
+      "translation": "One who’s purged all their stains, steady in ethics, possessed of self-control and of truth, they are truly worthy of the ocher robe.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 11,
+      "devanagari": [],
+      "iast": [
+        "Sāriputtattheravatthu",
+        "Asāre sāramatino,",
+        "sāre cāsāradassino;",
+        "Te sāraṁ nādhigacchanti,",
+        "micchāsaṅkappagocarā."
+      ],
+      "translation": "Thinking the inessential is essential, seeing the essential as inessential; they don’t realize the essential, for wrong thoughts are their habitat.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 12,
+      "devanagari": [],
+      "iast": [
+        "Sārañca sārato ñatvā,",
+        "asārañca asārato;",
+        "Te sāraṁ adhigacchanti,",
+        "sammāsaṅkappagocarā."
+      ],
+      "translation": "Having known the essential as essential, and the inessential as inessential; they realize the essential, for right thoughts are their habitat.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 13,
+      "devanagari": [],
+      "iast": [
+        "Nandattheravatthu",
+        "Yathā agāraṁ ducchannaṁ,",
+        "vuṭṭhī samativijjhati;",
+        "Evaṁ abhāvitaṁ cittaṁ,",
+        "rāgo samativijjhati."
+      ],
+      "translation": "Just as rain seeps into a poorly roofed house, lust seeps into an undeveloped mind.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 14,
+      "devanagari": [],
+      "iast": [
+        "Yathā agāraṁ suchannaṁ,",
+        "vuṭṭhī na samativijjhati;",
+        "Evaṁ subhāvitaṁ cittaṁ,",
+        "rāgo na samativijjhati."
+      ],
+      "translation": "Just as rain doesn’t seep into a well roofed house, lust doesn’t seep into a well developed mind.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 15,
+      "devanagari": [],
+      "iast": [
+        "Cundasūkarikavatthu",
+        "Idha socati pecca socati,",
+        "Pāpakārī ubhayattha socati;",
+        "So socati so vihaññati,",
+        "Disvā kammakiliṭṭhamattano."
+      ],
+      "translation": "Here they grieve, hereafter they grieve, an evildoer grieves in both places. They grieve and fret, seeing their own corrupt deeds.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 16,
+      "devanagari": [],
+      "iast": [
+        "Dhammikaupāsakavatthu",
+        "Idha modati pecca modati,",
+        "Katapuñño ubhayattha modati;",
+        "So modati so pamodati,",
+        "Disvā kammavisuddhimattano."
+      ],
+      "translation": "Here they rejoice, hereafter they rejoice, one who does good rejoices in both places. They rejoice and celebrate, seeing their own pure deeds.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 17,
+      "devanagari": [],
+      "iast": [
+        "Devadattavatthu",
+        "Idha tappati pecca tappati,",
+        "Pāpakārī ubhayattha tappati;",
+        "“Pāpaṁ me katan”ti tappati,",
+        "Bhiyyo tappati duggatiṁ gato."
+      ],
+      "translation": "Here they’re tormented, hereafter they’re tormented, an evildoer is tormented in both places. They’re tormented thinking of bad things they’ve done; when gone to a bad place, they’re tormented all the more.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 18,
+      "devanagari": [],
+      "iast": [
+        "Sumanadevīvatthu",
+        "Idha nandati pecca nandati,",
+        "Katapuñño ubhayattha nandati;",
+        "“Puññaṁ me katan”ti nandati,",
+        "Bhiyyo nandati suggatiṁ gato."
+      ],
+      "translation": "Here they delight, hereafter they delight, one who does good delights in both places. They delight thinking of good things they’ve done; when gone to a good place, they delight all the more.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 19,
+      "devanagari": [],
+      "iast": [
+        "Dvesahāyakabhikkhuvatthu",
+        "Bahumpi ce saṁhita bhāsamāno,",
+        "Na takkaro hoti naro pamatto;",
+        "Gopova gāvo gaṇayaṁ paresaṁ,",
+        "Na bhāgavā sāmaññassa hoti."
+      ],
+      "translation": "Much though they may recite scripture, if a negligent person does not apply them, then, like a cowherd who counts the cattle of others, they miss out on the blessings of the ascetic life.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 20,
+      "devanagari": [],
+      "iast": [
+        "Appampi ce saṁhita bhāsamāno,",
+        "Dhammassa hoti anudhammacārī;",
+        "Rāgañca dosañca pahāya mohaṁ,",
+        "Sammappajāno suvimuttacitto;",
+        "Anupādiyāno idha vā huraṁ vā,",
+        "Sa bhāgavā sāmaññassa hoti.",
+        "Yamakavaggo paṭhamo."
+      ],
+      "translation": "Little though they may recite scripture, if they live in line with the teaching, having given up greed, hate, and delusion, with deep understanding and heart well freed, not grasping to this life or the next, they share in the blessings of the ascetic life.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": "rama-raksha-stotram",
+  "slug": "rama-raksha-stotram",
+  "title": "Rama Raksha Stotram",
+  "sanskritTitle": "श्री राम रक्षा स्तोत्रम्",
+  "deity": "Lord Rama",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ॐ अस्य श्री रामरक्षा स्तोत्रमन्त्रस्य\nबुधकौशिक ऋषिः\nश्री सीताराम चन्द्रोदेवता\nअनुष्टुप् छन्दः\nसीता शक्तिः\nश्रीमद् हनुमान् कीलकम्\nश्रीरामचन्द्र प्रीत्यर्थे रामरक्षा स्तोत्रजपे विनियोगः ॥",
+      "translit": "Oṁ asya śrī rāmarakṣā stotramantrasya\nBudhakauśika ṛṣiḥ\nŚrī sītārāma candrodevatā\nAnuṣṭup chandaḥ\nSītā śaktiḥ\nŚrīmad hanumān kīlakam\nŚrīrāmacandra prītyarthe rāmarakṣā stotrajape viniyogaḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "ध्यानम्\nध्यायेदाजानुबाहुं धृतशर धनुषं बद्ध पद्मासनस्थं\nपीतं वासोवसानं नवकमल दलस्पर्धि नेत्रं प्रसन्नम् ।\nवामाङ्कारूढ सीतामुख कमलमिलल्लोचनं नीरदाभं\nनानालङ्कार दीप्तं दधतमुरु जटामण्डलं रामचन्द्रम् ॥",
+      "translit": "Dhyānam\nDhyāyedājānubāhuṁ dhṛtaśara dhanuṣaṁ baddha padmāsanasthaṁ\nPītaṁ vāsovasānaṁ navakamala dalaspardhi netraṁ prasannam |\nVāmāṅkārūḍha sītāmukha kamalamilallocanaṁ nīradābhaṁ\nNānālaṅkāra dīptaṁ dadhatamuru jaṭāmaṇḍalaṁ rāmacandram ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "स्तोत्रम्\nचरितं रघुनाथस्य शतकोटि प्रविस्तरम् ।\nएकैकमक्षरं पुंसां महापातक नाशनम् ॥ 1 ॥",
+      "translit": "Stotram\nCaritaṁ raghunāthasya śatakoṭi pravistaram |\nEkaikamakṣaraṁ puṁsāṁ mahāpātaka nāśanam || 1 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ध्यात्वा नीलोत्पल श्यामं रामं राजीवलोचनम् ।\nजानकी लक्ष्मणोपेतं जटामुकुट मण्डितम् ॥ 2 ॥",
+      "translit": "Dhyātvā nīlotpala śyāmaṁ rāmaṁ rājīvalocanam |\nJānakī lakṣmaṇopetaṁ jaṭāmukuṭa maṇḍitam || 2 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "सासितूण धनुर्बाण पाणिं नक्तं चरान्तकम् ।\nस्वलीलया जगत्त्रातु-माविर्भूत-मजं विभुम् ॥ 3 ॥",
+      "translit": "Sāsitūṇa dhanurbāṇa pāṇiṁ naktaṁ carāntakam |\nSvalīlayā jagattrātu-māvirbhūta-majaṁ vibhum || 3 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "रामरक्षां पठेत्प्राज्ञः पापघ्नीं सर्वकामदाम् ।\nशिरो मे राघवः पातु फालं (भालं) दशरथात्मजः ॥ 4 ॥",
+      "translit": "Rāmarakṣāṁ paṭhetprājñaḥ pāpaghnīṁ sarvakāmadām |\nŚiro me rāghavaḥ pātu phālaṁ (bhālaṁ) daśarathātmajaḥ || 4 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "कौसल्येयो दृशौपातु विश्वामित्रप्रियः श्रुती ।\nघ्राणं पातु मखत्राता मुखं सौमित्रिवत्सलः ॥ 5 ॥",
+      "translit": "Kausalyeyo dṛśaupātu viśvāmitrapriyaḥ śrutī |\nGhrāṇaṁ pātu makhatrātā mukhaṁ saumitrivatsalaḥ || 5 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "जिह्वां विद्यानिधिः पातु कण्ठं भरतवन्दितः ।\nस्कन्धौ दिव्यायुधः पातु भुजौ भग्नेशकार्मुकः ॥ 6 ॥",
+      "translit": "Jihvāṁ vidyānidhiḥ pātu kaṇṭhaṁ bharatavanditaḥ |\nSkandhau divyāyudhaḥ pātu bhujau bhagneśakārmukaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "करौ सीतापतिः पातु हृदयं जामदग्न्यजित् ।\nमध्यं पातु खरध्वंसी नाभिं जाम्बवदाश्रयः ॥ 7 ॥",
+      "translit": "Karau sītāpatiḥ pātu hṛdayaṁ jāmadagnyajit |\nMadhyaṁ pātu kharadhvaṁsī nābhiṁ jāmbavadāśrayaḥ || 7 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "सुग्रीवेशः कटिं पातु सक्थिनी हनुमत्-प्रभुः ।\nऊरू रघूत्तमः पातु रक्षःकुल विनाशकृत् ॥ 8 ॥",
+      "translit": "Sugrīveśaḥ kaṭiṁ pātu sakthinī hanumat-prabhuḥ |\nŪrū raghūttamaḥ pātu rakṣaḥkula vināśakṛt || 8 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "जानुनी सेतुकृत्-पातु जङ्घे दशमुखान्तकः ।\nपादौ विभीषणश्रीदः पातु रामोऽखिलं वपुः ॥ 9 ॥",
+      "translit": "Jānunī setukṛt-pātu jaṅghe daśamukhāntakaḥ |\nPādau vibhīṣaṇaśrīdaḥ pātu rāmo’khilaṁ vapuḥ || 9 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "एतां रामबलोपेतां रक्षां यः सुकृती पठेत् ।\nस चिरायुः सुखी पुत्री विजयी विनयी भवेत् ॥ 10 ॥",
+      "translit": "Etāṁ rāmabalopetāṁ rakṣāṁ yaḥ sukṛtī paṭhet |\nSa cirāyuḥ sukhī putrī vijayī vinayī bhavet || 10 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "पाताल-भूतल-व्योम-चारिण-श्छद्म-चारिणः ।\nन द्रष्टुमपि शक्तास्ते रक्षितं रामनामभिः ॥ 11 ॥",
+      "translit": "Pātāla-bhūtala-vyoma-cāriṇa-śchadma-cāriṇaḥ |\nNa draṣṭumapi śaktāste rakṣitaṁ rāmanāmabhiḥ || 11 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "रामेति रामभद्रेति रामचन्द्रेति वा स्मरन् ।\nनरो न लिप्यते पापैर्भुक्तिं मुक्तिं च विन्दति ॥ 12 ॥",
+      "translit": "Rāmeti rāmabhadreti rāmacandreti vā smaran |\nNaro na lipyate pāpairbhuktiṁ muktiṁ ca vindati || 12 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "जगज्जैत्रैक मन्त्रेण रामनाम्-नाभिरक्षितम् ।\nयः कण्ठे धारयेत्तस्य करस्थाः सर्वसिद्धयः ॥ 13 ॥",
+      "translit": "Jagajjaitraika mantreṇa rāmanām-nābhirakṣitam |\nYaḥ kaṇṭhe dhārayettasya karasthāḥ sarvasiddhayaḥ || 13 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "वज्रपञ्जर नामेदं यो रामकवचं स्मरेत् ।\nअव्याहताज्ञः सर्वत्र लभते जयमङ्गलम् ॥ 14 ॥",
+      "translit": "Vajrapañjara nāmedaṁ yo rāmakavacaṁ smaret |\nAvyāhatājñaḥ sarvatra labhate jayamaṅgalam || 14 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "आदिष्टवान्-यथा स्वप्ने रामरक्षामिमां हरः ।\nतथा लिखितवान्-प्रातः प्रबुद्धो बुधकौशिकः ॥ 15 ॥",
+      "translit": "Ādiṣṭavān-yathā svapne rāmarakṣāmimāṁ haraḥ |\nTathā likhitavān-prātaḥ prabuddho budhakauśikaḥ || 15 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "आरामः कल्पवृक्षाणां विरामः सकलापदाम् ।\nअभिराम-स्त्रिलोकानां रामः श्रीमान् स नः प्रभुः ॥ 16 ॥",
+      "translit": "Ārāmaḥ kalpavṛkṣāṇāṁ virāmaḥ sakalāpadām |\nAbhirāma-strilokānāṁ rāmaḥ śrīmān sa naḥ prabhuḥ || 16 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "तरुणौ रूपसम्पन्नौ सुकुमारौ महाबलौ ।\nपुण्डरीक विशालाक्षौ चीरकृष्णाजिनाम्बरौ ॥ 17 ॥",
+      "translit": "Taruṇau rūpasampannau sukumārau mahābalau |\nPuṇḍarīka viśālākṣau cīrakṛṣṇājināmbarau || 17 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "फलमूलाशिनौ दान्तौ तापसौ ब्रह्मचारिणौ ।\nपुत्रौ दशरथस्यैतौ भ्रातरौ रामलक्ष्मणौ ॥ 18 ॥",
+      "translit": "Phalamūlāśinau dāntau tāpasau brahmacāriṇau |\nPutrau daśarathasyaitau bhrātarau rāmalakṣmaṇau || 18 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "शरण्यौ सर्वसत्त्वानां श्रेष्ठौ सर्वधनुष्मताम् ।\nरक्षःकुल निहन्तारौ त्रायेतां नो रघूत्तमौ ॥ 19 ॥",
+      "translit": "Śaraṇyau sarvasattvānāṁ śreṣṭhau sarvadhanuṣmatām |\nRakṣaḥkula nihantārau trāyetāṁ no raghūttamau || 19 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "आत्त सज्य धनुषा-विषुस्पृषा-वक्षयाशुग निषङ्ग सङ्गिनौ ।\nरक्षणाय मम रामलक्ष्मणावग्रतः पथि सदैव गच्छताम् ॥ 20 ॥",
+      "translit": "Ātta sajya dhanuṣā-viṣuspṛṣā-vakṣayāśuga niṣaṅga saṅginau |\nRakṣaṇāya mama rāmalakṣmaṇāvagrataḥ pathi sadaiva gacchatām || 20 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "सन्नद्धः कवची खड्गी चापबाणधरो युवा ।\nगच्छन् मनोरथान्नश्च (मनोरथोऽस्माकं) रामः पातु स लक्ष्मणः ॥ 21 ॥",
+      "translit": "Sannaddhaḥ kavacī khaḍgī cāpabāṇadharo yuvā |\nGacchan manorathānnaśca (manoratho’smākaṁ) rāmaḥ pātu sa lakṣmaṇaḥ || 21 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "रामो दाशरथि श्शूरो लक्ष्मणानुचरो बली ।\nकाकुत्स्थः पुरुषः पूर्णः कौसल्येयो रघूत्तमः ॥ 22 ॥",
+      "translit": "Rāmo dāśarathi śśūro lakṣmaṇānucaro balī |\nKākutsthaḥ puruṣaḥ pūrṇaḥ kausalyeyo raghūttamaḥ || 22 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "वेदान्तवेद्यो यज्ञेशः पुराणपुरुषोत्तमः ।\nजानकीवल्लभः श्रीमा-नप्रमेयपराक्रमः ॥ 23 ॥",
+      "translit": "Vedāntavedyo yajñeśaḥ purāṇapuruṣottamaḥ |\nJānakīvallabhaḥ śrīmā-naprameyaparākramaḥ || 23 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "इत्येतानि जपेन्नित्यं मद्भक्तः श्रद्धयान्वितः ।\nअश्वमेधाधिकं पुण्यं सम्प्राप्नोति न संशयः ॥ 24 ॥",
+      "translit": "Ityetāni japennityaṁ madbhaktaḥ śraddhayānvitaḥ |\nAśvamedhādhikaṁ puṇyaṁ samprāpnoti na saṁśayaḥ || 24 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "रामं दूर्वादल श्यामं पद्माक्षं पीतवाससम् ।\nस्तुवन्ति नामभि-र्दिव्यैर्न ते संसारिणो नराः ॥ 25 ॥",
+      "translit": "Rāmaṁ dūrvādala śyāmaṁ padmākṣaṁ pītavāsasam |\nStuvanti nāmabhi-rdivyairna te saṁsāriṇo narāḥ || 25 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "रामं लक्ष्मण पूर्वजं रघुवरं सीतापतिं सुन्दरम्\nकाकुत्स्थं करुणार्णवं गुणनिधिं विप्रप्रियं धार्मिकम् ।\nराजेन्द्रं सत्यसन्धं दशरथतनयं श्यामलं शान्तमूर्तिम्\nवन्दे लोकाभिरामं रघुकुल तिलकं राघवं रावणारिम् ॥ 26 ॥",
+      "translit": "Rāmaṁ lakṣmaṇa pūrvajaṁ raghuvaraṁ sītāpatiṁ sundaram\nKākutsthaṁ karuṇārṇavaṁ guṇanidhiṁ viprapriyaṁ dhārmikam |\nRājendraṁ satyasandhaṁ daśarathatanayaṁ śyāmalaṁ śāntamūrtim\nVande lokābhirāmaṁ raghukula tilakaṁ rāghavaṁ rāvaṇārim || 26 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "रामाय रामभद्राय रामचन्द्राय वेधसे ।\nरघुनाथाय नाथाय सीतायाः पतये नमः ॥ 27 ॥",
+      "translit": "Rāmāya rāmabhadrāya rāmacandrāya vedhase |\nRaghunāthāya nāthāya sītāyāḥ pataye namaḥ || 27 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "श्रीराम राम रघुनन्दन राम राम\nश्रीराम राम भरताग्रज राम राम ।\nश्रीराम राम रणकर्कश राम राम\nश्रीराम राम शरणं भव राम राम ॥ 28 ॥",
+      "translit": "Śrīrāma rāma raghunandana rāma rāma\nŚrīrāma rāma bharatāgraja rāma rāma |\nŚrīrāma rāma raṇakarkaśa rāma rāma\nŚrīrāma rāma śaraṇaṁ bhava rāma rāma || 28 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "श्रीराम चन्द्र चरणौ मनसा स्मरामि\nश्रीराम चन्द्र चरणौ वचसा गृह्णामि । [गृणामि]\nश्रीराम चन्द्र चरणौ शिरसा नमामि\nश्रीराम चन्द्र चरणौ शरणं प्रपद्ये ॥ 29 ॥",
+      "translit": "Śrīrāma candra caraṇau manasā smarāmi\nŚrīrāma candra caraṇau vacasā gṛhṇāmi | [gṛṇāmi]\nŚrīrāma candra caraṇau śirasā namāmi\nŚrīrāma candra caraṇau śaraṇaṁ prapadye || 29 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "माता रामो मत्-पिता रामचन्द्रः\nस्वामी रामो मत्-सखा रामचन्द्रः ।\nसर्वस्वं मे रामचन्द्रो दयालुः\nनान्यं जाने नैव जाने न जाने ॥ 30 ॥",
+      "translit": "Mātā rāmo mat-pitā rāmacandraḥ\nSvāmī rāmo mat-sakhā rāmacandraḥ |\nSarvasvaṁ me rāmacandro dayāluḥ\nNānyaṁ jāne naiva jāne na jāne || 30 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "दक्षिणे लक्ष्मणो यस्य वामे च (तु) जनकात्मजा ।\nपुरतो मारुतिर्यस्य तं वन्दे रघुनन्दनम् ॥ 31 ॥",
+      "translit": "Dakṣiṇe lakṣmaṇo yasya vāme ca (tu) janakātmajā |\nPurato mārutiryasya taṁ vande raghunandanam || 31 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "लोकाभिरामं रणरङ्गधीरं\nराजीवनेत्रं रघुवंशनाथम् ।\nकारुण्यरूपं करुणाकरं तं\nश्रीरामचन्द्रं शरणं प्रपद्ये ॥ 32 ॥",
+      "translit": "Lokābhirāmaṁ raṇaraṅgadhīraṁ\nRājīvanetraṁ raghuvaṁśanātham |\nKāruṇyarūpaṁ karuṇākaraṁ taṁ\nŚrīrāmacandraṁ śaraṇaṁ prapadye || 32 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "मनोजवं मारुत तुल्य वेगं\nजितेन्द्रियं बुद्धिमतां वरिष्ठम् ।\nवातात्मजं वानरयूथ मुख्यं\nश्रीरामदूतं शरणं प्रपद्ये ॥ 33 ॥",
+      "translit": "Manojavaṁ māruta tulya vegaṁ\nJitendriyaṁ buddhimatāṁ variṣṭham |\nVātātmajaṁ vānarayūtha mukhyaṁ\nŚrīrāmadūtaṁ śaraṇaṁ prapadye || 33 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "कूजन्तं रामरामेति मधुरं मधुराक्षरम् ।\nआरुह्य कविताशाखां वन्दे वाल्मीकि कोकिलम् ॥ 34 ॥",
+      "translit": "Kūjantaṁ rāmarāmeti madhuraṁ madhurākṣaram |\nĀruhya kavitāśākhāṁ vande vālmīki kokilam || 34 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "आपदामपहर्तारं दातारं सर्वसम्पदाम् ।\nलोकाभिरामं श्रीरामं भूयोभूयो नमाम्यहम् ॥ 35 ॥",
+      "translit": "Āpadāmapahartāraṁ dātāraṁ sarvasampadām |\nLokābhirāmaṁ śrīrāmaṁ bhūyobhūyo namāmyaham || 35 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "भर्जनं भवबीजानामर्जनं सुखसम्पदाम् ।\nतर्जनं यमदूतानां राम रामेति गर्जनम् ॥ 36 ॥",
+      "translit": "Bharjanaṁ bhavabījānāmarjanaṁ sukhasampadām |\nTarjanaṁ yamadūtānāṁ rāma rāmeti garjanam || 36 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "रामो राजमणिः सदा विजयते रामं रमेशं भजे\nरामेणाभिहता निशाचरचमू रामाय तस्मै नमः ।\nरामान्नास्ति परायणं परतरं रामस्य दासोऽस्म्यहं\nरामे चित्तलयः सदा भवतु मे भो राम मामुद्धर ॥ 37 ॥",
+      "translit": "Rāmo rājamaṇiḥ sadā vijayate rāmaṁ rameśaṁ bhaje\nRāmeṇābhihatā niśācaracamū rāmāya tasmai namaḥ |\nRāmānnāsti parāyaṇaṁ parataraṁ rāmasya dāso’smyahaṁ\nRāme cittalayaḥ sadā bhavatu me bho rāma māmuddhara || 37 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "श्रीराम राम रामेति रमे रामे मनोरमे ।\nसहस्रनाम तत्तुल्यं राम नाम वरानने ॥ 38 ॥",
+      "translit": "Śrīrāma rāma rāmeti rame rāme manorame |\nSahasranāma tattulyaṁ rāma nāma varānane || 38 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "इति श्रीबुधकौशिकमुनि विरचितं श्रीराम रक्षास्तोत्रं सम्पूर्णम् ।",
+      "translit": "Iti śrībudhakauśikamuni viracitaṁ śrīrāma rakṣāstotraṁ sampūrṇam |"
+    },
+    {
+      "label": "Passage 42",
+      "text": "श्रीराम जयराम जयजयराम ।",
+      "translit": "Śrīrāma jayarāma jayajayarāma |"
+    }
+  ]
+}

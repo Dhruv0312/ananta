@@ -1,0 +1,31 @@
+{
+  "id": "krimi-samharaka-suktam-yajurveda",
+  "slug": "krimi-samharaka-suktam-yajurveda",
+  "title": "Krimi Samharaka Suktam (Yajurveda)",
+  "sanskritTitle": "क्रिमि संहारक सूक्तम् (यजुर्वेद)",
+  "deity": "Vedic / Universal",
+  "tradition": "Vedic",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "(कृ.य.तै.आ.4.36.1)",
+      "translit": "(kṛ.ya.tai.ā.4.36.1)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अत्रि॑णा त्वा क्रिमे हन्मि ।\nकण्वे॑न ज॒मद॑ग्निना ।\nवि॒श्वाव॑सो॒र्ब्रह्म॑णा ह॒तः ।\nक्रिमी॑णा॒ग्ं॒ राजा᳚ ।\nअप्ये॑षाग् स्थ॒पति॑र्​ह॒तः ।\nअथो॑ मा॒ता-ऽथो॑ पि॒ता ।\nअथो᳚ स्थू॒रा अथो᳚ क्षु॒द्राः ।\nअथो॑ कृ॒ष्णा अथो᳚ श्वे॒ताः ।\nअथो॑ आ॒शाति॑का ह॒ताः ।\nश्वे॒ताभि॑स्स॒ह सर्वे॑ ह॒ताः ॥ 36",
+      "translit": "Atriṇā tvā krime hanmi |\nKaṇvena jamadagninā |\nViśvāvasorbrahmaṇā hataḥ |\nKrimīṇāgṁ rājā᳚ |\nApyeṣāg sthapatirhataḥ |\nAtho mātā-’tho pitā |\nAtho᳚ sthūrā atho᳚ kṣudrāḥ |\nAtho kṛṣṇā atho᳚ śvetāḥ |\nAtho āśātikā hatāḥ |\nŚvetābhissaha sarve hatāḥ || 36"
+    },
+    {
+      "label": "Passage 3",
+      "text": "आह॒राव॑द्य ।\nशृ॒तस्य॑ ह॒विषो॒ यथा᳚ ।\nतत्स॒त्यम् ।\nयद॒मुं-यँ॒मस्य॒ जम्भ॑योः ।\nआद॑धामि॒ तथा॒ हि तत् ।\nखण्फण्म्रसि॑ ॥ 37",
+      "translit": "Āharāvadya |\nŚṛtasya haviṣo yathā᳚ |\nTatsatyam |\nYadamuṁ-yam̐masya jambhayoḥ |\nĀdadhāmi tathā hi tat |\nKhaṇphaṇmrasi || 37"
+    },
+    {
+      "label": "Passage 4",
+      "text": "ॐ शान्ति-श्शान्ति-श्शान्तिः ।",
+      "translit": "Oṁ śānti-śśānti-śśāntiḥ |"
+    }
+  ]
+}

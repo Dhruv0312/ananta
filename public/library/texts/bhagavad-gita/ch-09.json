@@ -1,0 +1,502 @@
+{
+  "slug": "bhagavad-gita",
+  "number": 9,
+  "sanskritLabel": "अध्याय 9 · राजविद्याराजगुह्ययोग",
+  "subtitle": "Chapter 9",
+  "title": "Yoga through the King of Sciences",
+  "slokaRange": "Verses 1–34",
+  "summary": "The ninth chapter of the Bhagavad Gita is \"Raja Vidya Yoga\". In this chapter, Krishna explains that He is Supreme and how this material existence is created, maintained and destroyed by His Yogmaya and all beings come and go under his supervision. He reveals the Role and the Importance of Bhakti (transcendental devotional service) towards our Spiritual Awakening. In such devotion, one must live for the God, offer everything that he possesses to Him and do everything for Him only. One who follows such devotion becomes free from the bonds of this material world and unites with the Lord.",
+  "audioUrl": "https://archive.org/download/bhagavadgitaanuradhapaudwalsanskrit/BHAGAVAD-GITA%20-%20CHAPTER%2009%20-%20SANSKRIT%20BY%20ANURADHA%20PAUDWAL%20(AUDIO%20%26%20SUBTITLES).mp3",
+  "audioDurationSec": 822,
+  "hindiAudioUrl": "https://archive.org/download/GitaHindi/hindi9.mp3",
+  "hindiAudioDurationSec": 482,
+  "hindiLabel": "Adhyaay 9",
+  "verses": [
+    {
+      "n": 1,
+      "devanagari": [
+        "श्री भगवानुवाच",
+        "इदं तु ते गुह्यतमं प्रवक्ष्याम्यनसूयवे।",
+        "ज्ञानं विज्ञानसहितं यज्ज्ञात्वा मोक्ष्यसेऽशुभात्।।9.1।।"
+      ],
+      "iast": [
+        "śhrī bhagavān uvācha",
+        "idaṁ tu te guhyatamaṁ pravakṣhyāmyanasūyave",
+        "jñānaṁ vijñāna-sahitaṁ yaj jñātvā mokṣhyase ’śhubhāt"
+      ],
+      "translation": "The Blessed Lord said, \"I shall now declare to thee, who does not cavil, the greatest secret—the knowledge combined with experience (Self-realisation). Having known this, thou shalt be free from evil.\"",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "śhrī-bhagavān uvācha—the Supreme Lord said; idam—this; tu—but; te—to you; guhya-tamam—the most confidential; pravakṣhyāmi—I shall impart; anasūyave—nonenvious; jñānam—knowledge; vijñāna—realized knowledge; sahitam—with; yat—which; jñātvā—knowing; mokṣhyase—you will be released; aśhubhāt—miseries of material existence"
+    },
+    {
+      "n": 2,
+      "devanagari": [
+        "राजविद्या राजगुह्यं पवित्रमिदमुत्तमम्।",
+        "प्रत्यक्षावगमं धर्म्यं सुसुखं कर्तुमव्ययम्।।9.2।।"
+      ],
+      "iast": [
+        "rāja-vidyā rāja-guhyaṁ pavitram idam uttamam",
+        "pratyakṣhāvagamaṁ dharmyaṁ su-sukhaṁ kartum avyayam"
+      ],
+      "translation": "This is the royal science, the royal secret, the supreme purifier, realizable by direct intuitive knowledge, according to righteousness, very easy to perform and imperishable.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "rāja-vidyā—the king of sciences; rāja-guhyam—the most profound secret; pavitram—pure; idam—this; uttamam—highest; pratyakṣha—directly perceptible; avagamam—directly realizable; dharmyam—virtuous; su-sukham—easy; kartum—to practice; avyayam—everlasting"
+    },
+    {
+      "n": 3,
+      "devanagari": [
+        "अश्रद्दधानाः पुरुषा धर्मस्यास्य परन्तप।",
+        "अप्राप्य मां निवर्तन्ते मृत्युसंसारवर्त्मनि।।9.3।।"
+      ],
+      "iast": [
+        "aśhraddadhānāḥ puruṣhā dharmasyāsya parantapa",
+        "aprāpya māṁ nivartante mṛityu-samsāra-vartmani"
+      ],
+      "translation": "Those who have no faith in this Dharma, O Parantapa, return to the path of this world without attaining Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "aśhraddadhānāḥ—people without faith; puruṣhāḥ—(such) persons; dharmasya—of dharma; asya—this; parantapa—Arjun, conqueror the enemies; aprāpya—without attaining; mām—me; nivartante—come back; mṛityu—death; samsāra—material existence; vartmani—in the path"
+    },
+    {
+      "n": 4,
+      "devanagari": [
+        "मया ततमिदं सर्वं जगदव्यक्तमूर्तिना।",
+        "मत्स्थानि सर्वभूतानि न चाहं तेष्ववस्थितः।।9.4।।"
+      ],
+      "iast": [
+        "mayā tatam idaṁ sarvaṁ jagad avyakta-mūrtinā",
+        "mat-sthāni sarva-bhūtāni na chāhaṁ teṣhvavasthitaḥ"
+      ],
+      "translation": "All of this world is pervaded by Me in My unmanifest aspect; all beings exist within Me, but I do not dwell within them.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "mayā—by me; tatam—pervaded; idam—this; sarvam—entire; jagat—cosmic manifestation; avyakta-mūrtinā—the unmanifested form; mat-sthāni—in me; sarva-bhūtāni—all living beings; na—not; cha—and; aham—I; teṣhu—in them; avasthitaḥ—dwell"
+    },
+    {
+      "n": 5,
+      "devanagari": [
+        "न च मत्स्थानि भूतानि पश्य मे योगमैश्वरम्।",
+        "भूतभृन्न च भूतस्थो ममात्मा भूतभावनः।।9.5।।"
+      ],
+      "iast": [
+        "na cha mat-sthāni bhūtāni paśhya me yogam aiśhwaram",
+        "bhūta-bhṛin na cha bhūta-stho mamātmā bhūta-bhāvanaḥ"
+      ],
+      "translation": "Nor do beings exist in Me (in reality); behold, My divine Yoga, which supports all beings, but does not dwell in them, is My Self, the efficient cause of beings.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "na—never; cha—and; mat-sthāni—abide in me; bhūtāni—all living beings; paśhya—behold; me—my; yogam aiśhwaram—divine energy; bhūta-bhṛit—the sustainer of all living beings; na—never; cha—yet; bhūta-sthaḥ—dwelling in; mama—my; ātmā—self; bhūta-bhāvanaḥ—the creator of all beings"
+    },
+    {
+      "n": 6,
+      "devanagari": [
+        "यथाऽऽकाशस्थितो नित्यं वायुः सर्वत्रगो महान्।",
+        "तथा सर्वाणि भूतानि मत्स्थानीत्युपधारय।।9.6।।"
+      ],
+      "iast": [
+        "yathākāśha-sthito nityaṁ vāyuḥ sarvatra-go mahān",
+        "tathā sarvāṇi bhūtāni mat-sthānītyupadhāraya"
+      ],
+      "translation": "As the mighty wind, moving everywhere, always rests in the ether, so too, know that all beings rest in Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "yathā—as; ākāśha-sthitaḥ—rests in the sky; nityam—always; vāyuḥ—the wind; sarvatra-gaḥ—blowing everywhere; mahān—mighty; tathā—likewise; sarvāṇi bhūtāni—all living beings; mat-sthāni—rest in me; iti—thus; upadhāraya—know"
+    },
+    {
+      "n": 7,
+      "devanagari": [
+        "सर्वभूतानि कौन्तेय प्रकृतिं यान्ति मामिकाम्।",
+        "कल्पक्षये पुनस्तानि कल्पादौ विसृजाम्यहम्।।9.7।।"
+      ],
+      "iast": [
+        "sarva-bhūtāni kaunteya prakṛitiṁ yānti māmikām",
+        "kalpa-kṣhaye punas tāni kalpādau visṛijāmyaham"
+      ],
+      "translation": "All beings, O Arjuna, go into My Nature at the end of a Kalpa; I send them forth again at the beginning of the next Kalpa.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "sarva-bhūtāni—all living beings; kaunteya—Arjun, the son of Kunti; prakṛitim—primordial material energy; yānti—merge; māmikām—my; kalpa-kṣhaye—at the end of a kalpa; punaḥ—again; tāni—them; kalpa-ādau—at the beginning of a kalpa; visṛijāmi—manifest; aham—I"
+    },
+    {
+      "n": 8,
+      "devanagari": [
+        "प्रकृतिं स्वामवष्टभ्य विसृजामि पुनः पुनः।",
+        "भूतग्राममिमं कृत्स्नमवशं प्रकृतेर्वशात्।।9.8।।"
+      ],
+      "iast": [
+        "prakṛitiṁ svām avaṣhṭabhya visṛijāmi punaḥ punaḥ",
+        "bhūta-grāmam imaṁ kṛitsnam avaśhaṁ prakṛiter vaśhāt"
+      ],
+      "translation": "Animating My Nature, I again and again send forth all this multitude of beings, helpless under the force of Nature.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "prakṛitim—the material energy; svām—my own; avaṣhṭabhya—presiding over; visṛijāmi—generate; punaḥ punaḥ—again and again; bhūta-grāmam—myriad forms; imam—these; kṛitsnam—all; avaśham—beyond their control; prakṛiteḥ—nature; vaśhāt—force"
+    },
+    {
+      "n": 9,
+      "devanagari": [
+        "न च मां तानि कर्माणि निबध्नन्ति धनञ्जय।",
+        "उदासीनवदासीनमसक्तं तेषु कर्मसु।।9.9।।"
+      ],
+      "iast": [
+        "na cha māṁ tāni karmāṇi nibadhnanti dhanañjaya",
+        "udāsīna-vad āsīnam asaktaṁ teṣhu karmasu"
+      ],
+      "translation": "These acts do not bind Me, O Arjuna, sitting as one indifferent, unattached to those acts.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "na—none; cha—as; mām—me; tāni—those; karmāṇi—actions; nibadhnanti—bind; dhanañjaya—Arjun, conqueror of wealth; udāsīna-vat—as neutral; āsīnam—situated; asaktam—detached; teṣhu—those; karmasu—actions"
+    },
+    {
+      "n": 10,
+      "devanagari": [
+        "मयाऽध्यक्षेण प्रकृतिः सूयते सचराचरम्।",
+        "हेतुनाऽनेन कौन्तेय जगद्विपरिवर्तते।।9.10।।"
+      ],
+      "iast": [
+        "mayādhyakṣheṇa prakṛitiḥ sūyate sa-charācharam",
+        "hetunānena kaunteya jagad viparivartate"
+      ],
+      "translation": "Under Me, as supervisor, Nature produces the moving and the unmoving; therefore, O Arjuna, the world revolves.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "mayā—by me; adhyakṣheṇa—direction; prakṛitiḥ—material energy; sūyate—brings into being; sa—both; chara-acharam—the animate and the inanimate; hetunā—reason; anena—this; kaunteya—Arjun, the son of Kunti; jagat—the material world; viparivartate—undergoes the changes"
+    },
+    {
+      "n": 11,
+      "devanagari": [
+        "अवजानन्ति मां मूढा मानुषीं तनुमाश्रितम्।",
+        "परं भावमजानन्तो मम भूतमहेश्वरम्।।9.11।।"
+      ],
+      "iast": [
+        "avajānanti māṁ mūḍhā mānuṣhīṁ tanum āśhritam",
+        "paraṁ bhāvam ajānanto mama bhūta-maheśhvaram"
+      ],
+      "translation": "Fools disregard Me, clad in human form, not knowing My higher Being as the great Lord of all beings.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "avajānanti—disregard; mām—me; mūḍhāḥ—dim-witted; mānuṣhīm—human; tanum—form; āśhritam—take on; param—divine; bhāvam—personality; ajānantaḥ—not knowing; mama—my; bhūta—all beings; mahā-īśhvaram—the Supreme Lord"
+    },
+    {
+      "n": 12,
+      "devanagari": [
+        "मोघाशा मोघकर्माणो मोघज्ञाना विचेतसः।",
+        "राक्षसीमासुरीं चैव प्रकृतिं मोहिनीं श्रिताः।।9.12।।"
+      ],
+      "iast": [
+        "moghāśhā mogha-karmāṇo mogha-jñānā vichetasaḥ",
+        "rākṣhasīm āsurīṁ chaiva prakṛitiṁ mohinīṁ śhritāḥ"
+      ],
+      "translation": "They are possessed of the deceitful nature of demons and undivine beings, filled with vain hopes, vain actions, and vain knowledge that is senseless.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "mogha-āśhāḥ—of vain hopes; mogha-karmāṇaḥ—of vain actions; mogha-jñānāḥ—of baffled knowledge; vichetasaḥ—deluded; rākṣhasīm—demoniac; āsurīm—atheistic; cha—and; eva—certainly; prakṛitim—material energy; mohinīm—bewildered; śhritāḥ—take shelter"
+    },
+    {
+      "n": 13,
+      "devanagari": [
+        "महात्मानस्तु मां पार्थ दैवीं प्रकृतिमाश्रिताः।",
+        "भजन्त्यनन्यमनसो ज्ञात्वा भूतादिमव्ययम्।।9.13।।"
+      ],
+      "iast": [
+        "mahātmānas tu māṁ pārtha daivīṁ prakṛitim āśhritāḥ",
+        "bhajantyananya-manaso jñātvā bhūtādim avyayam"
+      ],
+      "translation": "But the great souls, O Arjuna, partaking of My divine nature, worship Me with a single-minded devotion, knowing Me as the imperishable source of all beings.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "mahā-ātmānaḥ—the great souls; tu—but; mām—me; pārtha—Arjun, the son of Pritha; daivīm prakṛitim—divine energy; āśhritāḥ—take shelter of; bhajanti—engage in devotion; ananya-manasaḥ—with mind fixed exclusively; jñātvā—knowing; bhūta—all creation; ādim—the origin; avyayam—imperishable"
+    },
+    {
+      "n": 14,
+      "devanagari": [
+        "सततं कीर्तयन्तो मां यतन्तश्च दृढव्रताः।",
+        "नमस्यन्तश्च मां भक्त्या नित्ययुक्ता उपासते।।9.14।।"
+      ],
+      "iast": [
+        "satataṁ kīrtayanto māṁ yatantaśh cha dṛiḍha-vratāḥ",
+        "namasyantaśh cha māṁ bhaktyā nitya-yuktā upāsate"
+      ],
+      "translation": "Always glorifying Me, striving, firm in their vows, prostrating themselves before Me, they worship Me with steadfast devotion.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "satatam—always; kīrtayantaḥ—singing divine glories; mām—me; yatantaḥ—striving; cha—and; dṛiḍha-vratāḥ—with great determination; namasyantaḥ—humbly bowing down; cha—and; mām—me; bhaktyā—loving devotion; nitya-yuktāḥ—constantly united; upāsate—worship"
+    },
+    {
+      "n": 15,
+      "devanagari": [
+        "ज्ञानयज्ञेन चाप्यन्ये यजन्तो मामुपासते।",
+        "एकत्वेन पृथक्त्वेन बहुधा विश्वतोमुखम्।।9.15।।"
+      ],
+      "iast": [
+        "jñāna-yajñena chāpyanye yajanto mām upāsate",
+        "ekatvena pṛithaktvena bahudhā viśhvato-mukham"
+      ],
+      "translation": "Others also, sacrificing with the wisdom-sacrifice, worship Me, the All-Faced, as one, distinct, and manifold.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "jñāna-yajñena—yajña of cultivating knowledge; cha—and; api—also; anye—others; yajantaḥ—worship; mām—me; upāsate—worship; ekatvena—undifferentiated oneness; pṛithaktvena—separately; bahudhā—various; viśhwataḥ-mukham—the cosmic form"
+    },
+    {
+      "n": 16,
+      "devanagari": [
+        "अहं क्रतुरहं यज्ञः स्वधाऽहमहमौषधम्।",
+        "मंत्रोऽहमहमेवाज्यमहमग्निरहं हुतम्।।9.16।।"
+      ],
+      "iast": [
+        "ahaṁ kratur ahaṁ yajñaḥ svadhāham aham auṣhadham",
+        "mantro ’ham aham evājyam aham agnir ahaṁ hutam"
+      ],
+      "translation": "I am Kratu; I am Yajna; I am the offering to the manes; I am the medicinal herbs and all plants; I am the Mantra; I am also the ghee or melted butter; I am the fire; I am the oblation.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "aham—I; kratuḥ—Vedic ritual; aham—I; yajñaḥ—sacrifice; svadhā—oblation; aham—I; aham—I; auṣhadham—medicinal herb; mantraḥ—Vedic mantra; aham—I; aham—I; eva—also; ājyam—clarified butter; aham—I; agniḥ—fire; aham—I; hutam—the act offering;"
+    },
+    {
+      "n": 17,
+      "devanagari": [
+        "पिताऽहमस्य जगतो माता धाता पितामहः।",
+        "वेद्यं पवित्रमोंकार ऋक् साम यजुरेव च।।9.17।।"
+      ],
+      "iast": [
+        "pitāham asya jagato mātā dhātā pitāmahaḥ",
+        "vedyaṁ pavitram oṁkāra ṛik sāma yajur eva cha"
+      ],
+      "translation": "I am the father of this world, the mother, the dispenser of the fruits of actions, and the grandfather; the one thing to be known, the purifier, the sacred monosyllable (Om), and also the Rik, Sama, and Yajur Vedas.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "pitā—Father; aham—I; asya—of this; jagataḥ—universe; mātā—Mother; dhātā—Sustainer; pitāmahaḥ—Grandsire; vedyam—the goal of knowledge; pavitram—the purifier; om-kāra—the sacred syllable Om; ṛik—the Rig Veda; sāma—the Sama Veda; yajuḥ—the Yajur Veda; eva—also; cha—and"
+    },
+    {
+      "n": 18,
+      "devanagari": [
+        "गतिर्भर्ता प्रभुः साक्षी निवासः शरणं सुहृत्।",
+        "प्रभवः प्रलयः स्थानं निधानं बीजमव्ययम्।।9.18।।"
+      ],
+      "iast": [
+        "gatir bhartā prabhuḥ sākṣhī nivāsaḥ śharaṇaṁ suhṛit",
+        "prabhavaḥ pralayaḥ sthānaṁ nidhānaṁ bījam avyayam"
+      ],
+      "translation": "I am the goal, the supporter, the Lord, the witness, the abode, the shelter, the friend, the origin, the dissolution, the foundation, the treasure-house, and the imperishable seed.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "gatiḥ—the supreme goal; bhartā—sustainer; prabhuḥ—master; sākṣhī—witness; nivāsaḥ—abode; śharaṇam—shelter; su-hṛit—friend; prabhavaḥ—the origin; pralayaḥ—dissolution; sthānam—store house; nidhānam—resting place; bījam—seed; avyayam—imperishable"
+    },
+    {
+      "n": 19,
+      "devanagari": [
+        "तपाम्यहमहं वर्षं निगृह्णाम्युत्सृजामि च।",
+        "अमृतं चैव मृत्युश्च सदसच्चाहमर्जुन।।9.19।।"
+      ],
+      "iast": [
+        "tapāmyaham ahaṁ varṣhaṁ nigṛihṇāmyutsṛijāmi cha",
+        "amṛitaṁ chaiva mṛityuśh cha sad asach chāham arjuna"
+      ],
+      "translation": "As the sun, I give heat; I withhold and send forth the rain; I am immortality and also death, existence and non-existence, O Arjuna.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "tapāmi—radiate heat; aham—I; aham—I; varṣham—rain; nigṛihṇāmi—withhold; utsṛijāmi—send forth; cha—and; amṛitam—immortality; cha—and; eva—also; mṛityuḥ—death; cha—and; sat—eternal spirit; asat—temporary matter; cha—and; aham—I; arjuna—Arjun"
+    },
+    {
+      "n": 20,
+      "devanagari": [
+        "त्रैविद्या मां सोमपाः पूतपापा",
+        "यज्ञैरिष्ट्वा स्वर्गतिं प्रार्थयन्ते।",
+        "ते पुण्यमासाद्य सुरेन्द्रलोक",
+        "मश्नन्ति दिव्यान्दिवि देवभोगान्।।9.20।।"
+      ],
+      "iast": [
+        "trai-vidyā māṁ soma-pāḥ pūta-pāpā",
+        "yajñair iṣhṭvā svar-gatiṁ prārthayante",
+        "te puṇyam āsādya surendra-lokam",
+        "aśhnanti divyān divi deva-bhogān"
+      ],
+      "translation": "The knowers of the three Vedas, the drinkers of Soma, purified of all sins, worshipping Me through sacrifices, pray for the way to heaven; they reach the holy world of the Lord of the gods and enjoy the divine pleasures of the gods in heaven.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "trai-vidyāḥ—the science of karm kāṇḍ (Vedic Rituals); mām—me; soma-pāḥ—drinkers of the Soma juice; pūta—purified; pāpāḥ—sins; yajñaiḥ—through sacrifices; iṣhṭvā—worship; svaḥ-gatim—way to the abode of the king of heaven; prārthayante—seek; te—they; puṇyam—pious; āsādya—attain; sura-indra—of Indra; lokam—abode; aśhnanti—enjoy; divyān—celestial; divi—in heaven; deva-bhogān—the pleasures of the celestial gods"
+    },
+    {
+      "n": 21,
+      "devanagari": [
+        "ते तं भुक्त्वा स्वर्गलोकं विशालं",
+        "क्षीणे पुण्ये मर्त्यलोकं विशन्ति।",
+        "एव त्रयीधर्ममनुप्रपन्ना",
+        "गतागतं कामकामा लभन्ते।।9.21।।"
+      ],
+      "iast": [
+        "te taṁ bhuktvā swarga-lokaṁ viśhālaṁ",
+        "kṣhīṇe puṇye martya-lokaṁ viśhanti",
+        "evaṁ trayī-dharmam anuprapannā",
+        "gatāgataṁ kāma-kāmā labhante"
+      ],
+      "translation": "They, having enjoyed the vast heaven, enter the world of mortals when their merit is exhausted; thus abiding by the injunctions of the three (Vedas) and desiring objects of desires, they attain to the state of coming and going.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "te—they; tam—that; bhuktvā—having enjoyed; swarga-lokam—heaven; viśhālam—vast; kṣhīṇe—at the exhaustion of; puṇye—stock of merits; martya-lokam—to the earthly plane; viśhanti—return; evam—thus; trayī dharmam—the karm-kāṇḍ portion of the three Vedas; anuprapannāḥ—follow; gata-āgatam—repeated coming and going; kāma-kāmāḥ—desiring objects of enjoyments; labhante—attain"
+    },
+    {
+      "n": 22,
+      "devanagari": [
+        "अनन्याश्चिन्तयन्तो मां ये जनाः पर्युपासते।",
+        "तेषां नित्याभियुक्तानां योगक्षेमं वहाम्यहम्।।9.22।।"
+      ],
+      "iast": [
+        "ananyāśh chintayanto māṁ ye janāḥ paryupāsate",
+        "teṣhāṁ nityābhiyuktānāṁ yoga-kṣhemaṁ vahāmyaham"
+      ],
+      "translation": "For those men who worship Me alone, thinking of no one else, for those ever-united, I secure what they have not already possessed and preserve what they already possess.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "ananyāḥ—always; chintayantaḥ—think of; mām—me; ye—those who; janāḥ—persons; paryupāsate—worship exclusively; teṣhām—of them; nitya abhiyuktānām—who are always absorbed; yoga—supply spiritual assets; kṣhemam—protect spiritual assets; vahāmi—carry; aham—I"
+    },
+    {
+      "n": 23,
+      "devanagari": [
+        "येऽप्यन्यदेवता भक्ता यजन्ते श्रद्धयाऽन्विताः।",
+        "तेऽपि मामेव कौन्तेय यजन्त्यविधिपूर्वकम्।।9.23।।"
+      ],
+      "iast": [
+        "ye ’pyanya-devatā-bhaktā yajante śhraddhayānvitāḥ",
+        "te ’pi mām eva kaunteya yajantyavidhi-pūrvakam"
+      ],
+      "translation": "Even those devotees who, endowed with faith, worship other gods, worship Me alone, O Arjuna, but by the wrong method.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "ye—those who; api—although; anya—other; devatā—celestial gods; bhaktāḥ—devotees; yajante—worship; śhraddhayā anvitāḥ—faithfully; te—they; api—also; mām—me; eva—only; kaunteya—Arjun, the son of Kunti; yajanti—worship; avidhi-pūrvakam—by the wrong method"
+    },
+    {
+      "n": 24,
+      "devanagari": [
+        "अहं हि सर्वयज्ञानां भोक्ता च प्रभुरेव च।",
+        "न तु मामभिजानन्ति तत्त्वेनातश्च्यवन्ति ते।।9.24।।"
+      ],
+      "iast": [
+        "ahaṁ hi sarva-yajñānāṁ bhoktā cha prabhureva cha",
+        "na tu mām abhijānanti tattvenātaśh chyavanti te"
+      ],
+      "translation": "For I alone am the enjoyer and Lord of all sacrifices; but they do not know Me in reality, and thus they return to this mortal world.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "aham—I; hi—verily; sarva—of all; yajñānām—sacrifices; bhoktā—the enjoyer; cha—and; prabhuḥ—the Lord; eva—only; cha—and; na—not; tu—but; mām—me; abhijānanti—realize; tattvena—divine nature; ataḥ—therefore; chyavanti—fall down (wander in samsara); te—they"
+    },
+    {
+      "n": 25,
+      "devanagari": [
+        "यान्ति देवव्रता देवान् पितृ़न्यान्ति पितृव्रताः।",
+        "भूतानि यान्ति भूतेज्या यान्ति मद्याजिनोऽपि माम्।।9.25।।"
+      ],
+      "iast": [
+        "yānti deva-vratā devān pitṝīn yānti pitṛi-vratāḥ",
+        "bhūtāni yānti bhūtejyā yānti mad-yājino ’pi mām"
+      ],
+      "translation": "The worshippers of the gods go to them; the ancestor-worshippers go to the manes; the worshippers of the deities who preside over the elements go to them; but My devotees come to Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "yānti—go; deva-vratāḥ—worshipers of celestial gods; devān—amongst the celestial gods; pitṝīn—to the ancestors; yānti—go; pitṛi-vratā—worshippers of ancestors; bhūtāni—to the ghosts; yānti—go; bhūta-ijyāḥ—worshippers of ghosts; yānti—go; mat—my; yājinaḥ—devotees; api—and; mām—to me"
+    },
+    {
+      "n": 26,
+      "devanagari": [
+        "पत्रं पुष्पं फलं तोयं यो मे भक्त्या प्रयच्छति।",
+        "तदहं भक्त्युपहृतमश्नामि प्रयतात्मनः।।9.26।।"
+      ],
+      "iast": [
+        "patraṁ puṣhpaṁ phalaṁ toyaṁ yo me bhaktyā prayachchhati",
+        "tadahaṁ bhaktyupahṛitam aśhnāmi prayatātmanaḥ"
+      ],
+      "translation": "Whoever offers Me with devotion a leaf, a flower, a fruit, or a little water, that, so offered devotedly by the pure-minded, I accept.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "patram—a leaf; puṣhpam—a flower; phalam—a fruit; toyam—water; yaḥ—who; me—to me; bhaktyā—with devotion; prayachchhati—offers; tat—that; aham—I; bhakti-upahṛitam—offered with devotion; aśhnāmi—partake; prayata-ātmanaḥ—one in pure consciousness"
+    },
+    {
+      "n": 27,
+      "devanagari": [
+        "यत्करोषि यदश्नासि यज्जुहोषि ददासि यत्।",
+        "यत्तपस्यसि कौन्तेय तत्कुरुष्व मदर्पणम्।।9.27।।"
+      ],
+      "iast": [
+        "yat karoṣhi yad aśhnāsi yaj juhoṣhi dadāsi yat",
+        "yat tapasyasi kaunteya tat kuruṣhva mad-arpaṇam"
+      ],
+      "translation": "Whatever you do, whatever you eat, whatever you offer in sacrifice, whatever you give, whatever austerity you practice, O Arjuna, do it as an offering to Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "yat—whatever; karoṣhi—you do; yat—whatever; aśhnāsi—you eat; yat—whatever; juhoṣhi—offer to the sacred fire; dadāsi—bestow as a gift; yat—whatever; yat—whatever; tapasyasi—austerities you perform; kaunteya—Arjun, the son of Kunti; tat—them; kuruṣhva—do; mad arpaṇam—as an offering to me"
+    },
+    {
+      "n": 28,
+      "devanagari": [
+        "शुभाशुभफलैरेवं मोक्ष्यसे कर्मबन्धनैः।",
+        "संन्यासयोगयुक्तात्मा विमुक्तो मामुपैष्यसि।।9.28।।"
+      ],
+      "iast": [
+        "śhubhāśhubha-phalair evaṁ mokṣhyase karma-bandhanaiḥ",
+        "sannyāsa-yoga-yuktātmā vimukto mām upaiṣhyasi"
+      ],
+      "translation": "Thus, you shall be freed from the bonds of actions yielding good and evil fruits; with the mind steadfast in the Yoga of renunciation, and liberated, you shall come to Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "śhubha aśhubha phalaiḥ—from good and bad results; evam—thus; mokṣhyase—you shall be freed; karma—work; bandhanaiḥ—from the bondage; sanyāsa-yoga—renunciation of selfishness; yukta-ātmā—having the mind attached to me; vimuktaḥ—liberated; mām—to me; upaiṣhyasi—you shall reach"
+    },
+    {
+      "n": 29,
+      "devanagari": [
+        "समोऽहं सर्वभूतेषु न मे द्वेष्योऽस्ति न प्रियः।",
+        "ये भजन्ति तु मां भक्त्या मयि ते तेषु चाप्यहम्।।9.29।।"
+      ],
+      "iast": [
+        "samo ’haṁ sarva-bhūteṣhu na me dveṣhyo ’sti na priyaḥ",
+        "ye bhajanti tu māṁ bhaktyā mayi te teṣhu chāpyaham"
+      ],
+      "translation": "I am the same to all beings; there is none hateful or dear to Me; but those who worship Me with devotion are in Me, and I am also in them.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "samaḥ—equally disposed; aham—I; sarva-bhūteṣhu—to all living beings; na—no one; me—to me; dveṣhyaḥ—inimical; asti—is; na—not; priyaḥ—dear; ye—who; bhajanti—worship with love; tu—but; mām—me; bhaktyā—with devotion; mayi—reside in me; te—such persons; teṣhu—in them; cha—and; api—also; aham—I"
+    },
+    {
+      "n": 30,
+      "devanagari": [
+        "अपि चेत्सुदुराचारो भजते मामनन्यभाक्।",
+        "साधुरेव स मन्तव्यः सम्यग्व्यवसितो हि सः।।9.30।।"
+      ],
+      "iast": [
+        "api chet su-durāchāro bhajate mām ananya-bhāk",
+        "sādhur eva sa mantavyaḥ samyag vyavasito hi saḥ"
+      ],
+      "translation": "Even if the most sinful worships Me, with devotion to no one else, he should indeed be regarded as righteous, for he has rightly resolved.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "api—even; chet—if; su-durāchāraḥ—the vilest sinners; bhajate—worship; mām—me; ananya-bhāk—exclusive devotion; sādhuḥ—righteous; eva—certainly; saḥ—that person; mantavyaḥ—is to be considered; samyak—properly; vyavasitaḥ—resolve; hi—certainly; saḥ—that person"
+    },
+    {
+      "n": 31,
+      "devanagari": [
+        "क्षिप्रं भवति धर्मात्मा शश्वच्छान्तिं निगच्छति।",
+        "कौन्तेय प्रतिजानीहि न मे भक्तः प्रणश्यति।।9.31।।"
+      ],
+      "iast": [
+        "kṣhipraṁ bhavati dharmātmā śhaśhvach-chhāntiṁ nigachchhati",
+        "kaunteya pratijānīhi na me bhaktaḥ praṇaśhyati"
+      ],
+      "translation": "Soon he becomes righteous and attains eternal peace; O Arjuna, proclaim thou for certain that My devotee never perishes.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "kṣhipram—quickly; bhavati—become; dharma-ātmā—virtuous; śhaśhvat-śhāntim—lasting peace; nigachchhati—attain; kaunteya—Arjun, the son of Kunti; pratijānīhi—declare; na—never; me—my; bhaktaḥ—devotee; praṇaśhyati—perishes"
+    },
+    {
+      "n": 32,
+      "devanagari": [
+        "मां हि पार्थ व्यपाश्रित्य येऽपि स्युः पापयोनयः।",
+        "स्त्रियो वैश्यास्तथा शूद्रास्तेऽपि यान्ति परां गतिम्।।9.32।।"
+      ],
+      "iast": [
+        "māṁ hi pārtha vyapāśhritya ye ’pi syuḥ pāpa-yonayaḥ",
+        "striyo vaiśhyās tathā śhūdrās te ’pi yānti parāṁ gatim"
+      ],
+      "translation": "For, taking refuge in Me, they who, O Arjuna, may be of a sinful birth—women, Vaisyas, and Sudras—attain the Supreme Goal.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "mām—in me; hi—certainly; pārtha—Arjun, the son of Pritha; vyapāśhritya—take refuge; ye—who; api—even; syuḥ—may be; pāpa yonayaḥ—of low birth; striyaḥ—women; vaiśhyāḥ—mercantile people; tathā—and; śhūdrāḥ—manual workers; te api—even they; yānti—go; parām—the supreme; gatim—destination"
+    },
+    {
+      "n": 33,
+      "devanagari": [
+        "किं पुनर्ब्राह्मणाः पुण्या भक्ता राजर्षयस्तथा।",
+        "अनित्यमसुखं लोकमिमं प्राप्य भजस्व माम्।।9.33।।"
+      ],
+      "iast": [
+        "kiṁ punar brāhmaṇāḥ puṇyā bhaktā rājarṣhayas tathā",
+        "anityam asukhaṁ lokam imaṁ prāpya bhajasva mām"
+      ],
+      "translation": "How much more easily, then, do Brahmins and devoted royal saints attain the goal? Having come to this impermanent and unhappy world, do thou worship Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "kim—what; punaḥ—then; brāhmaṇāḥ—sages; puṇyāḥ—meritorius; bhaktāḥ—devotees; rāja-ṛiṣhayaḥ—saintly kings; tathā—and; anityam—transient; asukham—joyless; lokam—world; imam—this; prāpya—having achieved; bhajasva—engage in devotion; mām—unto me"
+    },
+    {
+      "n": 34,
+      "devanagari": [
+        "मन्मना भव मद्भक्तो मद्याजी मां नमस्कुरु।",
+        "मामेवैष्यसि युक्त्वैवमात्मानं मत्परायणः।।9.34।।"
+      ],
+      "iast": [
+        "man-manā bhava mad-bhakto mad-yājī māṁ namaskuru",
+        "mām evaiṣhyasi yuktvaivam ātmānaṁ mat-parāyaṇaḥ"
+      ],
+      "translation": "Fix your mind on Me; be devoted to Me; sacrifice to Me; bow down to Me; having thus united your whole self to Me, taking Me as the supreme goal, you will come to Me.",
+      "translator": "Swami Sivananda",
+      "wordMeanings": "mat-manāḥ—always think of me; bhava—be; mat—my; bhaktaḥ—devotee; mat—my; yājī—worshipper; mām—to me; namaskuru—offer obeisances; mām—to me; eva—certainly; eṣhyasi—you will come; yuktvā—united with me; evam—thus; ātmānam—your mind and body; mat-parāyaṇaḥ—having dedicated to me"
+    }
+  ]
+}

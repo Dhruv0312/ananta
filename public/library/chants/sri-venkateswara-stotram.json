@@ -1,0 +1,66 @@
+{
+  "id": "sri-venkateswara-stotram",
+  "slug": "sri-venkateswara-stotram",
+  "title": "Sri Venkateswara Stotram",
+  "sanskritTitle": "श्री वेङ्कटेश्वर स्तोत्रम्",
+  "deity": "Maha Vishnu",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "कमलाकुच चूचुक कुङ्कमतो\nनियतारुणि तातुल नीलतनो ।\nकमलायत लोचन लोकपते\nविजयीभव वेङ्कट शैलपते ॥ 1 ॥",
+      "translit": "Kamalākuca cūcuka kuṅkamato\nNiyatāruṇi tātula nīlatano |\nKamalāyata locana lokapate\nVijayībhava veṅkaṭa śailapate || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "सचतुर्मुख षण्मुख पञ्चमुख\nप्रमुखा खिलदैवत मौलिमणे ।\nशरणागत वत्सल सारनिधे\nपरिपालय मां वृष शैलपते ॥ 2 ॥",
+      "translit": "Sacaturmukha ṣaṇmukha pañcamukha\nPramukhā khiladaivata maulimaṇe |\nŚaraṇāgata vatsala sāranidhe\nParipālaya māṁ vṛṣa śailapate || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अतिवेलतया तव दुर्विषहै\nरनु वेलकृतै रपराधशतैः ।\nभरितं त्वरितं वृष शैलपते\nपरया कृपया परिपाहि हरे ॥ 3 ॥",
+      "translit": "Ativelatayā tava durviṣahai\nRanu velakṛtai raparādhaśataiḥ |\nBharitaṁ tvaritaṁ vṛṣa śailapate\nParayā kṛpayā paripāhi hare || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "अधि वेङ्कट शैल मुदारमते-\nर्जनताभि मताधिक दानरतात् ।\nपरदेवतया गदितानिगमैः\nकमलादयितान्न परङ्कलये ॥ 3 ॥",
+      "translit": "Adhi veṅkaṭa śaila mudāramate-\nRjanatābhi matādhika dānaratāt |\nParadevatayā gaditānigamaiḥ\nKamalādayitānna paraṅkalaye || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "कल वेणुर वावश गोपवधू\nशत कोटि वृतात्स्मर कोटि समात् ।\nप्रति पल्लविकाभि मतात्-सुखदात्\nवसुदेव सुतान्न परङ्कलये ॥ 4 ॥",
+      "translit": "Kala veṇura vāvaśa gopavadhū\nŚata koṭi vṛtātsmara koṭi samāt |\nPrati pallavikābhi matāt-sukhadāt\nVasudeva sutānna paraṅkalaye || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "अभिराम गुणाकर दाशरथे\nजगदेक धनुर्थर धीरमते ।\nरघुनायक राम रमेश विभो\nवरदो भव देव दया जलधे ॥ 5 ॥",
+      "translit": "Abhirāma guṇākara dāśarathe\nJagadeka dhanurthara dhīramate |\nRaghunāyaka rāma rameśa vibho\nVarado bhava deva dayā jaladhe || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "अवनी तनया कमनीय करं\nरजनीकर चारु मुखाम्बुरुहम् ।\nरजनीचर राजत मोमि हिरं\nमहनीय महं रघुराममये ॥ 6 ॥",
+      "translit": "Avanī tanayā kamanīya karaṁ\nRajanīkara cāru mukhāmburuham |\nRajanīcara rājata momi hiraṁ\nMahanīya mahaṁ raghurāmamaye || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "सुमुखं सुहृदं सुलभं सुखदं\nस्वनुजं च सुकायम मोघशरम् ।\nअपहाय रघूद्वय मन्यमहं\nन कथञ्चन कञ्चन जातुभजे ॥ 7 ॥",
+      "translit": "Sumukhaṁ suhṛdaṁ sulabhaṁ sukhadaṁ\nSvanujaṁ ca sukāyama moghaśaram |\nApahāya raghūdvaya manyamahaṁ\nNa kathañcana kañcana jātubhaje || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "विना वेङ्कटेशं न नाथो न नाथः\nसदा वेङ्कटेशं स्मरामि स्मरामि ।\nहरे वेङ्कटेश प्रसीद प्रसीद\nप्रियं वेङ्कटॆश प्रयच्छ प्रयच्छ ॥ 8 ॥",
+      "translit": "Vinā veṅkaṭeśaṁ na nātho na nāthaḥ\nSadā veṅkaṭeśaṁ smarāmi smarāmi |\nHare veṅkaṭeśa prasīda prasīda\nPriyaṁ veṅkaṭaॆśa prayaccha prayaccha || 8 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "अहं दूरदस्ते पदां भोजयुग्म\nप्रणामेच्छया गत्य सेवां करोमि ।\nसकृत्सेवया नित्य सेवाफलं त्वं\nप्रयच्छ प्रयच्छ प्रभो वेङ्कटेश ॥ 9 ॥",
+      "translit": "Ahaṁ dūradaste padāṁ bhojayugma\nPraṇāmecchayā gatya sevāṁ karomi |\nSakṛtsevayā nitya sevāphalaṁ tvaṁ\nPrayaccha prayaccha prabho veṅkaṭeśa || 9 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "अज्ञानिना मया दोषा न शेषान्विहितान् हरे ।\nक्षमस्व त्वं क्षमस्व त्वं शेषशैल शिखामणे ॥ 10 ॥",
+      "translit": "Ajñāninā mayā doṣā na śeṣānvihitān hare |\nKṣamasva tvaṁ kṣamasva tvaṁ śeṣaśaila śikhāmaṇe || 10 ||"
+    }
+  ]
+}

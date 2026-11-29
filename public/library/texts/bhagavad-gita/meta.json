@@ -1,0 +1,163 @@
+{
+  "slug": "bhagavad-gita",
+  "title": "Bhagavad Gita",
+  "subtitle": "The Song of the Lord — dialogue between Sri Krishna and Arjuna on dharma, yoga, and liberation.",
+  "symbol": "गी",
+  "tradition": "vedanta",
+  "traditionLabel": "Vedanta",
+  "chaptersCount": 18,
+  "versesCount": "701",
+  "readingTime": "3h 20m",
+  "source": "Gita Open Dataset (Swami Sivananda)",
+  "recension": "701 Shlokas · 18 Adhyayas",
+  "discourseTitle": "Gita Dhyanam & Essence",
+  "discourseSpeaker": "432Hz Tanpura Drone",
+  "discourseDurationSec": 900,
+  "baseFreqHz": 136.1,
+  "chapters": [
+    {
+      "number": 1,
+      "sanskritLabel": "अध्याय 1 · अर्जुनविषादयोग",
+      "title": "Arjuna's Dilemma",
+      "subtitle": "Chapter 1",
+      "versesCount": 47,
+      "file": "ch-01.json"
+    },
+    {
+      "number": 2,
+      "sanskritLabel": "अध्याय 2 · सांख्ययोग",
+      "title": "Transcendental Knowledge",
+      "subtitle": "Chapter 2",
+      "versesCount": 72,
+      "file": "ch-02.json"
+    },
+    {
+      "number": 3,
+      "sanskritLabel": "अध्याय 3 · कर्मयोग",
+      "title": "Path of Selfless Service",
+      "subtitle": "Chapter 3",
+      "versesCount": 43,
+      "file": "ch-03.json"
+    },
+    {
+      "number": 4,
+      "sanskritLabel": "अध्याय 4 · ज्ञानकर्मसंन्यासयोग",
+      "title": "Path of Knowledge and the Disciplines of Action",
+      "subtitle": "Chapter 4",
+      "versesCount": 42,
+      "file": "ch-04.json"
+    },
+    {
+      "number": 5,
+      "sanskritLabel": "अध्याय 5 · कर्मसंन्यासयोग",
+      "title": "Path of Renunciation",
+      "subtitle": "Chapter 5",
+      "versesCount": 29,
+      "file": "ch-05.json"
+    },
+    {
+      "number": 6,
+      "sanskritLabel": "अध्याय 6 · ध्यानयोग",
+      "title": "Path of Meditation",
+      "subtitle": "Chapter 6",
+      "versesCount": 47,
+      "file": "ch-06.json"
+    },
+    {
+      "number": 7,
+      "sanskritLabel": "अध्याय 7 · ज्ञानविज्ञानयोग",
+      "title": "Self-Knowledge and Enlightenment",
+      "subtitle": "Chapter 7",
+      "versesCount": 30,
+      "file": "ch-07.json"
+    },
+    {
+      "number": 8,
+      "sanskritLabel": "अध्याय 8 · अक्षरब्रह्मयोग",
+      "title": "Path of the Eternal God",
+      "subtitle": "Chapter 8",
+      "versesCount": 28,
+      "file": "ch-08.json"
+    },
+    {
+      "number": 9,
+      "sanskritLabel": "अध्याय 9 · राजविद्याराजगुह्ययोग",
+      "title": "Yoga through the King of Sciences",
+      "subtitle": "Chapter 9",
+      "versesCount": 34,
+      "file": "ch-09.json"
+    },
+    {
+      "number": 10,
+      "sanskritLabel": "अध्याय 10 · विभूतियोग",
+      "title": "Yoga through Appreciating the Infinite Opulences of God",
+      "subtitle": "Chapter 10",
+      "versesCount": 42,
+      "file": "ch-10.json"
+    },
+    {
+      "number": 11,
+      "sanskritLabel": "अध्याय 11 · विश्वरूपदर्शनयोग",
+      "title": "Yoga through Beholding the Cosmic Form of God",
+      "subtitle": "Chapter 11",
+      "versesCount": 55,
+      "file": "ch-11.json"
+    },
+    {
+      "number": 12,
+      "sanskritLabel": "अध्याय 12 · भक्तियोग",
+      "title": "The Yoga of Devotion",
+      "subtitle": "Chapter 12",
+      "versesCount": 20,
+      "file": "ch-12.json"
+    },
+    {
+      "number": 13,
+      "sanskritLabel": "अध्याय 13 · क्षेत्र-क्षेत्रज्ञविभागयोग",
+      "title": "Yoga through Distinguishing the Field and the Knower of the Field",
+      "subtitle": "Chapter 13",
+      "versesCount": 35,
+      "file": "ch-13.json"
+    },
+    {
+      "number": 14,
+      "sanskritLabel": "अध्याय 14 · गुणत्रयविभागयोग",
+      "title": "Yoga through Understanding the Three Modes of Material Nature",
+      "subtitle": "Chapter 14",
+      "versesCount": 27,
+      "file": "ch-14.json"
+    },
+    {
+      "number": 15,
+      "sanskritLabel": "अध्याय 15 · पुरुषोत्तमयोग",
+      "title": "The Yoga of the Supreme Divine Personality",
+      "subtitle": "Chapter 15",
+      "versesCount": 20,
+      "file": "ch-15.json"
+    },
+    {
+      "number": 16,
+      "sanskritLabel": "अध्याय 16 · दैवासुरसम्पद्विभागयोग",
+      "title": "Yoga through Discerning the Divine and Demoniac Natures",
+      "subtitle": "Chapter 16",
+      "versesCount": 24,
+      "file": "ch-16.json"
+    },
+    {
+      "number": 17,
+      "sanskritLabel": "अध्याय 17 · श्रद्धात्रयविभागयोग",
+      "title": "Yoga through Discerning the Three Divisions of Faith",
+      "subtitle": "Chapter 17",
+      "versesCount": 28,
+      "file": "ch-17.json"
+    },
+    {
+      "number": 18,
+      "sanskritLabel": "अध्याय 18 · मोक्षसंन्यासयोग",
+      "title": "Yoga through the Perfection of Renunciation and Surrender",
+      "subtitle": "Chapter 18",
+      "versesCount": 78,
+      "file": "ch-18.json"
+    }
+  ]
+}

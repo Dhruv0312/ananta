@@ -1,0 +1,41 @@
+{
+  "id": "vatapi-ganapatim-bhajeham",
+  "slug": "vatapi-ganapatim-bhajeham",
+  "title": "Vatapi Ganapatim Bhajeham",
+  "sanskritTitle": "वातापि गणपतिं भजेहं",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागम्: हंसध्वनि (स, रि2, ग3, प, नि3, स)",
+      "translit": "Rāgam: haṁsadhvani (sa, ri2, ga3, pa, ni3, sa)"
+    },
+    {
+      "label": "Passage 2",
+      "text": "वातापि गणपतिं भजेऽहं\nवारणाश्यं वरप्रदं श्री ।",
+      "translit": "Vātāpi gaṇapatiṁ bhaje’haṁ\nVāraṇāśyaṁ varapradaṁ śrī |"
+    },
+    {
+      "label": "Passage 3",
+      "text": "भूतादि संसेवित चरणं\nभूत भौतिक प्रपञ्च भरणम् ।\nवीतरागिणं विनुत योगिनं\nविश्वकारणं विघ्नवारणम् ।",
+      "translit": "Bhūtādi saṁsevita caraṇaṁ\nBhūta bhautika prapañca bharaṇam |\nVītarāgiṇaṁ vinuta yoginaṁ\nViśvakāraṇaṁ vighnavāraṇam |"
+    },
+    {
+      "label": "Passage 4",
+      "text": "पुरा कुम्भ सम्भव मुनिवर\nप्रपूजितं त्रिकोण मध्यगतं\nमुरारि प्रमुखाद्युपासितं\nमूलाधार क्षेत्रस्थितम् ।",
+      "translit": "Purā kumbha sambhava munivara\nPrapūjitaṁ trikoṇa madhyagataṁ\nMurāri pramukhādyupāsitaṁ\nMūlādhāra kṣetrasthitam |"
+    },
+    {
+      "label": "Passage 5",
+      "text": "परादि चत्वारि वागात्मकं\nप्रणव स्वरूप वक्रतुण्डं\nनिरन्तरं निखिल चन्द्रखण्डं\nनिजवामकर विद्रुतेक्षुखण्डम् ।",
+      "translit": "Parādi catvāri vāgātmakaṁ\nPraṇava svarūpa vakratuṇḍaṁ\nNirantaraṁ nikhila candrakhaṇḍaṁ\nNijavāmakara vidrutekṣukhaṇḍam |"
+    },
+    {
+      "label": "Passage 6",
+      "text": "कराम्बुज पाश बीजापूरं\nकलुषविदूरं भूताकारं\nहरादि गुरुगुह तोषित बिम्बं\nहंसध्वनि भूषित हेरम्बम् ।",
+      "translit": "Karāmbuja pāśa bījāpūraṁ\nKaluṣavidūraṁ bhūtākāraṁ\nHarādi guruguha toṣita bimbaṁ\nHaṁsadhvani bhūṣita herambam |"
+    }
+  ]
+}

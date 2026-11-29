@@ -1,0 +1,31 @@
+{
+  "id": "evarani-nirnayinchirira",
+  "slug": "evarani-nirnayinchirira",
+  "title": "Evarani Nirnayinchirira",
+  "sanskritTitle": "ऎवरनि निर्णयिञ्चिरिरा",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "रागं: देवामृतवर्षिणि\nतालं: देशादि",
+      "translit": "Rāgaṁ: devāmṛtavarṣiṇi\nTālaṁ: deśādi"
+    },
+    {
+      "label": "Passage 2",
+      "text": "पल्लवि\nऎवरनि निर्णयिञ्चिरिरा नि\nन्नॆट्लारिधिञ्चिरिरा नर वरु ॥ लॆवरनि ॥",
+      "translit": "Pallavi\nऎvarani nirṇayiñcirirā ni\nNnaॆṭlāridhiñcirirā nara varu || laॆvarani ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "अनु पलवि\nशिवुडनो माधवुडनो कमल\nभवुडनो परब्रह्मनो ॥ ऎवरनि ॥",
+      "translit": "Anu palavi\nŚivuḍano mādhavuḍano kamala\nBhavuḍano parabrahmano || ऎvarani ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "चरणमु(लु)\nशिवमन्त्रमुनकु मा जीवमु मा\nधवमन्त्रमुनकु राजीवमु ई\nविवरमु दॆलिसिन घनुलकु म्रॊक्कॆद\nवितरणगुण त्यागराज विनुत नि ॥ न्नॆट्लारिधिञ्चिरिरा ॥",
+      "translit": "Caraṇamu(lu)\nŚivamantramunaku mā jīvamu mā\nDhavamantramunaku rājīvamu ī\nVivaramu daॆlisina ghanulaku mraॊkkaॆda\nVitaraṇaguṇa tyāgarāja vinuta ni || nnaॆṭlāridhiñcirirā ||"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hanuman-pancha-ratnam",
+  "slug": "hanuman-pancha-ratnam",
+  "title": "Hanuman Pancha Ratnam",
+  "sanskritTitle": "हनुमत्-पञ्चरत्नम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "वीताखिलविषयेच्छं जातानन्दाश्रुपुलकमत्यच्छम्\nसीतापति दूताद्यं वातात्मजमद्य भावये हृद्यम् ॥ 1 ॥",
+      "translit": "Vītākhilaviṣayecchaṁ jātānandāśrupulakamatyaccham\nSītāpati dūtādyaṁ vātātmajamadya bhāvaye hṛdyam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "तरुणारुणमुखकमलं करुणारसपूरपूरितापाङ्गम्\nसञ्जीवनमाशासे मञ्जुलमहिमानमञ्जनाभाग्यम् ॥ 2 ॥",
+      "translit": "Taruṇāruṇamukhakamalaṁ karuṇārasapūrapūritāpāṅgam\nSañjīvanamāśāse mañjulamahimānamañjanābhāgyam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "शम्बरवैरिशरातिगमम्बुजदल विपुललोचनोदारम्\nकम्बुगलमनिलदिष्टं बिम्बज्वलितोष्ठमेकमवलम्बे ॥ 3 ॥",
+      "translit": "Śambaravairiśarātigamambujadala vipulalocanodāram\nKambugalamaniladiṣṭaṁ bimbajvalitoṣṭhamekamavalambe || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "दूरीकृतसीतार्तिः प्रकटीकृतरामवैभवस्फूर्तिः\nदारितदशमुखकीर्तिः पुरतो मम भातु हनुमतो मूर्तिः ॥ 4 ॥",
+      "translit": "Dūrīkṛtasītārtiḥ prakaṭīkṛtarāmavaibhavasphūrtiḥ\nDāritadaśamukhakīrtiḥ purato mama bhātu hanumato mūrtiḥ || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "वानरनिकराध्यक्षं दानवकुलकुमुदरविकरसदृशम् [दानवकुलकुमुदरविकरसदृक्षम्]\nदीनजनावनदीक्षं पवनतपः पाकपुञ्जमद्राक्षम् ॥ 5 ॥",
+      "translit": "Vānaranikarādhyakṣaṁ dānavakulakumudaravikarasadṛśam [dānavakulakumudaravikarasadṛkṣam]\nDīnajanāvanadīkṣaṁ pavanatapaḥ pākapuñjamadrākṣam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "एतत्पवनसुतस्य स्तोत्रं यः पठति पञ्चरत्नाख्यम्\nचिरमिह निखिलान्भोगान्भुङ्क्त्वा [निखिलान्भोगान्भुक्त्वा] श्रीरामभक्तिभाग्भवति ॥ 6 ॥",
+      "translit": "Etatpavanasutasya stotraṁ yaḥ paṭhati pañcaratnākhyam\nCiramiha nikhilānbhogānbhuṅktvā [nikhilānbhogānbhuktvā] śrīrāmabhaktibhāgbhavati || 6 ||"
+    }
+  ]
+}

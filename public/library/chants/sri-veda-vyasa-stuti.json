@@ -1,0 +1,86 @@
+{
+  "id": "sri-veda-vyasa-stuti",
+  "slug": "sri-veda-vyasa-stuti",
+  "title": "Sri Veda Vyasa Stuti",
+  "sanskritTitle": "श्री वेद व्यास स्तुति",
+  "deity": "Vedic / Universal",
+  "tradition": "Bhajan",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "व्यासं वसिष्ठनप्तारं शक्तेः पौत्रमकल्मषम् ।\nपराशरात्मजं वन्दे शुकतातं तपोनिधिम् ॥ 1",
+      "translit": "Vyāsaṁ vasiṣṭhanaptāraṁ śakteḥ pautramakalmaṣam |\nParāśarātmajaṁ vande śukatātaṁ taponidhim || 1"
+    },
+    {
+      "label": "Passage 2",
+      "text": "व्यासाय विष्णुरूपाय व्यासरूपाय विष्णवे ।\nनमो वै ब्रह्मनिधये वासिष्ठाय नमो नमः ॥ 2",
+      "translit": "Vyāsāya viṣṇurūpāya vyāsarūpāya viṣṇave |\nNamo vai brahmanidhaye vāsiṣṭhāya namo namaḥ || 2"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कृष्णद्वैपायनं व्यासं सर्वलोकहिते रतम् ।\nवेदाब्जभास्करं वन्दे शमादिनिलयं मुनिम् ॥ 3",
+      "translit": "Kṛṣṇadvaipāyanaṁ vyāsaṁ sarvalokahite ratam |\nVedābjabhāskaraṁ vande śamādinilayaṁ munim || 3"
+    },
+    {
+      "label": "Passage 4",
+      "text": "वेदव्यासं स्वात्मरूपं सत्यसन्धं परायणम् ।\nशान्तं जितेन्द्रियक्रोधं सशिष्यं प्रणमाम्यहम् ॥ 4",
+      "translit": "Vedavyāsaṁ svātmarūpaṁ satyasandhaṁ parāyaṇam |\nŚāntaṁ jitendriyakrodhaṁ saśiṣyaṁ praṇamāmyaham || 4"
+    },
+    {
+      "label": "Passage 5",
+      "text": "अचतुर्वदनो ब्रह्मा द्विबाहुरपरो हरिः ।\nअफाललोचनः शम्भुः भगवान् बादरायणः ॥ 5",
+      "translit": "Acaturvadano brahmā dvibāhuraparo hariḥ |\nAphālalocanaḥ śambhuḥ bhagavān bādarāyaṇaḥ || 5"
+    },
+    {
+      "label": "Passage 6",
+      "text": "शङ्करं शङ्कराचार्यं केशवं बादरायणम् ।\nसूत्रभाष्यकृतौ वन्दे भगवन्तौ पुनः पुनः ॥ 6",
+      "translit": "Śaṅkaraṁ śaṅkarācāryaṁ keśavaṁ bādarāyaṇam |\nSūtrabhāṣyakṛtau vande bhagavantau punaḥ punaḥ || 6"
+    },
+    {
+      "label": "Passage 7",
+      "text": "ब्रह्मसूत्रकृते तस्मै वेदव्यासाय वेधसे ।\nज्ञानशक्त्यवताराय नमो भगवतो हरेः ॥ 7",
+      "translit": "Brahmasūtrakṛte tasmai vedavyāsāya vedhase |\nJñānaśaktyavatārāya namo bhagavato hareḥ || 7"
+    },
+    {
+      "label": "Passage 8",
+      "text": "व्यासः समस्तधर्माणां वक्ता मुनिवरेडितः ।\nचिरञ्जीवी दीर्घमायुर्ददातु जटिलो मम ॥ 8",
+      "translit": "Vyāsaḥ samastadharmāṇāṁ vaktā munivareḍitaḥ |\nCirañjīvī dīrghamāyurdadātu jaṭilo mama || 8"
+    },
+    {
+      "label": "Passage 9",
+      "text": "प्रज्ञाबलेन तपसा चतुर्वेदविभाजकः ।\nकृष्णद्वैपायनो यश्च तस्मै श्रीगुरवे नमः ॥ 9",
+      "translit": "Prajñābalena tapasā caturvedavibhājakaḥ |\nKṛṣṇadvaipāyano yaśca tasmai śrīgurave namaḥ || 9"
+    },
+    {
+      "label": "Passage 10",
+      "text": "जटाधरस्तपोनिष्ठः शुद्धयोगो जितेन्द्रियः ।\nकृष्णाजिनधरः कृष्णस्तस्मै श्रीगुरवे नमः ॥ 10",
+      "translit": "Jaṭādharastaponiṣṭhaḥ śuddhayogo jitendriyaḥ |\nKṛṣṇājinadharaḥ kṛṣṇastasmai śrīgurave namaḥ || 10"
+    },
+    {
+      "label": "Passage 11",
+      "text": "भारतस्य विधाता च द्वितीय इव यो हरिः ।\nहरिभक्तिपरो यश्च तस्मै श्रीगुरवे नमः ॥ 11",
+      "translit": "Bhāratasya vidhātā ca dvitīya iva yo hariḥ |\nHaribhaktiparo yaśca tasmai śrīgurave namaḥ || 11"
+    },
+    {
+      "label": "Passage 12",
+      "text": "जयति पराशरसूनुः सत्यवती हृदयनन्दनो व्यासः ।\nयस्यास्य कमलगलितं भारतममृतं जगत्पिबति ॥ 12",
+      "translit": "Jayati parāśarasūnuḥ satyavatī hṛdayanandano vyāsaḥ |\nYasyāsya kamalagalitaṁ bhāratamamṛtaṁ jagatpibati || 12"
+    },
+    {
+      "label": "Passage 13",
+      "text": "वेदविभागविधात्रे विमलाय ब्रह्मणे नमो विश्वदृशे ।\nसकलधृतिहेतुसाधनसूत्रसृजे सत्यवत्यभिव्यक्ति मते ॥ 13",
+      "translit": "Vedavibhāgavidhātre vimalāya brahmaṇe namo viśvadṛśe |\nSakaladhṛtihetusādhanasūtrasṛje satyavatyabhivyakti mate || 13"
+    },
+    {
+      "label": "Passage 14",
+      "text": "वेदान्तवाक्यकुसुमानि समानि चारु\nजग्रन्थ सूत्रनिचयेन मनोहरेण ।\nमोक्षार्थिलोकहितकामनया मुनिर्यः\nतं बादरायणमहं प्रणमामि भक्त्या ॥ 14",
+      "translit": "Vedāntavākyakusumāni samāni cāru\nJagrantha sūtranicayena manohareṇa |\nMokṣārthilokahitakāmanayā muniryaḥ\nTaṁ bādarāyaṇamahaṁ praṇamāmi bhaktyā || 14"
+    },
+    {
+      "label": "Passage 15",
+      "text": "इति श्री वेदव्यास स्तुतिः ।",
+      "translit": "Iti śrī vedavyāsa stutiḥ |"
+    }
+  ]
+}

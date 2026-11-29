@@ -1,0 +1,31 @@
+{
+  "id": "chandra-graha-pancharatna-stotram",
+  "slug": "chandra-graha-pancharatna-stotram",
+  "title": "Chandra Graha Pancharatna Stotram",
+  "sanskritTitle": "चन्द्र ग्रह पञ्चरत्न स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "ददिशङ्ख तुषाराभं क्षीरार्णव समुद्भवम् ।\nनमामि शशिनं सोमं शम्भोर्मकुट भूषणम् ॥ 1 ॥",
+      "translit": "Dadiśaṅkha tuṣārābhaṁ kṣīrārṇava samudbhavam |\nNamāmi śaśinaṁ somaṁ śambhormakuṭa bhūṣaṇam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "कलाधरः कालहेतुः कामकृत्कामदायकः ।\nदशाश्वरध संरूढ दण्डपाणिर्थनुर्धरः ॥ 2 ॥\nचन्द्रारिष्टेतु सम्प्राप्ते चन्द्र पूजाञ्च कारयेत् ।\nचन्द्रध्यानं व्रपक्ष्यामि मनः पीडोशान्तये ॥ 3 ॥",
+      "translit": "Kalādharaḥ kālahetuḥ kāmakṛtkāmadāyakaḥ |\nDaśāśvaradha saṁrūḍha daṇḍapāṇirthanurdharaḥ || 2 ||\nCandrāriṣṭetu samprāpte candra pūjāñca kārayet |\nCandradhyānaṁ vrapakṣyāmi manaḥ pīḍośāntaye || 3 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कुन्दपुष्पोज्जलाकारो नयनाज्ज समुद्भवः ।\nऔदुम्बर नगावास उदारो रोहिणीपतिः ॥ 4 ॥",
+      "translit": "Kundapuṣpojjalākāro nayanājja samudbhavaḥ |\nAudumbara nagāvāsa udāro rohiṇīpatiḥ || 4 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "श्वेत माल्याम्बरधरं श्वेतगन्दानुलेपनम् ।\nश्वेतच्छत्र धरं देवं तं सोमं प्रणमाम्यहम् ॥ 5 ॥",
+      "translit": "Śveta mālyāmbaradharaṁ śvetagandānulepanam |\nŚvetacchatra dharaṁ devaṁ taṁ somaṁ praṇamāmyaham || 5 ||"
+    }
+  ]
+}

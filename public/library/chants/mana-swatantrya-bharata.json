@@ -1,0 +1,31 @@
+{
+  "id": "mana-swatantrya-bharata",
+  "slug": "mana-swatantrya-bharata",
+  "title": "Mana Swatantrya Bharata",
+  "sanskritTitle": "मन स्वतन्त्र्य भारत",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "मन स्वतन्त्र्य भारत केतनमुनॆत्ति नडुवरा\nकटि बिगिञ्चि रिपुधाटिनि काल राचि निलुवरा ॥",
+      "translit": "Mana svatantrya bhārata ketanamunaॆtti naḍuvarā\nKaṭi bigiñci ripudhāṭini kāla rāci niluvarā ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "आर्धिक समता घण्टिक अल्लदिगो म्रोगॆनुरा\nअन्दरमॊक कुटुम्बमै आनन्दमु कनवलॆरा ॥",
+      "translit": "Ārdhika samatā ghaṇṭika alladigo mrogaॆnurā\nAndaramaॊka kuṭumbamai ānandamu kanavalaॆrā ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "मतसमैक्यता निनादमे मनकु बलमुरा\nगतचरित्र तलचि जगद्~हितमु नेडु कनुमुरा ॥",
+      "translit": "Matasamaikyatā ninādame manaku balamurā\nGatacaritra talaci jagad~hitamu neḍu kanumurā ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "उदयोज्वल भास्कर किरणोदञ्चितमुरा नभं\nभुवन मानवाभ्युदय विजयमदे मनकु शुभम् ॥",
+      "translit": "Udayojvala bhāskara kiraṇodañcitamurā nabhaṁ\nBhuvana mānavābhyudaya vijayamade manaku śubham ||"
+    }
+  ]
+}

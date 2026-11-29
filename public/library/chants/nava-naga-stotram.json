@@ -1,0 +1,41 @@
+{
+  "id": "nava-naga-stotram",
+  "slug": "nava-naga-stotram",
+  "title": "Nava Naga Stotram",
+  "sanskritTitle": "नव नाग स्तोत्रम्",
+  "deity": "Vedic / Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अनन्तं वासुकिं शेषं पद्मनाभं च कम्बलम् ।\nशङ्खपालं धृतराष्ट्रं तक्षकं कालियं तथा ॥ 1 ॥",
+      "translit": "Anantaṁ vāsukiṁ śeṣaṁ padmanābhaṁ ca kambalam |\nŚaṅkhapālaṁ dhṛtarāṣṭraṁ takṣakaṁ kāliyaṁ tathā || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "फलशृति ।\nएतानि नव नामानि नागानां च महात्मनाम् ।\nसायङ्काले पठेन्नित्यं प्रातःकाले विशेषतः ॥ 2 ॥",
+      "translit": "Phalaśṛti |\nEtāni nava nāmāni nāgānāṁ ca mahātmanām |\nSāyaṅkāle paṭhennityaṁ prātaḥkāle viśeṣataḥ || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "सन्तानं प्राप्यते नूनं सन्तानस्य च रक्षकाः ।\nसर्वबाधा विनिर्मुक्तः सर्वत्र विजयी भवेत् ॥ 3 ॥",
+      "translit": "Santānaṁ prāpyate nūnaṁ santānasya ca rakṣakāḥ |\nSarvabādhā vinirmuktaḥ sarvatra vijayī bhavet || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "सर्पदर्शनकाले वा पूजाकाले च यः पठेत् ।\nतस्य विषभयं नास्ति सर्वत्र विजयी भवेत् ॥ 4 ॥ [सर्प]",
+      "translit": "Sarpadarśanakāle vā pūjākāle ca yaḥ paṭhet |\nTasya viṣabhayaṁ nāsti sarvatra vijayī bhavet || 4 || [sarpa]"
+    },
+    {
+      "label": "Passage 5",
+      "text": "ॐ नागराजाय नमः प्रार्थयामि नमस्करोमि ॥",
+      "translit": "Oṁ nāgarājāya namaḥ prārthayāmi namaskaromi ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "इति नवनाग स्तोत्रम् ।",
+      "translit": "Iti navanāga stotram |"
+    }
+  ]
+}

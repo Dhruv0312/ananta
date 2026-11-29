@@ -1,0 +1,46 @@
+{
+  "id": "viswa-bhasha-samskritam",
+  "slug": "viswa-bhasha-samskritam",
+  "title": "Viswa Bhasha Samskritam",
+  "sanskritTitle": "विश्वभाषा संस्कृतम्",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "सरलभाषा संस्कृतं सरसभाषा संस्कृतम् ।\nसरससरलमनोज्ञमङ्गलदेवभाषा संस्कृतम् ॥ 1 ॥",
+      "translit": "Saralabhāṣā saṁskṛtaṁ sarasabhāṣā saṁskṛtam |\nSarasasaralamanojñamaṅgaladevabhāṣā saṁskṛtam || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "मधुरभाषा संस्कृतं मृदुलभाषा संस्कृतम् ।\nमृदुलमधुरमनोहरामृततुल्यभाषा संस्कृतम् ॥ 2 ॥",
+      "translit": "Madhurabhāṣā saṁskṛtaṁ mṛdulabhāṣā saṁskṛtam |\nMṛdulamadhuramanoharāmṛtatulyabhāṣā saṁskṛtam || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "देवभाषा संस्कृतं वेदभाषा संस्कृतम् ।\nभेदभावविनाशकं खलु दिव्यभाषा संस्कृतम् ॥ 3 ॥",
+      "translit": "Devabhāṣā saṁskṛtaṁ vedabhāṣā saṁskṛtam |\nBhedabhāvavināśakaṁ khalu divyabhāṣā saṁskṛtam || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "अमृतभाषा संस्कृतं अतुलभाषा संस्कृतम् ।\nसुकृतिजनहृदि परिलसितशुभवरदभाषा संस्कृतम् ॥ 4 ॥",
+      "translit": "Amṛtabhāṣā saṁskṛtaṁ atulabhāṣā saṁskṛtam |\nSukṛtijanahṛdi parilasitaśubhavaradabhāṣā saṁskṛtam || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "भुवनभाषा संस्कृतं भवनभाषा संस्कृतम् ।\nभरतभुवि परिलसितकाव्यमनोज्ञभाषा संस्कृतम् ॥ 5 ॥",
+      "translit": "Bhuvanabhāṣā saṁskṛtaṁ bhavanabhāṣā saṁskṛtam |\nBharatabhuvi parilasitakāvyamanojñabhāṣā saṁskṛtam || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "शस्त्रभाषा संस्कृतं शास्त्रभाषा संस्कृतम् ।\nशस्त्रशास्त्रभृदार्षभारतराष्ट्रभाषा संस्कृतम् ॥ 6 ॥",
+      "translit": "Śastrabhāṣā saṁskṛtaṁ śāstrabhāṣā saṁskṛtam |\nŚastraśāstrabhṛdārṣabhāratarāṣṭrabhāṣā saṁskṛtam || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "धर्मभाषा संस्कृतं कर्मभाषा संस्कृतम् ।\nधर्मकर्मप्रचोदकं खलु विश्वभाषा संस्कृतम् ॥ 7 ॥",
+      "translit": "Dharmabhāṣā saṁskṛtaṁ karmabhāṣā saṁskṛtam |\nDharmakarmapracodakaṁ khalu viśvabhāṣā saṁskṛtam || 7 ||"
+    }
+  ]
+}

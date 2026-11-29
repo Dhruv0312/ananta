@@ -1,0 +1,228 @@
+{
+  "slug": "dhammapada",
+  "number": 5,
+  "sanskritLabel": "वग्ग 5",
+  "subtitle": "DHP60-75",
+  "title": "Vagga 5",
+  "slokaRange": "16 Verses",
+  "audioUrl": "https://archive.org/download/dhammapada_2105_librivox/dhammapada_05_unknown.mp3",
+  "audioDurationSec": 248,
+  "audioLabel": "English Audiobook",
+  "verses": [
+    {
+      "n": 60,
+      "devanagari": [],
+      "iast": [
+        "Khuddakanikāya",
+        "Dhammapada",
+        "Bālavagga",
+        "Aññatarapurisavatthu",
+        "Dīghā jāgarato ratti,",
+        "dīghaṁ santassa yojanaṁ;",
+        "Dīgho bālāna saṁsāro,",
+        "saddhammaṁ avijānataṁ."
+      ],
+      "translation": "Minor Collection Sayings of the Dhamma 60–75 5. The Fool Long is the night for the wakeful; long is the league for the weary; long transmigrate the fools who don’t understand the true teaching.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 61,
+      "devanagari": [],
+      "iast": [
+        "Mahākassapasaddhivihārikavatthu",
+        "Carañce nādhigaccheyya,",
+        "Seyyaṁ sadisamattano;",
+        "Ekacariyaṁ daḷhaṁ kayirā,",
+        "Natthi bāle sahāyatā."
+      ],
+      "translation": "If while wandering you find no partner equal or better than yourself, then firmly resolve to wander alone— there’s no fellowship with fools.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 62,
+      "devanagari": [],
+      "iast": [
+        "Ānandaseṭṭhivatthu",
+        "Puttā matthi dhanaṁ matthi,",
+        "iti bālo vihaññati;",
+        "Attā hi attano natthi,",
+        "kuto puttā kuto dhanaṁ."
+      ],
+      "translation": "“Sons are mine, wealth is mine”— thus the fool frets. For even your self is not your own, let alone your sons or wealth.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 63,
+      "devanagari": [],
+      "iast": [
+        "Gaṇṭhibhedakacoravatthu",
+        "Yo bālo maññati bālyaṁ,",
+        "paṇḍito vāpi tena so;",
+        "Bālo ca paṇḍitamānī,",
+        "sa ve “bālo”ti vuccati."
+      ],
+      "translation": "The fool who thinks they’re a fool is wise at least to that extent. But the true fool is said to be one who imagines that they are wise.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 64,
+      "devanagari": [],
+      "iast": [
+        "Udāyittheravatthu",
+        "Yāvajīvampi ce bālo,",
+        "paṇḍitaṁ payirupāsati;",
+        "Na so dhammaṁ vijānāti,",
+        "dabbī sūparasaṁ yathā."
+      ],
+      "translation": "Though a fool attends to the wise even for the rest of their life, they still don’t understand the teaching, like a spoon the taste of the soup.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 65,
+      "devanagari": [],
+      "iast": [
+        "Tiṁsapāveyyakabhikkhuvatthu",
+        "Muhuttamapi ce viññū,",
+        "paṇḍitaṁ payirupāsati;",
+        "Khippaṁ dhammaṁ vijānāti,",
+        "jivhā sūparasaṁ yathā."
+      ],
+      "translation": "If a clever person attends to the wise even just for an hour or so, they swiftly understand the teaching, like a tongue the taste of the soup.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 66,
+      "devanagari": [],
+      "iast": [
+        "Suppabuddhakuṭṭhivatthu",
+        "Caranti bālā dummedhā,",
+        "amitteneva attanā;",
+        "Karontā pāpakaṁ kammaṁ,",
+        "yaṁ hoti kaṭukapphalaṁ."
+      ],
+      "translation": "Fools and simpletons behave like their own worst enemies, doing wicked deeds that ripen as bitter fruit.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 67,
+      "devanagari": [],
+      "iast": [
+        "Kassakavatthu",
+        "Na taṁ kammaṁ kataṁ sādhu,",
+        "yaṁ katvā anutappati;",
+        "Yassa assumukho rodaṁ,",
+        "vipākaṁ paṭisevati."
+      ],
+      "translation": "It’s not good to do a deed that plagues you later on, for which you weep and wail, as its effect stays with you.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 68,
+      "devanagari": [],
+      "iast": [
+        "Sumanamālākāravatthu",
+        "Tañca kammaṁ kataṁ sādhu,",
+        "yaṁ katvā nānutappati;",
+        "Yassa patīto sumano,",
+        "vipākaṁ paṭisevati."
+      ],
+      "translation": "It is good to do a deed that doesn’t plague you later on, that gladdens and cheers, as its effect stays with you.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 69,
+      "devanagari": [],
+      "iast": [
+        "Uppalavaṇṇattherīvatthu",
+        "Madhuṁvā maññati bālo,",
+        "yāva pāpaṁ na paccati;",
+        "Yadā ca paccati pāpaṁ,",
+        "atha dukkhaṁ nigacchati."
+      ],
+      "translation": "The fool imagines that evil is sweet, so long as it has not yet ripened. But as soon as that evil ripens, they fall into suffering.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 70,
+      "devanagari": [],
+      "iast": [
+        "Jambukattheravatthu",
+        "Māse māse kusaggena,",
+        "bālo bhuñjeyya bhojanaṁ;",
+        "Na so saṅkhātadhammānaṁ,",
+        "kalaṁ agghati soḷasiṁ."
+      ],
+      "translation": "Month after month a fool may eat food from a grass-blade’s tip; but they’ll never be worth a sixteenth part of one who has appraised the teaching.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 71,
+      "devanagari": [],
+      "iast": [
+        "Ahipetavatthu",
+        "Na hi pāpaṁ kataṁ kammaṁ,",
+        "Sajjukhīraṁva muccati;",
+        "Ḍahantaṁ bālamanveti,",
+        "Bhasmacchannova pāvako."
+      ],
+      "translation": "For a wicked deed that has been done does not curdle quickly like milk. Smoldering, it follows the fool, like a fire smothered over with ash.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 72,
+      "devanagari": [],
+      "iast": [
+        "Saṭṭhikūṭapetavatthu",
+        "Yāvadeva anatthāya,",
+        "ñattaṁ bālassa jāyati;",
+        "Hanti bālassa sukkaṁsaṁ,",
+        "muddhamassa vipātayaṁ."
+      ],
+      "translation": "Whatever fame a fool may get, it only gives rise to harm. Whatever good features they have it ruins, and blows their head into bits.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 73,
+      "devanagari": [],
+      "iast": [
+        "Cittagahapativatthu",
+        "Asantaṁ bhāvanamiccheyya,",
+        "Purekkhārañca bhikkhusu;",
+        "Āvāsesu ca issariyaṁ,",
+        "Pūjaṁ parakulesu ca."
+      ],
+      "translation": "They’d seek the esteem that they lack, and status among the mendicants; authority over monasteries, and honor among other families.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 74,
+      "devanagari": [],
+      "iast": [
+        "Mameva kata maññantu,",
+        "gihī pabbajitā ubho;",
+        "Mamevātivasā assu,",
+        "kiccākiccesu kismici;",
+        "Iti bālassa saṅkappo,",
+        "icchā māno ca vaḍḍhati."
+      ],
+      "translation": "“Let both layfolk and renunciants think the work was done by me alone. In anything at all that’s to be done, let them fall under my sway alone.” So thinks the fool, their greed and pride only growing.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    },
+    {
+      "n": 75,
+      "devanagari": [],
+      "iast": [
+        "Vanavāsitissasāmaṇeravatthu",
+        "Aññā hi lābhūpanisā,",
+        "aññā nibbānagāminī;",
+        "Evametaṁ abhiññāya,",
+        "bhikkhu buddhassa sāvako;",
+        "Sakkāraṁ nābhinandeyya,",
+        "vivekamanubrūhaye.",
+        "Bālavaggo pañcamo."
+      ],
+      "translation": "For the means to profit and the path to quenching are two quite different things. A mendicant disciple of the Buddha, understanding what this really means, would never delight in honors, but rather would foster seclusion.",
+      "translator": "Bhikkhu Sujato (SuttaCentral)"
+    }
+  ]
+}

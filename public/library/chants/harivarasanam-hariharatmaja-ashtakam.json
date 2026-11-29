@@ -1,0 +1,56 @@
+{
+  "id": "harivarasanam-hariharatmaja-ashtakam",
+  "slug": "harivarasanam-hariharatmaja-ashtakam",
+  "title": "Harivarasanam (Hariharatmaja Ashtakam)",
+  "sanskritTitle": "हरिवरासनम् (हरिहरात्मज अष्टकम्)",
+  "deity": "Maha Vishnu",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "हरिवरासनं विश्वमोहनम्\nहरिदधीश्वरं आराध्यपादुकम् ।\nअरिविमर्दनं नित्यनर्तनम्\nहरिहरात्मजं देवमाश्रये ॥ 1 ॥",
+      "translit": "Harivarāsanaṁ viśvamohanam\nHaridadhīśvaraṁ ārādhyapādukam |\nArivimardanaṁ nityanartanam\nHariharātmajaṁ devamāśraye || 1 ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "शरणकीर्तनं भक्तमानसम्\nभरणलोलुपं नर्तनालसम् ।\nअरुणभासुरं भूतनायकम्\nहरिहरात्मजं देवमाश्रये ॥ 2 ॥",
+      "translit": "Śaraṇakīrtanaṁ bhaktamānasam\nBharaṇalolupaṁ nartanālasam |\nAruṇabhāsuraṁ bhūtanāyakam\nHariharātmajaṁ devamāśraye || 2 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "प्रणयसत्यकं प्राणनायकम्\nप्रणतकल्पकं सुप्रभाञ्चितम् ।\nप्रणवमन्दिरं कीर्तनप्रियम्\nहरिहरात्मजं देवमाश्रये ॥ 3 ॥",
+      "translit": "Praṇayasatyakaṁ prāṇanāyakam\nPraṇatakalpakaṁ suprabhāñcitam |\nPraṇavamandiraṁ kīrtanapriyam\nHariharātmajaṁ devamāśraye || 3 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "तुरगवाहनं सुन्दराननम्\nवरगदायुधं वेदवर्णितम् ।\nगुरुकृपाकरं कीर्तनप्रियम्\nहरिहरात्मजं देवमाश्रये ॥ 4 ॥",
+      "translit": "Turagavāhanaṁ sundarānanam\nVaragadāyudhaṁ vedavarṇitam |\nGurukṛpākaraṁ kīrtanapriyam\nHariharātmajaṁ devamāśraye || 4 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "त्रिभुवनार्चितं देवतात्मकम्\nत्रिनयनप्रभुं दिव्यदेशिकम् ।\nत्रिदशपूजितं चिन्तितप्रदम्\nहरिहरात्मजं देवमाश्रये ॥ 5 ॥",
+      "translit": "Tribhuvanārcitaṁ devatātmakam\nTrinayanaprabhuṁ divyadeśikam |\nTridaśapūjitaṁ cintitapradam\nHariharātmajaṁ devamāśraye || 5 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "भवभयापहं भावुकावकम्\nभुवनमोहनं भूतिभूषणम् ।\nधवलवाहनं दिव्यवारणम्\nहरिहरात्मजं देवमाश्रये ॥ 6 ॥",
+      "translit": "Bhavabhayāpahaṁ bhāvukāvakam\nBhuvanamohanaṁ bhūtibhūṣaṇam |\nDhavalavāhanaṁ divyavāraṇam\nHariharātmajaṁ devamāśraye || 6 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "कलमृदुस्मितं सुन्दराननम्\nकलभकोमलं गात्रमोहनम् ।\nकलभकेसरीवाजिवाहनम्\nहरिहरात्मजं देवमाश्रये ॥ 7 ॥",
+      "translit": "Kalamṛdusmitaṁ sundarānanam\nKalabhakomalaṁ gātramohanam |\nKalabhakesarīvājivāhanam\nHariharātmajaṁ devamāśraye || 7 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "श्रितजनप्रियं चिन्तितप्रदम्\nश्रुतिविभूषणं साधुजीवनम् ।\nश्रुतिमनोहरं गीतलालसम्\nहरिहरात्मजं देवमाश्रये ॥ 8 ॥",
+      "translit": "Śritajanapriyaṁ cintitapradam\nŚrutivibhūṣaṇaṁ sādhujīvanam |\nŚrutimanoharaṁ gītalālasam\nHariharātmajaṁ devamāśraye || 8 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "शरणं अय्यप्पा स्वामि शरणं अय्यप्पा ।\nशरणं अय्यप्पा स्वामि शरणं अय्यप्पा ॥",
+      "translit": "Śaraṇaṁ ayyappā svāmi śaraṇaṁ ayyappā |\nŚaraṇaṁ ayyappā svāmi śaraṇaṁ ayyappā ||"
+    }
+  ]
+}

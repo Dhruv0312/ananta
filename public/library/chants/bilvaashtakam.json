@@ -1,0 +1,131 @@
+{
+  "id": "bilvaashtakam",
+  "slug": "bilvaashtakam",
+  "title": "Bilvaashtakam",
+  "sanskritTitle": "बिल्वाष्टकम्",
+  "deity": "Lord Shiva",
+  "tradition": "Ashtakam",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम् ।\nत्रिजन्म पापसंहारं एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Tridalaṁ triguṇākāraṁ trinetraṁ ca triyāyudham |\nTrijanma pāpasaṁhāraṁ ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "त्रिशाखैः बिल्वपत्रैश्च अच्छिद्रैः कोमलैः शुभैः ।\nतवपूजां करिष्यामि एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Triśākhaiḥ bilvapatraiśca acchidraiḥ komalaiḥ śubhaiḥ |\nTavapūjāṁ kariṣyāmi ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "कोटि कन्या महादानं तिलपर्वत कोटयः ।\nकाञ्चनं शैलदानेन एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Koṭi kanyā mahādānaṁ tilaparvata koṭayaḥ |\nKāñcanaṁ śailadānena ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "काशीक्षेत्र निवासं च कालभैरव दर्शनम् ।\nप्रयागे माधवं दृष्ट्वा एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Kāśīkṣetra nivāsaṁ ca kālabhairava darśanam |\nPrayāge mādhavaṁ dṛṣṭvā ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "इन्दुवारे व्रतं स्थित्वा निराहारो महेश्वराः ।\nनक्तं हौष्यामि देवेश एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Induvāre vrataṁ sthitvā nirāhāro maheśvarāḥ |\nNaktaṁ hauṣyāmi deveśa ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "रामलिङ्ग प्रतिष्ठा च वैवाहिक कृतं तथा ।\nतटाकानिच सन्धानं एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Rāmaliṅga pratiṣṭhā ca vaivāhika kṛtaṁ tathā |\nTaṭākānica sandhānaṁ ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "अखण्ड बिल्वपत्रं च आयुतं शिवपूजनम् ।\nकृतं नाम सहस्रेण एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Akhaṇḍa bilvapatraṁ ca āyutaṁ śivapūjanam |\nKṛtaṁ nāma sahasreṇa ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "उमया सहदेवेश नन्दि वाहनमेव च ।\nभस्मलेपन सर्वाङ्गं एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Umayā sahadeveśa nandi vāhanameva ca |\nBhasmalepana sarvāṅgaṁ ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "सालग्रामेषु विप्राणां तटाकं दशकूपयोः ।\nयज्ञकोटि सहस्रस्य एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Sālagrāmeṣu viprāṇāṁ taṭākaṁ daśakūpayoḥ |\nYajñakoṭi sahasrasya ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "दन्ति कोटि सहस्रेषु अश्वमेधशतक्रतौ । [अश्वमेध शतानि च / वाजपेय शतानि च]\nकोटिकन्या महादानं एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Danti koṭi sahasreṣu aśvamedhaśatakratau | [aśvamedha śatāni ca / vājapeya śatāni ca]\nKoṭikanyā mahādānaṁ ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "बिल्वाणां दर्शनं पुण्यं स्पर्शनं पापनाशनम् ।\nअघोर पापसंहारं एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Bilvāṇāṁ darśanaṁ puṇyaṁ sparśanaṁ pāpanāśanam |\nAghora pāpasaṁhāraṁ ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "सहस्रवेद पाटेषु ब्रह्मस्तापनमुच्यते ।\nअनेकव्रत कोटीनां एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Sahasraveda pāṭeṣu brahmastāpanamucyate |\nAnekavrata koṭīnāṁ ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "अन्नदान सहस्रेषु सहस्रोपनयनं तधा ।\nअनेक जन्मपापानि एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Annadāna sahasreṣu sahasropanayanaṁ tadhā |\nAneka janmapāpāni ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "बिल्वाष्टकमिदं पुण्यं यः पठेश्शिव सन्निधौ ।\nशिवलोकमवाप्नोति एकबिल्वं शिवार्पणम् ॥",
+      "translit": "Bilvāṣṭakamidaṁ puṇyaṁ yaḥ paṭheśśiva sannidhau |\nŚivalokamavāpnoti ekabilvaṁ śivārpaṇam ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "विकल्प सङ्कर्पण",
+      "translit": "Vikalpa saṅkarpaṇa"
+    },
+    {
+      "label": "Passage 16",
+      "text": "त्रिदलं त्रिगुणाकारं त्रिनेत्रं च त्रियायुधम् ।\nत्रिजन्म पापसंहारं एकबिल्वं शिवार्पितम् ॥ 1 ॥",
+      "translit": "Tridalaṁ triguṇākāraṁ trinetraṁ ca triyāyudham |\nTrijanma pāpasaṁhāraṁ ekabilvaṁ śivārpitam || 1 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "त्रिशाखैः बिल्वपत्रैश्च अच्छिद्रैः कोमलैः शुभैः ।\nतवपूजां करिष्यामि एकबिल्वं शिवार्पितम् ॥ 2 ॥",
+      "translit": "Triśākhaiḥ bilvapatraiśca acchidraiḥ komalaiḥ śubhaiḥ |\nTavapūjāṁ kariṣyāmi ekabilvaṁ śivārpitam || 2 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "दर्शनं बिल्ववृक्षस्य स्पर्शनं पापनाशनम् ।\nअघोरपापसंहारं एकबिल्वं शिवार्पितम् ॥ 3 ॥",
+      "translit": "Darśanaṁ bilvavṛkṣasya sparśanaṁ pāpanāśanam |\nAghorapāpasaṁhāraṁ ekabilvaṁ śivārpitam || 3 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "सालग्रामेषु विप्रेषु तटाके वनकूपयोः ।\nयज्ञकोटि सहस्राणां एकबिल्वं शिवार्पितम् ॥ 4 ॥",
+      "translit": "Sālagrāmeṣu vipreṣu taṭāke vanakūpayoḥ |\nYajñakoṭi sahasrāṇāṁ ekabilvaṁ śivārpitam || 4 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "दन्तिकोटि सहस्रेषु अश्वमेध शतानि च ।\nकोटिकन्याप्रदानेन एकबिल्वं शिवार्पितम् ॥ 5 ॥",
+      "translit": "Dantikoṭi sahasreṣu aśvamedha śatāni ca |\nKoṭikanyāpradānena ekabilvaṁ śivārpitam || 5 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "एकं च बिल्वपत्रैश्च कोटियज्ञ फलं लभेत् ।\nमहादेवैश्च पूजार्थं एकबिल्वं शिवार्पितम् ॥ 6 ॥",
+      "translit": "Ekaṁ ca bilvapatraiśca koṭiyajña phalaṁ labhet |\nMahādevaiśca pūjārthaṁ ekabilvaṁ śivārpitam || 6 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "काशीक्षेत्रे निवासं च कालभैरव दर्शनम् ।\nगयाप्रयाग मे दृष्ट्वा एकबिल्वं शिवार्पितम् ॥ 7 ॥",
+      "translit": "Kāśīkṣetre nivāsaṁ ca kālabhairava darśanam |\nGayāprayāga me dṛṣṭvā ekabilvaṁ śivārpitam || 7 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "उमया सह देवेशं वाहनं नन्दिशङ्करम् ।\nमुच्यते सर्वपापेभ्यो एकबिल्वं शिवार्पितम् ॥ 8 ॥",
+      "translit": "Umayā saha deveśaṁ vāhanaṁ nandiśaṅkaram |\nMucyate sarvapāpebhyo ekabilvaṁ śivārpitam || 8 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "इति श्री बिल्वाष्टकम् ॥",
+      "translit": "Iti śrī bilvāṣṭakam ||"
+    }
+  ]
+}

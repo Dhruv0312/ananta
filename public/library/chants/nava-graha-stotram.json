@@ -1,0 +1,81 @@
+{
+  "id": "nava-graha-stotram",
+  "slug": "nava-graha-stotram",
+  "title": "Nava Graha Stotram",
+  "sanskritTitle": "नवग्रह स्तोत्रम्",
+  "deity": "Surya & Navagraha",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "नवग्रह ध्यान श्लोकम्\nआदित्याय च सोमाय मङ्गलाय बुधाय च ।\nगुरु शुक्र शनिभ्यश्च राहवे केतवे नमः ॥",
+      "translit": "Navagraha dhyāna ślokam\nĀdityāya ca somāya maṅgalāya budhāya ca |\nGuru śukra śanibhyaśca rāhave ketave namaḥ ||"
+    },
+    {
+      "label": "Passage 2",
+      "text": "रविः\nजपाकुसुम सङ्काशं काश्यपेयं महाद्युतिम् ।\nतमोऽरिं सर्व पापघ्नं प्रणतोस्मि दिवाकरम् ॥",
+      "translit": "Raviḥ\nJapākusuma saṅkāśaṁ kāśyapeyaṁ mahādyutim |\nTamo’riṁ sarva pāpaghnaṁ praṇatosmi divākaram ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "चन्द्रः\nदधिशङ्ख तुषाराभं क्षीरार्णव समुद्भवम् (क्षीरोदार्णव सम्भवम्) ।\nनमामि शशिनं सोमं शम्भो-र्मकुट भूषणम् ॥",
+      "translit": "Candraḥ\nDadhiśaṅkha tuṣārābhaṁ kṣīrārṇava samudbhavam (kṣīrodārṇava sambhavam) |\nNamāmi śaśinaṁ somaṁ śambho-rmakuṭa bhūṣaṇam ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "कुजः\nधरणी गर्भ सम्भूतं विद्युत्कान्ति समप्रभम् ।\nकुमारं शक्तिहस्तं तं कुजं [मङ्गलं] प्रणमाम्यहम् ॥",
+      "translit": "Kujaḥ\nDharaṇī garbha sambhūtaṁ vidyutkānti samaprabham |\nKumāraṁ śaktihastaṁ taṁ kujaṁ [maṅgalaṁ] praṇamāmyaham ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "बुधः\nप्रियङ्गु कलिकाश्यामं रूपेणा प्रतिमं बुधम् ।\nसौम्यं सौम्य (सत्व) गुणोपेतं तं बुधं प्रणमाम्यहम् ॥",
+      "translit": "Budhaḥ\nPriyaṅgu kalikāśyāmaṁ rūpeṇā pratimaṁ budham |\nSaumyaṁ saumya (satva) guṇopetaṁ taṁ budhaṁ praṇamāmyaham ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "गुरुः\nदेवानां च ऋषीणां च गुरुं काञ्चनसन्निभम् ।\nबुद्धिमन्तं त्रिलोकेशं तं नमामि बृहस्पतिम् ॥",
+      "translit": "Guruḥ\nDevānāṁ ca ṛṣīṇāṁ ca guruṁ kāñcanasannibham |\nBuddhimantaṁ trilokeśaṁ taṁ namāmi bṛhaspatim ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "शुक्रः\nहिमकुन्द मृणालाभं दैत्यानं परमं गुरुम् ।\nसर्वशास्त्र प्रवक्तारं भार्गवं प्रणमाम्यहम् ॥",
+      "translit": "Śukraḥ\nHimakunda mṛṇālābhaṁ daityānaṁ paramaṁ gurum |\nSarvaśāstra pravaktāraṁ bhārgavaṁ praṇamāmyaham ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "शनिः\nनीलाञ्जन समाभासं रविपुत्रं यमाग्रजम् ।\nछाया मार्ताण्ड सम्भूतं तं नमामि शनैश्चरम् ॥",
+      "translit": "Śaniḥ\nNīlāñjana samābhāsaṁ raviputraṁ yamāgrajam |\nChāyā mārtāṇḍa sambhūtaṁ taṁ namāmi śanaiścaram ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "राहुः\nअर्धकायं महावीरं चन्द्रादित्य विमर्धनम् ।\nसिंहिका गर्भ सम्भूतं तं राहुं प्रणमाम्यहम् ॥",
+      "translit": "Rāhuḥ\nArdhakāyaṁ mahāvīraṁ candrāditya vimardhanam |\nSiṁhikā garbha sambhūtaṁ taṁ rāhuṁ praṇamāmyaham ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "केतुः\nपलाश पुष्प सङ्काशं तारकाग्रहमस्तकम् ।\nरौद्रं रौद्रात्मकं घोरं तं केतुं प्रणमाम्यहम् ॥",
+      "translit": "Ketuḥ\nPalāśa puṣpa saṅkāśaṁ tārakāgrahamastakam |\nRaudraṁ raudrātmakaṁ ghoraṁ taṁ ketuṁ praṇamāmyaham ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "फलश्रुतिः\nइति व्यास मुखोद्गीतं यः पठेत्सु समाहितः ।\nदिवा वा यदि वा रात्रौ विघ्नशान्ति-र्भविष्यति ॥",
+      "translit": "Phalaśrutiḥ\nIti vyāsa mukhodgītaṁ yaḥ paṭhetsu samāhitaḥ |\nDivā vā yadi vā rātrau vighnaśānti-rbhaviṣyati ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "नरनारी-नृपाणां च भवे-द्दुःस्वप्न-नाशनम् ।\nऐश्वर्यमतुलं तेषामारोग्यं पुष्टि वर्धनम् ॥",
+      "translit": "Naranārī-nṛpāṇāṁ ca bhave-dduḥsvapna-nāśanam |\nAiśvaryamatulaṁ teṣāmārogyaṁ puṣṭi vardhanam ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "ग्रहनक्षत्रजाः पीडास्तस्कराग्नि समुद्भवाः ।\nतास्सर्वाः प्रशमं यान्ति व्यासो ब्रूते न संशयः ॥",
+      "translit": "Grahanakṣatrajāḥ pīḍāstaskarāgni samudbhavāḥ |\nTāssarvāḥ praśamaṁ yānti vyāso brūte na saṁśayaḥ ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "इति व्यास विरचितं नवग्रह स्तोत्रं सम्पूर्णम् ।",
+      "translit": "Iti vyāsa viracitaṁ navagraha stotraṁ sampūrṇam |"
+    }
+  ]
+}

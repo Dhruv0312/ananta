@@ -1,0 +1,276 @@
+{
+  "id": "patanjali-yoga-sutras-1-samadhi-pada",
+  "slug": "patanjali-yoga-sutras-1-samadhi-pada",
+  "title": "Patanjali Yoga Sutras - 1 (Samadhi Pada)",
+  "sanskritTitle": "पतञ्जलि योग सूत्राणि - 1 (समाधि पाद)",
+  "deity": "Vedic & Universal",
+  "tradition": "Stotra",
+  "sourceBadge": "Vaidika Vignanam",
+  "stanzas": [
+    {
+      "label": "Passage 1",
+      "text": "अथ समाधिपादः ।",
+      "translit": "Atha samādhipādaḥ |"
+    },
+    {
+      "label": "Passage 2",
+      "text": "अथ योगानुशासनम् ॥ 1 ॥",
+      "translit": "Atha yogānuśāsanam || 1 ||"
+    },
+    {
+      "label": "Passage 3",
+      "text": "योगश्चित्तवृत्ति निरोधः ॥ 2 ॥",
+      "translit": "Yogaścittavṛtti nirodhaḥ || 2 ||"
+    },
+    {
+      "label": "Passage 4",
+      "text": "तदा द्रष्टुः स्वरूपेऽवस्थानम् ॥ 3 ॥",
+      "translit": "Tadā draṣṭuḥ svarūpe’vasthānam || 3 ||"
+    },
+    {
+      "label": "Passage 5",
+      "text": "वृत्ति सारूप्यमितरत्र ॥ 4 ॥",
+      "translit": "Vṛtti sārūpyamitaratra || 4 ||"
+    },
+    {
+      "label": "Passage 6",
+      "text": "वृत्तयः पञ्चतय्यः क्लिष्टाऽक्लिष्टाः ॥ 5 ॥",
+      "translit": "Vṛttayaḥ pañcatayyaḥ kliṣṭā’kliṣṭāḥ || 5 ||"
+    },
+    {
+      "label": "Passage 7",
+      "text": "प्रमाण विपर्यय विकल्प निद्रा स्मृतयः ॥ 6 ॥",
+      "translit": "Pramāṇa viparyaya vikalpa nidrā smṛtayaḥ || 6 ||"
+    },
+    {
+      "label": "Passage 8",
+      "text": "प्रत्यक्षानुमानागमाः प्रमाणानि ॥ 7 ॥",
+      "translit": "Pratyakṣānumānāgamāḥ pramāṇāni || 7 ||"
+    },
+    {
+      "label": "Passage 9",
+      "text": "विपर्ययो मिथ्याज्ञानमतद्रूप प्रतिष्ठम् ॥ 8 ॥",
+      "translit": "Viparyayo mithyājñānamatadrūpa pratiṣṭham || 8 ||"
+    },
+    {
+      "label": "Passage 10",
+      "text": "शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः ॥ 9 ॥",
+      "translit": "Śabdajñānānupātī vastuśūnyo vikalpaḥ || 9 ||"
+    },
+    {
+      "label": "Passage 11",
+      "text": "अभाव प्रत्ययालम्बना वृत्तिर्निद्रा ॥ 10 ॥",
+      "translit": "Abhāva pratyayālambanā vṛttirnidrā || 10 ||"
+    },
+    {
+      "label": "Passage 12",
+      "text": "अनुभूत विषयासम्प्रमोषः स्मृतिः ॥ 11 ॥",
+      "translit": "Anubhūta viṣayāsampramoṣaḥ smṛtiḥ || 11 ||"
+    },
+    {
+      "label": "Passage 13",
+      "text": "अभ्यास वैराग्याभ्यां तन्निरोधः ॥ 12 ॥",
+      "translit": "Abhyāsa vairāgyābhyāṁ tannirodhaḥ || 12 ||"
+    },
+    {
+      "label": "Passage 14",
+      "text": "तत्र स्थितौ यत्नोऽभ्यासः ॥ 13 ॥",
+      "translit": "Tatra sthitau yatno’bhyāsaḥ || 13 ||"
+    },
+    {
+      "label": "Passage 15",
+      "text": "स तु दीर्घकाल नैरन्तर्य सत्कारासेवितो दृढभूमिः ॥ 14 ॥",
+      "translit": "Sa tu dīrghakāla nairantarya satkārāsevito dṛḍhabhūmiḥ || 14 ||"
+    },
+    {
+      "label": "Passage 16",
+      "text": "दृष्टानुश्रविक विषय वितृष्णस्य वशीकारसञ्ज्ञा वैराग्यम् ॥ 15 ॥",
+      "translit": "Dṛṣṭānuśravika viṣaya vitṛṣṇasya vaśīkārasañjñā vairāgyam || 15 ||"
+    },
+    {
+      "label": "Passage 17",
+      "text": "तत्परं पुरुषख्याते-र्गुणवैतृष्ण्यम् ॥ 16 ॥",
+      "translit": "Tatparaṁ puruṣakhyāte-rguṇavaitṛṣṇyam || 16 ||"
+    },
+    {
+      "label": "Passage 18",
+      "text": "वितर्क विचारानन्दास्मितारूपानुगमात् सम्प्रज्ञातः ॥ 17 ॥",
+      "translit": "Vitarka vicārānandāsmitārūpānugamāt samprajñātaḥ || 17 ||"
+    },
+    {
+      "label": "Passage 19",
+      "text": "विरामप्रत्ययाभ्यासपूर्वः संस्कारशेषोऽन्यः ॥ 18 ॥",
+      "translit": "Virāmapratyayābhyāsapūrvaḥ saṁskāraśeṣo’nyaḥ || 18 ||"
+    },
+    {
+      "label": "Passage 20",
+      "text": "भवप्रत्ययो विदेहप्रकृतिलयानाम् ॥ 19 ॥",
+      "translit": "Bhavapratyayo videhaprakṛtilayānām || 19 ||"
+    },
+    {
+      "label": "Passage 21",
+      "text": "श्रद्धा वीर्य स्मृति समाधिप्रज्ञा पूर्वक इतरेषाम् ॥ 20 ॥",
+      "translit": "Śraddhā vīrya smṛti samādhiprajñā pūrvaka itareṣām || 20 ||"
+    },
+    {
+      "label": "Passage 22",
+      "text": "तीव्रसंवेगानामासन्नः ॥ 21 ॥",
+      "translit": "Tīvrasaṁvegānāmāsannaḥ || 21 ||"
+    },
+    {
+      "label": "Passage 23",
+      "text": "मृदुमध्याधिमात्रत्वात्ततोऽपि विशेषः ॥ 22 ॥",
+      "translit": "Mṛdumadhyādhimātratvāttato’pi viśeṣaḥ || 22 ||"
+    },
+    {
+      "label": "Passage 24",
+      "text": "ईश्वरप्रणिधानाद्वा ॥ 23 ॥",
+      "translit": "Īśvarapraṇidhānādvā || 23 ||"
+    },
+    {
+      "label": "Passage 25",
+      "text": "क्लेश कर्म विपाकाशयैरपरामृष्टः पुरुषविशेष ईश्वरः ॥ 24 ॥",
+      "translit": "Kleśa karma vipākāśayairaparāmṛṣṭaḥ puruṣaviśeṣa īśvaraḥ || 24 ||"
+    },
+    {
+      "label": "Passage 26",
+      "text": "तत्र निरतिशयं सर्वज्ञबीजम् ॥ 25 ॥",
+      "translit": "Tatra niratiśayaṁ sarvajñabījam || 25 ||"
+    },
+    {
+      "label": "Passage 27",
+      "text": "स एषः पूर्वेषामपि गुरुः कालेनानवच्छेदात् ॥ 26 ॥",
+      "translit": "Sa eṣaḥ pūrveṣāmapi guruḥ kālenānavacchedāt || 26 ||"
+    },
+    {
+      "label": "Passage 28",
+      "text": "तस्य वाचकः प्रणवः ॥ 27 ॥",
+      "translit": "Tasya vācakaḥ praṇavaḥ || 27 ||"
+    },
+    {
+      "label": "Passage 29",
+      "text": "तज्जपस्तदर्थभावनम् ॥ 28 ॥",
+      "translit": "Tajjapastadarthabhāvanam || 28 ||"
+    },
+    {
+      "label": "Passage 30",
+      "text": "ततः प्रत्यक्चेतनाधिगमोऽप्यन्तरायाभावश्च ॥ 29 ॥",
+      "translit": "Tataḥ pratyakcetanādhigamo’pyantarāyābhāvaśca || 29 ||"
+    },
+    {
+      "label": "Passage 31",
+      "text": "व्याधि स्त्यान संशय प्रमादालस्याविरति भ्रान्ति\nदर्शनालब्धभूमिकत्वानवस्थितत्वानि चित्तविक्षेपास्तेऽन्तरायाः ॥ 30 ॥",
+      "translit": "Vyādhi styāna saṁśaya pramādālasyāvirati bhrānti\nDarśanālabdhabhūmikatvānavasthitatvāni cittavikṣepāste’ntarāyāḥ || 30 ||"
+    },
+    {
+      "label": "Passage 32",
+      "text": "दुःख दौर्मनस्याङ्गमेजयत्व श्वासप्रश्वासा विक्षेपसहभुवः ॥ 31 ॥",
+      "translit": "Duḥkha daurmanasyāṅgamejayatva śvāsapraśvāsā vikṣepasahabhuvaḥ || 31 ||"
+    },
+    {
+      "label": "Passage 33",
+      "text": "तत्प्रतिषेधार्थमेकतत्त्वाभ्यासः ॥ 32 ॥",
+      "translit": "Tatpratiṣedhārthamekatattvābhyāsaḥ || 32 ||"
+    },
+    {
+      "label": "Passage 34",
+      "text": "मैत्री करुणा मुदितोपेक्षाणां सुख दुःख पुण्यापुण्य विषयाणां भावनातश्चित्तप्रसादनम् ॥ 33 ॥",
+      "translit": "Maitrī karuṇā muditopekṣāṇāṁ sukha duḥkha puṇyāpuṇya viṣayāṇāṁ bhāvanātaścittaprasādanam || 33 ||"
+    },
+    {
+      "label": "Passage 35",
+      "text": "प्रच्छर्दन विधारणाभ्यां वा प्राणस्य ॥ 34 ॥",
+      "translit": "Pracchardana vidhāraṇābhyāṁ vā prāṇasya || 34 ||"
+    },
+    {
+      "label": "Passage 36",
+      "text": "विषयवती वा प्रवृत्तिरुत्पन्ना मनसः स्थिति निबन्धिनी ॥ 35 ॥",
+      "translit": "Viṣayavatī vā pravṛttirutpannā manasaḥ sthiti nibandhinī || 35 ||"
+    },
+    {
+      "label": "Passage 37",
+      "text": "विशोका वा ज्योतिष्मती ॥ 36 ॥",
+      "translit": "Viśokā vā jyotiṣmatī || 36 ||"
+    },
+    {
+      "label": "Passage 38",
+      "text": "वीतराग विषयं वा चित्तम् ॥ 37 ॥",
+      "translit": "Vītarāga viṣayaṁ vā cittam || 37 ||"
+    },
+    {
+      "label": "Passage 39",
+      "text": "स्वप्न निद्रा ज्ञानालम्बनं वा ॥ 38 ॥",
+      "translit": "Svapna nidrā jñānālambanaṁ vā || 38 ||"
+    },
+    {
+      "label": "Passage 40",
+      "text": "यथाभिमतध्यानाद्वा ॥ 39 ॥",
+      "translit": "Yathābhimatadhyānādvā || 39 ||"
+    },
+    {
+      "label": "Passage 41",
+      "text": "परमाणु परम महत्त्वान्तोऽस्य वशीकारः ॥ 40 ॥",
+      "translit": "Paramāṇu parama mahattvānto’sya vaśīkāraḥ || 40 ||"
+    },
+    {
+      "label": "Passage 42",
+      "text": "क्षीणवृत्तेरभिजातस्येव मणेर्ग्रहीतृग्रहण ग्राह्येषु तत्स्थ तदञ्जनता समापत्तिः ॥ 41 ॥",
+      "translit": "Kṣīṇavṛtterabhijātasyeva maṇergrahītṛgrahaṇa grāhyeṣu tatstha tadañjanatā samāpattiḥ || 41 ||"
+    },
+    {
+      "label": "Passage 43",
+      "text": "तत्र शब्दार्थ ज्ञान विकल्पैः सङ्कीर्णा सवितर्का समापत्तिः ॥ 42 ॥",
+      "translit": "Tatra śabdārtha jñāna vikalpaiḥ saṅkīrṇā savitarkā samāpattiḥ || 42 ||"
+    },
+    {
+      "label": "Passage 44",
+      "text": "स्मृति परिशुद्धौ स्वरूप शून्येवार्थ मात्रनिर्भासा निर्वितर्का ॥ 43 ॥",
+      "translit": "Smṛti pariśuddhau svarūpa śūnyevārtha mātranirbhāsā nirvitarkā || 43 ||"
+    },
+    {
+      "label": "Passage 45",
+      "text": "एतयैव सविचारा निर्विचारा च सूक्ष्मविषया व्याख्याता ॥ 44 ॥",
+      "translit": "Etayaiva savicārā nirvicārā ca sūkṣmaviṣayā vyākhyātā || 44 ||"
+    },
+    {
+      "label": "Passage 46",
+      "text": "सूक्ष्म विषयत्वं चालिङ्गपर्यवसानम् ॥ 45 ॥",
+      "translit": "Sūkṣma viṣayatvaṁ cāliṅgaparyavasānam || 45 ||"
+    },
+    {
+      "label": "Passage 47",
+      "text": "ता एव सबीजः समाधिः ॥ 46 ॥",
+      "translit": "Tā eva sabījaḥ samādhiḥ || 46 ||"
+    },
+    {
+      "label": "Passage 48",
+      "text": "निर्विचार वैशाराद्येऽध्यात्मप्रसादः ॥ 47 ॥",
+      "translit": "Nirvicāra vaiśārādye’dhyātmaprasādaḥ || 47 ||"
+    },
+    {
+      "label": "Passage 49",
+      "text": "ऋतम्भरा तत्र प्रज्ञा ॥ 48 ॥",
+      "translit": "Ṛtambharā tatra prajñā || 48 ||"
+    },
+    {
+      "label": "Passage 50",
+      "text": "श्रुतानुमान प्रज्ञाभ्यामन्यविषया विशेषार्थत्वात् ॥ 49 ॥",
+      "translit": "Śrutānumāna prajñābhyāmanyaviṣayā viśeṣārthatvāt || 49 ||"
+    },
+    {
+      "label": "Passage 51",
+      "text": "तज्जः संस्कारोऽन्यसंस्कार प्रतिबन्धी ॥ 50 ॥",
+      "translit": "Tajjaḥ saṁskāro’nyasaṁskāra pratibandhī || 50 ||"
+    },
+    {
+      "label": "Passage 52",
+      "text": "तस्यापि निरोधे सर्वनिरोधान्निर्बीजस्समाधिः ॥ 51 ॥",
+      "translit": "Tasyāpi nirodhe sarvanirodhānnirbījassamādhiḥ || 51 ||"
+    },
+    {
+      "label": "Passage 53",
+      "text": "इति पातञ्जलयोगदर्शने समाधिपादो नाम प्रथमः पादः ।",
+      "translit": "Iti pātañjalayogadarśane samādhipādo nāma prathamaḥ pādaḥ |"
+    }
+  ]
+}
