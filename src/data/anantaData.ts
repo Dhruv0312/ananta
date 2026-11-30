@@ -915,8 +915,8 @@ export const CHANTS: Chant[] = [
     sourceBadge: 'Ramcharitmanas',
     previewLine: 'Namami Shamishan Nirvan Roopam Vibhum Vyapakam Brahma Veda Swaroopam',
     tradition: 'Stotra',
-    duration: '4 min',
-    durationSec: 233,
+    duration: '5 min',
+    durationSec: 324,
     deity: 'Lord Shiva',
     deityIcon: 'self_improvement',
     tempo: 'Powerful',
@@ -928,7 +928,7 @@ export const CHANTS: Chant[] = [
     meaning:
       'I bow to the Sovereign Lord whose nature is Nirvana—all-pervading, attributeless, undifferentiated sky of pure consciousness.',
     freqHz: 136.1,
-    audioUrl: 'https://archive.org/download/DeviAndSivaSongsListenOnMonday/2-MONDAY-DEVI-SIVA/06%20NAMAMEESA.mp3',
+    audioUrl: 'https://cdn.jsdelivr.net/gh/Dhruv0312/ananta-audio@main/chants/rudrashtakam.mp3',
   },
   {
     id: '8',
