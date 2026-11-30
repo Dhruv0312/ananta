@@ -1,6 +1,6 @@
-import React, { useState, useRef, useEffect, useMemo } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { CHANTS } from '../data/anantaData';
+import { CHANTS, MEDITATIONS } from '../data/anantaData';
 import { useAnanta } from '../context/AnantaContext';
 
 const DAILY_VERSES = [
@@ -17,7 +17,7 @@ const DAILY_VERSES = [
     english:
       'Om—this imperishable vibration is the entire universe: all that was, all that is, and all that transcends time.',
     source: 'Mandukya Upanishad · 1',
-    slug: 'mandukya-upanishad',
+    slug: null as string | null,
     chantIdx: 1,
   },
   {
@@ -25,7 +25,7 @@ const DAILY_VERSES = [
     english:
       'Before space or time, That One breathed windless by Its own nature; beyond It nothing whatsoever existed.',
     source: 'Nasadiya Sukta · Rigveda 10.129',
-    slug: 'ashtavakra-gita',
+    slug: null as string | null,
     chantIdx: 3,
   },
 ];
@@ -39,85 +39,122 @@ const INNER_STATES = [
     voice: 'J. Krishnamurti · Direct Observation',
     chantIdx: 2,
     meditationSession: 'med-4',
-    meditationMin: 10,
-    practiceLabel: '10m Choiceless Observation',
+    practiceLabel: 'Choiceless Awareness (65m Audio)',
   },
   {
     id: 'overthinking',
     label: 'Overthinking',
     pointer:
       'Thoughts arise and subside like waves upon an ocean; you are the ocean—neither crowded by their arrival nor emptied by their passing.',
-    voice: 'Ashtavakra Tradition · Witnessing',
+    voice: 'Gurudev Sri Sri Ravi Shankar · Hollow & Empty',
     chantIdx: 1,
-    meditationSession: 'med-2',
-    meditationMin: 15,
-    practiceLabel: '15m Silent Witnessing',
+    meditationSession: 'med-12',
+    practiceLabel: 'Hollow & Empty — Calming the Mind (25m)',
   },
   {
     id: 'uncertain',
     label: 'Uncertain',
     pointer:
       'Anchor yourself wholly in this single breath and immediate step, releasing the mind’s demand to rehearse an unlived future.',
-    voice: 'Karma & Equanimity',
+    voice: 'Thich Nhat Hanh · Calm & Ease',
     chantIdx: 6,
-    meditationSession: 'med-1',
-    meditationMin: 15,
-    practiceLabel: '15m Grounded Breath',
+    meditationSession: 'med-16',
+    practiceLabel: 'Calm & Ease Guided Meditation (20m)',
   },
   {
     id: 'exhausted',
     label: 'Exhausted',
     pointer:
       'Set down every effort to improve or become. Rest attention at the quiet pause at the end of each exhalation, where life renews itself.',
-    voice: 'Vigyan Bhairav · Prana Sandhi',
+    voice: 'Gurudev Sri Sri Ravi Shankar · Yoga Nidra',
     chantIdx: 0,
-    meditationSession: 'med-3',
-    meditationMin: 10,
-    practiceLabel: '10m Restorative Prana',
+    meditationSession: 'med-7',
+    practiceLabel: 'Yoga Nidra — Conscious Deep Rest (20m)',
   },
   {
     id: 'still',
     label: 'Still',
     pointer:
       'When striving ceases, what remains is not a void—it is luminous, effortless presence resting in its own native silence.',
-    voice: 'Advaita · Sahaja Sthiti',
+    voice: 'Gurudev Sri Sri Ravi Shankar · Panchakosha',
     chantIdx: 3,
-    meditationSession: 'med-2',
-    meditationMin: 30,
-    practiceLabel: '30m Deep Samaadhi',
+    meditationSession: 'med-1',
+    practiceLabel: 'Panchakosha Meditation (17m)',
   },
 ];
 
-function getSacredPhase(hour: number) {
-  if (hour >= 4 && hour < 7) {
-    return {
-      name: 'Brahma Muhurta · Dawn',
-      note: 'The quietest threshold of the day—ideal for silent inquiry and subtle breath.',
-    };
-  }
-  if (hour >= 7 && hour < 12) {
-    return {
-      name: 'Pratah · Morning Clarity',
-      note: 'Carry unhurried, single-pointed attention into the day’s work without inner haste.',
-    };
-  }
-  if (hour >= 12 && hour < 17) {
-    return {
-      name: 'Madhyahna · Midday Pause',
-      note: 'Step back from mental momentum for sixty seconds and return to the witness.',
-    };
-  }
-  if (hour >= 17 && hour < 21) {
-    return {
-      name: 'Sandhya · Evening Twilight',
-      note: 'The meeting of day and night—gently set down outer tasks and turn inward.',
-    };
-  }
-  return {
-    name: 'Ratri · Night Stillness',
-    note: 'Let every accumulated impression dissolve back into peaceful, dreamless silence.',
-  };
-}
+const SHOWCASE_SCRIPTURES = [
+  {
+    slug: 'bhagavad-gita',
+    shortLabel: 'Bhagavad Gita',
+    glyph: 'गीता',
+    title: 'Bhagavad Gita',
+    tradition: 'Mahabharata · Vedanta',
+    meta: '18 Chapters · 700 Verses',
+    sanskrit: 'योगस्थः कुरु कर्माणि सङ्गं त्यक्त्वा धनञ्जय । सिद्ध्यसिद्ध्योः समो भूत्वा समत्वं योग उच्यते ॥',
+    translation:
+      'Steadfast in Yoga, perform action having abandoned attachment, remaining even-minded in success and failure—for equanimity itself is Yoga.',
+    ref: 'Chapter 2 · Verse 48',
+  },
+  {
+    slug: 'isha-upanishad',
+    shortLabel: 'Isha Upanishad',
+    glyph: 'ईश',
+    title: 'Isha Upanishad',
+    tradition: 'Shukla Yajurveda',
+    meta: '18 Mantras',
+    sanskrit: 'ईशा वास्यमिदं सर्वं यत्किञ्च जगत्यां जगत् । तेन त्यक्तेन भुञ्जीथा मा गृधः कस्यस्विद्धनम् ॥',
+    translation:
+      'All this—whatever moves in this moving world—is pervaded by the Supreme. Enjoy through renunciation; do not covet anyone’s wealth.',
+    ref: 'Mantra 1',
+  },
+  {
+    slug: 'ashtavakra-gita',
+    shortLabel: 'Ashtavakra Gita',
+    glyph: 'अष्ट',
+    title: 'Ashtavakra Gita',
+    tradition: 'Advaita Vedanta',
+    meta: '20 Chapters · 298 Verses',
+    sanskrit: 'न पृथ्वी न जलं नाग्निर्न वायुर्द्यौर्न वा भवान् । एषां साक्षिणमात्मानं चिद्रूपं विद्धि मुक्तये ॥',
+    translation:
+      'You are neither earth, water, fire, air, nor space. Know yourself as the silent, luminous witness of all these—and be free right now.',
+    ref: 'Chapter 1 · Verse 3',
+  },
+  {
+    slug: 'patanjali-yoga-sutras',
+    shortLabel: 'Yoga Sutras',
+    glyph: 'योग',
+    title: 'Patanjali Yoga Sutras',
+    tradition: 'Classical Yoga',
+    meta: '4 Padas · 196 Sutras',
+    sanskrit: 'योगश्चित्तवृत्तिनिरोधः । तदा द्रष्टुः स्वरूपेऽवस्थानम् ॥',
+    translation:
+      'Yoga is the settling of the fluctuations of the mind-field. Then the Seer abides effortlessly in its own true nature.',
+    ref: 'Samadhi Pada · 1.2–3',
+  },
+  {
+    slug: 'dhammapada',
+    shortLabel: 'Dhammapada',
+    glyph: 'धम्म',
+    title: 'The Dhammapada',
+    tradition: 'Pali Canon',
+    meta: '26 Chapters · 423 Verses',
+    sanskrit: 'मनोपुब्बङ्गमा धम्मा मनोसेट्ठा मनोमया ।',
+    translation:
+      'Mind precedes all phenomena; mind is their chief, and they are mind-made. Speak or act with a serene mind, and happiness follows like a shadow.',
+    ref: 'Yamaka Vagga · 1–2',
+  },
+];
+
+const SHOWCASE_CHANT_IDS = ['1', '2', '5', '15', '12'];
+
+const SHORT_CHANT_LABELS: Record<string, string> = {
+  '1': 'Mahamrityunjaya',
+  '2': 'Gayatri Mantra',
+  '5': 'Hanuman Chalisa',
+  '15': 'Shiv Tandav',
+  '12': 'Bhaja Govindam',
+};
 
 export const HomePage: React.FC = () => {
   const [idx, setIdx] = useState(0);
@@ -125,36 +162,15 @@ export const HomePage: React.FC = () => {
   const [userMutedBgm, setUserMutedBgm] = useState(false);
   const bgmRef = useRef<HTMLAudioElement>(null);
 
-  // Below-hero interactive tools state
   const [stateIdx, setStateIdx] = useState(0);
-  const [pauseActive, setPauseActive] = useState(false);
-  const [pauseSec, setPauseSec] = useState(60);
-  const [breathCue, setBreathCue] = useState<'inhale' | 'hold' | 'exhale'>('inhale');
-  const [cycleProgress, setCycleProgress] = useState(0); // 0..1 across 12s triangle cycle
-  const [phaseSecLeft, setPhaseSecLeft] = useState(4);
-
-  const todayKey = useMemo(() => {
-    const d = new Date();
-    return `ananta_sankalpa_${d.getFullYear()}_${d.getMonth()}_${d.getDate()}`;
-  }, []);
-
-  const [sankalpa, setSankalpa] = useState<string>(() => {
-    try {
-      return localStorage.getItem(todayKey) || '';
-    } catch {
-      return '';
-    }
-  });
-  const [editingSankalpa, setEditingSankalpa] = useState<boolean>(() => !sankalpa);
-  const [draftSankalpa, setDraftSankalpa] = useState<string>(sankalpa);
+  const [scriptureIdx, setScriptureIdx] = useState(0);
+  const [featuredChantId, setFeaturedChantId] = useState<string>('1');
 
   const {
     playTrack,
     activeTrack,
     isPlaying: globalPlayerPlaying,
     togglePlay,
-    ringBell,
-    showToast,
   } = useAnanta();
 
   const verse = DAILY_VERSES[idx];
@@ -164,7 +180,8 @@ export const HomePage: React.FC = () => {
   const currentInner = INNER_STATES[stateIdx];
   const innerChant = CHANTS[currentInner.chantIdx];
   const isInnerChantPlaying = activeTrack.id === `chant-${innerChant.id}` && globalPlayerPlaying;
-  const sacredPhase = useMemo(() => getSacredPhase(new Date().getHours()), []);
+  const featuredMeditation = MEDITATIONS.find((m) => m.id === currentInner.meditationSession);
+  const showcaseChants = CHANTS.filter((c) => SHOWCASE_CHANT_IDS.includes(c.id));
 
   // Pause hero BGM automatically whenever the global chant/commentary player starts playing
   useEffect(() => {
@@ -210,57 +227,25 @@ export const HomePage: React.FC = () => {
     };
   }, [userMutedBgm, globalPlayerPlaying]);
 
-  // 60-second inline Triangle Breathing (4s Inhale · 4s Hold · 4s Exhale)
-  useEffect(() => {
-    if (!pauseActive) {
-      setCycleProgress(0);
-      setPhaseSecLeft(4);
-      setBreathCue('inhale');
-      return;
+  const toggleShowcaseChant = (chant: (typeof CHANTS)[number]) => {
+    if (bgmRef.current && !bgmRef.current.paused) {
+      bgmRef.current.pause();
+      setBgmPlaying(false);
     }
-
-    const startTime = performance.now();
-    let rafId = 0;
-    let lastWholeSec = 0;
-
-    const tick = (now: number) => {
-      const elapsedSec = (now - startTime) / 1000;
-      if (elapsedSec >= 60) {
-        setPauseActive(false);
-        setPauseSec(60);
-        setCycleProgress(0);
-        setBreathCue('inhale');
-        ringBell(432);
-        showToast('One-minute stillness complete');
-        return;
-      }
-
-      const cycleSec = elapsedSec % 12;
-      setCycleProgress(cycleSec / 12);
-
-      if (cycleSec < 4) {
-        setBreathCue('inhale');
-        setPhaseSecLeft(Math.ceil(4 - cycleSec));
-      } else if (cycleSec < 8) {
-        setBreathCue('hold');
-        setPhaseSecLeft(Math.ceil(8 - cycleSec));
-      } else {
-        setBreathCue('exhale');
-        setPhaseSecLeft(Math.ceil(12 - cycleSec));
-      }
-
-      const whole = Math.floor(elapsedSec);
-      if (whole !== lastWholeSec) {
-        lastWholeSec = whole;
-        setPauseSec(Math.max(1, 60 - whole));
-      }
-
-      rafId = window.requestAnimationFrame(tick);
-    };
-
-    rafId = window.requestAnimationFrame(tick);
-    return () => window.cancelAnimationFrame(rafId);
-  }, [pauseActive, ringBell, showToast]);
+    if (activeTrack.id === `chant-${chant.id}`) {
+      togglePlay();
+    } else {
+      playTrack({
+        id: `chant-${chant.id}`,
+        title: chant.title,
+        subtitle: chant.deity,
+        speakerOrDeity: chant.deity,
+        durationSec: chant.durationSec,
+        freqHz: chant.freqHz,
+        audioUrl: chant.audioUrl,
+      });
+    }
+  };
 
   const toggleBgm = (e: React.MouseEvent) => {
     e.stopPropagation();
@@ -319,32 +304,6 @@ export const HomePage: React.FC = () => {
         audioUrl: innerChant.audioUrl,
       });
     }
-  };
-
-  const handleToggleMinutePause = () => {
-    if (!pauseActive) {
-      setPauseSec(60);
-      setBreathCue('inhale');
-      setPauseActive(true);
-      ringBell(432);
-    } else {
-      setPauseActive(false);
-      setPauseSec(60);
-    }
-  };
-
-  const saveSankalpa = (e: React.FormEvent) => {
-    e.preventDefault();
-    const trimmed = draftSankalpa.trim();
-    setSankalpa(trimmed);
-    setEditingSankalpa(!trimmed);
-    try {
-      if (trimmed) localStorage.setItem(todayKey, trimmed);
-      else localStorage.removeItem(todayKey);
-    } catch {
-      // ignore
-    }
-    if (trimmed) showToast('Intention held for today');
   };
 
   return (
@@ -419,12 +378,16 @@ export const HomePage: React.FC = () => {
 
           {/* Quiet Inline Actions */}
           <div className="pt-3 flex flex-wrap items-center justify-between gap-4 text-[13.5px]">
-            <Link
-              to={`/reader/${verse.slug}`}
-              className="font-medium text-[#f0b284] hover:underline underline-offset-4"
-            >
-              Read {verse.source} →
-            </Link>
+            {verse.slug ? (
+              <Link
+                to={`/reader/${verse.slug}`}
+                className="font-medium text-[#f0b284] hover:underline underline-offset-4"
+              >
+                Read {verse.source} →
+              </Link>
+            ) : (
+              <span className="text-[#faf7f2]/75">{verse.source}</span>
+            )}
 
             <div className="flex items-center gap-5 text-[#faf7f2]/80">
               <button
@@ -547,297 +510,251 @@ export const HomePage: React.FC = () => {
 
           <div
             style={{ color: 'var(--ink-secondary)' }}
-            className="flex flex-wrap items-center gap-6 pt-1 text-[13.5px]"
+            className="flex flex-wrap items-center justify-between gap-4 pt-1 text-[13.5px]"
           >
-            <button
-              type="button"
-              onClick={toggleInnerChant}
-              style={{ color: 'var(--accent)' }}
-              className="inline-flex items-center gap-1.5 font-medium hover:opacity-80 cursor-pointer"
-            >
-              <span className="material-symbols-outlined text-[17px]">
-                {isInnerChantPlaying ? 'pause_circle' : 'play_circle'}
-              </span>
-              <span>
-                {isInnerChantPlaying ? 'Pause chant' : `Sound · ${innerChant.title}`}
-              </span>
-            </button>
-
-            <Link
-              to={`/meditations?session=${currentInner.meditationSession}&min=${currentInner.meditationMin}`}
-              className="inline-flex items-center gap-1.5 hover:underline underline-offset-4"
-            >
-              <span
+            <div className="flex flex-wrap items-center gap-6">
+              <Link
+                to={`/meditations?session=${currentInner.meditationSession}`}
                 style={{ color: 'var(--accent-teal)' }}
-                className="material-symbols-outlined text-[17px]"
+                className="inline-flex items-center gap-1.5 font-medium hover:underline underline-offset-4"
               >
-                self_improvement
-              </span>
-              <span>{currentInner.practiceLabel} →</span>
-            </Link>
-          </div>
-        </section>
-
-        {/* 2. Live Contemplative Hour + Triangle Breathing (4s · 4s · 4s) */}
-        <section className="hairline-t hairline-b py-8 space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="space-y-1">
-              <p
-                style={{ color: 'var(--accent-teal)' }}
-                className="text-[11px] uppercase tracking-[0.16em]"
-              >
-                {sacredPhase.name}
-              </p>
-              <p style={{ color: 'var(--ink-secondary)' }} className="text-[14.5px] max-w-md">
-                {sacredPhase.note}
-              </p>
-            </div>
-
-            <button
-              type="button"
-              onClick={handleToggleMinutePause}
-              style={{
-                borderColor: pauseActive ? 'var(--accent)' : 'var(--rule)',
-                color: pauseActive ? 'var(--accent)' : 'var(--ink-primary)',
-                borderRadius: '9999px',
-              }}
-              className="self-start sm:self-center inline-flex items-center gap-2.5 px-4 py-2 border text-[13px] cursor-pointer hover:opacity-80 transition-all shrink-0"
-            >
-              <span className="material-symbols-outlined text-[16px]">air</span>
-              {pauseActive ? (
-                <span className="tabular-nums font-medium">
-                  Pause · 00:{String(pauseSec).padStart(2, '0')}
+                <span className="material-symbols-outlined text-[17px]">self_improvement</span>
+                <span>
+                  {featuredMeditation
+                    ? `Meditate · ${featuredMeditation.title} (${featuredMeditation.duration})`
+                    : currentInner.practiceLabel}{' '}
+                  →
                 </span>
-              ) : (
-                <span>60s Breath Reset</span>
-              )}
-            </button>
-          </div>
+              </Link>
 
-          {/* Real Triangle Breathing Visualizer */}
-          {(() => {
-            // Equilateral triangle vertices: Bottom-Left -> Top -> Bottom-Right -> Bottom-Left
-            const pBL = { x: 48, y: 162 };
-            const pTop = { x: 130, y: 20 };
-            const pBR = { x: 212, y: 162 };
-
-            let orb = pBL;
-            if (pauseActive) {
-              if (cycleProgress < 1 / 3) {
-                const t = cycleProgress * 3;
-                orb = {
-                  x: pBL.x + (pTop.x - pBL.x) * t,
-                  y: pBL.y + (pTop.y - pBL.y) * t,
-                };
-              } else if (cycleProgress < 2 / 3) {
-                const t = (cycleProgress - 1 / 3) * 3;
-                orb = {
-                  x: pTop.x + (pBR.x - pTop.x) * t,
-                  y: pTop.y + (pBR.y - pTop.y) * t,
-                };
-              } else {
-                const t = (cycleProgress - 2 / 3) * 3;
-                orb = {
-                  x: pBR.x + (pBL.x - pBR.x) * t,
-                  y: pBR.y + (pBL.y - pBR.y) * t,
-                };
-              }
-            }
-
-            return (
-              <div className="flex flex-col items-center pt-1">
-                <button
-                  type="button"
-                  onClick={handleToggleMinutePause}
-                  className="group relative cursor-pointer focus:outline-none"
-                  aria-label={pauseActive ? 'Pause triangle breathing' : 'Start triangle breathing'}
-                >
-                  <svg
-                    viewBox="0 0 260 192"
-                    className="w-[240px] sm:w-[260px] h-auto overflow-visible"
-                  >
-                    {/* Base hairline triangle */}
-                    <polygon
-                      points={`${pBL.x},${pBL.y} ${pTop.x},${pTop.y} ${pBR.x},${pBR.y}`}
-                      fill="none"
-                      stroke="var(--rule)"
-                      strokeWidth="1.25"
-                    />
-
-                    {/* Active edge highlight */}
-                    <line
-                      x1={pBL.x}
-                      y1={pBL.y}
-                      x2={pTop.x}
-                      y2={pTop.y}
-                      stroke="var(--accent)"
-                      strokeWidth={pauseActive && breathCue === 'inhale' ? '2.25' : '0'}
-                      strokeLinecap="round"
-                      className="transition-all duration-300"
-                    />
-                    <line
-                      x1={pTop.x}
-                      y1={pTop.y}
-                      x2={pBR.x}
-                      y2={pBR.y}
-                      stroke="var(--accent-teal)"
-                      strokeWidth={pauseActive && breathCue === 'hold' ? '2.25' : '0'}
-                      strokeLinecap="round"
-                      className="transition-all duration-300"
-                    />
-                    <line
-                      x1={pBR.x}
-                      y1={pBR.y}
-                      x2={pBL.x}
-                      y2={pBL.y}
-                      stroke="var(--accent)"
-                      strokeWidth={pauseActive && breathCue === 'exhale' ? '2.25' : '0'}
-                      strokeLinecap="round"
-                      className="transition-all duration-300"
-                    />
-
-                    {/* Corner anchor dots */}
-                    {[pBL, pTop, pBR].map((pt, i) => (
-                      <circle key={i} cx={pt.x} cy={pt.y} r="2.5" fill="var(--ink-muted)" />
-                    ))}
-
-                    {/* Moving breath orb */}
-                    <circle
-                      cx={orb.x}
-                      cy={orb.y}
-                      r={pauseActive ? '6' : '4.5'}
-                      fill={breathCue === 'hold' && pauseActive ? 'var(--accent-teal)' : 'var(--accent)'}
-                      className="transition-[r] duration-200"
-                    />
-                    {pauseActive && (
-                      <circle
-                        cx={orb.x}
-                        cy={orb.y}
-                        r="11"
-                        fill={breathCue === 'hold' ? 'var(--accent-teal)' : 'var(--accent)'}
-                        opacity="0.2"
-                      />
-                    )}
-
-                    {/* Edge Labels */}
-                    <text
-                      x="68"
-                      y="86"
-                      textAnchor="end"
-                      transform="rotate(-60 68 86)"
-                      fill={pauseActive && breathCue === 'inhale' ? 'var(--accent)' : 'var(--ink-muted)'}
-                      fontSize="10.5"
-                      letterSpacing="0.14em"
-                      className="uppercase font-sans"
-                    >
-                      Inhale · 4s
-                    </text>
-                    <text
-                      x="192"
-                      y="86"
-                      textAnchor="start"
-                      transform="rotate(60 192 86)"
-                      fill={
-                        pauseActive && breathCue === 'hold' ? 'var(--accent-teal)' : 'var(--ink-muted)'
-                      }
-                      fontSize="10.5"
-                      letterSpacing="0.14em"
-                      className="uppercase font-sans"
-                    >
-                      Hold · 4s
-                    </text>
-                    <text
-                      x="130"
-                      y="182"
-                      textAnchor="middle"
-                      fill={pauseActive && breathCue === 'exhale' ? 'var(--accent)' : 'var(--ink-muted)'}
-                      fontSize="10.5"
-                      letterSpacing="0.14em"
-                      className="uppercase font-sans"
-                    >
-                      Exhale · 4s
-                    </text>
-
-                    {/* Center Cue */}
-                    <text
-                      x="130"
-                      y="114"
-                      textAnchor="middle"
-                      fill={
-                        pauseActive
-                          ? breathCue === 'hold'
-                            ? 'var(--accent-teal)'
-                            : 'var(--accent)'
-                          : 'var(--ink-primary)'
-                      }
-                      fontSize="18"
-                      className="font-serif capitalize"
-                    >
-                      {pauseActive ? breathCue : 'Breathe'}
-                    </text>
-                    <text
-                      x="130"
-                      y="134"
-                      textAnchor="middle"
-                      fill="var(--ink-muted)"
-                      fontSize="11.5"
-                      className="font-sans tabular-nums"
-                    >
-                      {pauseActive ? `${phaseSecLeft}s · 00:${String(pauseSec).padStart(2, '0')}` : 'Tap to begin'}
-                    </text>
-                  </svg>
-                </button>
-              </div>
-            );
-          })()}
-        </section>
-
-        {/* 3. Daily Sankalpa — Quiet Personal Intention */}
-        <section className="space-y-3">
-          <div className="flex items-baseline justify-between">
-            <span
-              style={{ color: 'var(--ink-muted)' }}
-              className="text-[11px] uppercase tracking-[0.16em]"
-            >
-              Today’s Sankalpa · Quiet Intention
-            </span>
-
-            {!editingSankalpa && sankalpa && (
               <button
                 type="button"
-                onClick={() => {
-                  setDraftSankalpa(sankalpa);
-                  setEditingSankalpa(true);
-                }}
-                style={{ color: 'var(--ink-muted)' }}
-                className="text-[12px] hover:opacity-75 cursor-pointer"
-              >
-                Edit
-              </button>
-            )}
-          </div>
-
-          {editingSankalpa ? (
-            <form onSubmit={saveSankalpa} className="flex items-baseline gap-4 hairline-b pb-2.5">
-              <input
-                type="text"
-                value={draftSankalpa}
-                onChange={(e) => setDraftSankalpa(e.target.value)}
-                placeholder="Write one quiet intention—or one thing to let go of today..."
-                className="w-full bg-transparent font-serif text-[19px] focus:outline-none"
-              />
-              <button
-                type="submit"
+                onClick={toggleInnerChant}
                 style={{ color: 'var(--accent)' }}
-                className="text-[13px] font-medium shrink-0 cursor-pointer hover:underline underline-offset-4"
+                className="inline-flex items-center gap-1.5 hover:opacity-80 cursor-pointer"
               >
-                Hold →
+                <span className="material-symbols-outlined text-[17px]">
+                  {isInnerChantPlaying ? 'pause_circle' : 'play_circle'}
+                </span>
+                <span>
+                  {isInnerChantPlaying ? 'Pause chant' : `Sound · ${innerChant.title}`}
+                </span>
               </button>
-            </form>
-          ) : (
-            <p className="font-serif italic text-[21px] leading-relaxed">“{sankalpa}”</p>
-          )}
+            </div>
+
+            <div className="flex items-center gap-4 text-[12.5px]">
+              <Link
+                to="/meditations?mode=self"
+                style={{ color: 'var(--ink-muted)' }}
+                className="hover:underline underline-offset-4"
+              >
+                Self-Timer & Soundscapes
+              </Link>
+              <Link
+                to="/meditations"
+                style={{ color: 'var(--ink-primary)' }}
+                className="hover:underline underline-offset-4"
+              >
+                All Meditations →
+              </Link>
+            </div>
+          </div>
         </section>
+
+        {/* 2. Sacred Scriptures — Interactive Open-Folio Showcase */}
+        {(() => {
+          const activeScripture = SHOWCASE_SCRIPTURES[scriptureIdx];
+          return (
+            <section className="hairline-t pt-12 space-y-6">
+              <div className="space-y-2.5 hairline-b pb-3.5">
+                <span
+                  style={{ color: 'var(--ink-muted)' }}
+                  className="text-[11px] uppercase tracking-[0.16em] block"
+                >
+                  Sacred Scriptures · Complete Texts
+                </span>
+
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px]">
+                  {SHOWCASE_SCRIPTURES.map((sc, i) => {
+                    const active = i === scriptureIdx;
+                    return (
+                      <button
+                        key={sc.slug}
+                        type="button"
+                        onClick={() => setScriptureIdx(i)}
+                        style={{ color: active ? 'var(--accent)' : 'var(--ink-muted)' }}
+                        className={`cursor-pointer transition-colors ${
+                          active
+                            ? 'font-medium underline underline-offset-8'
+                            : 'hover:opacity-80'
+                        }`}
+                      >
+                        {sc.shortLabel}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Open-Folio Verse Specimen with Subtle Sculptural Devanagari Watermark */}
+              <div
+                style={{ borderColor: 'var(--accent)' }}
+                className="relative pl-5 border-l-2 py-1 overflow-hidden"
+              >
+                <span
+                  aria-hidden="true"
+                  style={{ color: 'var(--accent)' }}
+                  className="pointer-events-none select-none absolute -top-2 right-0 font-serif text-[88px] leading-none opacity-[0.06]"
+                >
+                  {activeScripture.glyph}
+                </span>
+
+                <div className="relative z-10 space-y-3.5 pr-4">
+                  <p
+                    style={{ color: 'var(--accent)' }}
+                    className="font-serif text-[19px] md:text-[21px] leading-[1.7]"
+                  >
+                    {activeScripture.sanskrit}
+                  </p>
+                  <p className="font-serif italic text-[19px] md:text-[21px] leading-[1.6]">
+                    “{activeScripture.translation}”
+                  </p>
+                  <p style={{ color: 'var(--ink-muted)' }} className="text-[12px] tracking-wide">
+                    {activeScripture.title} · {activeScripture.ref} · {activeScripture.meta}
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-4 pt-1 text-[13.5px]">
+                <Link
+                  to={`/reader/${activeScripture.slug}`}
+                  style={{ color: 'var(--accent)' }}
+                  className="font-medium hover:underline underline-offset-4"
+                >
+                  Read {activeScripture.title} →
+                </Link>
+
+                <Link
+                  to="/texts"
+                  style={{ color: 'var(--ink-primary)' }}
+                  className="text-[12.5px] hover:underline underline-offset-4"
+                >
+                  All Scriptures →
+                </Link>
+              </div>
+            </section>
+          );
+        })()}
+
+        {/* 3. Chants & Stotras — Interactive Resonance Showcase */}
+        {(() => {
+          const activeShowcaseChant =
+            showcaseChants.find((c) => c.id === featuredChantId) || showcaseChants[0];
+          const isFeaturedPlaying =
+            activeShowcaseChant &&
+            activeTrack.id === `chant-${activeShowcaseChant.id}` &&
+            globalPlayerPlaying;
+
+          return (
+            <section className="hairline-t pt-12 space-y-6">
+              <div className="space-y-2.5 hairline-b pb-3.5">
+                <span
+                  style={{ color: 'var(--ink-muted)' }}
+                  className="text-[11px] uppercase tracking-[0.16em] block"
+                >
+                  Chants & Stotras · 1,340+ Hymns
+                </span>
+
+                <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px]">
+                  {showcaseChants.map((chant) => {
+                    const active = chant.id === activeShowcaseChant?.id;
+                    return (
+                      <button
+                        key={chant.id}
+                        type="button"
+                        onClick={() => setFeaturedChantId(chant.id)}
+                        style={{ color: active ? 'var(--accent)' : 'var(--ink-muted)' }}
+                        className={`cursor-pointer transition-colors ${
+                          active
+                            ? 'font-medium underline underline-offset-8'
+                            : 'hover:opacity-80'
+                        }`}
+                      >
+                        {SHORT_CHANT_LABELS[chant.id] || chant.title}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {activeShowcaseChant && (
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6 py-1">
+                  <div className="space-y-3 min-w-0 flex-1">
+                    <p
+                      style={{ color: 'var(--accent)' }}
+                      className="font-serif text-[19px] md:text-[21px] leading-[1.7]"
+                    >
+                      {activeShowcaseChant.sanskrit}
+                    </p>
+                    <p
+                      style={{ color: 'var(--ink-secondary)' }}
+                      className="font-serif italic text-[17.5px] leading-[1.6]"
+                    >
+                      “{activeShowcaseChant.meaning}”
+                    </p>
+                    <p style={{ color: 'var(--ink-muted)' }} className="text-[12px] tracking-wide">
+                      {activeShowcaseChant.title} · {activeShowcaseChant.deity} ·{' '}
+                      {activeShowcaseChant.duration}
+                    </p>
+                  </div>
+
+                  {/* Signature Concentric Hairline Play Button */}
+                  <button
+                    type="button"
+                    onClick={() => toggleShowcaseChant(activeShowcaseChant)}
+                    style={{
+                      borderColor: isFeaturedPlaying ? 'var(--accent)' : 'var(--rule)',
+                      color: isFeaturedPlaying ? 'var(--accent)' : 'var(--ink-primary)',
+                    }}
+                    className="self-start sm:self-center w-20 h-20 rounded-full border flex flex-col items-center justify-center shrink-0 cursor-pointer hover:border-[var(--accent)] hover:text-[var(--accent)] transition-all"
+                    aria-label={
+                      isFeaturedPlaying
+                        ? `Pause ${activeShowcaseChant.title}`
+                        : `Play ${activeShowcaseChant.title}`
+                    }
+                  >
+                    <span className="material-symbols-outlined text-[24px]">
+                      {isFeaturedPlaying ? 'pause' : 'play_arrow'}
+                    </span>
+                    <span className="text-[9.5px] uppercase tracking-[0.18em] mt-0.5 opacity-80">
+                      {isFeaturedPlaying ? 'pause' : 'listen'}
+                    </span>
+                  </button>
+                </div>
+              )}
+
+              <div className="flex flex-wrap items-center justify-between gap-4 pt-1 text-[13.5px]">
+                {activeShowcaseChant && (
+                  <Link
+                    to={`/chants/${activeShowcaseChant.id}`}
+                    style={{ color: 'var(--accent)' }}
+                    className="font-medium hover:underline underline-offset-4"
+                  >
+                    Read {activeShowcaseChant.title} →
+                  </Link>
+                )}
+
+                <Link
+                  to="/chants"
+                  style={{ color: 'var(--ink-primary)' }}
+                  className="text-[12.5px] hover:underline underline-offset-4"
+                >
+                  All 1,340+ Chants →
+                </Link>
+              </div>
+            </section>
+          );
+        })()}
       </div>
     </div>
   );
