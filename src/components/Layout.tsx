@@ -96,7 +96,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   }, [playerVisible, searchOpen, togglePlay, skipSeconds]);
 
   const { scriptures, loadSearchIndex } = useLibrary();
-  const { chants: allChants } = useChantsLibrary();
+  const { chants: allChants } = useChantsLibrary(searchOpen);
   const [verseIndex, setVerseIndex] = useState<SearchVerseEntry[]>([]);
 
   useEffect(() => {

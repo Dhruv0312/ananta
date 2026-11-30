@@ -312,6 +312,7 @@ export const HomePage: React.FC = () => {
       <section className="relative w-full h-[85vh] min-h-[560px] flex items-end overflow-hidden bg-black">
         <video
           src="/videos/hero-bg.mp4"
+          poster="/images/hero-poster.jpg"
           autoPlay
           loop
           muted
@@ -320,7 +321,7 @@ export const HomePage: React.FC = () => {
         />
 
         {/* Matching 432Hz Cosmic Pranava (Om) Mantra BGM */}
-        <audio ref={bgmRef} src="/audio/om-432hz.mp3" loop preload="auto" />
+        <audio ref={bgmRef} src="/audio/om-432hz.mp3" loop preload="none" />
 
         {/* Calibrated cosmic vignette preserving the bright galactic core above */}
         <div className="absolute inset-0 bg-gradient-to-b from-black/45 via-black/20 to-black/85 pointer-events-none" />

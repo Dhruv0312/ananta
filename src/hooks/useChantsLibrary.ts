@@ -104,11 +104,12 @@ export async function loadChantShard(idOrUrl: string): Promise<ChantShard | null
   }
 }
 
-export function useChantsLibrary() {
+export function useChantsLibrary(enabled = true) {
   const [chants, setChants] = useState<CatalogChant[]>(catalogCache || FALLBACK_CATALOG);
   const [loaded, setLoaded] = useState<boolean>(Boolean(catalogCache));
 
   useEffect(() => {
+    if (!enabled) return;
     let active = true;
     fetchCatalog().then((list) => {
       if (!active) return;
@@ -118,7 +119,7 @@ export function useChantsLibrary() {
     return () => {
       active = false;
     };
-  }, []);
+  }, [enabled]);
 
   const loadShard = useCallback((idOrUrl: string) => loadChantShard(idOrUrl), []);
 

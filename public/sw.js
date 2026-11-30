@@ -1,5 +1,5 @@
 // Ananta Offline Cache Service Worker for Sharded Texts & Search Index
-const CACHE_NAME = 'ananta-library-v16';
+const CACHE_NAME = 'ananta-library-v17';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -24,15 +24,18 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET' || url.origin !== self.location.origin) return;
   if (!url.pathname.startsWith('/library/')) return;
 
-  // Network-first with cache fallback for /library/ JSON shards
+  // Stale-while-revalidate for /library/ JSON shards: instant from cache, fresh in background
   event.respondWith(
-    caches.open(CACHE_NAME).then((cache) =>
-      fetch(event.request)
+    caches.open(CACHE_NAME).then(async (cache) => {
+      const cached = await cache.match(event.request);
+      const networkFetch = fetch(event.request)
         .then((res) => {
           if (res.ok) cache.put(event.request, res.clone());
           return res;
         })
-        .catch(() => cache.match(event.request))
-    )
+        .catch(() => cached);
+
+      return cached || networkFetch;
+    })
   );
 });
