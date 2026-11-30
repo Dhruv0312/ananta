@@ -343,6 +343,7 @@ export const AnantaProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     const onError = () => {
       setIsBuffering(false);
       setStreamFailed(true);
+      showToast('Audio stream unavailable on this device — playing 432Hz drone');
     };
 
     audio.addEventListener('loadedmetadata', onLoadedMetadata);

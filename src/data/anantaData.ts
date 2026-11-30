@@ -1071,8 +1071,8 @@ export const CHANTS: Chant[] = [
     sourceBadge: 'Ravana Kritam',
     previewLine: 'Jatatavigalajjala Pravahapavitasthale',
     tradition: 'Stotra',
-    duration: '7 min',
-    durationSec: 405,
+    duration: '8 min',
+    durationSec: 471,
     deity: 'Lord Shiva',
     deityIcon: 'self_improvement',
     tempo: 'Vigorous',
@@ -1084,7 +1084,7 @@ export const CHANTS: Chant[] = [
     meaning:
       'May Shiva, whose matted locks sanctify the cosmic stream and whose damaru resounds in the fierce dance of creation, bestow auspiciousness upon us.',
     freqHz: 136.1,
-    audioUrl: 'https://archive.org/download/shiv-tandav-stotram-english-pronunciation-by-shankar-mahadevan/%E0%A4%B6%E0%A4%B5%20%E0%A4%A4%E0%A4%A3%E0%A4%A1%E0%A4%B5%20%E0%A4%B8%E0%A4%A4%E0%A4%A4%E0%A4%B0%20-%20Shiv%20Tandav%20Stotram%20%5B%20English%20Pronunciation%5D%20By%20Shankar%20Mahadevan',
+    audioUrl: 'https://archive.org/download/ShivTandavStotram/02ShivTandavStotram.mp3',
   },
   {
     id: '16',
