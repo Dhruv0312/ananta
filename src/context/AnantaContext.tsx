@@ -16,6 +16,7 @@ export interface ActiveAudioTrack {
   artwork?: string;
   audioUrl?: string;
   tanpuraBacking?: boolean;
+  forceLoop?: boolean;
   verseTimings?: VerseTiming[];
   clipStartSec?: number;
   clipEndSec?: number;
@@ -394,10 +395,10 @@ export const AnantaProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   useEffect(() => {
     const audio = htmlAudioRef.current;
     if (!audio) return;
-    audio.loop = loop;
+    audio.loop = loop || Boolean(activeTrack.forceLoop);
     audio.volume = volume;
     audio.playbackRate = speed;
-  }, [loop, volume, speed]);
+  }, [loop, activeTrack.forceLoop, volume, speed]);
 
   // Keep MediaSession metadata synced for lock-screen & media keys
   useEffect(() => {
