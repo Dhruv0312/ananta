@@ -171,7 +171,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           <span style={{ color: isHome ? '#f0b284' : 'var(--accent)' }}>
             <InfinityGlyph className="w-[21px] h-[21px]" />
           </span>
-          <span className="font-serif text-[20px] tracking-tight">Ananta</span>
+          <span className="font-serif text-[20px] tracking-tight">Ananta Samsara</span>
         </Link>
 
         <div className="flex items-center gap-4 sm:gap-5">
@@ -771,7 +771,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         style={{ color: 'var(--ink-muted)' }}
       >
         <span className="font-serif text-[15px]" style={{ color: 'var(--accent)' }}>
-          ॐ Ananta
+          ॐ Ananta Samsara
         </span>
         <span>Sanatana Dharma · Advaita · Inquiry</span>
       </footer>

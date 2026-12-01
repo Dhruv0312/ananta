@@ -342,7 +342,7 @@ export const HomePage: React.FC = () => {
         {/* Hero Typography — Centered 700px Column */}
         <div className="relative z-10 w-full max-w-[700px] mx-auto px-6 pt-32 pb-16 md:pb-20 space-y-5 text-[#faf7f2]">
           <div className="flex items-center justify-between text-[11px] uppercase tracking-[0.18em] text-[#faf7f2]/70">
-            <span>Ananta · Daily Contemplation</span>
+            <span>Ananta Samsara · Daily Contemplation</span>
             <button
               type="button"
               onClick={() => setIdx((i) => (i + 1) % DAILY_VERSES.length)}
@@ -446,7 +446,7 @@ export const HomePage: React.FC = () => {
             <iframe
               className="w-full h-full"
               src="https://www.youtube-nocookie.com/embed/A27L9oknmic?rel=0&modestbranding=1"
-              title="Ananta Featured Video"
+              title="Ananta Samsara Featured Video"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               referrerPolicy="strict-origin-when-cross-origin"
               allowFullScreen

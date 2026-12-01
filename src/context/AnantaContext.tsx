@@ -407,7 +407,7 @@ export const AnantaProvider: React.FC<{ children: React.ReactNode }> = ({ childr
       navigator.mediaSession.metadata = new MediaMetadata({
         title: activeTrack.title,
         artist: activeTrack.speakerOrDeity,
-        album: 'Ananta',
+        album: 'Ananta Samsara',
       });
       navigator.mediaSession.playbackState = isPlaying ? 'playing' : 'paused';
       navigator.mediaSession.setActionHandler('play', () => setIsPlaying(true));
